@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_zh_022_run5",
+  "task_id": "widesearch_ws_zh_022",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 4219,
+  "final_answer": "```markdown\n| 官员名字 | 职位 | 上任日期 | 离任日期 | 继任者 |\n| --- | --- | --- | --- | --- |\n| 雷克斯·蒂勒森/Rex Tillerson | 国务卿 | 2017-02-01 | 2018-03-31 | 迈克·蓬佩奥/Mike Pompeo |\n| 杰夫·塞申斯/Jeff Sessions | 司法部长 | 2017-02-09 | 2018-11-07 | 威廉·巴尔/William Barr |\n| 詹姆斯·马蒂斯/James Mattis | 国防部长 | 2017-01-20 | 2019-01-01 | 马克·埃斯珀/Mark Esper |\n| 汤姆·普莱斯/Tom Price | 卫生与公众服务部长 | 2017-02-10 | 2017-09-29 | 亚历克斯·阿扎尔/Alex Azar |\n| 瑞安·津克/Ryan Zinke | 内政部长 | 2017-03-01 | 2019-01-02 | 戴维·伯恩哈特/David Bernhardt |\n| 斯科特·普鲁伊特/Scott Pruitt | 环境保护署署长 | 2017-02-17 | 2018-07-05 | 安德鲁·惠勒/Andrew Wheeler |\n| 约翰·凯利/John Kelly | 国土安全部长 | 2017-01-20 | 2017-07-31 | 克尔斯滕·尼尔森/Kirstjen Nielsen |\n| 克尔斯滕·尼尔森/Kirstjen Nielsen | 国土安全部长 | 2017-12-06 | 2019-04-07 | 凯文·麦卡伦南/Kevin McAleenan |\n| 琳达·麦克马洪/Linda McMahon | 小企业管理局局长 | 2017-02-14 | 2019-04-12 | 乔维塔·卡兰萨/Jovita Carranza |\n| 丹·科茨/Dan Coats | 国家情报总监 | 2017-03-16 | 2019-08-15 | 约翰·拉特克利夫/John Ratcliffe |\n| 米克·马尔瓦尼/Mick Mulvaney | 白宫办公厅主任 | 2019-01-02 | 2020-03-06 | 马克·梅多斯/Mark Meadows |\n| 里克·佩里/Rick Perry | 能源部长 | 2017-03-02 | 2019-12-01 | 丹·布劳莱特/Dan Brouillette |\n| 亚历山大·阿科斯塔/Alexander Acosta | 劳工部长 | 2017-04-28 | 2019-07-19 | 尤金·斯卡利亚/Eugene Scalia |\n| 大卫·舒尔金/David Shulkin | 退伍军人事务部长 | 2017-02-14 | 2018-03-28 | 罗伯特·威尔基/Robert Wilkie |\n| 雷恩斯·普里巴斯/Reince Priebus | 白宫办公厅主任 | 2017-01-20 | 2017-07-31 | 约翰·凯利/John Kelly |\n| 约翰·凯利/John Kelly | 白宫办公厅主任 | 2017-07-31 | 2019-01-02 | 马克·梅多斯/Mark Meadows |\n| 妮基·黑莉/Nikki Haley | 美国驻联合国大使 | 2017-01-27 | 2018-12-31 | 凯莉·克拉夫特/Kelly Craft |\n| 米克·马尔瓦尼/Mick Mulvaney | 管理与预算办公室主任 | 2017-02-16 | 2020-03-31 | 拉塞尔·沃特/Russell Vought |\n| 罗伯特·莱特希泽/Robert Lighthizer | 美国贸易代表 | 2017-05-15 | 2021-01-20 | - |\n| 威尔伯·罗斯/Wilbur Ross | 商务部长 | 2017-02-28 | 2021-01-20 | - |\n| 史蒂文·姆努钦/Steven Mnuchin | 财政部长 | 2017-02-13 | 2021-01-20 | - |\n| 赵小兰/Elaine Chao | 交通部长 | 2017-01-31 | 2021-01-11 | - |\n| 贝琪·德沃斯/Betsy DeVos | 教育部长 | 2017-02-07 | 2021-01-08 | - |\n| 本·卡森/Ben Carson | 住房和城市发展部长 | 2017-03-02 | 2021-01-20 | - |\n| 桑尼·珀杜/Sonny Perdue | 农业部长 | 2017-04-25 | 2021-01-20 | - |\n```",
+  "rank_score": 2.3798,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8e9f91d4"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ecd52b34"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ff9dacfd"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fe997385"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781031393.0431926,
+          1781031393.0831926
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7615
+}

@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_en_024_run7",
+  "task_id": "widesearch_ws_en_024",
+  "run_idx": 7,
+  "system": "metagpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 3756,
+  "final_answer": "```markdown\n| Year | Champion | Host Stadium | Host City | Nielsen HHLD Rating | Viewership (million) | Half-time Show Sponsors |\n|------|----------|--------------|-----------|--------------------|---------------------|------------------------|\n| 2001 | Baltimore Ravens | Raymond James Stadium | Tampa | 40.2 | 84.3 | E-Trade, MTV |\n| 2002 | New England Patriots | Louisiana Superdome | New Orleans | 40.4 | 86.8 | E-Trade, MTV |\n| 2003 | Tampa Bay Buccaneers | Qualcomm Stadium | San Diego | 40.7 | 88.6 | E-Trade, MTV |\n| 2004 | New England Patriots | Reliant Stadium | Houston | 41.4 | 89.8 | AOL, MTV |\n| 2005 | New England Patriots | Alltel Stadium | Jacksonville | 41.1 | 86.1 | AOL, MTV |\n| 2006 | Pittsburgh Steelers | Ford Field | Detroit | 41.6 | 90.7 | AOL, MTV |\n| 2007 | Indianapolis Colts | Dolphin Stadium | Miami Gardens | 42.6 | 93.2 | AOL, MTV |\n| 2008 | New York Giants | University of Phoenix Stadium | Glendale | 43.3 | 97.5 | AOL, MTV |\n| 2009 | Pittsburgh Steelers | Raymond James Stadium | Tampa | 42.0 | 98.7 | Bridgestone |\n| 2010 | New Orleans Saints | Sun Life Stadium | Miami Gardens | 45.0 | 106.5 | Bridgestone |\n| 2011 | Green Bay Packers | Cowboys Stadium | Arlington | 46.0 | 111.0 | Bridgestone |\n| 2012 | New York Giants | Lucas Oil Stadium | Indianapolis | 47.0 | 111.3 | Bridgestone |\n| 2013 | Baltimore Ravens | Mercedes-Benz Superdome | New Orleans | 46.4 | 108.4 | Pepsi, Bridgestone |\n| 2014 | Seattle Seahawks | MetLife Stadium | East Rutherford | 46.7 | 112.2 | Pepsi, Bridgestone |\n| 2015 | New England Patriots | University of Phoenix Stadium | Glendale | 47.5 | 114.4 | Pepsi, Bridgestone |\n| 2016 | Denver Broncos | Levi's Stadium | Santa Clara | 46.6 | 111.9 | Pepsi, Bridgestone |\n| 2017 | New England Patriots | NRG Stadium | Houston | 45.3 | 111.3 | Pepsi, Bridgestone |\n| 2018 | Philadelphia Eagles | U.S. Bank Stadium | Minneapolis | 47.4 | 103.4 | Pepsi, Bridgestone |\n| 2019 | New England Patriots | Mercedes-Benz Stadium | Atlanta | 44.9 | 98.2 | Pepsi, Bridgestone |\n| 2020 | Kansas City Chiefs | Hard Rock Stadium | Miami Gardens | 45.3 | 99.9 | Pepsi, Bridgestone |\n| 2021 | Tampa Bay Buccaneers | Raymond James Stadium | Tampa | 38.2 | 96.4 | Pepsi, Bridgestone |\n| 2022 | Los Angeles Rams | SoFi Stadium | Inglewood | 37.3 | 99.2 | Pepsi, Bridgestone |\n| 2023 | Kansas City Chiefs | State Farm Stadium | Glendale | 40.0 | 115.1 | Pepsi, Bridgestone |\n| 2024 | Kansas City Chiefs | Allegiant Stadium | Paradise | 40.0 | 123.4 | Pepsi, Bridgestone |\n| 2025 | Philadelphia Eagles | Caesars Superdome | New Orleans | 40.0 | 127.7 | Pepsi, Bridgestone |\n```",
+  "rank_score": 0.3905,
+  "nodes": [
+    {
+      "agent_id": "Human",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Analyst",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Planner",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Human",
+      "dst": "Analyst",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f7c8e4b7"
+    },
+    {
+      "src": "Analyst",
+      "dst": "Planner",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c6414a90"
+    },
+    {
+      "src": "Planner",
+      "dst": "Solver",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "88832197"
+    },
+    {
+      "src": "Solver",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "88832197"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "Human",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3165e832"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781004015.3931634,
+          1781004015.4731634
+        ],
+        "agents": [
+          "Analyst",
+          "Human",
+          "Planner",
+          "Reviewer",
+          "Solver"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7123
+}

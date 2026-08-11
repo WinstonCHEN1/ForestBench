@@ -1,0 +1,124 @@
+{
+  "graph_id": "widesearch_ws_zh_089_run4",
+  "task_id": "widesearch_ws_zh_089",
+  "run_idx": 4,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 5473,
+  "final_answer": "https://www.cuhk.edu.cn | 122 | N/A |\n| 昆山杜克大学 | 2013年 | 江苏省教育厅 | https://www.dukekunshan.edu.cn | 123 | N/A |\n| 天津大学佐治亚理工深圳学院 | 2020年 | 广东省教育厅 | https://www.gtsi.edu.cn | 124 | N/A |\n| 浙江大学伊利诺伊大学厄巴纳香槟校区联合学院 | 2016年 | 浙江省教育厅 | https://www.zju.edu.cn | 125 | N/A |\n| 华中科技大学中欧清洁与可再生能源学院 | 2012年 | 湖北省教育厅 | https://www.hust.edu.cn | 126 | N/A |\n| 北京航空航天大学中法工程师学院 | 2005年 | 北京市教育委员会 | https://www.buaa.edu.cn | 127 | N/A |\n| 上海交通大学密西根学院 | 2006年 | 上海市教育委员会 | https://www.sjtu.edu.cn | 128 | N/A |\n| 同济大学中德",
+  "rank_score": 0.2692,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_3",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_4",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Agent_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "01adcef4"
+    },
+    {
+      "src": "Agent_0",
+      "dst": "Agent_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6a25aab7"
+    },
+    {
+      "src": "Agent_1",
+      "dst": "Agent_2",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2f3c47f6"
+    },
+    {
+      "src": "Agent_2",
+      "dst": "Agent_3",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2f3c47f6"
+    },
+    {
+      "src": "Agent_3",
+      "dst": "Agent_4",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "08a6daeb"
+    },
+    {
+      "src": "Agent_4",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "08a6daeb"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781050664.6927967,
+          1781050664.7427967
+        ],
+        "agents": [
+          "Agent_0",
+          "Agent_1",
+          "Agent_2",
+          "Agent_3",
+          "Agent_4",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8386
+}

@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_011_run1",
+  "task_id": "widesearch_ws_en_011",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 6226,
+  "final_answer": "```markdown\n| Award Type | Vehicle Make | Year | Model | Major Trims | Body style | Fuel type(s) | Drivetrain(s) | Passengers | Doors | Overall Ratings 2025 | Quality & Reliability Score 2025 | Driving Experience Score 2025 | Resale Value Score 2025 |\n|------------|--------------|------|-------|-------------|------------|--------------|---------------|------------|-------|----------------------|----------------------------------|-------------------------------|--------------------------|\n| Compact Car | Honda | 2025 | Civic | LX, Sport, EX, Touring | Sedan | Gasoline, Hybrid | FWD | 5 | 4 | 85 | 88 | 82 | 80 |\n| Compact Premium Car | BMW | 2025 | 2 Series | 228i, M235i | Coupe | Gasoline | RWD, AWD | 4 | 2 | 87 | 86 | 90 | 82 |\n| Compact SUV | Toyota | 2025 | RAV4 | LE, XLE, XLE Premium, Adventure, Limited | SUV | Gasoline, Hybrid | FWD, AWD | 5 | 4 | 86 | 90 | 84 | 85 |\n| Compact Premium SUV | Volvo | 2025 | XC40 | Core, Plus, Ultimate | SUV | Gasoline, Mild Hybrid | FWD, AWD | 5 | 4 | 88 | 87 | 86 | 83 |\n```",
+  "rank_score": 0.1441,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fe549fb7"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "07b71bb9"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6afb9fdd"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "346a1542"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781001063.456743,
+          1781001063.536743
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6491
+}

@@ -1,0 +1,117 @@
+{
+  "graph_id": "swebench_017_run5",
+  "task_id": "swebench_017",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2836,
+  "final_answer": "diff --git a/astropy/units/decorators.py b/astropy/units/decorators.py\n--- a/astropy/units/decorators.py\n+++ b/astropy/units/decorators.py\n@@ -220,7 +220,7 @@ def wrapper(*func_args, **func_kwargs):\n             # Call the original function with any equivalencies in force.\n             with add_enabled_equivalencies(self.equivalencies):\n                 return_ = wrapped_function(*func_args, **func_kwargs)\n-            if wrapped_signature.return_annotation is not inspect.Signature.empty:\n+            if wrapped_signature.return_annotation not in (inspect.Signature.empty, None):\n                 return return_.to(wrapped_signature.return_annotation)\n             else:\n                 return return_",
+  "rank_score": 2.0802,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "42d29b34"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b6157050"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5c57769e"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1562b96a"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8b4674fa"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780976942.823399,
+          1780976942.873399
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.5514
+}

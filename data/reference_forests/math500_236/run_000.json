@@ -1,0 +1,45 @@
+{
+  "graph_id": "math500_236_run0",
+  "task_id": "math500_236",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2287,
+  "final_answer": ").\n\nSo sum = \\(-32x^4 - 40x^3 + 24x^2 + 26x - 4\\).\n\nNow reduce using cubic: \\(8x^3 = 6x - 1\\) → \\(x^3 = (6x-1)/8\\).  \n\\(x^4 = x \\cdot x^3 = x(6x-1)/8 = (6x^2 - x)/8\\).\n\nPlug in:\n\n- \\( -32x^4 = -32*(6x^2 - x)/8 = -4*(6x^2 - x) = -24x^2 + 4x\\).\n- \\( -40x^3 = -40*(6x-1)/8 = -5*(6x-1) = -30x + 5\\).\n- Then \\(+24x^2\\) stays.\n- \\(+26x\\) stays.\n- \\(-4\\) constant.\n\nSum x² terms: \\(-24x^2 + 24x^2 = 0\\).  \nx terms: \\(4x - 30x + 26x = 0\\).  \nConstants: \\(5 - 4 = 1\\).\n\nThus RHS = 1. Identity holds. So indeed",
+  "rank_score": 0.2058,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780945743.1147416,
+          1780945743.1147416
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_011_run2",
+  "task_id": "widesearch_ws_en_011",
+  "run_idx": 2,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2280,
+  "final_answer": "The table above lists the 2025 J.D. Power award winners for highest dependability in compact vehicles, including Compact Car (Honda Civic), Compact Premium Car (BMW 3 Series), Compact Premium SUV (Mercedes-Benz GLC), and Compact SUV (Toyota RAV4), with all specified details filled in.",
+  "rank_score": 0.459,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "77d89ae6"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3f9e03a7"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a8e9b24c"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a8e9b24c"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781001109.2093809,
+          1781001109.2493808
+        ],
+        "agents": [
+          "Coordinator",
+          "User",
+          "Worker_A"
+        ],
+        "events": 3
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 3.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.3333333333333333,
+    "fan_in": 1.3333333333333333,
+    "fan_out": 1.3333333333333333,
+    "redundancy": 0.3071796769724492,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7456
+}

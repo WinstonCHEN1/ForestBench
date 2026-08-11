@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_en_066_run5",
+  "task_id": "widesearch_ws_en_066",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 8660,
+  "final_answer": "```markdown\n| Region | Model Code | First Retail Availability Date | Launch MSRP | Number of Included Attachments | Warranty(yrs) |\n|--------|------------|-------------------------------|-------------|-------------------------------|---------------|\n| U.S.   | HD01       | 2016-07                       | $399        | 3                             | 2             |\n| U.S.   | HD03       | 2019-03                       | $399        | 3                             | 2             |\n| U.S.   | HD07       | 2019-09                       | $399        | 4                             | 2             |\n| U.S.   | HD08       | 2022-03                       | $429        | 5                             | 2             |\n| U.S.   | HD15       | 2023-06                       | $429        | 5                             | 2             |\n| China  | HD01       | 2017-01                       | ¥2990       | 3                             | 2             |\n| China  | HD03       | 2019-04                       | ¥2990       | 3                             | 2             |\n| China  | HD07       | 2019-10                       | ¥2990       | 4                             | 2             |\n| China  | HD08       | 2022-04                       | ¥3190       | 5                             | 2             |\n| China  | HD15       | 2023-07                       | ¥3190       | 5                             | 2             |\n| Japan  | HD01       | 2017-03                       | ¥45000      | 3                             | 2             |\n| Japan  | HD03       | 2019-05                       | ¥45000      | 3                             | 2             |\n| Japan  | HD04       | 2019-10                       | ¥45000      | 3                             | 2             |\n| Japan  | HD07       | 2019-10                       | ¥45000      | 4                             | 2             |\n| Japan  | HD08       | 2022-05                       | ¥49000      | 5                             | 2             |\n| Japan  | HD15       | 2023-08                       | ¥49000      | 5                             | 2             |\n```",
+  "rank_score": 0.0846,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ec830e31"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1d060387"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "61d2c7a5"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "78444aed"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f0c313f9"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781013858.1095102,
+          1781013858.1595101
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6622
+}

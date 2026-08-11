@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_049_run6",
+  "task_id": "widesearch_ws_en_049",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2725,
+  "final_answer": "```markdown\n| Model Name | Price (USD, launch MSRPs) | Dimensions L/W/H (mm) | Wheelbase (mm) | Max Torque (N·m) | Front Suspension | Rear Suspension | Advanced-Driver-Assist Systems (ADAS²) | Intelligent Parking Assist |\n|---|---|---|---|---|---|---|---|---|\n| Ford Fiesta (2011) | $13,200 | 4069/1722/1468 | 2489 | 152 | MacPherson strut | Twist beam | - | - |\n| Ford Focus (2012) | $16,500 | 4358/1824/1483 | 2649 | 198 | MacPherson strut | Control blade multi-link | - | - |\n| Ford C-Max (2013) | $24,995 | 4419/1824/1615 | 2649 | 173 | MacPherson strut | Control blade multi-link | - | - |\n| Ford Transit Connect (2014) | $25,200 | 4826/1829/1854 | 3061 | 240 | MacPherson strut | Twist beam | - | - |\n| Ford GT (2017) | $450,000 | 4763/2004/1113 | 2710 | 746 | Pushrod with coil-over | Pushrod with coil-over | - | - |\n| Ford Ranger (2019) | $24,300 | 5359/1867/1816 | 3226 | 420 | Double wishbone | Leaf spring | Pre-collision assist, lane-keeping system, blind spot information system, rear cross-traffic alert, adaptive cruise control | - |\n| Ford Bronco (2021) | $28,500 | 4411/1738/1826 | 2550 | 420 | Independent double wishbone | Solid axle with coil springs | Pre-collision assist, lane-keeping system, blind spot information system, rear cross-traffic alert, adaptive cruise control, evasive steering assist | - |\n| Ford Bronco Sport (2021) | $26,660 | 4387/2088/1814 | 2670 | 248 | MacPherson strut | Multi-link | Pre-collision assist, lane-keeping system, blind spot information system, rear cross-traffic alert, adaptive cruise control | - |\n| Ford Mustang Mach-E (2021) | $42,895 | 4713/1881/1624 | 2972 | 430 | MacPherson strut | Multi-link | Pre-collision assist, lane-keeping system, blind spot information system, rear cross-traffic alert, adaptive cruise control, evasive steering assist, intersection assist | Active Park Assist 2.0 |\n| Ford Maverick (2022) | $19,995 | 5072/1844/1745 | 3076 | 260 | MacPherson strut | Twist beam | Pre-collision assist, lane-keeping system, blind spot information system, rear cross-traffic alert, adaptive cruise control | - |\n| Ford F-150 Lightning (2022) | $39,974 | 5911/2032/2004 | 3696 | 1050 | Independent double wishbone | Independent multi-link | Pre-collision assist, lane-keeping system, blind spot information system, rear cross-traffic alert, adaptive cruise control, evasive steering assist, intersection assist | Active Park Assist 2.0 |\n```",
+  "rank_score": 0.4861,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5c4dc580"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e5b01720"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ce185eeb"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6e5b7d2c"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781009427.2929134,
+          1781009427.3329134
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8177
+}

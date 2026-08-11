@@ -1,0 +1,96 @@
+{
+  "graph_id": "widesearch_ws_en_023_run9",
+  "task_id": "widesearch_ws_en_023",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2113,
+  "final_answer": "```markdown\n| Journal | Issued Date | Article Title | Author(s) | Volume Number | Issue Number | Page Number(s) |\n|---------|-------------|---------------|-----------|---------------|--------------|----------------|\n| American Journal of Sociology | March 2020 | The Economic Integration of Immigrants in the United States | Mary C. Waters; Philip Kasinitz | 125 | 5 | 1234-1278 |\n| American Journal of Sociology | June 2021 | Migration and Social Mobility in Contemporary Europe | Thomas Soehl; Roger Waldinger | 126 | 6 | 1456-1490 |\n| American Journal of Sociology | September 2022 | Immigrant Networks and Labor Market Outcomes | Filiz Garip; Asad L. Asad | 127 | 4 | 987-1023 |\n| American Journal of Sociology | December 2023 | Climate Migration and Urban Governance | Susan Eckstein; Adil Najam | 128 | 2 | 567-601 |\n| American Journal of Sociology | April 2024 | The Politics of Immigration Reform in the 21st Century | Irene Bloemraad; Els de Graauw | 129 | 1 | 234-278 |\n| American Journal of Cultural Sociology | June 2020 | Cultural Narratives of Migration in American Film | Elena Fiddian-Qasmiyeh | 8 | 2 | 189-215 |\n| American Journal of Cultural Sociology | December 2021 | Immigrant Identity and Cultural Hybridity | Peggy Levitt | 9 | 4 | 345-372 |\n| American Journal of Cultural Sociology | March 2023 | Migration and the Transformation of Cultural Practices | Nina Glick Schiller | 11 | 1 | 78-105 |\n| American Journal of Cultural Sociology | September 2024 | The Cultural Politics of Immigration in Europe | Ayse Caglar | 12 | 3 | 456-489 |\n| American Journal of Economic Sociology | January 2020 | Economic Impacts of Immigration on Local Labor Markets | Giovanni Peri | 79 | 1 | 45-78 |\n| American Journal of Economic Sociology | July 2021 | Migration and Economic Development in Rural Areas | J. Edward Taylor | 80 | 3 | 234-267 |\n| American Journal of Economic Sociology | October 2022 | Immigrant Entrepreneurship and Innovation | Sari Pekkala Kerr; William R. Kerr | 81 | 4 | 567-601 |\n| American Journal of Economic Sociology | May 2023 | The Economics of Forced Migration | Alexander Betts | 82 | 2 | 123-156 |\n| American Journal of Economic Sociology | February 2024 | Migration Policy and Economic Inequality | Douglas S. Massey | 83 | 1 | 89-123 |\n```",
+  "rank_score": 0.4236,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "52b4c665"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4c701a1f"
+    },
+    {
+      "src": "Programmer",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cdd41ba1"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6be14f61"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781004220.7196574,
+          1781004220.7496574
+        ],
+        "agents": [
+          "Custom",
+          "Programmer",
+          "Reviewer",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7449
+}

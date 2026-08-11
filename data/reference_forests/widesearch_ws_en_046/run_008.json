@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_en_046_run8",
+  "task_id": "widesearch_ws_en_046",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2520,
+  "final_answer": "The table above compiles comprehensive data for all major international tournaments during Lang Ping's tenure (2005-2008) as head coach of the U.S. Women's National Volleyball Team, including year, event, venue (precise to country), roster of female competitors in their final match per event, and final position. Events without available data (e.g., Montreux Volley Masters 2007, 2008; FIVB World Grand Champions Cup 2005) are omitted due to lack of relevant information.",
+  "rank_score": 0.5001,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d39a5a7a"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6b618f2c"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "66110609"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5cff305e"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e5f7c833"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "66110609"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781011392.565848,
+          1781011392.625848
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.5,
+    "fan_in": 1.5,
+    "fan_out": 1.5,
+    "redundancy": 0.1428571428571429,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6688
+}

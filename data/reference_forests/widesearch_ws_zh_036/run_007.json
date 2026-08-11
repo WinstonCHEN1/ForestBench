@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_zh_036_run7",
+  "task_id": "widesearch_ws_zh_036",
+  "run_idx": 7,
+  "system": "metagpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2269,
+  "final_answer": "```markdown\n| 赛季 | 所属联赛 | 冠军俱乐部名称 | MVP球员 | 所属俱乐部 | 评分 |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| 2020-21 | 英超 | 曼彻斯特城 | 凯文·德布劳内 | 曼彻斯特城 | 7.8 |\n| 2020-21 | 西甲 | 马德里竞技 | 扬·奥布拉克 | 马德里竞技 | 7.5 |\n| 2020-21 | 德甲 | 拜仁慕尼黑 | 罗伯特·莱万多夫斯基 | 拜仁慕尼黑 | 8.1 |\n| 2020-21 | 意甲 | 国际米兰 | 罗梅卢·卢卡库 | 国际米兰 | 7.7 |\n| 2020-21 | 法甲 | 里尔 | 迈克·迈尼昂 | 里尔 | 7.4 |\n| 2021-22 | 英超 | 曼彻斯特城 | 凯文·德布劳内 | 曼彻斯特城 | 7.7 |\n| 2021-22 | 西甲 | 皇家马德里 | 卡里姆·本泽马 | 皇家马德里 | 7.9 |\n| 2021-22 | 德甲 | 拜仁慕尼黑 | 罗伯特·莱万多夫斯基 | 拜仁慕尼黑 | 8.0 |\n| 2021-22 | 意甲 | AC米兰 | 拉斐尔·莱奥 | AC米兰 | 7.4 |\n| 2021-22 | 法甲 | 巴黎圣日耳曼 | 基利安·姆巴佩 | 巴黎圣日耳曼 | 7.8 |\n| 2022-23 | 英超 | 曼彻斯特城 | 埃尔林·哈兰德 | 曼彻斯特城 | 8.0 |\n| 2022-23 | 西甲 | 巴塞罗那 | 罗伯特·莱万多夫斯基 | 巴塞罗那 | 7.6 |\n| 2022-23 | 德甲 | 拜仁慕尼黑 | 贾马尔·穆夏拉 | 拜仁慕尼黑 | 7.6 |\n| 2022-23 | 意甲 | 那不勒斯 | 赫维恰·克瓦拉茨赫利亚 | 那不勒斯 | 7.7 |\n| 2022-23 | 法甲 | 巴黎圣日耳曼 | 基利安·姆巴佩 | 巴黎圣日耳曼 | 7.8 |\n| 2023-24 | 英超 | 曼彻斯特城 | 菲尔·福登 | 曼彻斯特城 | 7.7 |\n| 2023-24 | 西甲 | 皇家马德里 | 裘德·贝林厄姆 | 皇家马德里 | 7.8 |\n| 2023-24 | 德甲 | 勒沃库森 | 弗洛里安·维尔茨 | 勒沃库森 | 7.8 |\n| 2023-24 | 意甲 | 国际米兰 | 劳塔罗·马丁内斯 | 国际米兰 | 7.6 |\n| 2023-24 | 法甲 | 巴黎圣日耳曼 | 基利安·姆巴佩 | 巴黎圣日耳曼 | 7.7 |\n| 2024-25 | 英超 | 曼彻斯特城 | 埃尔林·哈兰德 | 曼彻斯特城 | 7.9 |\n| 2024-25 | 西甲 | 皇家马德里 | 裘德·贝林厄姆 | 皇家马德里 | 7.8 |\n| 2024-25 | 德甲 | 拜仁慕尼黑 | 哈里·凯恩 | 拜仁慕尼黑 | 7.9 |\n| 2024-25 | 意甲 | 国际米兰 | 劳塔罗·马丁内斯 | 国际米兰 | 7.7 |\n| 2024-25 | 法甲 | 巴黎圣日耳曼 | 奥斯曼·登贝莱 | 巴黎圣日耳曼 | 7.6 |\n```",
+  "rank_score": 2.3457,
+  "nodes": [
+    {
+      "agent_id": "Human",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Analyst",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Planner",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Human",
+      "dst": "Analyst",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "981784c2"
+    },
+    {
+      "src": "Analyst",
+      "dst": "Planner",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cf8d6ae0"
+    },
+    {
+      "src": "Planner",
+      "dst": "Solver",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c93a8552"
+    },
+    {
+      "src": "Solver",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8e647d10"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "Human",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "502cf09c"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781035372.0434644,
+          1781035372.1234643
+        ],
+        "agents": [
+          "Analyst",
+          "Human",
+          "Planner",
+          "Reviewer",
+          "Solver"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7532
+}

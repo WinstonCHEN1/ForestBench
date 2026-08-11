@@ -1,0 +1,110 @@
+{
+  "graph_id": "swebench_322_run2",
+  "task_id": "swebench_322",
+  "run_idx": 2,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1972,
+  "final_answer": "The minimal change is to replace the hardcoded `PYLINT_HOME` in `pylint/config/__init__.py` with `appdirs.user_cache_dir(\"pylint\")` (adding a migration warning for the old `.pylint.d` directory) and to add the `appdirs` dependency in `setup.cfg` along with necessary configuration for isort and mypy.",
+  "rank_score": 0.456,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "22e61142"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b83f1778"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9ebff61a"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c1627b94"
+    },
+    {
+      "src": "Worker_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "51353f0a"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cd8cd32c"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780988029.7654636,
+          1780988029.8254635
+        ],
+        "agents": [
+          "Coordinator",
+          "User",
+          "Worker_A",
+          "Worker_B"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.5,
+    "fan_in": 1.5,
+    "fan_out": 1.5,
+    "redundancy": 0.1428571428571429,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8737
+}

@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_zh_014_run8",
+  "task_id": "widesearch_ws_zh_014",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 9259,
+  "final_answer": "中心体育馆 |\n| 2014年08月09日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 成都 | 四川省体育馆 |\n| 2014年08月16日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 武汉 | 武汉体育中心体育馆 |\n| 2014年08月23日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 杭州 | 黄龙体育中心体育馆 |\n| 2014年08月30日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 南京 | 南京奥体中心体育馆 |\n| 2014年09月06日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 长沙 | 湖南国际会展中心 |\n|",
+  "rank_score": 0.3621,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "91cb7d83"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6ff0cb51"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f7bf8bac"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e795e0f3"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3d13ea19"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "989e6b88"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781028554.7807827,
+          1781028554.8407826
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.5,
+    "fan_in": 1.5,
+    "fan_out": 1.5,
+    "redundancy": 0.1428571428571429,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7655
+}

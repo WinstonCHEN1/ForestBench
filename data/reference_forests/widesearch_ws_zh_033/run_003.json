@@ -1,0 +1,204 @@
+{
+  "graph_id": "widesearch_ws_zh_033_run3",
+  "task_id": "widesearch_ws_zh_033",
+  "run_idx": 3,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1572,
+  "final_answer": "以上表格列出了2024年Steam年度最畅销游戏铂金榜上的游戏及其发行公司，以及这些发行公司在2014-2024年间获得TGA最佳动作游戏或最佳动作/冒险游戏奖项的游戏（仅限获奖，不含提名）。其中，游戏科学凭借《黑神话：悟空》获奖，索尼互动娱乐有《战神》、《最后生还者 第二部》和《对马岛之魂》获奖，其余发行公司无对应获奖游戏。",
+  "rank_score": 0.3542,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_A",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Workers",
+      "role": "unknown",
+      "msg_count": 0,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_B",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a257884e"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fb11bef8"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "46eb9690"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fb11bef8"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6fd9244b"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Worker_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fb11bef8"
+    },
+    {
+      "src": "Worker_B",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7d013862"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "61e1c01a"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e90b9de4"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9d5cd875"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Worker_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4eb3ae59"
+    },
+    {
+      "src": "Worker_C",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0c93cc0c"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "72d836f7"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "36f59ba5"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781034058.0610073,
+          1781034058.1710072
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_A",
+          "TeamLead_B",
+          "User",
+          "Worker_A",
+          "Worker_B"
+        ],
+        "events": 6
+      },
+      {
+        "time_window": [
+          1781034058.1710072,
+          1781034058.2010074
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_B",
+          "Worker_C"
+        ],
+        "events": 3
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 8.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.75,
+    "fan_in": 1.75,
+    "fan_out": 1.75,
+    "redundancy": 0.171921328789175,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8289
+}

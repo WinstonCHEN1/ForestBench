@@ -1,0 +1,183 @@
+{
+  "graph_id": "widesearch_ws_zh_040_run3",
+  "task_id": "widesearch_ws_zh_040",
+  "run_idx": 3,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2659,
+  "final_answer": "上述Markdown表格整理了2010年至2024年美国校园内死亡人数大于0（不含凶手死亡）的枪击案，包含日期、州、学校、凶手信息及死亡人数，缺失信息以“尚未提供”标注。",
+  "rank_score": 0.3749,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_A",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Workers",
+      "role": "unknown",
+      "msg_count": 0,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_B",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "dde980df"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "beffb74c"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "bfb4a9d8"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "beffb74c"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "315d78e1"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "799b7b9a"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "10fc3feb"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "dea0de82"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Worker_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1f2a5702"
+    },
+    {
+      "src": "Worker_B",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "bdefe075"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "46664c59"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "116a519d"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781037106.3163083,
+          1781037106.4263082
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_A",
+          "TeamLead_B",
+          "User",
+          "Worker_A",
+          "Worker_B"
+        ],
+        "events": 6
+      },
+      {
+        "time_window": [
+          1781037106.4263082,
+          1781037106.4363084
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_B"
+        ],
+        "events": 2
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.7142857142857142,
+    "fan_in": 1.7142857142857142,
+    "fan_out": 1.7142857142857142,
+    "redundancy": 0.21177301800310777,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8159
+}

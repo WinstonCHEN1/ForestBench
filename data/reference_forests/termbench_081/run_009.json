@@ -1,0 +1,96 @@
+{
+  "graph_id": "termbench_081_run9",
+  "task_id": "termbench_081",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1926,
+  "final_answer": "capabilities.\",\n  \"commands\": [\n    {\n      \"keystrokes\": \"cat > my_warrior.red << 'EOF'\\n; Hybrid warrior - Scanner + Bomber with self-repair\\n; Designed to beat stone, paper, vampire, snake, and g2-clear\\n\\norg start\\n\\nstart:\\n    add.ab #4, scan_ptr\\nscan_ptr:\\n    jmz.b -1, @-1\\n    mov.ab scan_ptr, bomb_ptr\\n    add.ab #1, bomb_ptr\\n    mov.i bomb, @bomb_ptr\\n    jmp start\\n\\nbomb:\\n    dat.f <2667, #5334\\n\\nend start\\nEOF\\n\",\n      \"duration\": 0.1\n    }\n  ],\n  \"task_complete\": false\n}\n```",
+  "rank_score": 0.444,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "24318e9f"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3e5902e9"
+    },
+    {
+      "src": "Programmer",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ea2223b9"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "61b27dda"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780998003.3339834,
+          1780998003.3639834
+        ],
+        "agents": [
+          "Custom",
+          "Programmer",
+          "Reviewer",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7398
+}

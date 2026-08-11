@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_en_041_run6",
+  "task_id": "widesearch_ws_en_041",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 5492,
+  "final_answer": "```markdown\n| Award | Award Year | Genre | Book Title | Author | Nationality |\n|-------|------------|-------|------------|--------|-------------|\n| Annual Goodreads Choice Awards | 2022 | Fiction | Tomorrow, and Tomorrow, and Tomorrow | Gabrielle Zevin | American |\n| Annual Goodreads Choice Awards | 2022 | Fiction | The Maid | Nita Prose | Canadian |\n| Annual Goodreads Choice Awards | 2022 | Fiction | Book Lovers | Emily Henry | American |\n| Annual Goodreads Choice Awards | 2022 | Fiction | The Love Hypothesis | Ali Hazelwood | Italian-American |\n| Annual Goodreads Choice Awards | 2022 | Fiction | The Paris Apartment | Lucy Foley | British |\n| Annual Goodreads Choice Awards | 2022 | Fiction | The It Girl | Ruth Ware | British |\n| Annual Goodreads Choice Awards | 2022 | Fiction | The Last House on Needless Street | Catriona Ward | British-American |\n| Annual Goodreads Choice Awards | 2022 | Fiction | The Atlas Six | Olivie Blake | American |\n| Annual Goodreads Choice Awards | 2022 | Fiction | The Very Secret Society of Irregular Witches | Sangu Mandanna | Indian-British |\n| Annual Goodreads Choice Awards | 2022 | Fiction | The Book of Cold Cases | Simone St. James | Canadian |\n| Annual Goodreads Choice Awards | 2022 | Fiction | The Golden Enclaves | Naomi Novik | American |\n| Annual Goodreads Choice Awards | 2022 | Fiction | The Kaiju Preservation Society | John Scalzi | American |\n| Annual Goodreads Choice Awards | 2022 | Fiction | The House in the Cerulean Sea | T.J. Klune | American |\n| Annual Goodreads Choice Awards | 2022 | Fiction | The Bodyguard | Katherine Center | American |\n| Annual Goodreads Choice Awards | 2022 | Fiction | The Change | Kirsten Miller | American |\n| Annual Goodreads Choice Awards | 2022 | Non-fiction | I'm Glad My Mom Died | Jennette McCurdy | American |\n| Annual Goodreads Choice Awards | 2022 | Non-fiction | The Storyteller: Tales of Life and Music | Dave Grohl | American |\n| Annual Goodreads Choice Awards | 2022 | Non-fiction | Finding Me | Viola Davis | American |\n| Annual Goodreads Choice Awards | 2022 | Non-fiction | The Light We Carry | Michelle Obama | American |\n| Annual Goodreads Choice Awards | 2022 | Non-fiction | Friends, Lovers, and the Big Terrible Thing | Matthew Perry | Canadian-American |\n| Annual Goodreads Choice Awards | 2022 | Non-fiction | The Palace Papers | Tina Brown | British |\n| Annual Goodreads Choice Awards | 2022 | Non-fiction | The Extraordinary Life of an Ordinary Man | Paul Newman | American |\n| Annual Goodreads Choice Awards | 2022 | Non-fiction | The Man Who Ran Washington | Peter Baker | American |\n| Annual Goodreads Choice Awards | 2022 | Non-fiction | The Escape Artist | Jonathan Freedland | British |\n| Annual Goodreads Choice Awards | 2022 | Non-fiction | The Revolutionary: Samuel Adams | Stacy Schiff | American |\n| Annual Goodreads Choice Awards | 2023 | Fiction | Yellowface | R.F. Kuang | American |\n| Annual Goodreads Choice Awards | 2023 | Fiction | The Only One Left | Riley Sager | American |\n| Annual Goodreads Choice Awards | 2023 | Fiction | Happy Place | Emily Henry | American |\n| Annual Goodreads Choice Awards | 2023 | Fiction | The True Love Experiment | Christina Lauren | American |\n| Annual Goodreads Choice Awards | 2023 | Fiction | The Wishing Game | Meg Shaffer | American |\n| Annual Goodreads Choice Awards | 2023 | Fiction | The Last Tale of the Flower Bride | Roshani Chokshi | American |\n| Annual Goodreads Choice Awards | 2023 | Fiction | The Adventures of Amina al-Sirafi | Shannon Chakraborty | American |\n| Annual Goodreads Choice Awards | 2023 | Fiction | The Sun and the Star | Rick Riordan | American |\n| Annual Goodreads Choice Awards | 2023 | Fiction | The Ferryman | Justin Cronin | American |\n| Annual Goodreads Choice Awards | 2023 | Fiction | The Mystery Guest | Nita Prose | Canadian |\n| Annual Goodreads Choice Awards | 2023 | Fiction | The House of Eve | Sadeqa Johnson | American |\n| Annual Goodreads Choice Awards | 2023 | Fiction | The Covenant of Water | Abraham Verghese | Indian-American |\n| Annual Goodreads Choice Awards | 2023 | Fiction | The Wager | David Grann | American |\n| Annual Goodreads Choice Awards | 2023 | Non-fiction | The Woman in Me | Britney Spears | American |\n| Annual Goodreads Choice Awards | 2023 | Non-fiction | Spare | Prince Harry | British |\n| Annual Goodreads Choice Awards | 2023 | Non-fiction | The Art Thief | Michael Finkel | American |\n| Annual Goodreads Choice Awards | 2023 | Non-fiction | The Light We Carry | Michelle Obama | American |\n| Annual Goodreads Choice Awards | 2023 | Non-fiction | The Storyteller | Dave Grohl | American |\n| Annual Goodreads Choice Awards | 2023 | Non-fiction | The Wager | David Grann | American |\n| Annual Goodreads Choice Awards | 2023 | Non-fiction | The Escape Artist | Jonathan Freedland | British |\n| Annual Goodreads Choice Awards | 2023 | Non-fiction | The Revolutionary | Stacy Schiff | American |\n| Annual Goodreads Choice Awards | 2023 | Non-fiction | The Palace Papers | Tina Brown | British |\n| Annual Goodreads Choice Awards | 2023 | Non-fiction | The Man Who Ran Washington | Peter Baker | American |\n| Annual Goodreads Choice Awards | 2024",
+  "rank_score": 0.3713,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "dc663fb2"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4c85a856"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f4e152e0"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f1220ee7"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "44476da3"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781007679.502126,
+          1781007679.552126
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7888
+}

@@ -1,0 +1,204 @@
+{
+  "graph_id": "swebench_412_run3",
+  "task_id": "swebench_412",
+  "run_idx": 3,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 4074,
+  "final_answer": "The minimal fix is in `sphinx/ext/autodoc/__init__.py`. Add a `get_variable_comment` helper and modify `get_doc()` and `add_content()` in `AttributeDocumenter` to check for variable comments before returning `None` (which triggers \"alias of ...\"). When a variable comment exists, return `[]` from `get_doc()` and set `no_docstring=True` in `add_content()` to use the source docstring.",
+  "rank_score": 0.2709,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_A",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Workers",
+      "role": "unknown",
+      "msg_count": 0,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_B",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "867ca6dd"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "71ff2ed4"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1701e893"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c532dea2"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f4b80e5e"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6b03f64e"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0e6caede"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "af24b88f"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Worker_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "18f5f26c"
+    },
+    {
+      "src": "Worker_C",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "982da389"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Worker_D",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e751cf52"
+    },
+    {
+      "src": "Worker_D",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "caef4ad2"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "344ecc01"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "00261311"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780991285.3094423,
+          1780991285.4194422
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_A",
+          "TeamLead_B",
+          "User",
+          "Worker_A",
+          "Worker_C"
+        ],
+        "events": 6
+      },
+      {
+        "time_window": [
+          1780991285.4194422,
+          1780991285.4494424
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_B",
+          "Worker_D"
+        ],
+        "events": 3
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 8.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.75,
+    "fan_in": 1.75,
+    "fan_out": 1.75,
+    "redundancy": 0.171921328789175,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8419
+}

@@ -1,0 +1,117 @@
+{
+  "graph_id": "gsm8k_035_run6",
+  "task_id": "gsm8k_035",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 660,
+  "final_answer": "$9,360",
+  "rank_score": 0.3478,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "69f6aa61"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4024a20d"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f5759c5a"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "caf957e0"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "17019d3c"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780926244.9140015,
+          1780926244.9640014
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7239
+}

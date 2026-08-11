@@ -1,0 +1,131 @@
+{
+  "graph_id": "swebench_218_run2",
+  "task_id": "swebench_218",
+  "run_idx": 2,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 3036,
+  "final_answer": "The fix is in `django/views/generic/base.py` in the `http_method_not_allowed` method. When the view is async, wrap the `HttpResponseNotAllowed` response in a coroutine using `sync_to_async` so it can be awaited. The diff is shown above.",
+  "rank_score": 0.3315,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 5,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4924588a"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cf3e8c00"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "bb696693"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6d389ecc"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1d100d4d"
+    },
+    {
+      "src": "Worker_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "52152cc6"
+    },
+    {
+      "src": "Worker_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "91c574ec"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "68bf6c65"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780984497.8513517,
+          1780984497.9313517
+        ],
+        "agents": [
+          "Coordinator",
+          "User",
+          "Worker_A",
+          "Worker_B",
+          "Worker_C"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6,
+    "fan_in": 1.6,
+    "fan_out": 1.6,
+    "redundancy": 0.006192010000093506,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6913
+}

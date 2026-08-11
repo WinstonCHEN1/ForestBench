@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_zh_002_run2",
+  "task_id": "widesearch_ws_zh_002",
+  "run_idx": 2,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2061,
+  "final_answer": "以上表格整理了香港大学、香港中文大学、香港科技大学2026年商学院授课型硕士专业（不含MBA、合办及双硕士项目），包括学费（万港元）和入学要求，供对比参考。",
+  "rank_score": 0.3608,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 6,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "27558f78"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a7134301"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "639201ab"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d5ca219f"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_D",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2994d0df"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1f17efeb"
+    },
+    {
+      "src": "Worker_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0cf0c65c"
+    },
+    {
+      "src": "Worker_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a497d07c"
+    },
+    {
+      "src": "Worker_D",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c6696b12"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3a58e078"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781023443.0774744,
+          1781023443.1774743
+        ],
+        "agents": [
+          "Coordinator",
+          "User",
+          "Worker_A",
+          "Worker_B",
+          "Worker_C",
+          "Worker_D"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6666666666666667,
+    "fan_in": 1.6666666666666667,
+    "fan_out": 1.6666666666666667,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8402
+}

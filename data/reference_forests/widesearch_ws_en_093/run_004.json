@@ -1,0 +1,124 @@
+{
+  "graph_id": "widesearch_ws_en_093_run4",
+  "task_id": "widesearch_ws_en_093",
+  "run_idx": 4,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2656,
+  "final_answer": "The table above lists independently published papers by DeepSeek and ByteDance Seed Team from 2023 to H1 2025, excluding collaborative works.",
+  "rank_score": 0.2695,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_3",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_4",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Agent_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b2dfc888"
+    },
+    {
+      "src": "Agent_0",
+      "dst": "Agent_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "201a9700"
+    },
+    {
+      "src": "Agent_1",
+      "dst": "Agent_2",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f2ccd2ee"
+    },
+    {
+      "src": "Agent_2",
+      "dst": "Agent_3",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d0bd3f93"
+    },
+    {
+      "src": "Agent_3",
+      "dst": "Agent_4",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8c686832"
+    },
+    {
+      "src": "Agent_4",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "20345940"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781035109.6905506,
+          1781035109.7405505
+        ],
+        "agents": [
+          "Agent_0",
+          "Agent_1",
+          "Agent_2",
+          "Agent_3",
+          "Agent_4",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7286
+}

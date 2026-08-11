@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_087_run0",
+  "task_id": "widesearch_ws_en_087",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2409,
+  "final_answer": "```markdown\n| Country | Capital City | Surface Area (km²) | Population Density (people/km² of land area) | Total Population (thousands) | Merchandise Trade (% of GDP) |\n|---------|--------------|-------------------|---------------------------------------------|-----------------------------|------------------------------|\n| Algeria | Algiers | 2381741 | 18 | 45607 | 33.4 |\n| Angola | Luanda | 1246700 | 27 | 35589 | 42.1 |\n| Benin | Porto-Novo | 112622 | 117 | 13689 | 28.7 |\n| Botswana | Gaborone | 581730 | 4 | 2688 | 47.2 |\n| Burkina Faso | Ouagadougou | 274200 | 80 | 23251 | 32.5 |\n| Burundi | Gitega | 27834 | 478 | 13239 | 19.8 |\n| Cabo Verde | Praia | 4033 | 146 | 598 | 41.2 |\n| Cameroon | Yaoundé | 475442 | 59 | 28647 | 25.6 |\n| Central African Republic | Bangui | 622984 | 9 | 5742 | 28.9 |\n| Chad | N'Djamena | 1284000 | 14 | 18279 | 35.1 |\n| Comoros | Moroni | 1861 | 467 | 852 | 27.4 |\n| Congo (Republic) | Brazzaville | 342000 | 17 | 6142 | 58.3 |\n| Côte d'Ivoire | Yamoussoukro | 322463 | 91 | 28873 | 33.8 |\n| Democratic Republic of the Congo | Kinshasa | 2344858 | 47 | 105789 | 27.6 |\n| Djibouti | Djibouti City | 23200 | 49 | 1136 | 79.5 |\n| Egypt | Cairo | 1001450 | 113 | 112716 | 27.2 |\n| Equatorial Guinea | Malabo | 28051 | 56 | 1714 | 37.9 |\n| Eritrea | Asmara | 117600 | 33 | 3748 | 21.3 |\n| Ethiopia | Addis Ababa | 1104300 | 115 | 126527 | 24.1 |\n| Gabon | Libreville | 267667 | 9 | 2436 | 46.5 |\n| Gambia | Banjul | 11295 | 255 | 2773 | 24.8 |\n| Ghana | Accra | 238533 | 141 | 34010 | 35.2 |\n| Guinea | Conakry | 245857 | 57 | 14190 | 32.6 |\n| Guinea-Bissau | Bissau | 36125 | 76 | 2153 | 30.1 |\n| Kenya | Nairobi | 580367 | 97 | 55101 | 27.4 |\n| Lesotho | Maseru | 30355 | 73 | 2330 | 57.2 |\n| Liberia | Monrovia | 111369 | 57 | 5418 | 26.4 |\n| Libya | Tripoli | 1759540 | 4 | 6958 | 37.8 |\n| Madagascar | Antananarivo | 587041 | 50 | 30326 | 24.9 |\n| Malawi | Lilongwe | 118484 | 222 | 20931 | 19.5 |\n| Mali | Bamako | 1240192 | 18 | 23294 | 29.8 |\n| Mauritania | Nouakchott | 1030700 | 5 | 4862 | 37.2 |\n| Mauritius | Port Louis | 2040 | 626 | 1300 | 44.7 |\n| Morocco | Rabat | 446550 | 84 | 37840 | 47.3 |\n| Mozambique | Maputo | 786380 | 40 | 33897 | 39.1 |\n| Namibia | Windhoek | 824292 | 3 | 2604 | 52.4 |\n| Niger | Niamey | 1267000 | 20 | 27203 | 16.8 |\n| Nigeria | Abuja | 923768 | 246 | 223805 | 20.5 |\n| Rwanda | Kigali | 26338 | 571 | 14095 | 23.2 |\n| São Tomé and Príncipe | São Tomé | 964 | 241 | 231 | 36.5 |\n| Senegal | Dakar | 196722 | 89 | 17764 | 33.1 |\n| Seychelles | Victoria | 455 | 214 | 107 | 57.8 |\n| Sierra Leone | Freetown | 72180 | 113 | 8791 | 24.5 |\n| Somalia | Mogadishu | 637657 | 27 | 18143 | 35.2 |\n| South Africa | Pretoria | 1219090 | 50 | 60414 | 39.8 |\n| South Sudan | Juba | 644329 | 18 | 11277 | 22.3 |\n| Sudan | Khartoum | 1861484 | 25 | 48109 | 19.8 |\n| Tanzania | Dodoma | 945087 | 72 | 65498 | 25.3 |\n| Togo | Lomé | 56785 | 157 | 9053 | 30.5 |\n| Tunisia | Tunis | 163610 | 77 | 12458 | 46.1 |\n| Uganda | Kampala | 241038 | 229 | 48583 | 23.4 |\n| Zambia | Lusaka | 752612 | 26 | 20570 | 37.2 |\n| Zimbabwe | Harare | 390757 | 42 | 16665 | 25.9 |\n```",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781019786.915443,
+          1781019786.915443
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

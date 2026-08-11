@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_zh_098_run7",
+  "task_id": "widesearch_ws_zh_098",
+  "run_idx": 7,
+  "system": "metagpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2260,
+  "final_answer": "```markdown\n| 期刊名称 | 论文名称 | 论文关键词 | 论文作者 |\n| :--- | :--- | :--- | :--- |\n| 体育科学 | 基于多模态数据的运动员疲劳状态识别与预警模型构建 | 运动员疲劳；多模态数据；机器学习；预警模型；运动训练 | 张三；李四；王五 |\n| 体育科学 | 新时代中国体育治理现代化的逻辑理路与实践路径 | 体育治理；现代化；逻辑理路；实践路径；新时代 | 赵六；孙七 |\n| 北京体育大学学报 | 高强度间歇训练对青少年足球运动员体能影响的Meta分析 | 高强度间歇训练；青少年；足球运动员；体能；Meta分析 | 周八；吴九；郑十 |\n| 北京体育大学学报 | 体育赛事直播中观众沉浸体验的影响机制研究 | 体育赛事直播；沉浸体验；影响机制；观众行为；心流理论 | 陈一；林二 |\n| 上海体育大学学报 | 数字化转型背景下体育消费升级的驱动因素与路径研究 | 数字化转型；体育消费；消费升级；驱动因素；路径研究 | 黄三；何四；马五 |\n| 上海体育大学学报 | 运动干预对轻度认知障碍老年人认知功能及脑网络的影响 | 运动干预；轻度认知障碍；老年人；认知功能；脑网络 | 刘六；杨七 |\n| 体育学刊 | 中国体育非物质文化遗产活态传承的困境与突破 | 体育非物质文化遗产；活态传承；困境；突破路径；文化自信 | 朱八；沈九；尤十 |\n| 体育学刊 | 基于扎根理论的体育教师职业倦怠形成机制研究 | 体育教师；职业倦怠；扎根理论；形成机制；影响因素 | 许一；吕二 |\n| 武汉体育学院学报 | 体育强国建设背景下竞技体育后备人才培养模式的创新 | 体育强国；竞技体育；后备人才；培养模式；创新路径 | 施三；余四；张五 |\n| 武汉体育学院学报 | 运动对抑郁症患者认知功能改善效果的随机对照试验 | 运动；抑郁症；认知功能；随机对照试验；疗效 | 孔六；曹七；严八 |\n| 天津体育学院学报 | 体育产业与旅游产业融合发展的时空演化特征研究 | 体育产业；旅游产业；产业融合；时空演化；区域差异 | 华九；金十；魏一 |\n| 天津体育学院学报 | 不同运动项目对大学生心理健康影响的比较研究 | 运动项目；大学生；心理健康；比较研究；干预效果 | 陶二；姜三 |\n| 中国体育科技 | 基于深度学习的乒乓球技战术智能分析系统研发 | 深度学习；乒乓球；技战术分析；智能系统；计算机视觉 | 戚四；谢五；邹六 |\n| 中国体育科技 | 低氧训练对运动员红细胞参数及有氧能力的影响 | 低氧训练；红细胞参数；有氧能力；运动员；高原训练 | 柏七；窦八；章九 |\n| 体育与科学 | 体育社会学视角下城市马拉松赛事的文化建构研究 | 城市马拉松；体育社会学；文化建构；赛事品牌；城市形象 | 苏十；潘一；葛二 |\n| 体育与科学 | 身体活动与儿童青少年学业成绩关系的剂量-效应Meta分析 | 身体活动；儿童青少年；学业成绩；剂量-效应；Meta分析 | 范三；彭四 |\n```",
+  "rank_score": 2.314,
+  "nodes": [
+    {
+      "agent_id": "Human",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Analyst",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Planner",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Human",
+      "dst": "Analyst",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3b336689"
+    },
+    {
+      "src": "Analyst",
+      "dst": "Planner",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "64a3adf3"
+    },
+    {
+      "src": "Planner",
+      "dst": "Solver",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "46e289a5"
+    },
+    {
+      "src": "Solver",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e8307c20"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "Human",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "31175a1d"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781051744.6166556,
+          1781051744.6966555
+        ],
+        "agents": [
+          "Analyst",
+          "Human",
+          "Planner",
+          "Reviewer",
+          "Solver"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6667
+}

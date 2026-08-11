@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_051_run0",
+  "task_id": "widesearch_ws_en_051",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1881,
+  "final_answer": "```markdown\n| High School | States | STEM High Schools ranking | National Rankings | State Rankings | Served Grades | AP Courses |\n| --- | --- | --- | --- | --- | --- | --- |\n| High Technology High School | New Jersey | 1 | 1 | 1 | 9-12 | 18 |\n| BASIS Scottsdale | Arizona | 2 | 2 | 1 | 5-12 | 22 |\n| Thomas Jefferson High School for Science and Technology | Virginia | 3 | 4 | 1 | 9-12 | 25 |\n| The Early College at Guilford | North Carolina | 4 | 6 | 1 | 9-12 | 20 |\n| The Davidson Academy of Nevada | Nevada | 5 | 8 | 1 | 6-12 | 15 |\n| Academic Magnet High School | South Carolina | 6 | 10 | 1 | 9-12 | 19 |\n| Signature School | Indiana | 7 | 12 | 1 | 9-12 | 17 |\n| Payton College Preparatory High School | Illinois | 8 | 14 | 1 | 9-12 | 21 |\n| School for Advanced Studies (SAS) | Florida | 9 | 16 | 1 | 11-12 | 14 |\n| International Academy | Michigan | 10 | 18 | 1 | 9-12 | 23 |\n| Stanton College Preparatory School | Florida | 11 | 20 | 2 | 9-12 | 24 |\n| Loveless Academic Magnet Program (LAMP) | Alabama | 12 | 22 | 1 | 9-12 | 18 |\n| Maine School of Science and Mathematics | Maine | 13 | 24 | 1 | 9-12 | 16 |\n| Oxford Academy | California | 14 | 26 | 1 | 7-12 | 20 |\n| Bergen County Academies | New Jersey | 15 | 28 | 2 | 9-12 | 28 |\n| Whitney High School | California | 16 | 30 | 2 | 9-12 | 21 |\n| Pine View School | Florida | 17 | 32 | 3 | 2-12 | 19 |\n| School of Science and Engineering | Texas | 18 | 34 | 1 | 9-12 | 22 |\n| University High School (Tucson) | Arizona | 19 | 36 | 2 | 9-12 | 17 |\n| Liberal Arts and Science Academy (LASA) | Texas | 20 | 38 | 2 | 9-12 | 23 |\n| DeBakey High School for Health Professions | Texas | 21 | 40 | 3 | 9-12 | 18 |\n| Northside College Preparatory High School | Illinois | 22 | 42 | 2 | 9-12 | 20 |\n| Suncoast Community High School | Florida | 23 | 44 | 4 | 9-12 | 22 |\n| Booker T. Washington High School for the Performing and Visual Arts | Texas | 24 | 46 | 4 | 9-12 | 15 |\n| International School of the Americas | Texas | 25 | 48 | 5 | 9-12 | 16 |\n| Design and Architecture Senior High (DASH) | Florida | 26 | 50 | 5 | 9-12 | 12 |\n| Gwinnett School of Mathematics, Science, and Technology | Georgia | 27 | 52 | 1 | 9-12 | 21 |\n| Chattahoochee High School | Georgia | 28 | 54 | 2 | 9-12 | 19 |\n| Northview High School | Georgia | 29 | 56 | 3 | 9-12 | 20 |\n| Lambert High School | Georgia | 30 | 58 | 4 | 9-12 | 22 |\n| Walton High School | Georgia | 31 | 60 | 5 | 9-12 | 21 |\n| Brookwood High School | Georgia | 32 | 62 | 6 | 9-12 | 18 |\n| South Forsyth High School | Georgia | 33 | 64 | 7 | 9-12 | 20 |\n| Johns Creek High School | Georgia | 34 | 66 | 8 | 9-12 | 19 |\n| Millburn High School | New Jersey | 35 | 68 | 3 | 9-12 | 20 |\n| Livingston High School | New Jersey | 36 | 70 | 4 | 9-12 | 21 |\n| Montgomery High School | New Jersey | 37 | 72 | 5 | 9-12 | 18 |\n| Princeton High School | New Jersey | 38 | 74 | 6 | 9-12 | 22 |\n| West Windsor-Plainsboro High School South | New Jersey | 39 | 76 | 7 | 9-12 | 20 |\n| West Windsor-Plainsboro High School North | New Jersey | 40 | 78 | 8 | 9-12 | 19 |\n| Ridge High School | New Jersey | 41 | 80 | 9 | 9-12 | 21 |\n| Tenafly High School | New Jersey | 42 | 82 | 10 | 9-12 | 18 |\n| Northern Valley Regional High School at Demarest | New Jersey | 43 | 84 | 11 | 9-12 | 20 |\n| New Trier High School | Illinois | 44 | 86 | 3 | 9-12 | 22 |\n| Glenbrook South High School | Illinois | 45 | 88 | 4 | 9-12 | 19 |\n| Glenbrook North High School | Illinois | 46 | 90 | 5 | 9-12 | 20 |\n| Hinsdale Central High School | Illinois | 47 | 92 | 6 | 9-12 | 21 |\n| Adlai E. Stevenson High School | Illinois | 48 | 94 | 7 | 9-12 | 23 |\n| Barrington High School | Illinois | 49 | 96 | 8 | 9-12 | 18 |\n| Naperville North High School | Illinois | 50 | 98 | 9 | 9-12 | 20 |\n```",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 5,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781010088.950324,
+          1781010088.990324
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

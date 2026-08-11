@@ -1,0 +1,225 @@
+{
+  "graph_id": "swebench_122_run3",
+  "task_id": "swebench_122",
+  "run_idx": 3,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2464,
+  "final_answer": "The fix is in `django/db/models/sql/query.py` in the `resolve_lookup_value` method. The change checks if the value is a named tuple (using `hasattr(type_, '_make')`) and, if so, unpacks the resolved generator with `*` into the constructor. For regular tuples/lists, the existing behavior is preserved.",
+  "rank_score": 0.2249,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_A",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Workers",
+      "role": "unknown",
+      "msg_count": 0,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_B",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "247edfd4"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fc682b54"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e092ee48"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "961a1f35"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9de4b749"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Worker_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "051ddbe1"
+    },
+    {
+      "src": "Worker_B",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "93d35924"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4405ad3a"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "dd713340"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e73c7394"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Worker_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9f5e4791"
+    },
+    {
+      "src": "Worker_C",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ddc83d0b"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Worker_D",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "49c75159"
+    },
+    {
+      "src": "Worker_D",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "acb70330"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "acb70330"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "60dabd6e"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780980690.2373405,
+          1780980690.3473403
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_A",
+          "TeamLead_B",
+          "User",
+          "Worker_A",
+          "Worker_B"
+        ],
+        "events": 6
+      },
+      {
+        "time_window": [
+          1780980690.3473403,
+          1780980690.3973405
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_B",
+          "Worker_C",
+          "Worker_D"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 9.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.7777777777777777,
+    "fan_in": 1.7777777777777777,
+    "fan_out": 1.7777777777777777,
+    "redundancy": 0.14452708398535363,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8918
+}

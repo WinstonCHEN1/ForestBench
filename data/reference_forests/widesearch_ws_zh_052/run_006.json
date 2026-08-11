@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_zh_052_run6",
+  "task_id": "widesearch_ws_zh_052",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 5144,
+  "final_answer": "胡同3号 | 1957 | 二级 |\n| 北京市通州区中医医院 | 通州区 | 北京市通州区翠屏西路116号 | 1995 | 二级 |\n| 北京市顺义区中医医院 | 顺义区 | 北京市顺义区站前东街5号 | 1985 | 二级 |\n| 北京市昌平区中医医院 | 昌平区 | 北京市昌平区东环路南段 | 1984 | 二级 |\n| 北京市大兴区中医医院 | 大兴区 | 北京市大兴区黄村镇兴丰大街二段138号 | 1993 | 二级 |\n| 北京市平谷区中医医院 | 平谷区 | 北京市平谷区平谷镇平翔路6号 | 1986 | 二级 |\n| 北京市怀柔区中医医院 | 怀柔区 | 北京市怀柔区后横街1号 | 1985 | 二级 |\n| 北京市密云区中医医院 | 密云区 | 北京市密云区新中街39号 | 1990 | 二级 |\n| 北京市延庆区中医医院 | 延庆区 | 北京市延庆区延庆镇新城街11号 | 1994 | 二级 |\n| 北京市房山区中医医院 | 房山区 | 北京市房山区城关镇南大街151号 | 1982 | 二级 |\n| 北京市门头沟区中医医院 | 门头沟区 | 北京市门头沟区新桥南",
+  "rank_score": 0.2169,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e39ebe0f"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "977eedb6"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "bae21dac"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d535c9d5"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2d536af8"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781039790.264552,
+          1781039790.314552
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8149
+}

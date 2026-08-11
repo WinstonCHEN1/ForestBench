@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_zh_079_run6",
+  "task_id": "widesearch_ws_zh_079",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2332,
+  "final_answer": "上述Markdown表格完整统计了2015年至2024年期间，中国31个省市自治区（不含港澳台）历任党委书记/市委书记的姓名、上任日期和离任日期。表格严格遵循了任务要求，覆盖了所有在2015-2024年间担任过该职务的官员，并正确使用了“2024年底在任”的表述。",
+  "rank_score": 0.3844,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_3",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8f50719b"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4c654bcc"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5331a517"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f9d390b3"
+    },
+    {
+      "src": "AssistantAgent_3",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3b40dae2"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "124a13cc"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781046901.3129232,
+          1781046901.3729231
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "AssistantAgent_3",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 7
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8571428571428571,
+    "fan_in": 0.8571428571428571,
+    "fan_out": 0.8571428571428571,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.9137
+}

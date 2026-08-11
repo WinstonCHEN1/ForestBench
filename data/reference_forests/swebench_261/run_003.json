@@ -1,0 +1,204 @@
+{
+  "graph_id": "swebench_261_run3",
+  "task_id": "swebench_261",
+  "run_idx": 3,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 3812,
+  "final_answer": "The minimal code change is in `lib/matplotlib/colorbar.py`, in the `_draw_edges` method. Change the condition from `if self.extend in ('min', 'max'):` to `if self.extend in ('min', 'max', 'both'):` so that the dividers are also visible when `extend='both'`.",
+  "rank_score": 0.2061,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_A",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Workers",
+      "role": "unknown",
+      "msg_count": 0,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_B",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "60b895d3"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "422eeb91"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "970db0f3"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "422eeb91"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d7e7bc7b"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Worker_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "422eeb91"
+    },
+    {
+      "src": "Worker_B",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c0b26cbe"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1d95b008"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "495847ac"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ccbf17c4"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Worker_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cb18fc72"
+    },
+    {
+      "src": "Worker_C",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8f1c4696"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "bb4f6221"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "63df8a2d"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780986393.7090397,
+          1780986393.8190396
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_A",
+          "TeamLead_B",
+          "User",
+          "Worker_A",
+          "Worker_B"
+        ],
+        "events": 6
+      },
+      {
+        "time_window": [
+          1780986393.8190396,
+          1780986393.8490398
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_B",
+          "Worker_C"
+        ],
+        "events": 3
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 8.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.75,
+    "fan_in": 1.75,
+    "fan_out": 1.75,
+    "redundancy": 0.171921328789175,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.778
+}

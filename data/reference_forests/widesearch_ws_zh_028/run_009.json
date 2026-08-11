@@ -1,0 +1,96 @@
+{
+  "graph_id": "widesearch_ws_zh_028_run9",
+  "task_id": "widesearch_ws_zh_028",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1364,
+  "final_answer": "无法提供准确数据，因为解决方案未引用搜狐官方网站的2023年度自然亲水类Top50榜单，且省份旅游收入数据（如四川7443亿）与实际值（约744.3亿）不符，格式也不符合要求（应如20亿）。需要重新检索搜狐官网并核实数据。",
+  "rank_score": 0.4194,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "df69dd38"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7c15a5a2"
+    },
+    {
+      "src": "Programmer",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4b3b811f"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "69ee1a3b"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781033146.7103407,
+          1781033146.7403407
+        ],
+        "agents": [
+          "Custom",
+          "Programmer",
+          "Reviewer",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.9618
+}

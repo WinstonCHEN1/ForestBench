@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_zh_012_run1",
+  "task_id": "widesearch_ws_zh_012",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 13597,
+  "final_answer": "TRY INTERNATIONAL ENGINEERING） | 40819 | 312 | 北京 |\n| 203 | 中国海诚工程科技股份有限公司（CHINA HAICHENG ENGINEERING） | 40746 | 278 | 上海 |\n| 204 | 中国中冶科工集团有限公司（CHINA METALLURGICAL GROUP CORP.） | 40674 | 603 | 北京 |\n| 205 | 中国恩菲工程技术有限公司（CHINA ENFI ENGINEERING） | 40602 | 347 | 北京 |\n| 206 | 中国瑞林工程技术股份有限公司（CHINA RUILIN ENGINEERING） | 40531 | 298 | 南昌 |\n| 207 | 中国联合工程有限公司（CHINA UNITED ENGINEERING） | 40460 | 256 | 杭州 |\n| 208 | 中国汽车工程研究院股份有限公司（CHINA AUTOMOTIVE ENGINEERING RESEARCH INSTITUTE） | 40390 | 214 | 重庆 |\n| 209",
+  "rank_score": 0.15,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "eddbd174"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "adc94dc9"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f88f0278"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781026847.7500012,
+          1781026847.8100011
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7991
+}

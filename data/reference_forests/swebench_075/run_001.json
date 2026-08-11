@@ -1,0 +1,103 @@
+{
+  "graph_id": "swebench_075_run1",
+  "task_id": "swebench_075",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3264,
+  "final_answer": "diff --git a/django/db/models/base.py b/django/db/models/base.py\n--- a/django/db/models/base.py\n+++ b/django/db/models/base.py\n@@ -849,6 +849,7 @@ def _save_table(self, raw=False, cls=None, force_insert=False,\n         updated = False\n         # Skip an UPDATE when adding an instance and primary key has a default.\n         if (\n+            not raw and\n             not force_insert and\n             self._state.adding and\n             self._meta.pk.default and",
+  "rank_score": 2.2312,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ad06e92e"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "178de61b"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9b45c4d1"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d5a01d82"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780979250.9764762,
+          1780979251.056476
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6132
+}

@@ -1,0 +1,131 @@
+{
+  "graph_id": "swebench_273_run8",
+  "task_id": "swebench_273",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 3069,
+  "final_answer": "The minimal change is in `lib/matplotlib/contour.py` where default levels are computed. Add a check for boolean dtype before the default level calculation:\n\n```python\nif self.levels is None:\n    if hasattr(z, 'dtype') and np.issubdtype(z.dtype, np.bool_):\n        if self.filled:\n            levels_arg = [0, 0.5, 1]\n        else:\n            levels_arg = [0.5]\n    else:\n        # existing default level computation\n        ...\n```\n\nThis auto-detects boolean arrays and sets appropriate levels: `[0.5]` for contour lines (single boundary) or `[0, 0.5, 1]` for filled contours (single filled region).",
+  "rank_score": 0.4739,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 5,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c2a981f1"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "448d2871"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c81f1c04"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5cfafa7c"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7ef94277"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "99a704b0"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "de8e2eec"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "589e7eb0"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780986788.1774924,
+          1780986788.2574923
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6,
+    "fan_in": 1.6,
+    "fan_out": 1.6,
+    "redundancy": 0.006192010000093506,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8759
+}

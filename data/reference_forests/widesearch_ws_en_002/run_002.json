@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_002_run2",
+  "task_id": "widesearch_ws_en_002",
+  "run_idx": 2,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2252,
+  "final_answer": "The table above lists the standard core/permanent range products for Johnnie Walker, Chivas Regal, Smirnoff, Grey Goose, Absolut Vodka, and Bacardi as of June 2025, excluding flavor variants and limited editions. All brands have complete entries in the Brand column, with missing information filled in as '/' where applicable (none needed here).",
+  "rank_score": 0.4723,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "07a62041"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3494839a"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b8525ac7"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b8525ac7"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780998026.5788715,
+          1780998026.6188715
+        ],
+        "agents": [
+          "Coordinator",
+          "User",
+          "Worker_A"
+        ],
+        "events": 3
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 3.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.3333333333333333,
+    "fan_in": 1.3333333333333333,
+    "fan_out": 1.3333333333333333,
+    "redundancy": 0.3071796769724492,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.75
+}

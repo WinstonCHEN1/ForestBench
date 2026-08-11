@@ -1,0 +1,96 @@
+{
+  "graph_id": "widesearch_ws_zh_027_run4",
+  "task_id": "widesearch_ws_zh_027",
+  "run_idx": 4,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1415,
+  "final_answer": "已按要求输出包含5个交易所2025年1月至5月每月数据的完整Markdown表格，其中上海期货交易所数据已包含上海国际能源交易中心，所有单元格均已填充。",
+  "rank_score": 0.4031,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Agent_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8016e19f"
+    },
+    {
+      "src": "Agent_0",
+      "dst": "Agent_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7c2cfa04"
+    },
+    {
+      "src": "Agent_1",
+      "dst": "Agent_2",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "42b64819"
+    },
+    {
+      "src": "Agent_2",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "410bf93f"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781032380.6796696,
+          1781032380.7096696
+        ],
+        "agents": [
+          "Agent_0",
+          "Agent_1",
+          "Agent_2",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8954
+}

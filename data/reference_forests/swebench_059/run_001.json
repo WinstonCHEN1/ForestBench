@@ -1,0 +1,89 @@
+{
+  "graph_id": "swebench_059_run1",
+  "task_id": "swebench_059",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3821,
+  "final_answer": "diff --git a/django/core/management/__init__.py b/django/core/management/__init__.py\n--- a/django/core/management/__init__.py\n+++ b/django/core/management/__init__.py\n@@ -130,11 +130,19 @@ def get_actions(parser):\n                 yield opt\n \n     parser_actions = list(get_actions(parser))\n+    mutually_exclusive_required_options = {\n+        opt\n+        for group in parser._mutually_exclusive_groups\n+        for opt in group._group_actions if group.required\n+    }\n     # Any required arguments which are passed in via **options must be passed\n     # to parse_args().\n     parse_args += [\n         '{}={}'.format(min(opt.option_strings), arg_options[opt.dest])\n-        for opt in parser_actions if opt.required and opt.dest in options\n+        for opt in parser_actions if (\n+            opt.dest in options and\n+            (opt.required or opt in mutually_exclusive_required_options)\n+        )\n     ]\n     defaults = parser.parse_args(args=parse_args)\n     defaults = dict(defaults._get_kwargs(), **arg_options)",
+  "rank_score": 2.1535,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d1e31211"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "bc2fd11f"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8fa5419f"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780978516.2319822,
+          1780978516.2919822
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.5507
+}

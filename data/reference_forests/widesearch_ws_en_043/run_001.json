@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_043_run1",
+  "task_id": "widesearch_ws_en_043",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 10954,
+  "final_answer": "```markdown\n| Park | States | Price (per adult) | Mountain Scenery |\n|------|--------|-------------------|------------------|\n| Acadia | Maine | 15 | Yes |\n| American Samoa | American Samoa | Free | Yes |\n| Arches | Utah | 15 | Yes |\n| Badlands | South Dakota | 15 | Yes |\n| Big Bend | Texas | 15 | Yes |\n| Biscayne | Florida | 15 | No |\n| Black Canyon of the Gunnison | Colorado | 15 | Yes |\n| Bryce Canyon | Utah | 15 | Yes |\n| Canyonlands | Utah | 15 | Yes |\n| Capitol Reef | Utah | 10 | Yes |\n| Carlsbad Caverns | New Mexico | 15 | Yes |\n| Channel Islands | California | 15 | Yes |\n| Congaree | South Carolina | 10 | No |\n| Crater Lake | Oregon | 15 | Yes |\n| Cuyahoga Valley | Ohio | Free | Yes |\n| Death Valley | California, Nevada | 15 | Yes |\n| Denali | Alaska | 15 | Yes |\n| Dry Tortugas | Florida | 15 | No |\n| Everglades | Florida | 15 | No |\n| Gates of the Arctic | Alaska | Free | Yes |\n| Gateway Arch | Missouri | 3 | No |\n| Glacier | Montana | 15 | Yes |\n| Glacier Bay | Alaska | 15 | Yes |\n| Grand Canyon | Arizona | 20 | Yes |\n| Grand Teton | Wyoming | 20 | Yes |\n| Great Basin | Nevada | 15 | Yes |\n| Great Sand Dunes | Colorado | 15 | Yes |\n| Great Smoky Mountains | North Carolina, Tennessee | Free | Yes |\n| Guadalupe Mountains | Texas | 10 | Yes |\n| Haleakalā | Hawaii | 15 | Yes |\n| Hawaiʻi Volcanoes | Hawaii | 15 | Yes |\n| Hot Springs | Arkansas | Free | Yes |\n| Indiana Dunes | Indiana | 15 | Yes |\n| Isle Royale | Michigan | 10 | Yes |\n| Joshua Tree | California | 15 | Yes |\n| Katmai | Alaska | 15 | Yes |\n| Kenai Fjords | Alaska | 15 | Yes |\n| Kings Canyon | California | 15 | Yes |\n| Kobuk Valley | Alaska | Free | No |\n| Lake Clark | Alaska | Free | Yes |\n| Lassen Volcanic | California | 15 | Yes |\n| Mammoth Cave | Kentucky | 15 | No |\n| Mesa Verde | Colorado | 15 | Yes |\n| Mount Rainier | Washington | 15 | Yes |\n| New River Gorge | West Virginia | Free | Yes |\n| North Cascades | Washington | Free | Yes |\n| Olympic | Washington | 15 | Yes |\n| Petrified Forest | Arizona | 15 | Yes |\n| Pinnacles | California | 15 | Yes |\n| Redwood | California | 15 | Yes |\n| Rocky Mountain | Colorado | 20 | Yes |\n| Saguaro | Arizona | 15 | Yes |\n| Sequoia | California | 15 | Yes |\n| Shenandoah | Virginia | 15 | Yes |\n| Theodore Roosevelt | North Dakota | 10 | Yes |\n| Virgin Islands | Virgin Islands | 15 | Yes |\n| Voyageurs | Minnesota | 10 | Yes |\n| White Sands | New Mexico | 15 | No |\n| Wind Cave | South Dakota | 10 | Yes |\n| Wrangell-St. Elias | Alaska | Free | Yes |\n| Yellowstone | Wyoming, Montana, Idaho | 20 | Yes |\n| Yosemite | California | 20 | Yes |\n| Zion | Utah | 20 | Yes |\n```",
+  "rank_score": 0.15,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "939f2037"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "98d3447b"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2716f07c"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781007966.3503706,
+          1781007966.4103706
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6515
+}

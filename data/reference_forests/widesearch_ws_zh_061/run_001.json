@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_zh_061_run1",
+  "task_id": "widesearch_ws_zh_061",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 11027,
+  "final_answer": "```markdown\n| 时间 | 核心架构 | 产品系列 | 处理器型号 | 制造工艺 | 核心 | 线程 | 核心频率(GHz) | 二级缓存(MB) | 三级缓存(MB) | 显卡型号 | 显卡核心数 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| 2017年3月 | Zen | Ryzen 7 | 1800X | 14nm | 8 | 16 | 3.6 | 4 | 16 | NA | NA |\n| 2017年3月 | Zen | Ryzen 5 | 1600 | 14nm | 6 | 12 | 3.2 | 3 | 16 | NA | NA |\n| 2017年3月 | Zen | Ryzen 3 | 1200 | 14nm | 4 | 4 | 3.1 | 2 | 8 | NA | NA |\n| 2017年6月 | Zen | Ryzen Threadripper | 1950X | 14nm | 16 | 32 | 3.4 | 8 | 32 | NA | NA |\n| 2017年6月 | Zen | EPYC | 7601 | 14nm | 32 | 64 | 2.2 | 16 | 64 | NA | NA |\n| 2018年4月 | Zen+ | Ryzen 7 | 2700X | 12nm | 8 | 16 | 3.7 | 4 | 16 | NA | NA |\n| 2018年4月 | Zen+ | Ryzen 5 | 2600 | 12nm | 6 | 12 | 3.4 | 3 | 16 | NA | NA |\n| 2018年4月 | Zen+ | Ryzen 3 | 2200G | 14nm | 4 | 4 | 3.5 | 2 | 4 | Radeon Vega 8 | 8 |\n| 2018年8月 | Zen+ | Ryzen Threadripper | 2990WX | 12nm | 32 | 64 | 3.0 | 16 | 64 | NA | NA |\n| 2019年7月 | Zen 2 | Ryzen 9 | 3900X | 7nm | 12 | 24 | 3.8 | 6 | 64 | NA | NA |\n| 2019年7月 | Zen 2 | Ryzen 7 | 3700X | 7nm | 8 | 16 | 3.6 | 4 | 32 | NA | NA |\n| 2019年7月 | Zen 2 | Ryzen 5 | 3600 | 7nm | 6 | 12 | 3.6 | 3 | 32 | NA | NA |\n| 2019年8月 | Zen 2 | Ryzen Threadripper | 3970X | 7nm | 32 | 64 | 3.7 | 16 | 128 | NA | NA |\n| 2019年8月 | Zen 2 | EPYC | 7742 | 7nm | 64 | 128 | 2.25 | 32 | 256 | NA | NA |\n| 2020年11月 | Zen 3 | Ryzen 9 | 5950X | 7nm | 16 | 32 | 3.4 | 8 | 64 | NA | NA |\n| 2020年11月 | Zen 3 | Ryzen 9 | 5900X | 7nm | 12 | 24 | 3.7 | 6 | 64 | NA | NA |\n| 2020年11月 | Zen 3 | Ryzen 7 | 5800X | 7nm | 8 | 16 | 3.8 | 4 | 32 | NA | NA |\n| 2020年11月 | Zen 3 | Ryzen 5 | 5600X | 7nm | 6 | 12 | 3.7 | 3 | 32 | NA | NA |\n| 2021年1月 | Zen 3 | Ryzen Threadripper | 5995WX | 7nm | 64 | 128 | 2.7 | 32 | 256 | NA | NA |\n| 2021年3月 | Zen 3 | EPYC | 7763 | 7nm | 64 | 128 | 2.45 | 32 | 256 | NA | NA |\n| 2022年2月 | Zen 3+ | Ryzen 7 | 6800U | 6nm | 8 | 16 | 2.7 | 4 | 16 | Radeon 680M | 12 |\n| 2022年9月 | Zen 4 | Ryzen 9 | 7950X | 5nm | 16 | 32 | 4.5 | 16 | 64 | Radeon Graphics | 2 |\n| 2022年9月 | Zen 4 | Ryzen 9 | 7900X | 5nm | 12 | 24 | 4.7 | 12 | 64 | Radeon Graphics | 2 |\n| 2022年9月 | Zen 4 | Ryzen 7 | 7700X | 5nm | 8 | 16 | 4.5 | 8 | 32 | Radeon Graphics | 2 |\n| 2022年9月 | Zen 4 | Ryzen 5 | 7600X | 5nm | 6 | 12 | 4.7 | 6 | 32 | Radeon Graphics | 2 |\n| 2023年1月 | Zen 4 | Ryzen 7 | 7800X3D | 5nm | 8 | 16 | 4.2 | 8 | 96 | Radeon Graphics | 2 |\n| 2023年1月 | Zen 4 | Ryzen 9 | 7950X3D | 5nm | 16 | 32 | 4.2 | 16 | 128 | Radeon Graphics | 2 |\n| 2023年1月 | Zen 4 | Ryzen 7 | 7840U | 4nm | 8 | 16 | 3.3 | 8 | 16 | Radeon 780M | 12 |\n| 2023年1月 | Zen 4 | Ryzen 5 | 7640U | 4nm | 6 | 12 | 3.5 | 6 | 16 | Radeon 760M | 8 |\n| 2023年9月 | Zen 4 | Ryzen 5 | 7500F | 5nm | 6 | 12 | 3.7 | 6 | 32 | NA | NA |\n| 2023年9月 | Zen 4 | Ryzen Threadripper | 7980X | 5nm | 64 | 128 | 3.2 | 32 | 256 | NA | NA |\n| 2023年11月 | Zen 4 | EPYC | 9684X | 5nm | 96 | 192 | 2.55 | 48 | 1152 | NA | NA |\n```",
+  "rank_score": 2.144,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "61c1a4fe"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6373aa81"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "92a18efa"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1e81fa6f"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781042030.2353268,
+          1781042030.3153267
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.843
+}

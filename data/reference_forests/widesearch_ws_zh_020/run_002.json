@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_zh_020_run2",
+  "task_id": "widesearch_ws_zh_020",
+  "run_idx": 2,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 4892,
+  "final_answer": "发现青蒿素，为全球抗疟疾事业作出了卓越贡献。 |\n| 2015年 | 吴锦泉 | 他磨刀捐款，用微薄收入资助了无数贫困学生。 |\n| 2015年 | 张宝艳、秦艳友 | 他们创办“宝贝回家”，用爱心照亮了寻亲之路。 |\n| 2015年 | 郎平 | 她带领中国女排重回巅峰，用拼搏精神激励了国人。 |\n| 2015年 | 官东 | 他在“东方之星”沉船事故中让出救生设备，用生命诠释了担当。 |\n| 2015年 | 王宽 | 他退休后卖唱养孤，用爱心撑起了一个家。 |\n| 2015年 | 买买提江·吾买尔 | 他维护民族团结，用正义守护了边疆的稳定。 |\n| 2015年 | 阎肃 | 他创作了大量经典作品，用文艺传递了时代强音。 |\n| 2015年 | 徐立平 | 他雕刻火药30年，用匠心守护了航天事业的安全。 |\n| 2015年 | 莫振高 | 他筹资建校，用教育改变了贫困山区孩子的命运。 |\n| 2016年 | 孙家栋 | 他投身航天事业60年，为中国卫星导航系统奠基。 |\n| 2016年 | 王锋 | 他三入火场救人，用生命诠释了英雄本色。 |\n| 2016年 | 支月英 | 她扎根",
+  "rank_score": 0.3918,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 5,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "14aa3250"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4f838643"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b76e6049"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "54cbc25c"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9be118d9"
+    },
+    {
+      "src": "Worker_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "bdd8b57e"
+    },
+    {
+      "src": "Worker_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c5bbc266"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c5bbc266"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781029820.3018093,
+          1781029820.3818092
+        ],
+        "agents": [
+          "Coordinator",
+          "User",
+          "Worker_A",
+          "Worker_B",
+          "Worker_C"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6,
+    "fan_in": 1.6,
+    "fan_out": 1.6,
+    "redundancy": 0.006192010000093506,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.9057
+}

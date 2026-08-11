@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_en_021_run8",
+  "task_id": "widesearch_ws_en_021",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1698,
+  "final_answer": "The table above lists all Michelin three-star restaurants in Paris as of December 31, 2024, with their main cuisine style and exact address.",
+  "rank_score": 0.437,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 6,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c5401697"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7cee9577"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1fd69364"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "eab07fd3"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ecfc5b3a"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "69511948"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "665fd7a9"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_D",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7a3b92c6"
+    },
+    {
+      "src": "Expert_D",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7a3b92c6"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0d0d6939"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781002949.3890371,
+          1781002949.489037
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "Expert_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6666666666666667,
+    "fan_in": 1.6666666666666667,
+    "fan_out": 1.6666666666666667,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8099
+}

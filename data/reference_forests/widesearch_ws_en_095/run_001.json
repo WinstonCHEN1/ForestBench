@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_095_run1",
+  "task_id": "widesearch_ws_en_095",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 10177,
+  "final_answer": "```markdown\n| Drama Title | Premiere Date | Director | Number of Episodes | Awards |\n|-------------|---------------|----------|-------------------|--------|\n| The Atypical Family | 2024-05-04 | Jo Hyun-tak | 12 | / |\n| A Killer Paradox | 2024-02-09 | Lee Chang-hee | 8 | / |\n| The Bequeathed | 2024-01-19 | Min Hong-nam | 6 | / |\n| Blood Free | 2024-04-10 | Park Chul-hwan | 10 | / |\n| Captivating the King | 2024-01-21 | Jo Nam-guk | 16 | / |\n| Chicken Nugget | 2024-03-15 | Lee Byeong-heon | 10 | / |\n| Chief Detective 1958 | 2024-05-01 | Kim Seong-hoon | 10 | / |\n| Crash | 2024-05-13 | Park Hwan-hee | 12 | / |\n| Doctor Slump | 2024-01-27 | Oh Hyun-jong | 16 | / |\n| Flex X Cop | 2024-01-26 | Kim Jae-hong | 16 | / |\n| The Frog | 2024-08-23 | Mo Wan-il | 8 | / |\n| Gyeongseong Creature Season 2 | 2024-09-27 | Jung Dong-yoon | 7 | / |\n| Hellbound Season 2 | 2024-10-25 | Yeon Sang-ho | 6 | / |\n| Hierarchy | 2024-06-07 | Bae Hyeon-jin | 7 | / |\n| The Judge from Hell | 2024-09-21 | Park Jin-pyo | 14 | / |\n| Love Next Door | 2024-08-17 | Yoo Je-won | 16 | / |\n| Marry My Husband | 2024-01-01 | Park Won-guk | 16 | / |\n| The Midnight Romance in Hagwon | 2024-05-11 | Ahn Pan-seok | 16 | / |\n| Miss Night and Day | 2024-06-15 | Lee Hyeong-min | 16 | / |\n| Mr. Plankton | 2024-11-08 | Hong Jong-chan | 10 | / |\n| My Sweet Mobster | 2024-06-12 | Kim Tae-kyung | 16 | / |\n| Parasyte: The Grey | 2024-04-05 | Yeon Sang-ho | 6 | / |\n| Queen of Tears | 2024-03-09 | Jang Young-woo, Kim Hee-won | 16 | Best Drama, Best Actress (Kim Ji-won) at 60th Baeksang Arts Awards |\n| The 8 Show | 2024-05-17 | Han Jae-rim | 8 | / |\n| Red Swan | 2024-07-03 | Park Hong-kyung | 10 | / |\n| Serendipity's Embrace | 2024-07-22 | Kim Jung-sik | 8 | / |\n| Squid Game Season 2 | 2024-12-26 | Hwang Dong-hyuk | 7 | / |\n| Sweet Home Season 3 | 2024-07-19 | Lee Eung-bok | 8 | / |\n| The Trauma Code: Heroes on Call | 2024-12-28 | Lee Do-hyun | 8 | / |\n| The Trunk | 2024-11-29 | Kim Kyu-tae | 8 | / |\n| When the Phone Rings | 2024-11-22 | Park Sang-woo, Wi Deuk-gyu | 12 | / |\n| The Whirlwind | 2024-06-28 | Kim Yong-wan | 12 | / |\n| A Virtuous Business | 2024-10-12 | Jo Woong | 12 | / |\n| Your Honor | 2024-08-12 | Yoo Jong-seon | 10 | / |\n```",
+  "rank_score": 0.15,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a0bd4f31"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2bc54fdb"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f85d9eee"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781022152.6561847,
+          1781022152.7161846
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7326
+}

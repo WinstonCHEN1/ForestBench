@@ -1,0 +1,45 @@
+{
+  "graph_id": "gpqa_127_run0",
+  "task_id": "gpqa_127",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 4065,
+  "final_answer": "CC CTT GCC\" instead of \"CCG TTG CCG\". That changes \"P L P\" to \"P L A\"? Actually:  \nA: ...GTT CTG TCC CCG TTG CCG TCC CAA... = Val Leu Ser Pro Leu Pro Ser Gln  \nD: ...GTT CTG TCC CCC TTG CCG TCC CAA... = Val Leu Ser Pro Leu Pro Ser Gln — wait, CCC TTG = Pro Leu; CCG TTG = Pro Leu, same. But then the next codon: in A it's \"CCG\" (Pro), in D it's \"CCG\" also? Actually D has \"CCG TCC CAA\" — same. So maybe still okay?  \n\nBut then D has \"GAGCTGCCCCCAGGGAGC\" where A has \"GAGCTGCCGCCAGGGAGC\". That changes",
+  "rank_score": 2.2575,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780970777.8426356,
+          1780970777.8426356
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

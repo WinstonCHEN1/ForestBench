@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_zh_032_run2",
+  "task_id": "widesearch_ws_zh_032",
+  "run_idx": 2,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 5450,
+  "final_answer": " |\n| 2024年4月 | 西南 | 腾冲驼峰 | 19 | 120000 |\n| 2024年4月 | 西南 | 保山云瑞 | 20 | 100000 |\n| 2024年5月 | 华东 | 上海浦东 | 1 | 6300000 |\n| 2024年5月 | 华东 | 上海虹桥 | 2 | 4200000 |\n| 2024年5月 | 华东 | 杭州萧山 | 3 | 3700000 |\n| 2024年5月 | 华东 | 南京禄口 | 4 | 2700000 |\n| 2024年5月 | 华东 | 厦门高崎 | 5 | 2400000 |\n| 2024年5月 | 华东 | 青岛胶东 | 6 | 2200000 |\n| 2024年5月 | 华东 | 济南遥墙 | 7 | 1700000 |\n| 2024年5月 | 华东 | 福州长乐 | 8 | 1500000 |\n| 2024年5月 | 华东 | 温州龙湾 | 9 | 1300000 |\n| 2024年5月 | 华东 | 宁波栎社 | 10 | 1200000 |\n| 2024年5月 | 华东 | 合肥新桥 | 11 | 1000000 |\n|",
+  "rank_score": 0.3655,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 5,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "af9d2f09"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ca61def4"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "085b1c5e"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "42804a91"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "635c6c3f"
+    },
+    {
+      "src": "Worker_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5aba888c"
+    },
+    {
+      "src": "Worker_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d6fbf1da"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d6fbf1da"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781042559.2553678,
+          1781042559.3353677
+        ],
+        "agents": [
+          "Coordinator",
+          "User",
+          "Worker_A",
+          "Worker_B",
+          "Worker_C"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6,
+    "fan_in": 1.6,
+    "fan_out": 1.6,
+    "redundancy": 0.006192010000093506,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.9053
+}

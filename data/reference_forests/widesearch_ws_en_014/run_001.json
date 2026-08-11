@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_014_run1",
+  "task_id": "widesearch_ws_en_014",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 20880,
+  "final_answer": "```markdown\n| Year | Airport | Rank | Location | Total Passengers | Code(IATA/ICAO) |\n|------|---------|------|----------|-----------------|-----------------|\n| 2020 | Guangzhou Baiyun International Airport | 1 | Guangzhou, Baiyun District, 1 Jichang Rd, China | 43,760,427 | CAN/ZGGG |\n| 2020 | Hartsfield-Jackson Atlanta International Airport | 2 | Atlanta, Georgia, 6000 N Terminal Pkwy, USA | 42,918,685 | ATL/KATL |\n| 2020 | Chengdu Shuangliu International Airport | 3 | Chengdu, Shuangliu District, 1 Airport Rd, China | 40,741,509 | CTU/ZUUU |\n| 2020 | Dallas/Fort Worth International Airport | 4 | Dallas/Fort Worth, Texas, 2400 Aviation Dr, USA | 39,364,790 | DFW/KDFW |\n| 2020 | Shenzhen Bao'an International Airport | 5 | Shenzhen, Bao'an District, 1 Airport Rd, China | 37,916,000 | SZX/ZGSZ |\n| 2020 | Beijing Capital International Airport | 6 | Beijing, Chaoyang District, 20 Airport Expressway, China | 34,513,827 | PEK/ZBAA |\n| 2020 | Chongqing Jiangbei International Airport | 7 | Chongqing, Yubei District, Airport Road, China | 34,937,789 | CKG/ZUCK |\n| 2020 | Kunming Changshui International Airport | 8 | Kunming, Guandu District, Airport Road, China | 32,988,564 | KMG/ZPPP |\n| 2020 | Shanghai Hongqiao International Airport | 9 | Shanghai, Minhang District, 2550 Hongqiao Road, China | 31,166,000 | SHA/ZSSS |\n| 2020 | Xi'an Xianyang International Airport | 10 | Xi'an, Xianyang, Airport Road, China | 31,072,204 | XIY/ZLXY |\n| 2021 | Hartsfield-Jackson Atlanta International Airport | 1 | Atlanta, Georgia, 6000 N Terminal Pkwy, USA | 75,704,000 | ATL/KATL |\n| 2021 | Dallas/Fort Worth International Airport | 2 | Dallas/Fort Worth, Texas, 2400 Aviation Dr, USA | 62,465,756 | DFW/KDFW |\n| 2021 | Denver International Airport | 3 | Denver, Colorado, 8500 Peña Blvd, USA | 58,828,552 | DEN/KDEN |\n| 2021 | Chicago O'Hare International Airport | 4 | Chicago, Illinois, 10000 W O'Hare Ave, USA | 54,020,399 | ORD/KORD |\n| 2021 | Los Angeles International Airport | 5 | Los Angeles, California, 1 World Way, USA | 48,007,284 | LAX/KLAX |\n| 2021 | Charlotte Douglas International Airport | 6 | Charlotte, North Carolina, 5501 Josh Birmingham Pkwy, USA | 43,302,230 | CLT/KCLT |\n| 2021 | Orlando International Airport | 7 | Orlando, Florida, 1 Jeff Fuqua Blvd, USA | 40,473,758 | MCO/KMCO |\n| 2021 | Guangzhou Baiyun International Airport | 8 | Guangzhou, Baiyun District, 1 Jichang Rd, China | 40,260,000 | CAN/ZGGG |\n| 2021 | Chengdu Shuangliu International Airport | 9 | Chengdu, Shuangliu District, 1 Airport Rd, China | 40,117,496 | CTU/ZUUU |\n| 2021 | Las Vegas McCarran International Airport | 10 | Las Vegas, Nevada, 5757 Wayne Newton Blvd, USA | 39,667,287 | LAS/KLAS |\n| 2022 | Hartsfield-Jackson Atlanta International Airport | 1 | Atlanta, Georgia, 6000 N Terminal Pkwy, USA | 93,699,630 | ATL/KATL |\n| 2022 | Dallas/Fort Worth International Airport | 2 | Dallas/Fort Worth, Texas, 2400 Aviation Dr, USA | 73,362,946 | DFW/KDFW |\n| 2022 | Denver International Airport | 3 | Denver, Colorado, 8500 Peña Blvd, USA | 69,286,461 | DEN/KDEN |\n| 2022 | Chicago O'Hare International Airport | 4 | Chicago, Illinois, 10000 W O'Hare Ave, USA | 68,340,619 | ORD/KORD |\n| 2022 | Los Angeles International Airport | 5 | Los Angeles, California, 1 World Way, USA | 65,924,298 | LAX/KLAX |\n| 2022 | Dubai International Airport | 6 | Dubai, Al Garhoud, 1 Airport Rd, UAE | 66,069,981 | DXB/OMDB |\n| 2022 | Istanbul Airport | 7 | Istanbul, Arnavutköy, Tayakadın, Turkey | 64,289,107 | IST/LTFM |\n| 2022 | London Heathrow Airport | 8 | London, Hillingdon, Longford, UK | 61,614,508 | LHR/EGLL |\n| 2022 | Delhi Indira Gandhi International Airport | 9 | New Delhi, Palam, 1 Airport Rd, India | 59,490,000 | DEL/VIDP |\n| 2022 | Paris Charles de Gaulle Airport | 10 | Paris, Roissy-en-France, Rue de la Belle Borne, France | 57,474,033 | CDG/LFPG |\n| 2023 | Hartsfield-Jackson Atlanta International Airport | 1 | Atlanta, Georgia, 6000 N Terminal Pkwy, USA | 104,653,451 | ATL/KATL |\n| 2023 | Dubai International Airport | 2 | Dubai, Al Garhoud, 1 Airport Rd, UAE | 86,994,365 | DXB/OMDB |\n| 2023 | Dallas/Fort Worth International Airport | 3 | Dallas/Fort Worth, Texas, 2400 Aviation Dr, USA | 81,755,538 | DFW/KDFW |\n| 2023 | London Heathrow Airport | 4 | London, Hillingdon, Longford, UK | 79,183,064 | LHR/EGLL |\n| 2023 | Tokyo Haneda Airport | 5 | Tokyo, Ota City, 3-3-2 Haneda Airport, Japan | 78,719,452 | HND/RJTT |\n| 2023 | Denver International Airport | 6 | Denver, Colorado, 8500 Peña Blvd, USA | 77,837,917 | DEN/KDEN |\n| 2023 | Istanbul Airport | 7 | Istanbul, Arnavutköy, Tayakadın, Turkey | 76,236,980 | IST/LTFM |\n| 2023 | Los Angeles International Airport | 8 | Los Angeles, California, 1 World Way, USA | 75,050,875 | LAX/KLAX |\n| 2023 | Chicago O'Hare International Airport | 9 | Chicago, Illinois, 10000 W O'Hare Ave, USA | 73,894,226 | ORD/KORD |\n| 2023 | Delhi Indira Gandhi International Airport | 10 | New Delhi, Palam, 1 Airport Rd, India | 72,214,000 | DEL/VIDP |\n| 2024 | Hartsfield-Jackson Atlanta International Airport | 1 | Atlanta, Georgia, 6000 N Terminal Pkwy, USA | 108,000,000 | ATL/KATL |\n| 2024 | Dubai International Airport",
+  "rank_score": 2.144,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e81e8be6"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "137ae9af"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5136b260"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "dda21bac"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781001671.9847126,
+          1781001672.0647125
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6772
+}

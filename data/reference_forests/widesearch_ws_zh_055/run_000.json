@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_zh_055_run0",
+  "task_id": "widesearch_ws_zh_055",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1274,
+  "final_answer": " | 0.28 | 188.50 | 1001.30 | 826.50 |\n| 2022 | 初中 | 5.22 | 351.50 | 1634.20 | 1623.90 |\n| 2022 | 普通高中 | 1.24 | 199.60 | 947.50 | 780.10 |\n| 2022 | 普通高等教育 | 0.28 | 194.10 | 1014.50 | 867.20 |\n| 2023 | 初中 | 5.23 | 352.00 | 1635.80 | 1630.50 |\n| 2023 | 普通高中 | 1.24 | 204.30 | 967.80 | 785.30 |\n| 2023 | 普通高等教育 | 0.29 | 199.80 | 1042.20 | 902.40 |\n| 2024 | 初中 | 5.24 | 352.50 | 1637.00 | 1635.00 |\n| 2024 | 普通高中 | 1.24 | 208.00 | 982.00 | 790.00 |\n| 2024 | 普通高等教育 | 0.30 | 205.00 | 1050.00 | 950.00 |\n```",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781040727.6415172,
+          1781040727.6415172
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

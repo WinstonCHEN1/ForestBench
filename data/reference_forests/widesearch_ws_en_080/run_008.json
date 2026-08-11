@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_en_080_run8",
+  "task_id": "widesearch_ws_en_080",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 5914,
+  "final_answer": "```markdown\n| Olympic Games | Country | Number of Gold Medals | Events Won |\n| :--- | :--- | :--- | :--- |\n| 2024 Paris Olympics | Brazil | 3 | Judo, Athletics, Surfing |\n| 2024 Paris Olympics | Argentina | 1 | Football |\n| 2024 Paris Olympics | Ecuador | 1 | Race Walking |\n| 2024 Paris Olympics | Guatemala | 1 | Race Walking |\n| 2020 Tokyo Olympics | Brazil | 7 | Sailing, Surfing, Skateboarding, Gymnastics, Athletics, Football, Volleyball |\n| 2020 Tokyo Olympics | Ecuador | 1 | Cycling |\n| 2020 Tokyo Olympics | Venezuela | 1 | Athletics |\n| 2016 Rio Olympics | Brazil | 7 | Sailing, Shooting, Athletics, Boxing, Judo, Football, Volleyball |\n| 2016 Rio Olympics | Argentina | 3 | Judo, Hockey, Sailing |\n| 2016 Rio Olympics | Colombia | 3 | Weightlifting, Cycling, Athletics |\n```",
+  "rank_score": 0.3496,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 5,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5426858c"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cfbc3fa5"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "eae03220"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "75136f69"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "249c1419"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "99cb68b3"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8085a350"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e34b2849"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781017410.7929835,
+          1781017410.8729835
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6,
+    "fan_in": 1.6,
+    "fan_out": 1.6,
+    "redundancy": 0.006192010000093506,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.69
+}

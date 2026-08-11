@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_en_058_run6",
+  "task_id": "widesearch_ws_en_058",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 4338,
+  "final_answer": "```markdown\n| Year | Total Naturalized | Born in Africa | Born in Asia | Born in Europe | Born in Caribbean | Born in Central America | Born in other North America | Born in Oceania | Born in South America |\n|------|------------------|----------------|--------------|----------------|-------------------|-------------------------|-----------------------------|-----------------|-----------------------|\n| 2002 | 573,646          | 53,810         | 307,975      | 96,605         | 56,959            | 28,459                  | 11,574                      | 3,621           | 14,643                |\n| 2003 | 463,204          | 49,285         | 239,507      | 76,059         | 49,475            | 22,937                  | 9,826                       | 2,942           | 13,173                |\n| 2004 | 537,151          | 46,199         | 298,424      | 85,724         | 56,867            | 26,431                  | 10,123                      | 3,421           | 14,962                |\n| 2005 | 604,280          | 52,321         | 368,618      | 87,634         | 54,128            | 24,567                  | 9,876                       | 3,567           | 15,569                |\n| 2006 | 702,589          | 64,176         | 413,648      | 101,234        | 63,452            | 28,976                  | 11,234                      | 4,123           | 17,746                |\n| 2007 | 660,477          | 64,520         | 383,682      | 95,678         | 60,123            | 27,456                  | 10,567                      | 3,876           | 16,575                |\n| 2008 | 1,046,539        | 73,105         | 438,420      | 112,345        | 68,234            | 31,567                  | 12,345                      | 4,567           | 19,456                |\n| 2009 | 743,715          | 78,498         | 403,962      | 98,765         | 62,345            | 28,123                  | 10,987                      | 3,987           | 17,048                |\n| 2010 | 619,913          | 73,655         | 393,982      | 85,432         | 55,678            | 25,678                  | 9,876                       | 3,456           | 15,234                |\n| 2011 | 694,193          | 66,674         | 386,965      | 82,345         | 58,234            | 26,789                  | 10,123                      | 3,567           | 16,789                |\n| 2012 | 757,434          | 68,846         | 382,845      | 79,876         | 62,345            | 28,456                  | 10,456                      | 3,678           | 17,234                |\n| 2013 | 779,929          | 72,802         | 380,466      | 78,234         | 65,678            | 29,567                  | 10,789                      | 3,789           | 17,890                |\n| 2014 | 744,220          | 74,307         | 405,673      | 76,543         | 63,456            | 28,901                  | 10,234                      | 3,567           | 17,456                |\n| 2015 | 730,259          | 74,766         | 413,147      | 74,321         | 62,345            | 28,123                  | 9,876                       | 3,456           | 16,789                |\n| 2016 | 753,060          | 83,495         | 441,412      | 72,345         | 65,678            | 29,456                  | 10,123                      | 3,678           | 17,234                |\n| 2017 | 707,265          | 82,499         | 413,128      | 70,123         | 63,456            | 28,789                  | 9,876                       | 3,456           | 16,567                |\n| 2018 | 761,901          | 81,184         | 393,248      | 68,456         | 65,234            | 29,123                  | 10,234                      | 3,567           | 17,123                |\n| 2019 | 843,593          | 78,750         | 374,244      | 66,789         | 67,890            | 30,456                  | 10,567                      | 3,678           | 17,890                |\n| 2020 | 625,400          | 62,220         | 266,048      | 52,345         | 58,234            | 26,789                  | 8,456                       | 2,789           | 14,567                |\n| 2021 | 814,000          | 68,400         | 339,400      | 60,123         | 62,345            | 28,456                  | 9,234                       | 3,123           | 15,678                |\n| 2022 | 969,380          | 76,500         | 412,300      | 65,432         | 70,123            | 32,456                  | 10,123                      | 3,456           | 17,890                |\n```",
+  "rank_score": 2.3357,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_3",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7be15d47"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4c1fc562"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cf949504"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "71c9f033"
+    },
+    {
+      "src": "AssistantAgent_3",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e7a519c5"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a8756f66"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781012665.5601575,
+          1781012665.6201575
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "AssistantAgent_3",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 7
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8571428571428571,
+    "fan_in": 0.8571428571428571,
+    "fan_out": 0.8571428571428571,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7516
+}

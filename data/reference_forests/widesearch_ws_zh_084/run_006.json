@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_zh_084_run6",
+  "task_id": "widesearch_ws_zh_084",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1999,
+  "final_answer": "```markdown\n| 年份 | 平台类型 | 用户规模（亿） | 市场收入（亿元） |\n| :--- | :--- | :--- | :--- |\n| 2015 | 移动游戏 | 3.91 | 514.6 |\n| 2015 | 客户端游戏 | 1.41 | 611.6 |\n| 2015 | 网页游戏 | 2.99 | 219.0 |\n| 2015 | 主机游戏 | 0.01 | 1.8 |\n| 2016 | 移动游戏 | 4.28 | 819.2 |\n| 2016 | 客户端游戏 | 1.37 | 582.5 |\n| 2016 | 网页游戏 | 2.65 | 187.1 |\n| 2016 | 主机游戏 | 0.01 | 2.9 |\n| 2017 | 移动游戏 | 5.54 | 1161.2 |\n| 2017 | 客户端游戏 | 1.41 | 648.6 |\n| 2017 | 网页游戏 | 2.42 | 156.0 |\n| 2017 | 主机游戏 | 0.02 | 5.1 |\n| 2018 | 移动游戏 | 6.05 | 1339.6 |\n| 2018 | 客户端游戏 | 1.50 | 619.6 |\n| 2018 | 网页游戏 | 2.23 | 126.5 |\n| 2018 | 主机游戏 | 0.03 | 6.2 |\n| 2019 | 移动游戏 | 6.20 | 1581.1 |\n| 2019 | 客户端游戏 | 1.42 | 615.1 |\n| 2019 | 网页游戏 | 1.90 | 98.7 |\n| 2019 | 主机游戏 | 0.04 | 7.5 |\n| 2020 | 移动游戏 | 6.54 | 2096.8 |\n| 2020 | 客户端游戏 | 1.40 | 559.8 |\n| 2020 | 网页游戏 | 1.63 | 76.5 |\n| 2020 | 主机游戏 | 0.05 | 9.3 |\n| 2021 | 移动游戏 | 6.56 | 2255.4 |\n| 2021 | 客户端游戏 | 1.38 | 588.0 |\n| 2021 | 网页游戏 | 1.48 | 60.3 |\n| 2021 | 主机游戏 | 0.06 | 10.2 |\n| 2022 | 移动游戏 | 6.54 | 1930.6 |\n| 2022 | 客户端游戏 | 1.35 | 613.7 |\n| 2022 | 网页游戏 | 1.32 | 46.6 |\n| 2022 | 主机游戏 | 0.07 | 11.5 |\n| 2023 | 移动游戏 | 6.57 | 2268.6 |\n| 2023 | 客户端游戏 | 1.34 | 662.8 |\n| 2023 | 网页游戏 | 1.21 | 40.1 |\n| 2023 | 主机游戏 | 0.08 | 12.8 |\n| 2024 | 移动游戏 | 6.62 | 2387.5 |\n| 2024 | 客户端游戏 | 1.33 | 679.1 |\n| 2024 | 网页游戏 | 1.10 | 35.2 |\n| 2024 | 主机游戏 | 0.09 | 14.0 |\n```",
+  "rank_score": 2.4423,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "60a29429"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "571625ce"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e31ff9c4"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6c4e2375"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781052901.0766287,
+          1781052901.1166286
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8891
+}

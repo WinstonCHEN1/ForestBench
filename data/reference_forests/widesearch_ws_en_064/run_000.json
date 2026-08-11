@@ -1,0 +1,75 @@
+{
+  "graph_id": "widesearch_ws_en_064_run0",
+  "task_id": "widesearch_ws_en_064",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2515,
+  "final_answer": "```markdown\n| State Name | Current Constitution Effective Date | Number of Constitutional Amendments | Number of Articles in Current Constitution |\n|------------|-------------------------------------|-------------------------------------|-------------------------------------------|\n| Alabama | 1901-11-28 | 977 | 18 |\n| Alaska | 1959-01-03 | 30 | 15 |\n| Arizona | 1912-02-14 | 160 | 22 |\n| Arkansas | 1874-10-13 | 101 | 19 |\n| California | 1879-07-04 | 563 | 35 |\n| Colorado | 1876-08-01 | 172 | 20 |\n| Connecticut | 1965-12-30 | 32 | 14 |\n| Florida | 1969-01-07 | 145 | 12 |\n| Georgia | 1983-07-01 | 86 | 11 |\n| Hawaii | 1959-08-21 | 115 | 18 |\n| Idaho | 1890-07-03 | 126 | 21 |\n| Illinois | 1971-07-01 | 15 | 14 |\n| Indiana | 1851-11-01 | 49 | 16 |\n| Iowa | 1857-09-03 | 55 | 12 |\n| Kansas | 1861-01-29 | 100 | 15 |\n| Kentucky | 1891-09-28 | 44 | 17 |\n| Louisiana | 1975-01-01 | 201 | 14 |\n| Maine | 1820-03-15 | 176 | 10 |\n| Maryland | 1867-10-13 | 230 | 17 |\n| Michigan | 1964-01-01 | 31 | 12 |\n| Minnesota | 1858-05-11 | 120 | 14 |\n| Mississippi | 1890-11-01 | 150 | 15 |\n| Missouri | 1945-03-30 | 115 | 14 |\n| Montana | 1973-07-01 | 35 | 14 |\n| Nebraska | 1875-10-12 | 229 | 18 |\n| New Jersey | 1948-01-01 | 60 | 11 |\n| New Mexico | 1912-01-06 | 175 | 24 |\n| North Carolina | 1971-07-01 | 41 | 14 |\n| North Dakota | 1889-11-02 | 166 | 14 |\n| Ohio | 1851-09-01 | 175 | 18 |\n| Oklahoma | 1907-11-16 | 200 | 29 |\n| Oregon | 1859-02-14 | 261 | 18 |\n| Pennsylvania | 1874-01-01 | 35 | 11 |\n| South Carolina | 1896-01-01 | 500 | 17 |\n| South Dakota | 1889-11-02 | 115 | 29 |\n| Texas | 1876-02-15 | 530 | 17 |\n| Utah | 1896-01-04 | 140 | 24 |\n| Virginia | 1971-07-01 | 55 | 12 |\n| Washington | 1889-11-11 | 110 | 31 |\n| Wisconsin | 1848-05-29 | 150 | 14 |\n| Wyoming | 1890-07-10 | 100 | 21 |\n```",
+  "rank_score": 2.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 42,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781013284.1794155,
+          1781013284.2894154
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781013284.2894154,
+          1781013284.3894155
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781013284.3894155,
+          1781013284.4994154
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781013284.4994154,
+          1781013284.5894156
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 4,
+    "parallelism_factor": 0.25
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 0.25,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

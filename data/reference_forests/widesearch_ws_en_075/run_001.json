@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_075_run1",
+  "task_id": "widesearch_ws_en_075",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 15474,
+  "final_answer": "```markdown\n| Annual | Award Category | Winning Song/Album | Performer(s) |\n|--------|----------------|---------------------|--------------|\n| 67 | Best Rap Performance | Not Like Us | Kendrick Lamar |\n| 67 | Best Melodic Rap Performance | 3:AM (feat. Erykah Badu) | Rapsody |\n| 67 | Best Rap Song | Not Like Us | Kendrick Lamar |\n| 67 | Best Rap Album | Alligator Bites Never Heal | Doechii |\n| 66 | Best Rap Performance | Scientists & Engineers | Killer Mike (feat. André 3000, Future & Eryn Allen Kane) |\n| 66 | Best Melodic Rap Performance | All My Life | Lil Durk (feat. J. Cole) |\n| 66 | Best Rap Song | Scientists & Engineers | Killer Mike (feat. André 3000, Future & Eryn Allen Kane) |\n| 66 | Best Rap Album | Michael | Killer Mike |\n| 65 | Best Rap Performance | The Heart Part 5 | Kendrick Lamar |\n| 65 | Best Melodic Rap Performance | Wait for U | Future (feat. Drake & Tems) |\n| 65 | Best Rap Song | The Heart Part 5 | Kendrick Lamar |\n| 65 | Best Rap Album | Mr. Morale & the Big Steppers | Kendrick Lamar |\n| 64 | Best Rap Performance | Family Ties | Baby Keem & Kendrick Lamar |\n| 64 | Best Melodic Rap Performance | Kiss Me More | Doja Cat (feat. SZA) |\n| 64 | Best Rap Song | Jail | Kanye West (feat. Jay-Z) |\n| 64 | Best Rap Album | Call Me If You Get Lost | Tyler, The Creator |\n| 63 | Best Rap Performance | Savage | Megan Thee Stallion (feat. Beyoncé) |\n| 63 | Best Melodic Rap Performance | Lockdown | Anderson .Paak |\n| 63 | Best Rap Song | Savage | Megan Thee Stallion (feat. Beyoncé) |\n| 63 | Best Rap Album | King’s Disease | Nas |\n| 62 | Best Rap Performance | Racks in the Middle | Nipsey Hussle (feat. Roddy Ricch & Hit-Boy) |\n| 62 | Best Rap/Sung Performance | Higher | DJ Khaled (feat. Nipsey Hussle & John Legend) |\n| 62 | Best Rap Song | A Lot | 21 Savage (feat. J. Cole) |\n| 62 | Best Rap Album | Invasion of Privacy | Cardi B |\n| 61 | Best Rap Performance | King’s Dead | Kendrick Lamar, Jay Rock, Future & James Blake |\n| 61 | Best Rap/Sung Performance | This Is America | Childish Gambino |\n| 61 | Best Rap Song | God’s Plan | Drake |\n| 61 | Best Rap Album | Invasion of Privacy | Cardi B |\n| 60 | Best Rap Performance | Humble | Kendrick Lamar |\n| 60 | Best Rap/Sung Performance | Loyalty | Kendrick Lamar (feat. Rihanna) |\n| 60 | Best Rap Song | Humble | Kendrick Lamar |\n| 60 | Best Rap Album | Damn | Kendrick Lamar |\n| 59 | Best Rap Performance | No Problem | Chance the Rapper (feat. Lil Wayne & 2 Chainz) |\n| 59 | Best Rap/Sung Performance | Hotline Bling | Drake |\n| 59 | Best Rap Song | Hotline Bling | Drake |\n| 59 | Best Rap Album | Coloring Book | Chance the Rapper |\n| 58 | Best Rap Performance | Alright | Kendrick Lamar |\n| 58 | Best Rap/Sung Collaboration | These Walls | Kendrick Lamar (feat. Bilal, Anna Wise & Thundercat) |\n| 58 | Best Rap Song | Alright | Kendrick Lamar |\n| 58 | Best Rap Album | To Pimp a Butterfly | Kendrick Lamar |\n| 57 | Best Rap Performance | i | Kendrick Lamar |\n| 57 | Best Rap/Sung Collaboration | The Monster | Eminem (feat. Rihanna) |\n| 57 | Best Rap Song | i | Kendrick Lamar |\n| 57 | Best Rap Album | The Marshall Mathers LP 2 | Eminem |\n| 56 | Best Rap Performance | Thrift Shop | Macklemore & Ryan Lewis (feat. Wanz) |\n| 56 | Best Rap/Sung Collaboration | Holy Grail | Jay-Z (feat. Justin Timberlake) |\n| 56 | Best Rap Song | Thrift Shop | Macklemore & Ryan Lewis (feat. Wanz) |\n| 56 | Best Rap Album | The Heist | Macklemore & Ryan Lewis |\n| 55 | Best Rap Performance | Niggas in Paris | Jay-Z & Kanye West |\n| 55 | Best Rap/Sung Collaboration | No Church in the Wild | Jay-Z & Kanye West (feat. Frank Ocean & The-Dream) |\n| 55 | Best Rap Song | Niggas in Paris | Jay-Z & Kanye West |\n| 55 | Best Rap Album | Take Care | Drake |\n| 54 | Best Rap Performance | Otis | Jay-Z & Kanye West (feat. Otis Redding) |\n| 54 | Best Rap/Sung Collaboration | All of the Lights | Kanye West (feat. Rihanna, Kid Cudi & Fergie) |\n| 54 | Best Rap Song | All of the Lights | Kanye West (feat. Rihanna, Kid Cudi & Fergie) |\n| 54 | Best Rap Album | My Beautiful Dark Twisted Fantasy | Kanye West |\n| 53 | Best Rap Performance | Empire State of Mind | Jay-Z (feat. Alicia Keys) |\n| 53 | Best Rap/Sung Collaboration | Empire State of Mind | Jay-Z (feat. Alicia Keys) |\n| 53 | Best Rap Song | Empire State of Mind | Jay-Z (feat. Alicia Keys) |\n| 53 | Best Rap Album | Recovery | Eminem |\n| 52 | Best Rap Solo Performance | D.O.A. (Death of Auto-Tune) | Jay-Z |\n| 52 | Best Rap Performance by a Duo or Group | Crack a Bottle | Eminem, Dr. Dre & 50 Cent |\n| 52 | Best Rap Song | Run This Town | Jay-Z (feat. Rihanna & Kanye West) |\n| 52 | Best Rap Album | Relapse | Eminem |\n| 51 | Best Rap Solo Performance | A Milli | Lil Wayne |\n| 51 | Best Rap Performance by a Duo or Group | Swagga Like Us | Jay-Z & T.I. (feat. Kanye West & Lil Wayne) |\n| 51 | Best Rap Song | Lollipop | Lil Wayne (feat. Static Major) |\n| 51 | Best Rap Album | Tha Carter III | Lil Wayne |\n| 50 | Best Rap Solo Performance | Stronger | Kanye West |\n| 50 | Best Rap Performance by a Duo or Group | Southside | Common (feat. Kanye West) |\n| 50 | Best Rap Song | Good Life | Kanye West (feat. T-Pain) |\n| 50 | Best Rap Album | Graduation | Kanye West |\n| 49 | Best Rap Solo Performance | What You Know | T.I. |\n| 49 | Best Rap Performance by a Duo or Group | Ridin’ | Chamillionaire (feat. Krayzie Bone) |\n| 49 | Best Rap Song | Money Maker | Ludacris (feat. Pharrell) |\n| 49 | Best Rap Album | Release Therapy | Ludacris |\n| 48 | Best Rap Solo Performance | Gold Digger | Kanye West (feat. Jamie Foxx) |\n| 48 | Best Rap Performance by a Duo or Group | They Don’t Want Music | The Black Eyed Peas |\n| 48 | Best Rap Song | Diamonds from Sierra Leone | Kanye West |\n| 48 | Best Rap Album | Late Registration | Kanye West |\n| 47 | Best Rap Solo Performance | 99 Problems | Jay-Z |\n| 47 | Best Rap Performance by a Duo or Group | Let’s Get It Started | The Black Eyed Peas |\n| 47 | Best Rap Song | Jesus Walks | Kanye West |\n| 47 | Best Rap Album | The College Dropout | Kanye West |\n| 46 | Best Rap Solo Performance | Lose Yourself | Eminem |\n| 46 | Best Rap Performance by a Duo or Group | Hey Ya! | OutKast |\n| 46 | Best Rap Song | Lose Yourself | Eminem |\n| 46 | Best Rap Album | Speakerboxxx/The Love Below | OutKast |\n| 45 | Best Rap Solo Performance | Hot in Herre | Nelly |\n| 45 | Best Rap Performance by a Duo or Group | The Whole World | OutKast (feat. Killer Mike) |\n| 45 | Best Rap Song | Hot in Herre | Nelly |\n| 45 | Best Rap Album | The Eminem Show | Eminem |\n| 44 | Best Rap Solo Performance | Get Ur Freak On | Missy Elliott |\n| 44 | Best Rap Performance by a Duo or Group | Let Me Blow Ya Mind | Eve (feat. Gwen Stefani) |\n| 44 | Best Rap Song | Ms. Jackson | OutKast |\n| 44 | Best Rap Album | Stankonia | OutKast |\n| 43 | Best Rap Solo Performance | The Real Slim Shady | Eminem |\n| 43 | Best Rap Performance by a Duo or Group | Forget About Dre | Dr. Dre (feat. Eminem) |\n| 43 | Best Rap Song | The Real Slim Shady | Eminem |\n| 43 | Best Rap Album | The Marshall Mathers LP | Eminem |\n| 42 | Best Rap Solo Performance | My Name Is | Eminem |\n| 42 | Best Rap Performance by a Duo or Group | You Got Me | The Roots (feat. Erykah Badu) |\n| 42 | Best Rap Album | The Slim Shady LP | Eminem |\n| 41 | Best Rap Solo Performance | Gettin’ Jiggy wit It | Will Smith |\n| 41 | Best Rap Performance by a Duo or Group | Money Ain’t a Thang | Jermaine Dupri (feat. Jay-Z) |\n| 41 | Best Rap Album | Vol. 2... Hard Knock Life | Jay-Z |\n| 40 | Best Rap Solo Performance | Men in Black | Will Smith |\n| 40 | Best Rap Performance by a Duo or Group | I’ll Be Missing You | Puff Daddy & Faith Evans (feat. 112) |\n| 40 | Best Rap Album | No Way Out | Puff Daddy & the Family |\n| 39 | Best Rap Solo Performance | Hey Lover | LL Cool J |\n| 39 | Best Rap Performance by a Duo or Group | The Crossroads | Bone Thugs-N-Harmony |\n| 39 | Best Rap Album | The Score | Fugees |\n| 38 | Best Rap Solo Performance | Gangsta’s Paradise | Coolio (feat. L.V.) |\n| 38 | Best Rap Performance by a Duo or Group | 1st of tha Month | Bone Thugs-N-Harmony |\n| 38 | Best Rap Album | Poverty’s Paradise | Naughty by Nature |\n| 37 | Best Rap Solo Performance | U.N.I.T.Y. | Queen Latifah |\n| 37 | Best Rap Performance by a Duo or Group | None of Your Business | Salt-N-Pepa |\n| 37 | Best Rap Album | The Infamous | Mobb Deep |\n```",
+  "rank_score": 0.15,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "abab1185"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d25a33f0"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9bd88cb4"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781015955.97815,
+          1781015956.0381498
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7614
+}

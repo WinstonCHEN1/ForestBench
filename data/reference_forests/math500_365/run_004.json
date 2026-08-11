@@ -1,0 +1,96 @@
+{
+  "graph_id": "math500_365_run4",
+  "task_id": "math500_365",
+  "run_idx": 4,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 716,
+  "final_answer": "8",
+  "rank_score": 2.3989,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Agent_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9c2a8a8c"
+    },
+    {
+      "src": "Agent_0",
+      "dst": "Agent_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9074f822"
+    },
+    {
+      "src": "Agent_1",
+      "dst": "Agent_2",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "57093775"
+    },
+    {
+      "src": "Agent_2",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9ed742dd"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780953482.270136,
+          1780953482.300136
+        ],
+        "agents": [
+          "Agent_0",
+          "Agent_1",
+          "Agent_2",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7951
+}

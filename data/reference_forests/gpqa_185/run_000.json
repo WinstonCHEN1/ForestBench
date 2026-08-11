@@ -1,0 +1,45 @@
+{
+  "graph_id": "gpqa_185_run0",
+  "task_id": "gpqa_185",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 3004,
+  "final_answer": "single and C4–C3 single, then the system can tautomerize: The double bond N=C5 could shift to N–C5 single and C5=C6 double, giving conjugation with Cb=C4? That would be Cb=C4–C3–N–C5=C6, which is a conjugated diene in a 6-membered ring: N–C3–C4=Cb–Ca–C6=C5–N? Wait no.\n\nBetter: After tautomerization (1,3-H shift), N=C5 becomes N–H and C5=C6, and Cb=C4 remains. Then the 6-membered ring becomes: N–C3–C4=Cb–Ca–C6=C5–N? That's still 7 atoms. Actually C5=C6 is part of ring; C6 is also bonded to C1. So",
+  "rank_score": 0.1107,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780975380.4575865,
+          1780975380.4575865
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

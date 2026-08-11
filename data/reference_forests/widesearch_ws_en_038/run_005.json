@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_038_run5",
+  "task_id": "widesearch_ws_en_038",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 4817,
+  "final_answer": "```markdown\n| Device | Available colors | Announced date | RAM | U.S. launch price (MSRP by storage) | Materials (frame / front & back) | Size (H × W × D; mm) | Launch OS | Battery capacity |\n|--------|-----------------|----------------|-----|--------------------------------------|----------------------------------|----------------------|-----------|-----------------|\n| Google Pixel 6a | Charcoal, Chalk, Sage | 2022-05-11 | 6 GB | 128 GB: 449 | aluminum / GG 3 front, plastic back | 152.2 × 71.8 × 8.9 | Android 12 | 4410 mAh |\n| Google Pixel 7 | Obsidian, Snow, Lemongrass | 2022-10-06 | 8 GB | 128 GB: 599, 256 GB: 699 | aluminum / GG Victus front, GG Victus back | 155.6 × 73.2 × 8.7 | Android 13 | 4355 mAh |\n| Google Pixel 7 Pro | Obsidian, Snow, Hazel | 2022-10-06 | 12 GB | 128 GB: 899, 256 GB: 999, 512 GB: 1099 | aluminum / GG Victus front, GG Victus back | 162.9 × 76.6 × 8.9 | Android 13 | 5000 mAh |\n| Google Pixel 7a | Charcoal, Snow, Sea, Coral | 2023-05-10 | 8 GB | 128 GB: 499 | aluminum / GG 3 front, plastic back | 152 × 72.9 × 9.0 | Android 13 | 4385 mAh |\n| Google Pixel Fold | Obsidian, Porcelain | 2023-05-10 | 12 GB | 256 GB: 1799, 512 GB: 1919 | aluminum / GG Victus front, GG Victus back | Unfolded: 139.7 × 158.7 × 5.8; Folded: 139.7 × 79.5 × 12.1 | Android 13 | 4821 mAh |\n| Google Pixel 8 | Obsidian, Hazel, Rose | 2023-10-04 | 8 GB | 128 GB: 699, 256 GB: 759 | aluminum / GG Victus 2 front, GG Victus 2 back | 150.5 × 70.8 × 8.9 | Android 14 | 4575 mAh |\n| Google Pixel 8 Pro | Obsidian, Porcelain, Bay | 2023-10-04 | 12 GB | 128 GB: 999, 256 GB: 1059, 512 GB: 1179, 1 TB: 1399 | aluminum / GG Victus 2 front, GG Victus 2 back | 162.6 × 76.5 × 8.8 | Android 14 | 5050 mAh |\n| Google Pixel 8a | Obsidian, Porcelain, Bay, Aloe | 2024-05-07 | 8 GB | 128 GB: 499, 256 GB: 559 | aluminum / GG 3 front, plastic back | 152.1 × 72.7 × 8.9 | Android 14 | 4492 mAh |\n| Google Pixel 9 | Obsidian, Porcelain, Wintergreen, Peony | 2024-08-13 | 12 GB | 128 GB: 799, 256 GB: 899 | aluminum / GG Victus 2 front, GG Victus 2 back | 152.8 × 72.0 × 8.5 | Android 14 | 4700 mAh |\n| Google Pixel 9 Pro | Obsidian, Porcelain, Hazel, Rose Quartz | 2024-08-13 | 16 GB | 128 GB: 999, 256 GB: 1099, 512 GB: 1219, 1 TB: 1449 | aluminum / GG Victus 2 front, GG Victus 2 back | 152.8 × 72.0 × 8.5 | Android 14 | 4700 mAh |\n| Google Pixel 9 Pro XL | Obsidian, Porcelain, Hazel, Rose Quartz | 2024-08-13 | 16 GB | 128 GB: 1099, 256 GB: 1199, 512 GB: 1319, 1 TB: 1549 | aluminum / GG Victus 2 front, GG Victus 2 back | 162.8 × 76.6 × 8.5 | Android 14 | 5060 mAh |\n| Google Pixel 9 Pro Fold | Obsidian, Porcelain | 2024-08-13 | 16 GB | 256 GB: 1799, 512 GB: 1919 | aluminum / GG Victus 2 front, GG Victus 2 back | Unfolded: 155.2 × 150.2 × 5.1; Folded: 155.2 × 77.1 × 10.5 | Android 14 | 4650 mAh |\n```",
+  "rank_score": 0.3921,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "96f00338"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5b59e80a"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4bd883ad"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781006994.3997145,
+          1781006994.4297144
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6904
+}

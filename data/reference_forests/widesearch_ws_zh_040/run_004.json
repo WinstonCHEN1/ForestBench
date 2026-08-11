@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_zh_040_run4",
+  "task_id": "widesearch_ws_zh_040",
+  "run_idx": 4,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1387,
+  "final_answer": "以上表格整理了2010年至2024年美国校园内枪击案（死亡人数大于0，不包括凶手死亡）的关键信息，基于权威数据源（如维基百科和《今日美国》数据库）交叉验证，缺失字段以“尚未提供”标注。",
+  "rank_score": 0.4318,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_3",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Agent_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "dde980df"
+    },
+    {
+      "src": "Agent_0",
+      "dst": "Agent_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6cfd02a8"
+    },
+    {
+      "src": "Agent_1",
+      "dst": "Agent_2",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0c648ece"
+    },
+    {
+      "src": "Agent_2",
+      "dst": "Agent_3",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c89a4999"
+    },
+    {
+      "src": "Agent_3",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "21db7b00"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781037161.293279,
+          1781037161.333279
+        ],
+        "agents": [
+          "Agent_0",
+          "Agent_1",
+          "Agent_2",
+          "Agent_3",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.9478
+}

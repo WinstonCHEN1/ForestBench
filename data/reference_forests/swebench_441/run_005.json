@@ -1,0 +1,117 @@
+{
+  "graph_id": "swebench_441_run5",
+  "task_id": "swebench_441",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 7949,
+  "final_answer": "The minimal code change is to add `_cdf` methods to the distribution classes in `sympy/stats/crv_types.py` that lack them (Arcsin, Dagum, Frechet, GammaInverse, Kumaraswamy, Laplace, Logistic, Nakagami, StudentT, UniformSum), using their known closed-form CDF expressions from Wikipedia. Additionally, fix the Erlang distribution to use `S.One/l` instead of `1/l` to avoid float conversion, and add `uppergamma` and `hyper` to the imports. The diff sketch shows the pattern: for each distribution, add a `_cdf` method returning a `Piecewise` expression implementing the CDF formula, which can be verified by differentiation against the PDF. The specific file is `sympy/stats/crv_types.py`.",
+  "rank_score": 0.2947,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7c905a54"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fc00c696"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d265ee2d"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "af9b6afe"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "bb484397"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780992590.684104,
+          1780992590.734104
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6951
+}

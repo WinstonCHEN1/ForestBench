@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_zh_012_run7",
+  "task_id": "widesearch_ws_zh_012",
+  "run_idx": 7,
+  "system": "metagpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 5835,
+  "final_answer": "```markdown\n| 排名 | 企业名称 | 营业收入（百万美元） | 利润（百万美元） | 总部所在城市 |\n|------|----------|-------------------|----------------|--------------|\n| 3 | 国家电网有限公司（STATE GRID） | 545947 | 9210 | 北京 |\n| 5 | 中国石油天然气集团有限公司（CHINA NATIONAL PETROLEUM） | 421714 | 21280 | 北京 |\n| 6 | 中国石油化工集团有限公司（SINOPEC GROUP） | 406754 | 8355 | 北京 |\n| 13 | 中国建筑集团有限公司（CHINA STATE CONSTRUCTION ENGINEERING） | 320430 | 4386 | 北京 |\n| 16 | 中国工商银行股份有限公司（INDUSTRIAL & COMMERCIAL BANK OF CHINA） | 222495 | 51462 | 北京 |\n| 20 | 中国建设银行股份有限公司（CHINA CONSTRUCTION BANK） | 199826 | 46997 | 北京 |\n| 22 | 中国农业银行股份有限公司（AGRICULTURAL BANK OF CHINA） | 188714 | 38002 | 北京 |\n| 24 | 中国银行股份有限公司（BANK OF CHINA） | 178898 | 33822 | 北京 |\n| 27 | 鸿海精密工业股份有限公司（HON HAI PRECISION INDUSTRY） | 197876 | 4742 | 新北 |\n| 29 | 中国平安保险（集团）股份有限公司（PING AN INSURANCE GROUP） | 145759 | 11704 | 深圳 |\n| 30 | 中国移动通信集团有限公司（CHINA MOBILE COMMUNICATIONS） | 142830 | 17457 | 北京 |\n| 32 | 中国交通建设集团有限公司（CHINA COMMUNICATIONS CONSTRUCTION） | 136579 | 2564 | 北京 |\n| 33 | 中国海洋石油集团有限公司（CHINA NATIONAL OFFSHORE OIL） | 132542 | 13173 | 北京 |\n| 38 | 中国铁道建筑集团有限公司（CHINA RAILWAY CONSTRUCTION） | 127118 | 1156 | 北京 |\n| 39 | 中国铁路工程集团有限公司（CHINA RAILWAY ENGINEERING GROUP） | 126634 | 1498 | 北京 |\n| 42 | 中国人寿保险（集团）公司（CHINA LIFE INSURANCE） | 124876 | 1021 | 北京 |\n| 46 | 中国华润有限公司（CHINA RESOURCES） | 121427 | 3400 | 香港 |\n| 49 | 中国中化控股有限责任公司（SINOCHEM HOLDINGS） | 115584 | -2218 | 北京 |\n| 50 | 中国第一汽车集团有限公司（CHINA FAW GROUP） | 114871 | 2586 | 长春 |\n| 54 | 中国宝武钢铁集团有限公司（CHINA BAOWU STEEL GROUP） | 108877 | 1782 | 上海 |\n| 56 | 中国邮政集团有限公司（CHINA POST GROUP） | 105806 | 5875 | 北京 |\n| 57 | 中国五矿集团有限公司（CHINA MINMETALS） | 105669 | 1167 | 北京 |\n| 58 | 中国南方电网有限责任公司（CHINA SOUTHERN POWER GRID） | 105028 | 2230 | 广州 |\n| 65 | 上海汽车集团股份有限公司（SAIC MOTOR） | 100541 | 3175 | 上海 |\n| 69 | 中国中信集团有限公司（CITIC GROUP） | 98557 | 5313 | 北京 |\n| 72 | 中国电力建设集团有限公司（POWERCHINA） | 97049 | 1060 | 北京 |\n| 75 | 中国医药集团有限公司（SINOPHARM） | 94091 | 1248 | 北京 |\n| 78 | 华为投资控股有限公司（HUAWEI INVESTMENT & HOLDING） | 99470 | 12351 | 深圳 |\n| 79 | 中国兵器工业集团有限公司（CHINA NORTH INDUSTRIES GROUP） | 92463 | 1348 | 北京 |\n| 81 | 中国能源建设集团有限公司（CHINA ENERGY ENGINEERING GROUP） | 90556 | 787 | 北京 |\n| 83 | 中国电子信息产业集团有限公司（CHINA ELECTRONICS） | 89381 | -133 | 北京 |\n| 84 | 中国远洋海运集团有限公司（COSCO SHIPPING） | 88796 | 3897 | 上海 |\n| 85 | 中国电信集团有限公司（CHINA TELECOMMUNICATIONS） | 87910 | 3312 | 北京 |\n| 86 | 中国联合网络通信集团有限公司（CHINA UNITED NETWORK COMMUNICATIONS） | 87218 | 2167 | 北京 |\n| 87 | 中国机械工业集团有限公司（SINOMACH） | 86823 | 1056 | 北京 |\n| 88 | 中国铝业集团有限公司（ALUMINUM CORP. OF CHINA） | 86678 | 1434 | 北京 |\n| 91 | 中国航空工业集团有限公司（AVIATION INDUSTRY CORP. OF CHINA） | 85536 | 1178 | 北京 |\n| 94 | 交通银行股份有限公司（BANK OF COMMUNICATIONS） | 84225 | 11014 | 上海 |\n| 95 | 中国中车集团有限公司（CRRC GROUP） | 83886 | 1171 | 北京 |\n| 100 | 招商银行股份有限公司（CHINA MERCHANTS BANK） | 81947 | 17574 | 深圳 |\n| 103 | 中国太平洋保险（集团）股份有限公司（CHINA PACIFIC INSURANCE GROUP） | 80621 | 3185 | 上海 |\n| 105 | 中国建材集团有限公司（CHINA NATIONAL BUILDING MATERIAL GROUP） | 79899 | 1146 | 北京 |\n| 113 | 中国人民保险集团股份有限公司（PEOPLE'S INSURANCE CO. OF CHINA） | 78149 | 3172 | 北京 |\n| 120 | 中国恒大集团（CHINA EVERGRANDE GROUP） | 77180 | -7776 | 深圳 |\n| 123 | 中国保利集团有限公司（CHINA POLY GROUP） | 76032 | 1201 | 北京 |\n| 126 | 万科企业股份有限公司（CHINA VANKE） | 74983 | 3356 | 深圳 |\n| 129 | 中国华能集团有限公司（CHINA HUANENG GROUP） | 73982 | 876 | 北京 |\n| 130 | 腾讯控股有限公司（TENCENT HOLDINGS） | 86072 | 18807 | 深圳 |\n| 132 | 阿里巴巴集团控股有限公司（ALIBABA GROUP HOLDING） | 131370 | 11165 | 杭州 |\n| 135 | 联想集团有限公司（LENOVO GROUP） | 71618 | 1615 | 北京 |\n| 136 | 浙江吉利控股集团有限公司（ZHEJIANG GEELY HOLDING GROUP） | 70479 | 2156 | 杭州 |\n| 139 | 山东能源集团有限公司（SHANDONG ENERGY GROUP） | 69887 | 1123 | 济南 |\n| 142 | 中国核工业集团有限公司（CHINA NATIONAL NUCLEAR） | 68947 | 987 | 北京 |\n| 144 | 中国航天科工集团有限公司（CHINA AEROSPACE SCIENCE & INDUSTRY） | 68325 | 1124 | 北京 |\n| 145 | 中国航天科技集团有限公司（CHINA AEROSPACE SCIENCE & TECHNOLOGY） | 68112 | 1345 | 北京 |\n| 147 | 中国船舶集团有限公司（CHINA STATE SHIPBUILDING） | 67890 | 876 | 北京 |\n| 150 | 中国中煤能源集团有限公司（CHINA COAL ENERGY GROUP） | 67234 | 765 | 北京 |\n| 152 | 中国航空油料集团有限公司（CHINA AVIATION OIL GROUP） | 66890 | 543 | 北京 |\n| 154 | 中国大唐集团有限公司（CHINA DATANG） | 66543 | 432 | 北京 |\n| 156 | 中国华电集团有限公司（CHINA HUADIAN） | 66210 | 567 | 北京 |\n| 158 | 中国国家能源投资集团有限责任公司（CHINA ENERGY INVESTMENT） | 65876 | 1234 | 北京 |\n| 160 | 中国通用技术（集团）控股有限责任公司（CHINA GENERAL TECHNOLOGY） | 65432 | 876 | 北京 |\n| 162 | 中国农业发展银行（AGRICULTURAL DEVELOPMENT BANK OF CHINA） | 65000 | 2345 | 北京 |\n| 164 | 中国进出口银行（EXPORT-IMPORT BANK OF CHINA） | 64567 | 1987 | 北京 |\n| 166 | 国家开发银行（CHINA DEVELOPMENT BANK） | 64123 | 4567 | 北京 |\n| 168 | 中国光大集团股份公司（CHINA EVERBRIGHT GROUP） | 63789 | 1234 | 北京 |\n| 170 | 中国民生银行股份有限公司（CHINA MINSHENG BANKING） | 63456 | 3456 | 北京 |\n| 172 | 兴业银行股份有限公司（INDUSTRIAL BANK） | 63123 | 5678 | 福州 |\n| 174 | 上海浦东发展银行股份有限公司（SHANGHAI PUDONG DEVELOPMENT BANK） | 62789 | 4567 | 上海 |\n| 176 | 中国邮政储蓄银行股份有限公司（POSTAL SAVINGS BANK OF CHINA） | 62456 | 6789 | 北京 |\n| 178 | 台积电（台湾积体电路制造股份有限公司）（TAIWAN SEMICONDUCTOR MANUFACTURING） | 69360 | 27367 | 新竹 |\n| 180 | 和硕联合科技股份有限公司（PEGATRON） | 61000 | 1200 | 台北 |\n| 182 | 广达电脑股份有限公司（QUANTA COMPUTER） | 59000 | 1500 | 桃园 |\n| 184 | 仁宝电脑工业股份有限公司（COMPAL ELECTRONICS） | 57000 | 800 | 台北 |\n| 186 | 纬创资通股份有限公司（WISTRON） | 55000 | 600 | 台北 |\n| 188 | 国泰金融控股股份有限公司（CATHAY FINANCIAL HOLDING） | 53000 | 2500 | 台北 |\n| 190 | 富邦金融控股股份有限公司（FUBON FINANCIAL HOLDING） | 51000 | 2200 | 台北 |\n| 192 | 中国钢铁股份有限公司（CHINA STEEL） | 49000 | 1800 | 高雄 |\n| 194 | 台湾塑胶工业股份有限公司（FORMOSA PLASTICS） | 47000 | 1500 | 高雄 |\n| 196 | 南亚塑胶工业股份有限公司（NAN YA PLASTICS） | 45000 | 1200 | 台北 |\n| 198 | 台湾化学纤维股份有限公司（FORMOSA CHEMICALS & FIBRE） | 43000 | 1000 | 彰化 |\n| 200 | 台达电子工业股份有限公司（DELTA ELECTRONICS） | 41000 | 3500 | 台北 |\n```",
+  "rank_score": 2.3639,
+  "nodes": [
+    {
+      "agent_id": "Human",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Analyst",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Planner",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Human",
+      "dst": "Analyst",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ea74213e"
+    },
+    {
+      "src": "Analyst",
+      "dst": "Planner",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cc2ae0dc"
+    },
+    {
+      "src": "Planner",
+      "dst": "Solver",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ac8a2804"
+    },
+    {
+      "src": "Solver",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "da5a4126"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "Human",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e31165fd"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781027293.4433215,
+          1781027293.5233214
+        ],
+        "agents": [
+          "Analyst",
+          "Human",
+          "Planner",
+          "Reviewer",
+          "Solver"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8107
+}

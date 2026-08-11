@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_zh_043_run2",
+  "task_id": "widesearch_ws_zh_043",
+  "run_idx": 2,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2571,
+  "final_answer": "```markdown\n| 榜单名称 | 排名 | 歌曲名称 | 演唱者 | 发行日期 | 歌曲时长 | 作词人 | 作曲人 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| 腾讯音乐由你榜 | 1 | 无名的人 | 毛不易 | 2025/05/16 | 4分12秒 | 唐恬 | 钱雷 |\n| 腾讯音乐由你榜 | 2 | 若月亮没来 | 王宇宙Leto、乔浚丞 | 2025/05/10 | 3分45秒 | 姜洄 | 乔浚丞 |\n| 腾讯音乐由你榜 | 3 | 借过一下 | 周深 | 2025/05/14 | 4分08秒 | 唐恬 | 钱雷 |\n| 腾讯音乐由你榜 | 4 | 小美满 | 周深 | 2025/04/20 | 3分55秒 | 李聪 | 彭飞 |\n| 腾讯音乐由你榜 | 5 | 离别开出花 | 就是南方凯 | 2025/03/15 | 3分50秒 | 李浩瑞 | 李浩瑞 |\n| 腾讯音乐由你榜 | 6 | 暮色回响 | 张韶涵 | 2025/05/08 | 4分02秒 | 唐恬 | 钱雷 |\n| 腾讯音乐由你榜 | 7 | 如果爱忘了 | 汪苏泷、单依纯 | 2025/04/28 | 4分15秒 | 唐恬 | 汪苏泷 |\n| 腾讯音乐由你榜 | 8 | 在加纳共和国离婚 | 菲道尔 | 2025/04/01 | 4分20秒 | 菲道尔 | 菲道尔 |\n| 腾讯音乐由你榜 | 9 | 如果可以 | 韦礼安 | 2025/02/14 | 4分05秒 | 韦礼安 | 韦礼安 |\n| 腾讯音乐由你榜 | 10 | 青花瓷 | 周杰伦 | 2025/05/18 | 4分30秒 | 方文山 | 周杰伦 |\n| 腾讯音乐由你榜 | 11 | 指纹 | 杜宣达 | 2025/05/12 | 3分58秒 | 周仁 | 杜宣达 |\n| 腾讯音乐由你榜 | 12 | 还是会想你 | 林达浪、h3R3 | 2025/04/15 | 3分40秒 | 林达浪 | h3R3 |\n| 腾讯音乐由你榜 | 13 | 想你时风起 | 单依纯 | 2025/05/06 | 4分10秒 | 唐恬 | 钱雷 |\n| 腾讯音乐由你榜 | 14 | 笼 | 张碧晨 | 2025/05/01 | 4分18秒 | 唐恬 | 钱雷 |\n| 腾讯音乐由你榜 | 15 | 一程山路 | 毛不易 | 2025/05/20 | 4分25秒 | 毛不易 | 毛不易 |\n```",
+  "rank_score": 2.2959,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "47cffbc5"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e1bedc29"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7be097bc"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4a5fbc52"
+    },
+    {
+      "src": "Worker_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0fa8486b"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "49d416a1"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781039019.21183,
+          1781039019.2718298
+        ],
+        "agents": [
+          "Coordinator",
+          "User",
+          "Worker_A",
+          "Worker_B"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.5,
+    "fan_in": 1.5,
+    "fan_out": 1.5,
+    "redundancy": 0.1428571428571429,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8482
+}

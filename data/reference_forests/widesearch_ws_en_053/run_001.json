@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_053_run1",
+  "task_id": "widesearch_ws_en_053",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 20473,
+  "final_answer": "```markdown\n| Reactor Name | Country | Reactor Type | Net Capacity (MW) | Construction Start Year | First Grid Connection Date | Commercial Operation Date | Current Status |\n|--------------|---------|--------------|-------------------|------------------------|----------------------------|---------------------------|----------------|\n| Ling Ao-3 | China | PWR | 1000 | 2005 | 2008-07-16 | 2008-09-29 | Operational |\n| Ling Ao-4 | China | PWR | 1000 | 2006 | 2009-05-05 | 2010-01-15 | Operational |\n| Qinshan-2-3 | China | PWR | 610 | 1998 | 2010-08-01 | 2010-10-21 | Operational |\n| Qinshan-2-4 | China | PWR | 610 | 1999 | 2011-11-25 | 2012-04-08 | Operational |\n| Hongyanhe-1 | China | CPR-1000 | 1061 | 2007 | 2013-02-17 | 2013-06-06 | Operational |\n| Hongyanhe-2 | China | CPR-1000 | 1061 | 2008 | 2013-11-23 | 2014-05-13 | Operational |\n| Hongyanhe-3 | China | CPR-1000 | 1061 |",
+  "rank_score": 0.144,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "53e0bd0d"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3566bd21"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9716904f"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c9d514fd"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781010739.0710864,
+          1781010739.1510863
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.638
+}

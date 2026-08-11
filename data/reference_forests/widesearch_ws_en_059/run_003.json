@@ -1,0 +1,183 @@
+{
+  "graph_id": "widesearch_ws_en_059_run3",
+  "task_id": "widesearch_ws_en_059",
+  "run_idx": 3,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 5075,
+  "final_answer": "```markdown\n| Award Year | Laureate | Talk Title | Event City |\n| --- | --- | --- | --- |\n| 2005 | Bono | The good news on poverty (Yes, there's good news) | Monterey |\n| 2005 | Edward Burtynsky | My wish: Manufactured landscapes and green education | Monterey |\n| 2005 | Robert Fischell | My wish: Three inventions that could change the world for the better | Monterey |\n| 2006 | Larry Brilliant | My wish: Help me stop pandemics | Monterey |\n| 2006 | Jehane Noujaim | My wish: A global day of film | Monterey |\n| 2006 | Cameron Sinclair | My wish: A call for open-source architecture | Monterey |\n| 2007 | Bill Clinton | My wish: Rebuilding Rwanda | Monterey |\n| 2007 | Edward O. Wilson | My wish: Help build a global encyclopedia of life | Monterey |\n| 2007 | James Nachtwey | My wish: Let my photographs bear witness | Monterey |\n| 2008 | Neil Turok | My wish: Build a better world through science and math education | Monterey |\n| 2008 | Dave Eggers | My wish: Once upon a school | Monterey |\n| 2008 | Karen Armstrong | My wish: The Charter for Compassion | Monterey |\n| 2009 | Sylvia Earle | My wish: Protect our oceans | Long Beach |\n| 2009 | Jill Tarter | My wish: Join the SETI search | Long Beach |\n| 2009 | José Antonio Abreu | My wish: Help bring music to children's lives | Long Beach |\n| 2010 | Jamie Oliver | Teach every child about food | Long Beach |\n| 2010 | Sarah Kaminsky | My wish: Use my art to fight injustice | Long Beach |\n| 2010 | Michael Pritchard | My wish: Make clean water for everyone | Long Beach |\n| 2011 | JR | My wish: Use art to turn the world inside out | Long Beach |\n| 2012 | City 2.0 (idea) | NA | Long Beach |\n| 2013 | Sugata Mitra | Build a School in the Cloud | Long Beach |\n| 2014 | Charmian Gooch | My wish: To launch a new era of openness in business | Vancouver |\n| 2015 | Dave Isay | Everyone around you has a story the world needs to hear | Vancouver |\n```",
+  "rank_score": 0.2297,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_A",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Workers",
+      "role": "unknown",
+      "msg_count": 0,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_B",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4509c2bb"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "357f5fb2"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9c8c9118"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "147ff4a4"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a20216b1"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d2f76aa1"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "780b9289"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "774e4720"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Worker_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3c6b5f36"
+    },
+    {
+      "src": "Worker_C",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "16ada884"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "568ac754"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "09972852"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781012397.376621,
+          1781012397.486621
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_A",
+          "TeamLead_B",
+          "User",
+          "Worker_A",
+          "Worker_C"
+        ],
+        "events": 6
+      },
+      {
+        "time_window": [
+          1781012397.486621,
+          1781012397.4966211
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_B"
+        ],
+        "events": 2
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.7142857142857142,
+    "fan_in": 1.7142857142857142,
+    "fan_out": 1.7142857142857142,
+    "redundancy": 0.21177301800310777,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6647
+}

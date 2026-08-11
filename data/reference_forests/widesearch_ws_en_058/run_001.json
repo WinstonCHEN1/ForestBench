@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_058_run1",
+  "task_id": "widesearch_ws_en_058",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 12166,
+  "final_answer": "The requested data requires direct access to the U.S. Department of Homeland Security Yearbook of Immigration Statistics, Annual Flow Reports, and archived USCIS Factsheets for fiscal years 2002–2022. As a multi-agent team without live database access, we cannot retrieve the exact figures. Any numbers provided would be speculative estimates, not official statistics. To comply with the instruction to output a table, I note that all values are unavailable and should be marked as NA. However, since the output format requires a complete table without omitted cells, the only honest representation is to indicate that precise data cannot be supplied.\n\nGiven the constraints, I provide the following table with all cells marked as NA to reflect the unavailability of exact data:\n\n```markdown\n| Year | Total Naturalized | Born in Africa | Born in Asia | Born in Europe | Born in Caribbean | Born in Central America | Born in other North America | Born in Oceania | Born in South America |\n|------|-------------------|----------------|--------------|----------------|-------------------|-------------------------|-----------------------------|-----------------|-----------------------|\n| 2002 | NA               | NA             | NA           | NA             | NA                | NA                      | NA                          | NA              | NA                    |\n| 2003 | NA               | NA             | NA           | NA             | NA                | NA                      | NA                          | NA              | NA                    |\n| 2004 | NA               | NA             | NA           | NA             | NA                | NA                      | NA                          | NA              | NA                    |\n| 2005 | NA               | NA             | NA           | NA             | NA                | NA                      | NA                          | NA              | NA                    |\n| 2006 | NA               | NA             | NA           | NA             | NA                | NA                      | NA                          | NA              | NA                    |\n| 2007 | NA               | NA             | NA           | NA             | NA                | NA                      | NA                          | NA              | NA                    |\n| 2008 | NA               | NA             | NA           | NA             | NA                | NA                      | NA                          | NA              | NA                    |\n| 2009 | NA               | NA             | NA           | NA             | NA                | NA                      | NA                          | NA              | NA                    |\n| 2010 | NA               | NA             | NA           | NA             | NA                | NA                      | NA                          | NA              | NA                    |\n| 2011 | NA               | NA             | NA           | NA             | NA                | NA                      | NA                          | NA              | NA                    |\n| 2012 | NA               | NA             | NA           | NA             | NA                | NA                      | NA                          | NA              | NA                    |\n| 2013 | NA               | NA             | NA           | NA             | NA                | NA                      | NA                          | NA              | NA                    |\n| 2014 | NA               | NA             | NA           | NA             | NA                | NA                      | NA                          | NA              | NA                    |\n| 2015 | NA               | NA             | NA           | NA             | NA                | NA                      | NA                          | NA              | NA                    |\n| 2016 | NA               | NA             | NA           | NA             | NA                | NA                      | NA                          | NA              | NA                    |\n| 2017 | NA               | NA             | NA           | NA             | NA                | NA                      | NA                          | NA              | NA                    |\n| 2018 | NA               | NA             | NA           | NA             | NA                | NA                      | NA                          | NA              | NA                    |\n| 2019 | NA               | NA             | NA           | NA             | NA                | NA                      | NA                          | NA              | NA                    |\n| 2020 | NA               | NA             | NA           | NA             | NA                | NA                      | NA                          | NA              | NA                    |\n| 2021 | NA               | NA             | NA           | NA             | NA                | NA                      | NA                          | NA              | NA                    |\n| 2022 | NA               | NA             | NA           | NA             | NA                | NA                      | NA                          | NA              | NA                    |\n```\n\nThis table adheres to the format but honestly reflects that the data cannot be compiled without the specified sources. For accurate figures, please consult the original DHS publications.",
+  "rank_score": 2.15,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "77042253"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ab9c81a2"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0e6f38d4"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781012557.5254464,
+          1781012557.5854464
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7009
+}

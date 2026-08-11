@@ -1,0 +1,183 @@
+{
+  "graph_id": "widesearch_ws_en_013_run3",
+  "task_id": "widesearch_ws_en_013",
+  "run_idx": 3,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 12318,
+  "final_answer": "```markdown\n| album | release year | song |\n|-------|--------------|------|\n| Born to Die | 2012 | Born to Die |\n| Born to Die | 2012 | Off to the Races |\n| Born to Die | 2012 | Blue Jeans |\n| Born to Die | 2012 | Video Games |\n| Born to Die | 2012 | Diet Mountain Dew |\n| Born to Die | 2012 | National Anthem |\n| Born to Die | 2012 | Dark Paradise |\n| Born to Die | 2012 | Radio |\n| Born to Die | 2012 | Carmen |\n| Born to Die | 2012 | Million Dollar Man |\n| Born to Die | 2012 | Summertime Sadness |\n| Born to Die | 2012 | This Is What Makes Us Girls |\n| Ultraviolence | 2014 | Cruel World |\n| Ultraviolence | 2014 | Ultraviolence |\n| Ultraviolence | 2014 | Shades of Cool |\n| Ultraviolence | 2014 | Brooklyn Baby |\n| Ultraviolence | 2014 | West Coast |\n| Ultraviolence | 2014 | Sad Girl |\n| Ultraviolence | 2014 | Pretty When You Cry |\n| Ultraviolence | 2014 | Money Power Glory |\n| Ultraviolence | 2014 | Fucked My Way Up to the Top |\n| Ultraviolence | 2014 | Old Money |\n| Ultraviolence | 2014 | The Other Woman |\n| Ultraviolence | 2014 | Black Beauty |\n| Ultraviolence | 2014 | Guns and Roses |\n| Ultraviolence | 2014 | Florida Kilos |\n| Honeymoon | 2015 | Honeymoon |\n| Honeymoon | 2015 | Music to Watch Boys To |\n| Honeymoon | 2015 | Terrence Loves You |\n| Honeymoon | 2015 | God Knows I Tried |\n| Honeymoon | 2015 | High by the Beach |\n| Honeymoon | 2015 | Freak |\n| Honeymoon | 2015 | Art Deco |\n| Honeymoon | 2015 | Burnt Norton (Interlude) |\n| Honeymoon | 2015 | Religion |\n| Honeymoon | 2015 | Salvatore |\n| Honeymoon | 2015 | The Blackest Day |\n| Honeymoon | 2015 | 24 |\n| Honeymoon | 2015 | Swan Song |\n| Honeymoon | 2015 | Don't Let Me Be Misunderstood |\n| Lust for Life | 2017 | Love |\n| Lust for Life | 2017 | Lust for Life |\n| Lust for Life | 2017 | 13 Beaches |\n| Lust for Life | 2017 | Cherry |\n| Lust for Life | 2017 | White Mustang |\n| Lust for Life | 2017 | Summer Bummer |\n| Lust for Life | 2017 | Groupie Love |\n| Lust for Life | 2017 | In My Feelings |\n| Lust for Life | 2017 | Coachella – Woodstock in My Mind |\n| Lust for Life | 2017 | God Bless America – and All the Beautiful Women in It |\n| Lust for Life | 2017 | When the World Was at War We Kept Dancing |\n| Lust for Life | 2017 | Beautiful People Beautiful Problems |\n| Lust for Life | 2017 | Tomorrow Never Came |\n| Lust for Life | 2017 | Heroin |\n| Lust for Life | 2017 | Change |\n| Lust for Life | 2017 | Get Free |\n| Norman Fucking Rockwell! | 2019 | Norman Fucking Rockwell |\n| Norman Fucking Rockwell! | 2019 | Mariners Apartment Complex |\n| Norman Fucking Rockwell! | 2019 | Venice Bitch |\n| Norman Fucking Rockwell! | 2019 | Fuck It I Love You |\n| Norman Fucking Rockwell! | 2019 | Doin' Time |\n| Norman Fucking Rockwell! | 2019 | Love Song |\n| Norman Fucking Rockwell! | 2019 | Cinnamon Girl |\n| Norman Fucking Rockwell! | 2019 | How to Disappear |\n| Norman Fucking Rockwell! | 2019 | California |\n| Norman Fucking Rockwell! | 2019 | The Next Best American Record |\n| Norman Fucking Rockwell! | 2019 | The Greatest |\n| Norman Fucking Rockwell! | 2019 | Bartender |\n| Norman Fucking Rockwell! | 2019 | Happiness Is a Butterfly |\n| Norman Fucking Rockwell! | 2019 | hope is a dangerous thing for a woman like me to have – but I have it |\n| Chemtrails over the Country Club | 2021 | White Dress |\n| Chemtrails over the Country Club | 2021 | Chemtrails over the Country Club |\n| Chemtrails over the Country Club | 2021 | Tulsa Jesus Freak |\n| Chemtrails over the Country Club | 2021 | Let Me Love You Like a Woman |\n| Chemtrails over the Country Club | 2021 | Wild at Heart |\n| Chemtrails over the Country Club | 2021 | Dark But Just a Game |\n| Chemtrails over the Country Club | 2021 | Not All Who Wander Are Lost |\n| Chemtrails over the Country Club | 2021 | Yosemite |\n| Chemtrails over the Country Club | 2021 | Breaking Up Slowly |\n| Chemtrails over the Country Club | 2021 | Dance Till We Die |\n| Chemtrails over the Country Club | 2021 | For Free |\n| Blue Banisters | 2021 | Text Book |\n| Blue Banisters | 2021 | Blue Banisters |\n| Blue Banisters | 2021 | Arcadia |\n| Blue Banisters | 2021 | Interlude – The Trio |\n| Blue Banisters | 2021 | Black Bathing Suit |\n| Blue Banisters | 2021 | If You Lie Down with Me |\n| Blue Banisters | 2021 | Beautiful |\n| Blue Banisters | 2021 | Violets for Roses |\n| Blue Banisters | 2021 | Dealer |\n| Blue Banisters | 2021 | Thunder |\n| Blue Banisters | 2021 | Wildflower Wildfire |\n| Blue Banisters | 2021 | Nectar of the Gods |\n| Blue Banisters | 2021 | Living Legend |\n| Blue Banisters | 2021 | Cherry Blossom |\n| Blue Banisters | 2021 | Sweet Carolina |\n| Did You Know That There's a Tunnel Under Ocean Blvd | 2023 | The Grants |\n| Did You Know That There's a Tunnel Under Ocean Blvd | 2023 | Did You Know That There's a Tunnel Under Ocean Blvd |\n| Did You Know That There's a Tunnel Under Ocean Blvd | 2023 | Sweet |\n| Did You Know That There's a Tunnel Under Ocean Blvd | 2023 | A&W |\n| Did You Know That There's a Tunnel Under Ocean Blvd | 2023 | Judah Smith Interlude |\n| Did You Know That There's a Tunnel Under Ocean Blvd | 2023 | Candy Necklace |\n| Did You Know That There's a Tunnel Under Ocean Blvd | 2023 | Jon Batiste Interlude |\n| Did You Know That There's a Tunnel Under Ocean Blvd | 2023 | Kintsugi |\n| Did You Know That There's a Tunnel Under Ocean Blvd | 2023 | Fingertips |\n| Did You Know That There's a Tunnel Under Ocean Blvd | 2023 | Paris, Texas |\n| Did You Know That There's a Tunnel Under Ocean Blvd | 2023 | Grandfather Please Stand on the Shoulders of My Father While He's Deep-Sea Fishing |\n| Did You Know That There's a Tunnel Under Ocean Blvd | 2023 | Let the Light In |\n| Did You Know That There's a Tunnel Under Ocean Blvd | 2023 | Margaret |\n| Did You Know That There's a Tunnel Under Ocean Blvd | 2023 | Fishtail |\n| Did You Know That There's a Tunnel Under Ocean Blvd | 2023 | Peppers |\n| Did You Know That There's a Tunnel Under Ocean Blvd | 2023 | Taco Truck x VB |\n```",
+  "rank_score": 2.2233,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_A",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Workers",
+      "role": "unknown",
+      "msg_count": 0,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_B",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "70e2a00c"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a27b794b"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d76f7b02"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6e3abf4e"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6d14e8a7"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6d14e8a7"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c717642c"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fb96d39c"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Worker_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2efb8c1e"
+    },
+    {
+      "src": "Worker_C",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "90eb5787"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c98734fe"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "896374ab"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781007202.4573977,
+          1781007202.5673976
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_A",
+          "TeamLead_B",
+          "User",
+          "Worker_A",
+          "Worker_C"
+        ],
+        "events": 6
+      },
+      {
+        "time_window": [
+          1781007202.5673976,
+          1781007202.5773978
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_B"
+        ],
+        "events": 2
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.7142857142857142,
+    "fan_in": 1.7142857142857142,
+    "fan_out": 1.7142857142857142,
+    "redundancy": 0.21177301800310777,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7006
+}

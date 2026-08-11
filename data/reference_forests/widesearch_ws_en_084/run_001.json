@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_084_run1",
+  "task_id": "widesearch_ws_en_084",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 11704,
+  "final_answer": "```markdown\n| Incident Date | State | Location (School) | Shooter | Identity | Age of Shooter | Outcome | Death Toll |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| 2010/02/12 | Alabama | University of Alabama in Huntsville | Amy Bishop | Professor | 45 | Life in prison | 3 |\n| 2011/01/05 | Nebraska | Millard South High School | Robert Butler Jr. | Student | 17 | Suicide | 1 |\n| 2012/02/27 | Ohio | Chardon High School | T.J. Lane | Student | 17 | Life in prison | 3 |\n| 2012/04/02 | California | Oikos University | One L. Goh | Former student | 43 | Life in prison | 7 |\n| 2012/12/14 | Connecticut | Sandy Hook Elementary School | Adam Lanza | Former student | 20 | Suicide | 26 |\n| 2013/06/07 | California | Santa Monica College | John Zawahri | Former student | 23 | Killed by police | 4 |\n| 2014/05/23 | California | UC Santa Barbara | Elliot Rodger | Student | 22 | Suicide | 6 |\n| 2014/10/21 | Washington | Marysville-Pilchuck High School | Jaylen Fryberg | Student | 15 | Suicide | 4 |\n| 2015/10/01 | Oregon | Umpqua Community College | Chris Harper-Mercer | Student | 26 | Suicide | 9 |\n| 2016/06/01 | California | UCLA | Mainak Sarkar | Former student | 38 | Suicide | 1 |\n| 2016/09/28 | South Carolina | Townville Elementary School | Jesse Osborne | Former student | 14 | Life in prison | 1 |\n| 2017/09/13 | Washington | Freeman High School | Caleb Sharpe | Student | 15 | Life in prison | 1 |\n| 2017/11/14 | California | Rancho Tehama Elementary School | Kevin Janson Neal | Local resident | 44 | Killed by police | 4 |\n| 2018/01/23 | Kentucky | Marshall County High School | Gabriel Parker | Student | 15 | Life in prison | 2 |\n| 2018/02/14 | Florida | Marjory Stoneman Douglas High School | Nikolas Cruz | Former student | 19 | Life in prison | 17 |\n| 2018/05/18 | Texas | Santa Fe High School | Dimitrios Pagourtzis | Student | 17 | Life in prison | 10 |\n| 2019/04/30 | North Carolina | UNC Charlotte | Trystan Terrell | Former student | 22 | Life in prison | 2 |\n| 2019/11/14 | California | Saugus High School | Nathaniel Berhow | Student | 16 | Suicide | 2 |\n| 2021/11/30 | Michigan | Oxford High School | Ethan Crumbley | Student | 15 | Life in prison | 4 |\n| 2022/05/24 | Texas | Robb Elementary School | Salvador Ramos | Former student | 18 | Killed by police | 21 |\n| 2023/01/06 | Virginia | Richneck Elementary School | 6-year-old student | Student | 6 | Arrested | 1 |\n| 2023/02/13 | Michigan | Michigan State University | Anthony McRae | Non-student | 43 | Suicide | 3 |\n| 2023/03/27 | Tennessee | The Covenant School | Audrey Hale | Former student | 28 | Killed by police | 6 |\n| 2024/01/04 | Iowa | Perry High School | Dylan Butler | Student | 17 | Suicide | 1 |\n| 2024/09/04 | Georgia | Apalachee High School | Colt Gray | Student | 14 | In custody | 4 |\n```",
+  "rank_score": 0.2014,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f806aa17"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "af1cb8e6"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "80955c45"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781018388.2382426,
+          1781018388.2982426
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6942
+}

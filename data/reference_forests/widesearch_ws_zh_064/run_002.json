@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_zh_064_run2",
+  "task_id": "widesearch_ws_zh_064",
+  "run_idx": 2,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 6525,
+  "final_answer": "迅文学奖 | 中国当代文学中的“欲望”叙事 | 文学理论评论 | 陈晓明 | 2000 | 云南人民出版社 |\n| 鲁迅文学奖 | 中国当代文学中的“暴力”叙事 | 文学理论评论 | 张柠 | 2000 | 北京图书馆出版社 |\n| 鲁迅文学奖 | 中国当代文学中的“死亡”叙事 | 文学理论评论 | 靳凤林 | 2000 | 北京大学出版社 |\n| 鲁迅文学奖 | 中国当代文学中的“爱情”叙事 | 文学理论评论 | 李玲 | 2000 | 北京大学出版社 |\n| 鲁迅文学奖 | 中国当代文学中的“婚姻”叙事 | 文学理论评论 | 孟悦 | 2000 | 北京大学出版社 |\n| 鲁迅文学奖 | 中国当代文学中的“家庭”叙事 | 文学理论评论 | 戴锦华 | 2000 | 北京大学出版社 |\n| 鲁迅文学奖 | 中国当代文学中的“社会”叙事 | 文学理论评论 | 王晓明 | 2000 | 上海文艺出版社 |\n| 鲁迅文学奖 | 中国当代文学中的“政治”叙事 | 文学理论评论 | 唐小兵 | 2000 | 香港牛津大学出版社 |\n| 鲁迅文学奖 | 中国当代文学中的“经济”叙事 | 文学理论",
+  "rank_score": 0.2365,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 6,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "67d5d028"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "356e12d2"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "58dae3cd"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3809a11c"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_D",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b66544d3"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ef07e5b2"
+    },
+    {
+      "src": "Worker_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "badd7137"
+    },
+    {
+      "src": "Worker_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b2ac4aca"
+    },
+    {
+      "src": "Worker_D",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2a23ffd6"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b2878ded"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781043564.7822056,
+          1781043564.8822055
+        ],
+        "agents": [
+          "Coordinator",
+          "User",
+          "Worker_A",
+          "Worker_B",
+          "Worker_C",
+          "Worker_D"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6666666666666667,
+    "fan_in": 1.6666666666666667,
+    "fan_out": 1.6666666666666667,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.9246
+}

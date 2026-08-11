@@ -1,0 +1,110 @@
+{
+  "graph_id": "math500_451_run7",
+  "task_id": "math500_451",
+  "run_idx": 7,
+  "system": "metagpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 830,
+  "final_answer": "\\(\\frac{639}{40}\\)",
+  "rank_score": 2.2404,
+  "nodes": [
+    {
+      "agent_id": "Human",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Analyst",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Planner",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Human",
+      "dst": "Analyst",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "55aa1d49"
+    },
+    {
+      "src": "Analyst",
+      "dst": "Planner",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "23322759"
+    },
+    {
+      "src": "Planner",
+      "dst": "Solver",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "96858185"
+    },
+    {
+      "src": "Solver",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3e2811a6"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "Human",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "adf40e69"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780958363.5444057,
+          1780958363.6244056
+        ],
+        "agents": [
+          "Analyst",
+          "Human",
+          "Planner",
+          "Reviewer",
+          "Solver"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7565
+}

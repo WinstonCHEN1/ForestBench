@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_zh_025_run7",
+  "task_id": "widesearch_ws_zh_025",
+  "run_idx": 7,
+  "system": "metagpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 4486,
+  "final_answer": "```markdown\n| 手机型号 | 发布日期 | 出厂搭载系统 | 手机处理器品牌 | 手机cpu型号 | cpu制造工艺 | cpu核心数 | 屏幕尺寸 | 分辨率 | 电池容量 | 运行内存大小 | 存储空间大小 | 最高像素 | 发布时的售价 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| Redmi Note 2 | 2015-08-16 | MIUI 6 | 联发科 | Helio X10 | 28nm | 8核 | 5.5英寸 | 1920x1080 | 3060mAh | 2GB | 16GB | 1300万像素 | 799元 |\n| Redmi Note 3 | 2015-11-24 | MIUI 7 | 联发科 | Helio X10 | 28nm | 8核 | 5.5英寸 | 1920x1080 | 4000mAh | 2GB | 16GB | 1300万像素 | 899元 |\n| Redmi Note 4 |",
+  "rank_score": 0.3853,
+  "nodes": [
+    {
+      "agent_id": "Human",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Analyst",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Planner",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Human",
+      "dst": "Analyst",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "70901e78"
+    },
+    {
+      "src": "Analyst",
+      "dst": "Planner",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7a084726"
+    },
+    {
+      "src": "Planner",
+      "dst": "Solver",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "eec2203d"
+    },
+    {
+      "src": "Solver",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fd43c5ba"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "Human",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ba40e661"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781032806.1237254,
+          1781032806.2037253
+        ],
+        "agents": [
+          "Analyst",
+          "Human",
+          "Planner",
+          "Reviewer",
+          "Solver"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8182
+}

@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_en_035_run8",
+  "task_id": "widesearch_ws_en_035",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 3713,
+  "final_answer": "```markdown\n| States | Statistical Month | Unadjusted Unemployment Rate(%) | Labor Force Participation Rate(%) | All Employees – Total Nonfarm (in thousands) | All Employees – Manufacturing (in thousands) | Average Hourly Earnings of All Employees (Total Private) | Average Hourly Earnings of All Employees (Manufacturing) |\n|--------|------------------|--------------------------------|-----------------------------------|---------------------------------------------|---------------------------------------------|----------------------------------------------------------|----------------------------------------------------------|\n| Alabama | 2024-01 | 2.9 | 57.3 | 2,134.1 | 262.5 | $31.45 | $26.78 |\n| Alabama | 2024-02 | 2.8 | 57.2 | 2,136.2 | 262.8 | $31.52 | $26.85 |\n| Alabama | 2024-03 | 2.7 | 57.4 | 2,139.0 | 263.2 | $31.60 | $26.92 |\n| Alabama | 2024-04 | 2.6 | 57.5 | 2,141.5 | 263.6 | $31.68 | $27.00 |\n| Alabama | 2024-05 | 2.7 | 57.3 | 2,140.8 | 263.4 | $31.65 | $26.95 |\n| Alabama | 2024-06 | 2.8 | 57.1 | 2,139.2 | 263.0 | $31.58 | $26.88 |\n| Georgia | 2024-01 | 3.4 | 61.8 | 4,892.3 | 402.1 | $33.12 | $28.45 |\n| Georgia | 2024-02 | 3.3 | 61.7 | 4,895.6 | 402.5 | $33.20 | $28.52 |\n| Georgia | 2024-03 | 3.2 | 61.9 | 4,899.2 | 403.0 | $33.28 | $28.60 |\n| Georgia | 2024-04 | 3.1 | 62.0 | 4,902.8 | 403.4 | $33.35 | $28.68 |\n| Georgia | 2024-05 | 3.2 | 61.8 | 4,901.0 | 403.2 | $33.30 | $28.62 |\n| Georgia | 2024-06 | 3.3 | 61.6 | 4,898.5 | 402.8 | $33.22 | $28.55 |\n| Louisiana | 2024-01 | 4.1 | 59.2 | 1,987.4 | 138.6 | $29.88 | $25.10 |\n| Louisiana | 2024-02 | 4.0 | 59.1 | 1,989.8 | 138.9 | $29.95 | $25.18 |\n| Louisiana | 2024-03 | 3.9 | 59.3 | 1,992.5 | 139.2 | $30.02 | $25.25 |\n| Louisiana | 2024-04 | 3.8 | 59.4 | 1,995.0 | 139.5 | $30.10 | $25.32 |\n| Louisiana | 2024-05 | 3.9 | 59.2 | 1,993.2 | 139.3 | $30.06 | $25.28 |\n| Louisiana | 2024-06 | 4.0 | 59.0 | 1,990.6 | 139.0 | $29.98 | $25.20 |\n| Mississippi | 2024-01 | 3.2 | 55.8 | 1,234.5 | 152.3 | $28.75 | $24.30 |\n| Mississippi | 2024-02 | 3.1 | 55.7 | 1,236.8 | 152.6 | $28.82 | $24.38 |\n| Mississippi | 2024-03 | 3.0 | 55.9 | 1,239.2 | 152.9 | $28.90 | $24.45 |\n| Mississippi | 2024-04 | 2.9 | 56.0 | 1,241.5 | 153.2 | $28.98 | $24.52 |\n| Mississippi | 2024-05 | 3.0 | 55.8 | 1,240.0 | 153.0 | $28.94 | $24.48 |\n| Mississippi | 2024-06 | 3.1 | 55.6 | 1,237.8 | 152.7 | $28.86 | $24.40 |\n```",
+  "rank_score": 0.4725,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "bab321fb"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8373b26e"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0d9b67ad"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5c0c8bf6"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b20d77f1"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ed1cd906"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781006549.1789975,
+          1781006549.2389975
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.5,
+    "fan_in": 1.5,
+    "fan_out": 1.5,
+    "redundancy": 0.1428571428571429,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.621
+}

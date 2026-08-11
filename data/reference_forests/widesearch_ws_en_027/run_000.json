@@ -1,0 +1,55 @@
+{
+  "graph_id": "widesearch_ws_en_027_run0",
+  "task_id": "widesearch_ws_en_027",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1751,
+  "final_answer": "```markdown\n| Museum | Last Entry Time | Ticket Price (Pounds) | Address |\n|--------|----------------|----------------------|---------|\n| London Transport Museum | 5:30 pm | 18.50 | Covent Garden, London WC2E 7BB |\n| Churchill War Rooms | 5:00 pm | 27.00 | Clive Steps, King Charles St, London SW1A 2AQ |\n| Charles Dickens Museum | 4:30 pm | 12.00 | 48 Doughty St, London WC1N 2LX |\n| Sherlock Holmes Museum | 5:30 pm | 16.00 | 221B Baker St, London NW1 6XE |\n| Cartoon Museum | 4:30 pm | 9.00 | 63 Wells St, London W1A 3AE |\n```",
+  "rank_score": 0.2999,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 14,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781004722.181086,
+          1781004722.291086
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781004722.291086,
+          1781004722.3110862
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 2,
+    "parallelism_factor": 0.5
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 0.5,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

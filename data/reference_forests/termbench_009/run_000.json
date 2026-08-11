@@ -1,0 +1,45 @@
+{
+  "graph_id": "termbench_009_run0",
+  "task_id": "termbench_009",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1153,
+  "final_answer": "t by reading the COBOL source code.\",\n  \"plan\": \"First, I'll read the COBOL program to understand its logic, then read the INPUT.DAT file and the .DAT files in /app/data/ to understand the data format.\",\n  \"commands\": [\n    {\n      \"keystrokes\": \"cat /app/src/program.cbl\\n\",\n      \"duration\": 0.1\n    },\n    {\n      \"keystrokes\": \"cat /app/src/INPUT.DAT\\n\",\n      \"duration\": 0.1\n    },\n    {\n      \"keystrokes\": \"ls -la /app/data/\\n\",\n      \"duration\": 0.1\n    }\n  ],\n  \"task_complete\": false\n}\n```",
+  "rank_score": 2.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780994072.780259,
+          1780994072.780259
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

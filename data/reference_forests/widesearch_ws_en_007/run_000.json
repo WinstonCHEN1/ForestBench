@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_007_run0",
+  "task_id": "widesearch_ws_en_007",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 3278,
+  "final_answer": "ic Ocean | Gemini SC6 | 1d 1h 51m | Success |\n| Gemini 7 | Orbital | Frank Borman, Jim Lovell | Jim McDivitt, Ed White | 1965-12-04 | LC-19 | 1965-12-18 | Atlantic Ocean | Gemini SC7 | 13d 18h 35m | Success |\n| Gemini 8 | Orbital | Neil Armstrong, Dave Scott | Charles Conrad, Richard Gordon | 1966-03-16 | LC-19 | 1966-03-16 | Pacific Ocean | Gemini SC8 | 0d 10h 41m | Success |\n| Gemini 9A | Orbital | Tom Stafford, Gene Cernan | Jim Lovell, Buzz Aldrin | 1966-06-03 | LC-19 | 1966-06-06 | Atlantic",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780999377.9653409,
+          1780999377.9653409
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

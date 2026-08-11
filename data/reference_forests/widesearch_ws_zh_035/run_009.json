@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_zh_035_run9",
+  "task_id": "widesearch_ws_zh_035",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 6436,
+  "final_answer": "[3]",
+  "rank_score": 0.0777,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "ScEnsemble",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a25f0e63"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cf17354a"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cf17354a"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_2",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cf17354a"
+    },
+    {
+      "src": "Programmer_0",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "acdc5ec7"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "ScEnsemble",
+      "edge_type": "message",
+      "weight": 3.0,
+      "content_hash": "3c70ca5f"
+    },
+    {
+      "src": "Programmer_1",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "eb71db1d"
+    },
+    {
+      "src": "Programmer_2",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4b709eca"
+    },
+    {
+      "src": "ScEnsemble",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9d67b41f"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781034817.3806734,
+          1781034817.4806733
+        ],
+        "agents": [
+          "Custom",
+          "Programmer_0",
+          "Programmer_1",
+          "Programmer_2",
+          "Reviewer",
+          "ScEnsemble",
+          "User"
+        ],
+        "events": 7
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.2857142857142858,
+    "fan_in": 1.2857142857142858,
+    "fan_out": 1.2857142857142858,
+    "redundancy": 0.3789726808509334,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.833
+}

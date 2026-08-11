@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_zh_070_run8",
+  "task_id": "widesearch_ws_zh_070",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1753,
+  "final_answer": "```markdown\n| 年份 | 电视端收视率 | 导演 | 冠名商 |\n| :--- | :--- | :--- | :--- |\n| 2001 | 31.0% | 王冼平、王宪生、金越 | - |\n| 2002 | 32.0% | 陈雨露 | - |\n| 2003 | 30.7% | 金越 | - |\n| 2004 | 31.0% | 袁德旺 | - |\n| 2005 | 36.8% | 郎昆 | - |\n| 2006 | 34.2% | 郎昆 | - |\n| 2007 | 29.6% | 金越 | - |\n| 2008 | 32.5% | 张晓海、陈临春 | - |\n| 2009 | 34.8% | 郎昆 | - |\n| 2010 | 38.3% | 金越 | - |\n| 2011 | 32.0% | 陈临春、马东、张晓海 | - |\n| 2012 | 30.9% | 哈文 | - |\n| 2013 | 31.2% | 哈文 | - |\n| 2014 | 30.7% | 冯小刚 | - |\n| 2015 | 29.6% | 哈文 | - |\n| 2016 | 30.9% | 吕逸涛 | - |\n| 2017 | 30.0% | 杨东升 | - |\n| 2018 | 29.0% | 杨东升 | - |\n| 2019 | 30.1% | 刘真 | - |\n| 2020 | 20.6% | 杨东升 | - |\n| 2021 | 23.3% | 陈临春 | - |\n| 2022 | 21.9% | 刘真 | - |\n| 2023 | 20.2% | 于蕾 | - |\n| 2024 | 29.5% | 于蕾 | - |\n| 2025 | - | 于蕾 | - |\n```",
+  "rank_score": 2.4395,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 5,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "25d7ceed"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "487cc977"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b53c5b19"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "250cb4b7"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3846fc90"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a8a3750a"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5850ca04"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "73a81df8"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781047991.0186741,
+          1781047991.098674
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6,
+    "fan_in": 1.6,
+    "fan_out": 1.6,
+    "redundancy": 0.006192010000093506,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8233
+}

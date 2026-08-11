@@ -1,0 +1,225 @@
+{
+  "graph_id": "termbench_076_run3",
+  "task_id": "termbench_076",
+  "run_idx": 3,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 4907,
+  "final_answer": "Here is the implementation of `/app/pipeline_parallel.py` with the `train_step_pipeline_afab` function:\n\n```python\nimport torch\nimport torch.nn as nn\nfrom typing import List\n\ndef train_step_pipeline_afab(\n    model: 'LlamaForCausalLM',\n    inputs: List[torch.Tensor],\n    targets: List[torch.Tensor],\n    device: torch.device,\n    dtype: torch.dtype\n):\n    \"\"\"\n    Pipeline parallel training step using all-forward-all-backward (AFAB) schedule.\n    \n    Args:\n        model: LlamaForCausalLM instance\n        inputs: list of microbatches of input IDs (each a tensor)\n        targets: list of corresponding microbatches of target IDs\n        device: torch device\n        dtype: torch dtype\n    \"\"\"\n    # Get model layers\n    layers = model.model.layers\n    num_layers = len(layers)\n    num_microbatches = len(inputs)\n    \n    # Partition layers into stages (roughly balanced)\n    num_stages = min(num_microbatches, num_layers)  # Use number of microbatches as stages\n    layers_per_stage = max(1, num_layers // num_stages)\n    stage_boundaries = []\n    for i in range(num_stages):\n        start = i * layers_per_stage\n        end = (i + 1) * layers_per_stage if i < num_stages - 1 else num_layers\n        stage_boundaries.append((start, end))\n    \n    # Move model to device and dtype\n    model = model.to(device=device, dtype=dtype)\n    \n    # Initialize storage for intermediate activations and losses\n    activations = [None] * num_microbatches\n    losses = [None] * num_microbatches\n    \n    # Forward pass - process all microbatches through all stages\n    for stage_idx, (start_layer, end_layer) in enumerate(stage_boundaries):\n        stage_layers = layers[start_layer:end_layer]\n        \n        for mb_idx in range(num_microbatches):\n            if stage_idx == 0:\n                # First stage: embed input\n                hidden_states = model.model.embed_tokens(inputs[mb_idx].to(device=device, dtype=dtype))\n                hidden_states = hidden_states.to(dtype=dtype)\n            else:\n                # Use activation from previous stage\n                hidden_states = activations[mb_idx]\n            \n            # Apply layers in this stage\n            for layer in stage_layers:\n                hidden_states = layer(hidden_states)[0]\n            \n            # Store activation for next stage\n            if stage_idx < num_stages - 1:\n                activations[mb_idx] = hidden_states.detach().requires_grad_()\n            else:\n                # Last stage: compute loss\n                hidden_states = model.model.norm(hidden_states)\n                logits = model.lm_head(hidden_states)\n                shift_logits = logits[..., :-1, :].contiguous()\n                shift_labels = targets[mb_idx].to(device=device)[..., 1:].contiguous()\n                loss_fct = nn.CrossEntropyLoss()\n                loss = loss_fct(shift_logits.view(-1, shift_logits.size(-1)), shift_labels.view(-1))\n                losses[mb_idx] = loss\n    \n    # Backward pass - process in reverse order\n    total_loss = sum(losses)\n    total_loss.backward()\n    \n    return total_loss\n```\n\nThis implementation:\n1. Partitions the model layers into stages based on the number of microbatches\n2. Performs forward pass through all stages for each microbatch\n3. Stores intermediate activations for backpropagation\n4. Computes loss at the final stage\n5. Performs backward pass using the accumulated loss\n6. Returns the total loss for the batch",
+  "rank_score": 2.2536,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_A",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Workers",
+      "role": "unknown",
+      "msg_count": 0,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_B",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "24318e9f"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "dabdfb56"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3f53c223"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a2727938"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "27138f1f"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Worker_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8840095b"
+    },
+    {
+      "src": "Worker_B",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "275cacb8"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e3180df2"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1030f3c2"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "34d4c903"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Worker_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ed4f467e"
+    },
+    {
+      "src": "Worker_C",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8ab14781"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Worker_D",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1323570e"
+    },
+    {
+      "src": "Worker_D",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5dcad900"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f8c1ca7b"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "319218d6"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780997594.325701,
+          1780997594.435701
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_A",
+          "TeamLead_B",
+          "User",
+          "Worker_A",
+          "Worker_B"
+        ],
+        "events": 6
+      },
+      {
+        "time_window": [
+          1780997594.435701,
+          1780997594.485701
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_B",
+          "Worker_C",
+          "Worker_D"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 9.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.7777777777777777,
+    "fan_in": 1.7777777777777777,
+    "fan_out": 1.7777777777777777,
+    "redundancy": 0.14452708398535363,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.927
+}

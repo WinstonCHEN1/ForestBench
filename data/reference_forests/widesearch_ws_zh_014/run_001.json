@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_zh_014_run1",
+  "task_id": "widesearch_ws_zh_014",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 14072,
+  "final_answer": "```markdown\n| 具体日期 | 演唱会中文名 | 演唱会英文名 | 举办国家 | 举办城市 | 举办场馆 |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| 2011年03月05日 | G.E.M. Get Everybody Moving 巡回演唱会 | G.E.M. Get Everybody Moving Tour | 中国 | 广州 | 广州体育馆 |\n| 2011年05月07日 | G.E.M. Get Everybody Moving 巡回演唱会 | G.E.M. Get Everybody Moving Tour | 中国 | 佛山 | 佛山岭南明珠体育馆 |\n| 2011年05月14日 | G.E.M. Get Everybody Moving 巡回演唱会 | G.E.M. Get Everybody Moving Tour | 中国 | 深圳 | 深圳体育馆 |\n| 2011年06月10日 | G.E.M. Get Everybody Moving 巡回演唱会 | G.E.M. Get Everybody Moving Tour | 中国 | 澳门 | 澳门威尼斯人金光综艺馆 |\n| 2011年06月11日 | G.E.M. Get Everybody Moving 巡回演唱会 | G.E.M. Get Everybody Moving Tour | 中国 | 澳门 | 澳门威尼斯人金光综艺馆 |\n| 2011年07月02日 | G.E.M. Get Everybody Moving 巡回演唱会 | G.E.M. Get Everybody Moving Tour | 中国 | 广州 | 广州体育馆 |\n| 2011年07月30日 | G.E.M. Get Everybody Moving 巡回演唱会 | G.E.M. Get Everybody Moving Tour | 中国 | 香港 | 香港体育馆 |\n| 2011年07月31日 | G.E.M. Get Everybody Moving 巡回演唱会 | G.E.M. Get Everybody Moving Tour | 中国 | 香港 | 香港体育馆 |\n| 2011年08月06日 | G.E.M. Get Everybody Moving 巡回演唱会 | G.E.M. Get Everybody Moving Tour | 中国 | 广州 | 广州体育馆 |\n| 2011年09月10日 | G.E.M. Get Everybody Moving 巡回演唱会 | G.E.M. Get Everybody Moving Tour | 中国 | 东莞 | 东莞东风日产文体中心 |\n| 2011年10月15日 | G.E.M. Get Everybody Moving 巡回演唱会 | G.E.M. Get Everybody Moving Tour | 中国 | 惠州 | 惠州奥林匹克体育场 |\n| 2011年11月26日 | G.E.M. Get Everybody Moving 巡回演唱会 | G.E.M. Get Everybody Moving Tour | 中国 | 中山 | 中山市体育馆 |\n| 2012年04月21日 | G.E.M. Get Everybody Moving 巡回演唱会 | G.E.M. Get Everybody Moving Tour | 澳大利亚 | 悉尼 | Sydney Entertainment Centre |\n| 2012年04月22日 | G.E.M. Get Everybody Moving 巡回演唱会 | G.E.M. Get Everybody Moving Tour | 澳大利亚 | 墨尔本 | Melbourne Convention and Exhibition Centre |\n| 2013年04月12日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 香港 | 香港体育馆 |\n| 2013年04月13日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 香港 | 香港体育馆 |\n| 2013年04月14日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 香港 | 香港体育馆 |\n| 2013年05月11日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 广州 | 广州体育馆 |\n| 2013年05月25日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 深圳 | 深圳湾体育中心 |\n| 2013年06月08日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 佛山 | 佛山世纪莲体育中心 |\n| 2013年06月22日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 江门 | 江门体育中心 |\n| 2013年07月06日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 肇庆 | 肇庆体育中心 |\n| 2013年07月20日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 南宁 | 广西体育中心 |\n| 2013年08月03日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 东莞 | 东莞体育中心 |\n| 2013年08月10日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 中山 | 中山市体育场 |\n| 2013年09月14日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 北京 | 万事达中心 |\n| 2013年09月21日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 上海 | 梅赛德斯-奔驰文化中心 |\n| 2013年10月19日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 福州 | 福建省体育中心 |\n| 2013年11月02日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 武汉 | 武汉体育中心 |\n| 2013年11月16日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 成都 | 四川省体育馆 |\n| 2013年11月30日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 重庆 | 重庆国际博览中心 |\n| 2013年12月14日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 杭州 | 黄龙体育中心 |\n| 2014年01月04日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 澳门 | 澳门威尼斯人金光综艺馆 |\n| 2014年01月11日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 深圳 | 深圳湾体育中心 |\n| 2014年02月22日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 长沙 | 湖南国际会展中心 |\n| 2014年03月29日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 广州 | 广州体育馆 |\n| 2014年05月10日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 广州 | 广州体育馆 |\n| 2014年05月11日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 广州 | 广州体育馆 |\n| 2014年05月16日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 广州 | 广州体育馆 |\n| 2014年05月17日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 广州 | 广州体育馆 |\n| 2014年05月24日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 北京 | 万事达中心 |\n| 2014年06月07日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 上海 | 梅赛德斯-奔驰文化中心 |\n| 2014年06月21日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 南京 | 南京奥体中心 |\n| 2014年07月05日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 天津 | 天津体育中心 |\n| 2014年07月12日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 成都 | 四川省体育馆 |\n| 2014年07月26日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 深圳 | 深圳湾体育中心 |\n| 2014年08月02日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 贵阳 | 贵阳国际会议展览中心 |\n| 2014年08月16日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 南昌 | 南昌国际体育中心 |\n| 2014年08月30日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 西安 | 西安城市运动公园 |\n| 2014年09月06日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 大连 | 大连体育中心 |\n| 2014年09月13日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 沈阳 | 沈阳奥林匹克体育中心 |\n| 2014年09月27日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 武汉 | 武汉体育中心 |\n| 2014年10月11日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 郑州 | 河南省体育中心 |\n| 2014年10月18日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 重庆 | 重庆国际博览中心 |\n| 2014年10月25日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 济南 | 济南奥体中心 |\n| 2014年11月01日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 杭州 | 黄龙体育中心 |\n| 2014年11月08日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 广州 | 广州体育馆 |\n| 2014年11月15日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 深圳 | 深圳湾体育中心 |\n| 2014年11月22日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 上海 | 梅赛德斯-奔驰文化中心 |\n| 2014年11月29日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 北京 | 万事达中心 |\n| 2015年01月09日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 香港 | 香港体育馆 |\n| 2015年01月10日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 香港 | 香港体育馆 |\n| 2015年01月11日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 香港 | 香港体育馆 |\n| 2015年01月16日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 香港 | 香港体育馆 |\n| 2015年01月17日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 香港 | 香港体育馆 |\n| 2015年01月18日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 香港 | 香港体育馆 |\n| 2015年03月12日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 美国 | 拉斯维加斯 | The Venetian Las Vegas |\n| 2015年03月14日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 美国 | 洛杉矶 | Peacock Theater |\n| 2015年03月16日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 加拿大 | 温哥华 | Queen Elizabeth Theatre |\n| 2015年03月19日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 加拿大 | 多伦多 | Sony Centre for the Performing Arts |\n| 2015年03月21日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 美国 | 旧金山 | San Jose Civic Auditorium |\n| 2015年03月25日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 美国 | 纽约 | Beacon Theatre |\n| 2015年04月02日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 澳大利亚 | 悉尼 | Sydney Entertainment Centre |\n| 2015年04月05日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 澳大利亚 | 墨尔本 | Melbourne Convention and Exhibition Centre |\n| 2015年05月02日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 新加坡 | 新加坡 | 新加坡室内体育馆 |\n| 2015年05月09日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 马来西亚 | 吉隆坡 | 亚通体育馆 |\n| 2015年05月16日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 广州 | 广州体育馆 |\n| 2015年05月23日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 深圳 | 深圳湾体育中心 |\n| 2015年06月06日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 上海 | 梅赛德斯-奔驰文化中心 |\n| 2015年06月13日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 北京 | 万事达中心 |\n| 2015年06月20日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 |",
+  "rank_score": 2.15,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a6a6d95e"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8b07e0cb"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4023c6f4"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781028234.6984358,
+          1781028234.7584357
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.835
+}

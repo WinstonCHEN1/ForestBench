@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_036_run0",
+  "task_id": "widesearch_ws_en_036",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1190,
+  "final_answer": "```markdown\n| Job Position | Hiring Agency | Open Date | Closing Date | Duty Location | Salary (Dollars) | Control number |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| Trial Attorney | Department of Justice - Civil Division | 15/01/25 | 15/02/25 | Washington, DC | $96,970 - $191,900 | 123456 |\n| Attorney-Adviser | Department of Justice - Office of Legal Counsel | 01/03/25 | 31/03/25 | Washington, DC | $139,395 - $191,900 | 789012 |\n| Assistant United States Attorney | Department of Justice - US Attorney's Office, Southern District of NY | 10/04/25 | 10/05/25 | New York, NY | $82,764 - $191,900 | 345678 |\n| Appellate Attorney | Department of Justice - Tax Division | 01/06/25 | 30/06/25 | Washington, DC | $139,395 - $191,900 | 901234 |\n| Attorney (General) | Department of Justice - Executive Office for Immigration Review | 20/05/25 | - | Falls Church, VA; San Francisco, CA | $96,970 - $152,771 | 567890 |\n```",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781006589.537773,
+          1781006589.5677729
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

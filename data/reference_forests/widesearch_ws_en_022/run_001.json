@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_022_run1",
+  "task_id": "widesearch_ws_en_022",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 12054,
+  "final_answer": "```markdown\n| Category | Rank | Title | Singer | Language | Songwriter(s) | Producer(s) | Release Date |\n|----------|------|-------|--------|----------|---------------|-------------|--------------|\n| Global | 1 | Espresso | Sabrina Carpenter | English | Sabrina Carpenter, Julian Bunetta, Steph Jones, Nick Monson | Julian Bunetta, Nick Monson | 2024/04/11 |\n| Global | 2 | Beautiful Things | Benson Boone | English | Benson Boone, Jason Evigan, Jackson LaFrantz Larsen | Jason Evigan | 2024/01/18 |\n| Global | 3 | Lose Control | Teddy Swims | English | Teddy Swims, Julian Bunetta, Josh Coleman, Mikky Ekko | Julian Bunetta | 2023/06/23 |\n| Global | 4 | Too Sweet | Hozier | English | Hozier, Daniel Tannenbaum, Peter Gonzales, Tyler Mehlenbacher, Sergiu Gherman | Daniel Tannenbaum | 2024/03/22 |\n| Global | 5 | Birds of a Feather | Billie Eilish | English | Billie Eilish, Finneas O'Connell | Finneas | 2024/05/17 |\n| Global | 6 | Good Luck, Babe! | Chappell Roan | English | Chappell Roan, Dan Nigro, Justin Tranter | Dan Nigro | 2024/04/05 |\n| Global | 7 | Stargazing | Myles Smith | English | Myles Smith, Peter Fenn, Jesse Fink | Peter Fenn | 2024/05/10 |\n| Global | 8 | Please Please Please | Sabrina Carpenter | English | Sabrina Carpenter, Julian Bunetta, Amy Allen | Julian Bunetta | 2024/06/06 |\n| Global | 9 | I Had Some Help | Post Malone ft. Morgan Wallen | English | Post Malone, Morgan Wallen, Louis Bell, Ryan Vojtesak | Louis Bell, Charlie Handsome | 2024/05/10 |\n| Global | 10 | We Can't Be Friends (Wait for Your Love) | Ariana Grande | English | Ariana Grande, Max Martin, Ilya Salmanzadeh | Max Martin, Ilya | 2024/03/08 |\n| U.S. | 1 | A Bar Song (Tipsy) | Shaboozey | English | Shaboozey, Sean Cook, Nevin Sastry, Mark Williams | Sean Cook, Nevin Sastry | 2024/04/12 |\n| U.S. | 2 | I Had Some Help | Post Malone ft. Morgan Wallen | English | Post Malone, Morgan Wallen, Louis Bell, Ryan Vojtesak | Louis Bell, Charlie Handsome | 2024/05/10 |\n| U.S. | 3 | Lose Control | Teddy Swims | English | Teddy Swims, Julian Bunetta, Josh Coleman, Mikky Ekko | Julian Bunetta | 2023/06/23 |\n| U.S. | 4 | Beautiful Things | Benson Boone | English | Benson Boone, Jason Evigan, Jackson LaFrantz Larsen | Jason Evigan | 2024/01/18 |\n| U.S. | 5 | Too Sweet | Hozier | English | Hozier, Daniel Tannenbaum, Peter Gonzales, Tyler Mehlenbacher, Sergiu Gherman | Daniel Tannenbaum | 2024/03/22 |\n| U.S. | 6 | Espresso | Sabrina Carpenter | English | Sabrina Carpenter, Julian Bunetta, Steph Jones, Nick Monson | Julian Bunetta, Nick Monson | 2024/04/11 |\n| U.S. | 7 | Birds of a Feather | Billie Eilish | English | Billie Eilish, Finneas O'Connell | Finneas | 2024/05/17 |\n| U.S. | 8 | Good Luck, Babe! | Chappell Roan | English | Chappell Roan, Dan Nigro, Justin Tranter | Dan Nigro | 2024/04/05 |\n| U.S. | 9 | Stargazing | Myles Smith | English | Myles Smith, Peter Fenn, Jesse Fink | Peter Fenn | 2024/05/10 |\n| U.S. | 10 | Please Please Please | Sabrina Carpenter | English | Sabrina Carpenter, Julian Bunetta, Amy Allen | Julian Bunetta | 2024/06/06 |\n```",
+  "rank_score": 0.144,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4714ccc6"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2229b908"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "98efbda7"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "bb776498"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781002994.2145576,
+          1781002994.2945576
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7192
+}

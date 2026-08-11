@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_en_037_run9",
+  "task_id": "widesearch_ws_en_037",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 3264,
+  "final_answer": "```markdown\n| Season | Couple married at the show | Status |\n|--------|----------------------------|--------|\n| 1 | Cameron Hamilton & Lauren Speed | Still Married |\n| 1 | Matt Barnett & Amber Pike | Still Married |\n| 2 | Iyanna McNeely & Jarrette Jones | Divorced |\n| 2 | Danielle Ruhl & Nick Thompson | Divorced |\n| 3 | Alexa Alfia & Brennon Lemieux | Still Married |\n| 3 | Colleen Reed & Matt Bolton | Still Married |\n| 4 | Tiffany Pennywell & Brett Brown | Still Married |\n| 4 | Chelsea Griffin & Kwame Appiah | Still Married |\n| 5 | Lydia Velez & Milton Johnson | Still Married |\n| 6 | Amy Cortés & Johnny McIntyre | Still Married |\n| 6 | Chelsea Blackwell & Jimmy Presnell | Divorced |\n| 7 | Taylor Krause & Garrett Josemans | Still Married |\n```",
+  "rank_score": 0.1701,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "ScEnsemble",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fc305031"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "535e5715"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "535e5715"
+    },
+    {
+      "src": "Programmer_0",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "edf21b95"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "ScEnsemble",
+      "edge_type": "message",
+      "weight": 2.0,
+      "content_hash": "60507bcb"
+    },
+    {
+      "src": "Programmer_1",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "edf21b95"
+    },
+    {
+      "src": "ScEnsemble",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "504463ae"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781006836.0187795,
+          1781006836.0887794
+        ],
+        "agents": [
+          "Custom",
+          "Programmer_0",
+          "Programmer_1",
+          "Reviewer",
+          "ScEnsemble",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.1666666666666667,
+    "fan_in": 1.1666666666666667,
+    "fan_out": 1.1666666666666667,
+    "redundancy": 0.6127016653792583,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6381
+}

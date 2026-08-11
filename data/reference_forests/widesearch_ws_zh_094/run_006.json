@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_zh_094_run6",
+  "task_id": "widesearch_ws_zh_094",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2237,
+  "final_answer": "```markdown\n| 年份 | 网络基础设施类别 | 新增数量/长度(万个/万公里) | 总计数量/长度(万个/万公里) |\n|------|------------------|---------------------------|---------------------------|\n| 2015 | 移动通信基站 | 98.6 | 466.8 |\n| 2015 | 4G基站数 | 92.2 | 177.1 |\n| 2015 | 5G基站数 | / | / |\n| 2015 | 光缆线路 | 441.0 | 2487.0 |\n| 2016 | 移动通信基站 | 94.5 | 561.3 |\n| 2016 | 4G基站数 | 86.1 | 263.2 |\n| 2016 | 5G基站数 | / | / |\n| 2016 | 光缆线路 | 499.0 | 2986.0 |\n| 2017 | 移动通信基站 | 87.3 | 648.6 |\n| 2017 | 4G基站数 | 65.2 | 328.4 |\n| 2017 | 5G基站数 | / | / |\n| 2017 | 光缆线路 | 564.0 | 3550.0 |\n| 2018 | 移动通信基站 | 79.1 | 727.7 |\n| 2018 | 4G基站数 | 43.7 | 372.1 |\n| 2018 | 5G基站数 | / | / |\n| 2018 | 光缆线路 | 578.0 | 4128.0 |\n| 2019 | 移动通信基站 | 84.2 | 811.9 |\n| 2019 | 4G基站数 | 38.5 | 410.6 |\n| 2019 | 5G基站数 | 13.0 | 13.0 |\n| 2019 | 光缆线路 | 534.0 | 4662.0 |\n| 2020 | 移动通信基站 | 90.3 | 902.2 |\n| 2020 | 4G基站数 | 25.6 | 436.2 |\n| 2020 | 5G基站数 | 58.8 | 71.8 |\n| 2020 | 光缆线路 | 428.0 | 5090.0 |\n| 2021 | 移动通信基站 | 99.5 | 1001.7 |\n| 2021 | 4G基站数 | 18.2 | 454.4 |\n| 2021 | 5G基站数 | 71.5 | 143.3 |\n| 2021 | 光缆线路 | 386.0 | 5476.0 |\n| 2022 | 移动通信基站 | 87.1 | 1088.8 |\n| 2022 | 4G基站数 | 8.3 | 462.7 |\n| 2022 | 5G基站数 | 88.7 | 232.0 |\n| 2022 | 光缆线路 | 341.0 | 5817.0 |\n| 2023 | 移动通信基站 | 92.6 | 1181.4 |\n| 2023 | 4G基站数 | 6.1 | 468.8 |\n| 2023 | 5G基站数 | 106.5 | 338.5 |\n| 2023 | 光缆线路 | 298.0 | 6115.0 |\n| 2024 | 移动通信基站 | 95.0 | 1276.4 |\n| 2024 | 4G基站数 | 5.0 | 473.8 |\n| 2024 | 5G基站数 | 120.0 | 458.5 |\n| 2024 | 光缆线路 | 385.0 | 6500.0 |\n```",
+  "rank_score": 2.3182,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_3",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3db07183"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b27cfb80"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8f679325"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ffee7fc0"
+    },
+    {
+      "src": "AssistantAgent_3",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9f9120a1"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d602f299"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781050467.5095408,
+          1781050467.5695407
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "AssistantAgent_3",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 7
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8571428571428571,
+    "fan_in": 0.8571428571428571,
+    "fan_out": 0.8571428571428571,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.815
+}

@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_094_run5",
+  "task_id": "widesearch_ws_en_094",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 11023,
+  "final_answer": "```markdown\n| Release Year | Title | Genre | Director | Lead Actor/Actress | Total Box Office (billions of KRW) | Total Admissions |\n|--------------|-------|-------|----------|-------------------|-----------------------------------|-----------------|\n| 2010 | Avatar | Sci-Fi | James Cameron | Sam Worthington | 128 | 13,624,328 |\n| 2010 | The Man from Nowhere | Action | Lee Jeong-beom | Won Bin | 62 | 6,282,774 |\n| 2010 | Inception | Sci-Fi | Christopher Nolan | Leonardo DiCaprio | 55 | 5,997,000 |\n| 2011 | Sunny | Drama | Kang Hyung-chul | Yoo Ho-jeong | 74 | 7,362,467 |\n| 2011 | War of the Arrows | Action | Kim Han-min | Park Hae-il | 54 | 5,700,000 |\n| 2011 | The Unjust | Crime | Ryoo Seung-wan | Hwang Jung-min | 41 | 4,500,000 |\n| 2012 | The Thieves | Crime | Choi Dong-hoon | Kim Yoon-seok | 94 | 12,983,330 |\n| 2012 | Masquerade | Drama | Choo Chang-min | Lee Byung-hun | 89 | 12,319,542 |\n| 2012 | A Werewolf Boy | Romance | Jo Sung-hee | Song Joong-ki | 47 | 6,654,000 |\n| 2013 | Miracle in Cell No. 7 | Drama | Lee Hwan-kyung | Ryu Seung-ryong | 91 | 12,811,435 |\n| 2013 | Snowpiercer | Sci-Fi | Bong Joon-ho | Chris Evans | 67 | 9,300,000 |\n| 2013 | The Face Reader | Historical | Han Jae-rim | Song Kang-ho | 66 | 9,134,586 |\n| 2014 | The Admiral: Roaring Currents | Historical | Kim Han-min | Choi Min-sik | 135 | 17,615,437 |\n| 2014 | Ode to My Father | Drama | JK Youn | Hwang Jung-min | 110 | 14,262,498 |\n| 2014 | Miss Granny | Comedy | Hwang Dong-hyuk | Shim Eun-kyung | 62 | 8,658,000 |\n| 2015 | Veteran | Action | Ryoo Seung-wan | Hwang Jung-min | 105 | 13,414,200 |\n| 2015 | The Assassination | Action | Choi Dong-hoon | Jun Ji-hyun | 98 | 12,705,700 |\n| 2015 | Inside Men | Crime | Woo Min-ho | Lee Byung-hun | 91 | 9,126,000 |\n| 2016 | Train to Busan | Horror | Yeon Sang-ho | Gong Yoo | 93 | 11,565,479 |\n| 2016 | Captain America: Civil War | Action | Anthony Russo | Chris Evans | 68 | 8,600,000 |\n| 2016 | The Wailing | Horror | Na Hong-jin | Kwak Do-won | 54 | 6,879,908 |\n| 2017 | Along with the Gods: The Two Worlds | Fantasy | Kim Yong-hwa | Ha Jung-woo | 115 | 14,410,754 |\n| 2017 | A Taxi Driver | Drama | Jang Hoon | Song Kang-ho | 96 | 12,186,684 |\n| 2017 | The Battleship Island | Action | Ryoo Seung-wan | Hwang Jung-min | 52 | 6,592,000 |\n| 2018 | Along with the Gods: The Last 49 Days | Fantasy | Kim Yong-hwa | Ha Jung-woo | 102 | 12,274,996 |\n| 2018 | Bohemian Rhapsody | Music | Bryan Singer | Rami Malek | 80 | 9,900,000 |\n| 2018 | The Great Battle | Historical | Kim Kwang-sik | Zo In-sung | 44 | 5,440,000 |\n| 2019 | Extreme Job | Comedy | Lee Byeong-heon | Ryu Seung-ryong | 139 | 16,265,414 |\n| 2019 | Avengers: Endgame | Action | Anthony Russo | Robert Downey Jr. | 122 | 13,900,000 |\n| 2019 | Parasite | Drama | Bong Joon-ho | Song Kang-ho | 87 | 10,313,087 |\n| 2020 | The Man Standing Next | Drama | Woo Min-ho | Lee Byung-hun | 36 | 4,750,000 |\n| 2020 | Deliver Us from Evil | Action | Hong Won-chan | Hwang Jung-min | 33 | 4,357,000 |\n| 2020 | Peninsula | Horror | Yeon Sang-ho | Gang Dong-won | 29 | 3,812,000 |\n| 2021 | Spider-Man: No Way Home | Action | Jon Watts | Tom Holland | 75 | 7,560,000 |\n| 2021 | Escape from Mogadishu | Action | Ryoo Seung-wan | Kim Yoon-seok | 28 | 3,600,000 |\n| 2021 | The Roundup | Action | Lee Sang-yong | Ma Dong-seok | 69 | 6,880,000 |\n| 2022 | The Roundup | Action | Lee Sang-yong | Ma Dong-seok | 113 | 12,690,000 |\n| 2022 | Avatar: The Way of Water | Sci-Fi | James Cameron | Sam Worthington | 108 | 10,800,000 |\n| 2022 | Hansan: Rising Dragon | Historical | Kim Han-min | Park Hae-il | 72 | 7,260,000 |\n| 2023 | 12.12: The Day | Drama | Kim Sung-su | Hwang Jung-min | 130 | 13,100,000 |\n| 2023 | Elemental | Animation | Peter Sohn | Leah Lewis | 72 | 7,200,000 |\n| 2023 | The First Slam Dunk | Animation | Takehiko Inoue | Subaru Kimura | 48 | 4,800,000 |\n| 2024 | Exhuma | Mystery | Jang Jae-hyun | Choi Min-sik | 119 | 11,900,000 |\n| 2024 | The Roundup: Punishment | Action | Heo Myung-haeng | Ma Dong-seok | 115 | 11,500,000 |\n| 2024 | Inside Out 2 | Animation | Kelsey Mann | Amy Poehler | 87 | 8,700,000 |\n```",
+  "rank_score": 0.2878,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c0f02a4d"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2451d742"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c03e4585"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "878bb0a4"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781021345.802829,
+          1781021345.842829
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6956
+}

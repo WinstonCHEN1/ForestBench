@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_zh_046_run6",
+  "task_id": "widesearch_ws_zh_046",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2882,
+  "final_answer": "```markdown\n| 自治州名称 | 设立时间 | 总面积 | 下辖地区 | 2024年州长姓名 | 州长所属民族 |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| 延边朝鲜族自治州 | 1952年09月03日 | 43329平方公里 | 延吉市、图们市、敦化市、珲春市、龙井市、和龙市、汪清县、安图县 | 洪庆 | 朝鲜族 |\n| 湘西土家族苗族自治州 | 1957年09月20日 | 15462平方公里 | 吉首市、泸溪县、凤凰县、花垣县、保靖县、古丈县、永顺县、龙山县 | 陈华 | 土家族 |\n| 恩施土家族苗族自治州 | 1983年08月19日 | 24061平方公里 | 恩施市、利川市、建始县、巴东县、宣恩县、咸丰县、来凤县、鹤峰县 | 夏锡璠 | 土家族 |\n| 凉山彝族自治州 | 1952年10月01日 | 60423平方公里 | 西昌市、会理市、木里藏族自治县、盐源县、德昌县、会东县、宁南县、普格县、布拖县、金阳县、昭觉县、喜德县、冕宁县、越西县、甘洛县、美姑县、雷波县 | 阿石拉比 | 彝族 |\n| 甘孜藏族自治州 | 1950年11月24日 | 152629平方公里 | 康定市、泸定县、丹巴县、九龙县、雅江县、道孚县、炉霍县、甘孜县、新龙县、德格县、白玉县、石渠县、色达县、理塘县、巴塘县、乡城县、稻城县、得荣县 | 冯发贵 | 藏族 |\n| 阿坝藏族羌族自治州 | 1953年01月01日 | 84242平方公里 | 马尔康市、汶川县、理县、茂县、松潘县、九寨沟县、金川县、小金县、黑水县、壤塘县、阿坝县、若尔盖县、红原县 | 罗振华 | 藏族 |\n| 黔东南苗族侗族自治州 | 1956年07月23日 | 30337平方公里 | 凯里市、黄平县、施秉县、三穗县、镇远县、岑巩县、天柱县、锦屏县、剑河县、台江县、黎平县、榕江县、从江县、雷山县、麻江县、丹寨县 | 杨光杰 | 苗族 |\n| 黔南布依族苗族自治州 | 1956年08月08日 | 26195平方公里 | 都匀市、福泉市、荔波县、贵定县、瓮安县、独山县、平塘县、罗甸县、长顺县、龙里县、惠水县、三都水族自治县 | 向承强 | 苗族 |\n| 黔西南布依族苗族自治州 | 1982年05月01日 | 16804平方公里 | 兴义市、兴仁市、普安县、晴隆县、贞丰县、望谟县、册亨县、安龙县 | 黄兴文 | 布依族 |\n| 西双版纳傣族自治州 | 1953年01月23日 | 19124平方公里 | 景洪市、勐海县、勐腊县 | 刀文 | 傣族 |\n| 德宏傣族景颇族自治州 | 1953年07月24日 | 11526平方公里 | 芒市、瑞丽市、梁河县、盈江县、陇川县 | 卫岗 | 傣族 |\n| 怒江傈僳族自治州 | 1954年08月23日 | 14703平方公里 | 泸水市、福贡县、贡山独龙族怒族自治县、兰坪白族普米族自治县 | 李文辉 | 傈僳族 |\n| 大理白族自治州 | 1956年11月22日 | 29459平方公里 | 大理市、漾濞彝族自治县、祥云县、宾川县、弥渡县、南涧彝族自治县、巍山彝族回族自治县、永平县、云龙县、洱源县、剑川县、鹤庆县 | 陈真永 | 白族 |\n| 迪庆藏族自治州 | 1957年09月13日 |",
+  "rank_score": 2.3516,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_3",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b5b94477"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c298247a"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c298247a"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2441e568"
+    },
+    {
+      "src": "AssistantAgent_3",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fe6f6745"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6d2e7f5b"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781037738.7821288,
+          1781037738.8421288
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "AssistantAgent_3",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 7
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8571428571428571,
+    "fan_in": 0.8571428571428571,
+    "fan_out": 0.8571428571428571,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8959
+}

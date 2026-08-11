@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_en_091_run5",
+  "task_id": "widesearch_ws_en_091",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 4797,
+  "final_answer": "```markdown\n| Time | Product Series | Processor Model | Core Architecture | Manufacturing Process (nm) | Cores | Threads | Core Frequency (GHz) | L2 Cache (MB) | L3 Cache (MB) | Graphics Model | Number of Graphics Cores |\n|------|----------------|-----------------|-------------------|----------------------------|-------|---------|----------------------|---------------|---------------|----------------|--------------------------|\n| 2017 Q1 | Ryzen 1000 | Ryzen 7 1800X | Zen 1 | 14 | 8 | 16 | 3.6 | 4 | 16 | None | 0 |\n| 2017 Q1 | Ryzen 1000 | Ryzen 7 1700 | Zen 1 | 14 | 8 | 16 | 3.0 | 4 | 16 | None | 0 |\n| 2017 Q2 | Ryzen 1000 | Ryzen 5 1600 | Zen 1 | 14 | 6 | 12 | 3.2 | 3 | 16 | None | 0 |\n| 2018 Q2 | Ryzen 2000 | Ryzen 7 2700X | Zen+ | 12 | 8 | 16 | 3.7 | 4 | 16 | None | 0 |\n| 2018 Q2 | Ryzen 2000 | Ryzen 5 2600 | Zen+ | 12 | 6 | 12 | 3.4 | 3 | 16 | None | 0 |\n| 2019 Q2 | Ryzen 3000 | Ryzen 7 3700X | Zen 2 | 7 | 8 | 16 | 3.6 | 4 | 32 | None | 0 |\n| 2019 Q2 | Ryzen 3000 | Ryzen 5 3600 | Zen 2 | 7 | 6 | 12 | 3.6 | 3 | 32 | None | 0 |\n| 2019 Q3 | Ryzen 3000 G | Ryzen 5 3400G | Zen+ | 12 | 4 | 8 | 3.7 | 2 | 4 | Radeon RX Vega 11 | 11 |\n| 2020 Q2 | Ryzen 4000 G | Ryzen 7 4700G | Zen 2 | 7 | 8 | 16 | 3.6 | 4 | 8 | Radeon Graphics (Vega 8) | 8 |\n| 2020 Q4 | Ryzen 5000 | Ryzen 7 5800X | Zen 3 | 7 | 8 | 16 | 3.8 | 4 | 32 | None | 0 |\n| 2020 Q4 | Ryzen 5000 | Ryzen 5 5600X | Zen 3 | 7 | 6 | 12 | 3.7 | 3 | 32 | None | 0 |\n| 2021 Q2 | Ryzen 5000 G | Ryzen 7 5700G | Zen 3 | 7 | 8 | 16 | 3.8 | 4 | 16 | Radeon Graphics (Vega 8) | 8 |\n| 2021 Q2 | Ryzen 5000 G | Ryzen 5 5600G | Zen 3 | 7 | 6 | 12 | 3.9 | 3 | 16 | Radeon Graphics (Vega 7) | 7 |\n| 2022 Q3 | Ryzen 7000 | Ryzen 7 7700X | Zen 4 | 5 | 8 | 16 | 4.5 | 8 | 32 | Radeon Graphics (RDNA2) | 2 |\n| 2022 Q3 | Ryzen 7000 | Ryzen 5 7600X | Zen 4 | 5 | 6 | 12 | 4.7 | 6 | 32 | Radeon Graphics (RDNA2) | 2 |\n| 2023 Q1 | Ryzen 7000 X3D | Ryzen 7 7800X3D | Zen 4 | 5 | 8 | 16 | 4.2 | 8 | 96 | Radeon Graphics (RDNA2) | 2 |\n| 2023 Q1 | Ryzen 7000 | Ryzen 9 7950X | Zen 4 | 5 | 16 | 32 | 4.5 | 16 | 64 | Radeon Graphics (RDNA2) | 2 |\n```",
+  "rank_score": 0.2408,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "094f7c2d"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "570016d6"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "bd59fe30"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "38ca05c5"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ddda37d0"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781020230.9744773,
+          1781020231.0244772
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6703
+}

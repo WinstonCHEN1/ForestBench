@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_053_run0",
+  "task_id": "widesearch_ws_en_053",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2941,
+  "final_answer": "a | FBR (BN-800) | 789 | 2006 | 2015-12-10 | 2016-10-31 | Operational |\n| Kudankulam-1 | India | PWR (VVER-1000) | 932 | 2002 | 2013-10-22 | 2014-12-31 | Operational |\n| Kudankulam-2 | India | PWR (VVER-1000) | 932 | 2002 | 2016-08-29 | 2017-03-31 | Operational |\n| Kakrapar-3 | India | PHWR (IPHWR-700) | 630 | 2010 | 2023-01-10 | 2023-06-30 | Operational |\n| Kakrapar-4 | India | PHWR (IPHWR-700) | 630 | 2010 | 2024-02-20 | 2024-06-30 | Operational |\n| Rajasthan-7 | India | PHWR (IPHWR-700) | 630",
+  "rank_score": 0.2979,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781010708.8335202,
+          1781010708.8335202
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

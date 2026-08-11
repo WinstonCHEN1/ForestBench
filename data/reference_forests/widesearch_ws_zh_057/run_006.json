@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_zh_057_run6",
+  "task_id": "widesearch_ws_zh_057",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2887,
+  "final_answer": "常务委员会 | 无效 | 2025/04/03 | 无章，共1条 |\n| 四川省人民代表大会常务委员会关于废止《四川省〈中华人民共和国村民委员会组织法〉实施办法》的决定 | 四川省人民代表大会常务委员会 | 无效 | 2025/04/03 | 无章，共1条 |\n| 四川省人民代表大会常务委员会关于废止《四川省〈中华人民共和国城市居民委员会组织法〉实施办法》的决定 | 四川省人民代表大会常务委员会 | 无效 | 2025/04/03 | 无章，共1条 |\n| 四川省人民代表大会常务委员会关于废止《四川省〈中华人民共和国工会法〉实施办法》的决定 | 四川省人民代表大会常务委员会 | 无效 | 2025/04/03 | 无章，共1条 |\n| 四川省人民代表大会常务委员会关于废止《四川省〈中华人民共和国红十字会法〉实施办法》的决定 | 四川省人民代表大会常务委员会 | 无效 | 2025/04/03 | 无章，共1条 |\n| 四川省人民代表大会常务委员会关于废止《四川省〈中华人民共和国慈善法〉实施办法》的决定 | 四川省人民代表大会常务委员会 | 无效 | 2025/04/03 | 无章，共1",
+  "rank_score": 0.4073,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "64c76abd"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "24bd6e88"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6e040a0b"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d1906f8b"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781041303.4658988,
+          1781041303.5058987
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.9048
+}

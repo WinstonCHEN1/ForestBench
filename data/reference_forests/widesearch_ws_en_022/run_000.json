@@ -1,0 +1,55 @@
+{
+  "graph_id": "widesearch_ws_en_022_run0",
+  "task_id": "widesearch_ws_en_022",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2823,
+  "final_answer": "```markdown\n| Category | Rank | Title | Singer | Language | Songwriter(s) | Producer(s) | Release Date |\n|----------|------|-------|--------|----------|---------------|-------------|--------------|\n| Global | 1 | Espresso | Sabrina Carpenter | English | Sabrina Carpenter, Amy Allen, Julian Bunetta, Steph Jones | Julian Bunetta | 2024/04/11 |\n| Global | 2 | Too Sweet | Hozier | English | Hozier, Daniel Tannenbaum, Peter Gonzales, Tyler Reese | Hozier, Daniel Tannenbaum, Peter Gonzales | 2024/03/22 |\n| Global | 3 | Beautiful Things | Benson Boone | English | Benson Boone, Jack LaFrantz, Evan Blair | Evan Blair | 2024/01/18 |\n| Global | 4 | Lose Control | Teddy Swims | English | Teddy Swims, Julian Bunetta, John Ryan, Ammo | Julian Bunetta, John Ryan | 2023/06/23 |\n| Global | 5 | End of Beginning | Djo | English | Djo, Adam Thein | Djo, Adam Thein | 2022/09/16 |\n| Global | 6 | One Of The Girls | The Weeknd, JENNIE, Lily-Rose Depp | English | The Weeknd, JENNIE, Lily-Rose Depp, Mike Dean, Sage Skolfield | Mike Dean, Sage Skolfield | 2023/12/07 |\n| Global | 7 | Cruel Summer | Taylor Swift | English | Taylor Swift, Jack Antonoff, St. Vincent | Jack Antonoff, Taylor Swift | 2019/08/23 |\n| Global | 8 | I Remember Everything | Zach Bryan ft. Kacey Musgraves | English | Zach Bryan, Kacey Musgraves | Zach Bryan | 2023/08/25 |\n| Global | 9 | Greedy | Tate McRae | English | Tate McRae, Amy Allen, Jasper Harris, Ryan Tedder | Jasper Harris, Ryan Tedder | 2023/09/15 |\n| Global | 10 | We Can't Be Friends (Wait for Your Love) | Ariana Grande | English | Ariana Grande, Max Martin, Ilya | Max Martin, Ilya | 2024/03/08 |\n| US | 1 | A Bar Song (Tipsy) | Shaboozey | English | Shaboozey, Sean Cook, Nevin Sastry | Sean Cook, Nevin Sastry | 2024/04/12 |\n| US | 2 | I Had Some Help | Post Malone ft. Morgan Wallen | English | Post Malone, Morgan Wallen, Louis Bell, Charlie Handsome | Louis Bell, Charlie Handsome | 2024/05/10 |\n| US | 3 | Lose Control | Teddy Swims | English | Teddy Swims, Julian Bunetta, John Ryan, Ammo | Julian Bunetta, John Ryan | 2023/06/23 |\n| US | 4 | Beautiful Things | Benson Boone | English | Benson Boone, Jack LaFrantz, Evan Blair | Evan Blair | 2024/01/18 |\n| US | 5 | Espresso | Sabrina Carpenter | English | Sabrina Carpenter, Amy Allen, Julian Bunetta, Steph Jones | Julian Bunetta | 2024/04/11 |\n| US | 6 | Too Sweet | Hozier | English | Hozier, Daniel Tannenbaum, Peter Gonzales, Tyler Reese | Hozier, Daniel Tannenbaum, Peter Gonzales | 2024/03/22 |\n| US | 7 | Cruel Summer | Taylor Swift | English | Taylor Swift, Jack Antonoff, St. Vincent | Jack Antonoff, Taylor Swift | 2019/08/23 |\n| US | 8 | Not Like Us | Kendrick Lamar | English | Kendrick Lamar, DJ Mustard, Sounwave | DJ Mustard, Sounwave | 2024/05/04 |\n| US | 9 | End of Beginning | Djo | English | Djo, Adam Thein | Djo, Adam Thein | 2022/09/16 |\n| US | 10 | Greedy | Tate McRae | English | Tate McRae, Amy Allen, Jasper Harris, Ryan Tedder | Jasper Harris, Ryan Tedder | 2023/09/15 |\n```",
+  "rank_score": 0.2927,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 21,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781002972.9214706,
+          1781002973.0314705
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781002973.0314705,
+          1781002973.1214707
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 2,
+    "parallelism_factor": 0.5
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 0.5,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

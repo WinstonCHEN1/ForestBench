@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_zh_034_run1",
+  "task_id": "widesearch_ws_zh_034",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3574,
+  "final_answer": "```markdown\n| 公司名称 | 股票代码 | 上市日期 | 上市板块 | 首发价格（元/股） | 募集资金总额（元） | 主营业务 | 2024营业收入（元） | 2024归母净利润（元） | 2024毛利率 | 2024研发费用（元） |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| 海昇药业 | 870656 | 2024年2月2日 | 北京证券交易所 | 19.90 | 398,000,000 | 从事原料药及医药中间体的研发、生产和销售 | 202,304,972.84 | 49,835,578.15 | 51.73% | 12,858,472.21 |\n| 小方制药 | 603207 | 2024年8月26日 | 上海证券交易所主板 | 12.47 | 498,800,000 | 外用药的研发、生产和销售 | 477,131,182.73 | 150,332,133.76 | 59.60% | 23,046,318.53 |\n| 益诺思 | 688710 | 2024年9月3日 | 上海证券交易所科创板 | 19.06 | 671,456,000 | 提供生物医药非临床研究服务为主的CRO | 1,038,347,706.59 | 129,445,831.97 | 37.75% | 55,142,068.53 |\n| 爱迪特 | 301580 | 2024年6月26日 | 深圳证券交易所创业板 | 44.95 | 855,000,000 | 口腔修复材料及数字化设备的研发、生产和销售 | 681,940,454.29 | 143,801,839.27 | 52.93% | 51,613,068.14 |\n| 健尔康 | 603205 | 2024年11月7日 | 上海证券交易所主板 | 14.80 | 444,000,000 | 医用敷料等一次性医疗器械及消毒卫生用品的研发、生产和销售 | 840,361,965.96 | 117,422,043.24 | 26.25% | 31,496,996.87 |\n```",
+  "rank_score": 2.1501,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3f5eb595"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cfeb5d8d"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ab8ab27c"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781034209.7094147,
+          1781034209.7694147
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8015
+}

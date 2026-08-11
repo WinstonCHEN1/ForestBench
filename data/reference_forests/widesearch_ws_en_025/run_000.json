@@ -1,0 +1,55 @@
+{
+  "graph_id": "widesearch_ws_en_025_run0",
+  "task_id": "widesearch_ws_en_025",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1453,
+  "final_answer": "```markdown\n| Clinic | County | Full Address | Phone Number | Saturday Operation Hours |\n|--------|--------|--------------|--------------|--------------------------|\n| Planned Parenthood - Fresno Health Center | Fresno | 701 E Shaw Ave, Fresno, CA 93710 | (559) 222-3048 | 9:00 AM – 1:00 PM |\n| Planned Parenthood - Visalia Health Center | Tulare | 1920 E Main St, Visalia, CA 93292 | (559) 732-4025 | 9:00 AM – 1:00 PM |\n| Planned Parenthood - Madera Health Center | Madera | 14277 Road 28, Madera, CA 93638 | (559) 675-0200 | Closed |\n| Planned Parenthood - Merced Health Center | Merced | 315 W 18th St, Merced, CA 95340 | (209) 383-2411 | 9:00 AM – 1:00 PM |\n| Women’s Health Specialists - Fresno | Fresno | 6755 N Cedar Ave, Fresno, CA 93710 | (559) 325-1000 | 8:00 AM – 12:00 PM |\n```",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 13,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781009558.938834,
+          1781009559.0488338
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781009559.0488338,
+          1781009559.0588338
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 2,
+    "parallelism_factor": 0.5
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 0.5,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

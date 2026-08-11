@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_zh_096_run9",
+  "task_id": "widesearch_ws_zh_096",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3407,
+  "final_answer": "```markdown\n| 电影名称 | 导演 | 上映年份 | 梁朝伟通过该电影所获奖项 |\n| :--- | :--- | :--- | :--- |\n| 花样年华 | 王家卫 | 2000 | 戛纳电影节最佳男演员、香港电影金像奖最佳男主角 |\n| 东京攻略 | 马楚成 | 2000 | - |\n| 侠骨仁心 | 邓特希 | 2000 | - |\n| 同居蜜友 | 马伟豪 | 2001 | - |\n| 有情饮水饱 | 王晶 | 2001 | - |\n| 天下无双 | 刘镇伟 | 2002 | - |\n| 无间道 | 刘伟强、麦兆辉 | 2002 | 香港电影金像奖最佳男主角 |\n| 英雄 | 张艺谋 | 2002 | - |\n| 行运超人 | 谷德昭 | 2003 | - |\n| 无间道Ⅲ：终极无间 | 刘伟强、麦兆辉 | 2003 | 香港电影金像奖最佳男主角 |\n| 2046 | 王家卫 | 2004 | 香港电影金像奖最佳男主角 |\n| 韩城攻略 | 马楚成 | 2005 | - |\n| 伤城 | 刘伟强、麦兆辉 | 2006 | - |\n| 色，戒 | 李安 | 2007 | - |\n| 赤壁 | 吴宇森 | 2008 | - |\n| 赤壁：决战天下 | 吴宇森 | 2009 | - |\n| 大魔术师 | 尔冬升 | 2011 | - |\n| 听风者 | 麦兆辉、庄文强 | 2012 | - |\n| 一代宗师 | 王家卫 | 2013 | 香港电影金像奖最佳男主角 |\n| 摆渡人 | 张嘉佳 | 2016 | - |\n| 捉妖记2 | 许诚毅 | 2018 | - |\n| 欧洲攻略 | 马楚成 | 2018 | - |\n| 风再起时 | 翁子光 | 2023 | - |\n| 无名 | 程耳 | 2023 | - |\n| 金手指 | 庄文强 | 2023 | - |\n```",
+  "rank_score": 2.1103,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "ScEnsemble",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "218a6157"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d4b67b57"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d4b67b57"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_2",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d4b67b57"
+    },
+    {
+      "src": "Programmer_0",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e660237c"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "ScEnsemble",
+      "edge_type": "message",
+      "weight": 3.0,
+      "content_hash": "b9b3d857"
+    },
+    {
+      "src": "Programmer_1",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e660237c"
+    },
+    {
+      "src": "Programmer_2",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e660237c"
+    },
+    {
+      "src": "ScEnsemble",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "44109b6f"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781050970.1596134,
+          1781050970.2596133
+        ],
+        "agents": [
+          "Custom",
+          "Programmer_0",
+          "Programmer_1",
+          "Programmer_2",
+          "Reviewer",
+          "ScEnsemble",
+          "User"
+        ],
+        "events": 7
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.2857142857142858,
+    "fan_in": 1.2857142857142858,
+    "fan_out": 1.2857142857142858,
+    "redundancy": 0.3789726808509334,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6259
+}

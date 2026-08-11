@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_082_run1",
+  "task_id": "widesearch_ws_en_082",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 12448,
+  "final_answer": "```markdown\n| Name | Nationality | Year of Birth | Year Turned Pro | Tournament | Year of Participation | Result |\n|------|-------------|---------------|-----------------|------------|----------------------|--------|\n| Choi Jeong | South Korea | 1996 | 2010 | Hossan Cup (World Women's Go Championship) | 2020 | Winner |\n| Choi Jeong | South Korea | 1996 | 2010 | Hossan Cup (World Women's Go Championship) | 2021 | Winner |\n| Choi Jeong | South Korea | 1996 | 2010 | Hossan Cup (World Women's Go Championship) | 2023 | Winner |\n| Choi Jeong | South Korea | 1996 | 2010 | Wu Qingyuan Cup | 2021 | Winner |\n| Choi Jeong | South Korea | 1996 | 2010 | Wu Qingyuan Cup | 2023 | Winner |\n| Choi Jeong | South Korea | 1996 | 2010 | Senko Cup | 2020 | Winner |\n| Choi Jeong | South Korea | 1996 | 2010 | Senko Cup | 2021 | Winner |\n| Choi Jeong | South Korea | 1996 | 2010 | Senko Cup | 2023 | Winner |\n| Choi Jeong | South Korea | 1996 | 2010 | Go Seigen Cup | 2023 | Winner |\n| Choi Jeong | South Korea | 1996 | 2010 | Samsung Fire Cup (open) | 2022 | Semifinalist (Top 4) |\n| Choi Jeong | South Korea | 1996 | 2010 | Mlily Cup (open) | 2023 | Semifinalist (Top 4) |\n| Choi Jeong | South Korea | 1996 | 2010 | Asian Games Women's Team | 2023 | Gold medal (Top 1) |\n| Yu Zhiying | China | 1997 | 2013 | Hossan Cup (World Women's Go Championship) | 2020 | Runner-up |\n| Yu Zhiying | China | 1997 | 2013 | Hossan Cup (World Women's Go Championship) | 2023 | Runner-up |\n| Yu Zhiying | China | 1997 | 2013 | Wu Qingyuan Cup | 2021 | Runner-up |\n| Yu Zhiying | China | 1997 | 2013 | Wu Qingyuan Cup | 2022 | Runner-up |\n| Yu Zhiying | China | 1997 | 2013 | Senko Cup | 2021 | Runner-up |\n| Yu Zhiying | China | 1997 | 2013 | Asian Games Women's Team | 2023 | Silver medal (Top 2) |\n| Yu Zhiying | China | 1997 | 2013 | World Women's Team Championship | 2023 | Winner (Team) |\n| Wu Yiming | China | 2002 | 2018 | Wu Qingyuan Cup | 2024 | Winner |\n| Wu Yiming | China | 2002 | 2018 | Asian Games Women's Team | 2023 | Silver medal (Top 2) |\n| Wu Yiming | China | 2002 | 2018 | World Women's Team Championship | 2023 | Winner (Team) |\n| Kim Eun-ji | South Korea | 2000 | 2016 | Hossan Cup (World Women's Go Championship) | 2024 | Runner-up |\n| Kim Eun-ji | South Korea | 2000 | 2016 | Asian Games Women's Team | 2023 | Gold medal (Top 1) |\n| Kim Eun-ji | South Korea | 2000 | 2016 | World Women's Go Championship | 2023 | Winner |\n| Kim Eun-ji | South Korea | 2000 | 2016 | Wu Qingyuan Cup | 2022 | Semifinalist (Top 4) |\n| Oh Yoo-jin | South Korea | 2001 | 2016 | World Women's Go Championship | 2022 | Winner |\n| Oh Yoo-jin | South Korea | 2001 | 2016 | Wu Qingyuan Cup | 2021 | Semifinalist (Top 4) |\n| Fujisawa Rina | Japan | 1998 | 2012 | World Women's Go Championship | 2020 | Semifinalist (Top 4) |\n| Fujisawa Rina | Japan | 1998 | 2012 | World Women's Team Championship | 2020 | 3rd place (Top 4) |\n```",
+  "rank_score": 0.1677,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "41015e42"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "719f3049"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "39960ace"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a0b19a02"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781018111.434924,
+          1781018111.5149238
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6528
+}

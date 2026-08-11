@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_062_run1",
+  "task_id": "widesearch_ws_en_062",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 15831,
+  "final_answer": "```markdown\n| University | Founding Year | Governing Body | Official Website Address | 2025 UK Guardian Rankings | 2026 QS World Rankings |\n|---|---|---|---|---|---|\n| University of Birmingham | 1900 | University Council | https://www.birmingham.ac.uk/ | 36 | 80 |\n| University of Bristol | 1909 | University Council | https://www.bristol.ac.uk/ | 16 | 54 |\n| University of Cambridge | 1209 | University Council, Regent House | https://www.cam.ac.uk/ | 1 | 5 |\n| Cardiff University | 1883 | University Council | https://www.cardiff.ac.uk/ | 46 | 186 |\n| Durham University | 1832 | University Council | https://www.durham.ac.uk/ | 7 | 89 |\n| University of Edinburgh | 1582 | University Court | https://www.ed.ac.uk/ | 12 | 27 |\n| University of Exeter | 1955 | University Council | https://www.exeter.ac.uk/ | 21 | 169 |\n| University of Glasgow | 1451 | University Court | https://www.gla.ac.uk/ | 11 | 78 |\n| Imperial College London | 1907 | University Council | https://www.imperial.ac.uk/ | 4 | 2 |\n| King's College London | 1829 | University Council | https://www.kcl.ac.uk/ | 22 | 40 |\n| University of Leeds | 1904 | University Council | https://www.leeds.ac.uk/ | 24 | 82 |\n| University of Liverpool | 1881 | University Council | https://www.liverpool.ac.uk/ | 29 | 165 |\n| London School of Economics and Political Science | 1895 | University Council | https://www.lse.ac.uk/ | 4 | 50 |\n| University of Manchester | 2004 | University Council | https://www.manchester.ac.uk/ | 13 | 34 |\n| Newcastle University | 1963 | University Council | https://www.ncl.ac.uk/ | 30 | 110 |\n| University of Nottingham | 1948 | University Council | https://www.nottingham.ac.uk/ | 49 | 108 |\n| University of Oxford | 1096 | University Council, Congregation | https://www.ox.ac.uk/ | 2 | 3 |\n| Queen Mary University of London | 1887 | University Council | https://www.qmul.ac.uk/ | 56 | 120 |\n| Queen's University Belfast | 1845 | University Council | https://www.qub.ac.uk/ | 44 | 206 |\n| University of Sheffield | 1905 | University Council | https://www.sheffield.ac.uk/ | 18 | 105 |\n| University of Southampton | 1952 | University Council | https://www.southampton.ac.uk/ | 48 | 80 |\n| University College London | 1826 | University Council | https://www.ucl.ac.uk/ | 8 | 9 |\n| University of Warwick | 1965 | University Council | https://www.warwick.ac.uk/ | 9 | 69 |\n| University of York | 1963 | University Council | https://www.york.ac.uk/ | 17 | 184 |\n```",
+  "rank_score": 0.144,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b21a7c1d"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a340f806"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b97b4887"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4c5e4a82"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781013511.0643582,
+          1781013511.1443582
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6179
+}

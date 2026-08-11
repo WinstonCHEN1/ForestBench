@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_en_090_run6",
+  "task_id": "widesearch_ws_en_090",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3686,
+  "final_answer": "```markdown\n| model name | company | context window | AIME 2025 | SWE-bench Verified | TAU-bench-Airline | Tau-bench-Retail |\n|---|---|---|---|---|---|---|\n| Gemini-2.5-Pro (thinking) | Google | 1M | 84.0 | 63.8 | NA | NA |\n| Gemini-2.5-Pro (non-thinking) | Google | 1M | NA | NA | NA | NA |\n| Gemini-2.5-Flash (thinking) | Google | 1M | 73.3 | NA | NA | NA |\n| Gemini-2.5-Flash (non-thinking) | Google | 1M | NA | NA | NA | NA |\n| Gemini-2.5-Flash-Lite (thinking) | Google | 1M | NA | NA | NA | NA |\n| Gemini-2.5-Flash-Lite (non-thinking) | Google | 1M | NA | NA | NA | NA |\n| Claude-3.7-Sonnet | Anthropic | 200K | 71.0 | 49.0 | NA | NA |\n| Claude-3.5-Haiku | Anthropic | 200K | NA | NA | NA | NA |\n| O3 | OpenAI | 200K | 87.3 | 71.7 | NA | NA |\n| O3-Mini | OpenAI | 200K | 86.0 | 60.0 | NA | NA |\n| O4-Mini | OpenAI | NA | NA | NA | NA | NA |\n| Doubao-1.5-Thinking | ByteDance | 128K | 78.2 | 42.0 | NA | NA |\n| Doubao-1.6-Thinking | ByteDance | 128K | 82.0 | 48.0 | NA | NA |\n| DeepSeek-V3 | DeepSeek | 128K | 39.2 | 42.0 | NA | NA |\n| DeepSeek-R1 | DeepSeek | 128K | 79.8 | 49.2 | NA | NA |\n```",
+  "rank_score": 2.2782,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "58aabc78"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b0fea158"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7a1bddc8"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "554afb05"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "54c812f4"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781020470.85849,
+          1781020470.90849
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6536
+}

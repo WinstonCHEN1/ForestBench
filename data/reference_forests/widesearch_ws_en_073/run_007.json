@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_en_073_run7",
+  "task_id": "widesearch_ws_en_073",
+  "run_idx": 7,
+  "system": "metagpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 8829,
+  "final_answer": "```markdown\n| Product Series | Product Name | Chip Name | Release Date | Bus Interface | Memory Capacity | Memory Type | Memory Bit Width | Core Frequency | Memory Frequency |\n|---|---|---|---|---|---|---|---|---|---|\n| NV1 Series | NV1 | NV1 | Sep 30th, 1995 | PCI | 2 MB | EDO DRAM | 64-bit | 75 MHz | 75 MHz |\n| RIVA 128 Series | RIVA 128 | NV3 | Aug 1st, 1997 | AGP 2x | 4 MB | SDRAM | 128-bit | 100 MHz | 100 MHz |\n| RIVA TNT Series | RIVA TNT | NV4 | Jun 15th, 1998 | AGP 2x | 16 MB | SDRAM | 128-bit | 90 MHz | 110 MHz |\n| RIVA TNT2 Series | RIVA TNT2 | NV5 | Mar 29th, 1999 | AGP 4x | 32 MB | SDRAM | 128-bit | 125 MHz | 150 MHz |\n| RIVA TNT2 Series | RIVA TNT2 Ultra | NV5 | Mar 29th, 1999 | AGP 4x | 32 MB | SDRAM | 128-bit | 150 MHz | 183 MHz |\n| GeForce 256 | GeForce 256 | NV10 | Oct 11th, 1999 | AGP 4x | 32 MB | SDRAM | 128-bit | 120 MHz | 150 MHz |\n| GeForce 2 Series | GeForce 2 GTS | NV15 | Apr 26th, 2000 | AGP 4x | 32 MB | DDR | 128-bit | 200 MHz | 333 MHz |\n| GeForce 2 Series | GeForce 2 Ultra | NV15 | Aug 14th, 2000 | AGP 4x | 64 MB | DDR | 128-bit | 250 MHz | 460 MHz |\n| GeForce 3 Series | GeForce 3 | NV20 | Feb 27th, 2001 | AGP 4x | 64 MB | DDR | 128-bit | 200 MHz | 460 MHz |\n| GeForce 4 Series | GeForce 4 Ti 4600 | NV25 | Feb 6th, 2002 | AGP 4x | 128 MB | DDR | 128-bit | 300 MHz | 650 MHz |\n| GeForce 4 Series | GeForce 4 MX 440 | NV17 | Feb 6th, 2002 | AGP 8x | 64 MB | DDR | 128-bit | 270 MHz | 400 MHz |\n| GeForce FX Series | GeForce FX 5800 Ultra | NV30 | Jan 27th, 2003 | AGP 8x | 128 MB | DDR2 | 128-bit | 500 MHz | 1000 MHz |\n| GeForce FX Series | GeForce FX 5900 Ultra | NV35 | May 12th, 2003 | AGP 8x | 256 MB | DDR | 256-bit | 450 MHz | 850 MHz |\n| GeForce 6 Series | GeForce 6800 Ultra | NV40 | Apr 14th, 2004 | AGP 8x | 256 MB | GDDR3 | 256-bit | 400 MHz | 1100 MHz |\n| GeForce 6 Series | GeForce 6600 GT | NV43 | Aug 12th, 2004 | PCIe x16 | 128 MB | GDDR3 | 128-bit | 500 MHz | 1000 MHz |\n| GeForce 7 Series | GeForce 7800 GTX | G70 | Jun 22nd, 2005 | PCIe x16 | 256 MB | GDDR3 | 256-bit | 430 MHz | 1200 MHz |\n| GeForce 7 Series | GeForce 7900 GTX | G71 | Mar 9th, 2006 | PCIe x16 | 512 MB | GDDR3 | 256-bit | 650 MHz | 1600 MHz |\n| GeForce 8 Series | GeForce 8800 GTX | G80 | Nov 8th, 2006 | PCIe x16 | 768 MB | GDDR3 | 384-bit | 575 MHz | 1800 MHz |\n| GeForce 8 Series | GeForce 8800 GT | G92 | Oct 29th, 2007 | PCIe 2.0 x16 | 512 MB | GDDR3 | 256-bit | 600 MHz | 1800 MHz |\n| GeForce 9 Series | GeForce 9800 GTX | G92 | Apr 1st, 2008 | PCIe 2.0 x16 | 512 MB | GDDR3 | 256-bit | 675 MHz | 2200 MHz |\n| GeForce 9 Series | GeForce 9600 GT | G94 | Feb 21st, 2008 | PCIe 2.0 x16 | 512 MB | GDDR3 | 256-bit | 650 MHz | 1800 MHz |\n| GeForce 200 Series | GeForce GTX 280 | GT200 | Jun 16th, 2008 | PCIe 2.0 x16 | 1 GB | GDDR3 | 512-bit | 602 MHz | 2214 MHz |\n| GeForce 200 Series | GeForce GTX 260 | GT200 | Jun 16th, 2008 | PCIe 2.0 x16 | 896 MB | GDDR3 | 448-bit | 576 MHz | 1998 MHz |\n| GeForce 300 Series | GeForce GT 340 | GT215 | Feb 1st, 2010 | PCIe 2.0 x16 | 1 GB | GDDR3 | 128-bit | 550 MHz | 1700 MHz |\n| GeForce 400 Series | GeForce GTX 480 | GF100 | Mar 26th, 2010 | PCIe 2.0 x16 | 1.5 GB | GDDR5 | 384-bit | 700 MHz | 3696 MHz |\n| GeForce 400 Series | GeForce GTX 460 | GF104 | Jul 12th, 2010 | PCIe 2.0 x16 | 1 GB | GDDR5 | 256-bit | 675 MHz | 3600 MHz |\n| GeForce 500 Series | GeForce GTX 580 | GF110 | Nov 9th, 2010 | PCIe 2.0 x16 | 1.5 GB | GDDR5 | 384-bit | 772 MHz | 4008 MHz |\n| GeForce 500 Series | GeForce GTX 560 Ti | GF114 | Jan 25th, 2011 | PCIe 2.0 x16 | 1 GB | GDDR5 | 256-bit | 822 MHz | 4008 MHz |\n| GeForce 600 Series | GeForce GTX 680 | GK104 | Mar 22nd, 2012 | PCIe 3.0 x16 | 2 GB | GDDR5 | 256-bit | 1006 MHz | 6008 MHz |\n| GeForce 600 Series | GeForce GTX 660 Ti | GK104 | Aug 16th, 2012 | PCIe 3.0 x16 | 2 GB | GDDR5 | 192-bit | 915 MHz | 6008 MHz |\n| GeForce 700 Series | GeForce GTX 780 Ti | GK110 | Nov 7th, 2013 | PCIe 3.0 x16 | 3 GB | GDDR5 | 384-bit | 875 MHz | 7000 MHz |\n| GeForce 700 Series | GeForce GTX 770 | GK104 | May 30th, 2013 | PCIe 3.0 x16 | 2 GB | GDDR5 | 256-bit | 1046 MHz | 7010 MHz |\n| GeForce 900 Series | GeForce GTX 980 | GM204 | Sep 19th, 2014 | PCIe 3.0 x16 | 4 GB | GDDR5 | 256-bit | 1126 MHz | 7010 MHz |\n| GeForce 900 Series | GeForce GTX 970 | GM204 | Sep 19th, 2014 | PCIe 3.0 x16 | 4 GB | GDDR5 | 256-bit | 1050 MHz | 7010 MHz |\n| GeForce 10 Series | GeForce GTX 1080 Ti | GP102 | Mar 10th, 2017 | PCIe 3.0 x16 | 11 GB | GDDR5X | 352-bit | 1481 MHz | 11016 MHz |\n| GeForce 10 Series | GeForce GTX 1080 | GP104 | May 27th, 2016 | PCIe 3.0 x16 | 8 GB | GDDR5X | 256-bit | 1607 MHz | 10008 MHz |\n| GeForce 10 Series | GeForce GTX 1070 | GP104 | Jun 10th, 2016 | PCIe 3.0 x16 | 8 GB | GDDR5 | 256-bit | 1506 MHz | 8008 MHz |\n| GeForce 10 Series | GeForce GTX 1060 6GB | GP106 | Jul 19th, 2016 | PCIe 3.0 x16 | 6 GB | GDDR5 | 192-bit | 1506 MHz | 8008 MHz |\n| GeForce 16 Series | GeForce GTX 1660 Ti | TU116 | Feb 22nd, 2019 | PCIe 3.0 x16 | 6 GB | GDDR6 | 192-bit | 1500 MHz | 12000 MHz |\n| GeForce 16 Series | GeForce GTX 1660 | TU116 | Mar 14th, 2019 | PCIe 3.0 x16 | 6 GB | GDDR5 | 192-bit | 1530 MHz | 8000 MHz |\n| GeForce 20 Series | GeForce RTX 2080 Ti | TU102 | Sep 20th, 2018 | PCIe 3.0 x16 | 11 GB | GDDR6 | 352-bit | 1350 MHz | 14000 MHz |\n| GeForce 20 Series | GeForce RTX 2080 | TU104 | Sep 20th, 2018 | PCIe 3.0 x16 | 8 GB | GDDR6 | 256-bit | 1515 MHz | 14000 MHz |\n| GeForce 20 Series | GeForce RTX 2070 | TU106 | Oct 17th, 2018 | PCIe 3.0 x16 | 8 GB | GDDR6 | 256-bit | 1410 MHz | 14000 MHz |\n| GeForce 20 Series | GeForce RTX 2060 | TU106 | Jan 15th, 2019 | PCIe 3.0 x16 | 6 GB | GDDR6 | 192-bit | 1365 MHz | 14000 MHz |\n| GeForce 30 Series | GeForce RTX 3090 | GA102 | Sep 24th, 2020 | PCIe 4.0 x16 | 24 GB | GDDR6X | 384-bit | 1395 MHz | 19500 MHz |\n| GeForce 30 Series | GeForce RTX 3080 | GA102 | Sep 17th, 2020 | PCIe 4.0 x16 | 10 GB | GDDR6X | 320-bit | 1440 MHz | 19000 MHz |\n| GeForce 30 Series | GeForce RTX 3070 | GA104 | Oct 29th, 2020 | PCIe 4.0 x16 | 8 GB | GDDR6 | 256-bit | 1500 MHz | 14000 MHz |\n| GeForce 30 Series | GeForce RTX 3060 Ti | GA104 | Dec 2nd, 2020 | PCIe 4.0 x16 | 8 GB | GDDR6 | 256-bit | 1410 MHz | 14000 MHz |\n| GeForce 30 Series | GeForce RTX 3060 | GA106 | Feb 25th, 2021 | PCIe 4.0 x16 | 12 GB | GDDR6 | 192-bit | 1320 MHz | 15000 MHz |\n| GeForce 40 Series | GeForce RTX 4090 | AD102 | Oct 12th, 2022 | PCIe 4.0 x16 | 24 GB | GDDR6X | 384-bit | 2235 MHz | 21000 MHz |\n| GeForce 40 Series | GeForce RTX 4080 | AD103 | Nov 16th, 2022 | PCIe 4.0 x16 | 16 GB | GDDR6X | 256-bit | 2205 MHz | 22400 MHz |\n| GeForce 40 Series | GeForce RTX 4070 Ti | AD104 | Jan 5th, 2023 | PCIe 4.0 x16 | 12 GB | GDDR6X | 192-bit | 2310 MHz | 21000 MHz |\n| GeForce 40 Series | GeForce RTX 4070 | AD104 | Apr 13th, 2023 | PCIe 4.0 x16 | 12 GB | GDDR6X | 192-bit | 1920 MHz | 21000 MHz |\n| GeForce 40 Series | GeForce RTX 4060 Ti 8GB | AD106 | May 24th, 2023 | PCIe 4.0 x16 | 8 GB | GDDR6 | 128-bit | 2310 MHz | 18000 MHz |\n| GeForce 40 Series | GeForce RTX 4060 | AD107 | Jun 29th, 2023 | PCIe 4.0 x16 | 8 GB | GDDR6 | 128-bit | 1830 MHz | 17000 MHz |\n| GeForce 40 Series | GeForce RTX 4070 Super | AD104 | Jan 17th, 2024 | PCIe 4.0 x16 | 12 GB | GDDR6X | 192-bit | 1920 MHz | 21000 MHz |\n| GeForce 40 Series | GeForce RTX 4070 Ti Super | AD103 | Jan 24th, 2024 | PCIe 4.0 x16 | 16 GB | GDDR6X | 256-bit | 2340 MHz | 21000 MHz |\n| GeForce 40 Series | GeForce RTX 4080 Super | AD103 | Jan 31st, 2024 | PCIe 4.0 x16 | 16 GB | GDDR6X | 256-bit | 2295 MHz | 23000 MHz |\n```",
+  "rank_score": 0.3184,
+  "nodes": [
+    {
+      "agent_id": "Human",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Analyst",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Planner",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Human",
+      "dst": "Analyst",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e42726c3"
+    },
+    {
+      "src": "Analyst",
+      "dst": "Planner",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9b3455e9"
+    },
+    {
+      "src": "Planner",
+      "dst": "Solver",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "628c52d0"
+    },
+    {
+      "src": "Solver",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ccb96d7c"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "Human",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e924b5cb"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781015389.6513093,
+          1781015389.7313092
+        ],
+        "agents": [
+          "Analyst",
+          "Human",
+          "Planner",
+          "Reviewer",
+          "Solver"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7399
+}

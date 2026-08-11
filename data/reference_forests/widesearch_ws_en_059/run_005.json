@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_en_059_run5",
+  "task_id": "widesearch_ws_en_059",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 6402,
+  "final_answer": "```markdown\n| Award Year | Laureate | Talk Title | Event City |\n|------------|----------|------------|------------|\n| 2005 | Bono | Bono: The good news on poverty (Yes, there's good news) | Monterey |\n| 2006 | Larry Brilliant | Larry Brilliant: The case for optimism | Monterey |\n| 2007 | Bill Clinton | Bill Clinton: My wish: Rebuilding Rwanda | Monterey |\n| 2008 | Neil Turok | Neil Turok: My wish: Find the next Einstein in Africa | Monterey |\n| 2009 | Sylvia Earle | Sylvia Earle: My wish: Protect our oceans | Long Beach |\n| 2010 | Jamie Oliver | Jamie Oliver: Teach every child about food | Long Beach |\n| 2011 | JR | JR: My wish: Use art to turn the world inside out | Long Beach |\n| 2012 | The City 2.0 | TED Prize 2012: The City 2.0 | Long Beach |\n| 2013 | Sugata Mitra | Sugata Mitra: Build a School in the Cloud | Long Beach |\n| 2014 | Charmian Gooch | Charmian Gooch: My wish: To launch a new era of openness in business | Vancouver |\n| 2015 | Dave Isay | Dave Isay: Everyone around you has a story the world needs to hear | Vancouver |\n```",
+  "rank_score": 0.0936,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "55aa6fc6"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "11fe7e34"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9c2ffcb5"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4e5a6b0f"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1e196d78"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781012449.2266135,
+          1781012449.2766135
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6426
+}

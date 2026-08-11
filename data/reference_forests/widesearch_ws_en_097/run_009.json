@@ -1,0 +1,96 @@
+{
+  "graph_id": "widesearch_ws_en_097_run9",
+  "task_id": "widesearch_ws_en_097",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2489,
+  "final_answer": "```markdown\n| Movie Title | Director | Leading Actress | Year of Premiere | Distributor | Awards |\n|-------------|----------|-----------------|------------------|-------------|--------|\n| In the Mood for Love | Wong Kar-wai | Maggie Cheung | 2000 | Block 2 Pictures | Best Actor at Cannes Film Festival |\n| Hero | Zhang Yimou | Zhang Ziyi | 2002 | Miramax | - |\n| Infernal Affairs | Andrew Lau, Alan Mak | Kelly Chen | 2002 | Media Asia Films | Best Actor at Hong Kong Film Awards |\n| 2046 | Wong Kar-wai | Zhang Ziyi | 2004 | Sony Pictures Classics | Best Actor at Hong Kong Film Awards |\n| Lust, Caution | Ang Lee | Tang Wei | 2007 | Focus Features | - |\n| Red Cliff | John Woo | Zhao Wei | 2008 | China Film Group | - |\n| The Grandmaster | Wong Kar-wai | Zhang Ziyi | 2013 | The Weinstein Company | Best Actor at Hong Kong Film Awards, Best Actor at Asian Film Awards |\n| The Silent War | Alan Mak, Felix Chong | Zhou Xun | 2012 | Media Asia Films | - |\n| The Great Magician | Derek Yee | Zhou Xun | 2012 | Emperor Motion Pictures | - |\n| The Taking of Tiger Mountain | Tsui Hark | - | 2014 | Huaxia Film Distribution | - |\n| See You Tomorrow | Zhang Jiajia | Angelababy | 2016 | Beijing Enlight Pictures | - |\n| Shang-Chi and the Legend of the Ten Rings | Destin Daniel Cretton | Awkwafina | 2021 | Walt Disney Studios Motion Pictures | - |\n| Where the Wind Blows | Philip Yung | Du Juan | 2022 | - | - |\n```",
+  "rank_score": 0.46,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3acd6452"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "caf45b37"
+    },
+    {
+      "src": "Programmer",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "16d122f3"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a9dff503"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781022124.493922,
+          1781022124.523922
+        ],
+        "agents": [
+          "Custom",
+          "Programmer",
+          "Reviewer",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8203
+}

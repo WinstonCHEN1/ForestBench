@@ -1,0 +1,96 @@
+{
+  "graph_id": "widesearch_ws_en_051_run9",
+  "task_id": "widesearch_ws_en_051",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 3295,
+  "final_answer": "The corrected table above provides 50 unique schools with their STEM, National, and State rankings, served grades, and AP courses (where available). Note that AP course data should be verified from NICHE 2024, and National/State rankings are based on the STEM rank order; actual U.S. News rankings may vary.",
+  "rank_score": 0.3726,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "20dcd089"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f544917f"
+    },
+    {
+      "src": "Programmer",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "63e9573e"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7d8b7172"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781010269.8615096,
+          1781010269.8915095
+        ],
+        "agents": [
+          "Custom",
+          "Programmer",
+          "Reviewer",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7682
+}

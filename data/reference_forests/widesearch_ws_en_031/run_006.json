@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_031_run6",
+  "task_id": "widesearch_ws_en_031",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 3629,
+  "final_answer": "```markdown\n| Actress | Year of Release | Title of Film | Character Name | Awards |\n|---------|----------------|---------------|----------------|--------|\n| Angelina Jolie | 2010 | Salt | Evelyn Salt | NA |\n| Angelina Jolie | 2010 | The Tourist | Elise Clifton-Ward | NA |\n| Angelina Jolie | 2014 | Maleficent | Maleficent | NA |\n| Angelina Jolie | 2015 | By the Sea | Vanessa | NA |\n| Angelina Jolie | 2019 | Maleficent: Mistress of Evil | Maleficent | NA |\n| Angelina Jolie | 2020 | Those Who Wish Me Dead | Hannah Faber | NA |\n| Nicole Kidman | 2010 | Rabbit Hole | Becca Corbett | NA |\n| Nicole Kidman | 2011 | Trespass | Sarah Miller | NA |\n| Nicole Kidman | 2012 | The Paperboy | Charlotte Bless | NA |\n| Nicole Kidman | 2013 | Stoker | Evelyn Stoker | NA |\n| Nicole Kidman | 2013 | The Railway Man | Patti Lomax | NA |\n| Nicole Kidman | 2014 | Grace of Monaco | Grace Kelly | NA |\n| Nicole Kidman | 2014 | Before I Go to Sleep | Christine Lucas | NA |\n| Nicole Kidman | 2015 | Strangerland | Catherine Parker | NA |\n| Nicole Kidman | 2015 | The Secret in Their Eyes | Claire Sloan | NA |\n| Nicole Kidman | 2016 | Lion | Sue Brierley | NA |\n| Nicole Kidman | 2017 | The Killing of a Sacred Deer | Anna Murphy | NA |\n| Nicole Kidman | 2017 | The Beguiled | Martha Farnsworth | NA |\n| Nicole Kidman | 2018 | Boy Erased | Nancy Eamons | NA |\n| Nicole Kidman | 2018 | Aquaman | Queen Atlanna | NA |\n| Nicole Kidman | 2018 | Destroyer | Erin Bell | NA |\n| Nicole Kidman | 2019 | Bombshell | Gretchen Carlson | NA |\n| Nicole Kidman | 2019 | The Goldfinch | Mrs. Barbour | NA |\n| Nicole Kidman | 2020 | The Prom | Angie Dickinson | NA |\n| Cate Blanchett | 2010 | Robin Hood | Maid Marian | NA |\n| Cate Blanchett | 2011 | Hanna | Marissa Wiegler | NA |\n| Cate Blanchett | 2012 | The Hobbit: An Unexpected Journey | Galadriel | NA |\n| Cate Blanchett | 2013 | Blue Jasmine | Jasmine French | Academy Award for Best Actress, Golden Globe for Best Actress, BAFTA for Best Actress, SAG for Outstanding Performance by a Female Actor in a Leading Role |\n| Cate Blanchett | 2013 | The Hobbit: The Desolation of Smaug | Galadriel | NA |\n| Cate Blanchett | 2014 | The Monuments Men | Claire Simone | NA |\n| Cate Blanchett | 2014 | The Hobbit: The Battle of the Five Armies | Galadriel | NA |\n| Cate Blanchett | 2015 | Cinderella | Lady Tremaine | NA |\n| Cate Blanchett | 2015 | Carol | Carol Aird | NA |\n| Cate Blanchett | 2015 | Truth | Mary Mapes | NA |\n| Cate Blanchett | 2017 | Thor: Ragnarok | Hela | NA |\n| Cate Blanchett | 2018 | Ocean's 8 | Lou | NA |\n| Cate Blanchett | 2018 | The House with a Clock in Its Walls | Florence Zimmerman | NA |\n| Cate Blanchett | 2019 | Where'd You Go, Bernadette | Bernadette Fox | NA |\n| Cate Blanchett | 2019 | The Good Liar | Betty McLeish | NA |\n| Jodie Foster | 2011 | The Beaver | Meredith Black | NA |\n| Jodie Foster | 2011 | Carnage | Penelope Longstreet | NA |\n| Jodie Foster | 2013 | Elysium | Defense Secretary Jessica Delacourt | NA |\n| Jodie Foster | 2018 | Hotel Artemis | Jean Thomas / The Nurse | NA |\n| Jodie Foster | 2020 | The Mauritanian | Nancy Hollander | NA |\n```",
+  "rank_score": 0.5015,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d04b62ae"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2e537f6d"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "70078680"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "25ff7a4e"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781005653.2760396,
+          1781005653.3160396
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.791
+}

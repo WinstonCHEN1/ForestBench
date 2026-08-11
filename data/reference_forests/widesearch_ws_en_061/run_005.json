@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_en_061_run5",
+  "task_id": "widesearch_ws_en_061",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 11655,
+  "final_answer": "```markdown\n| Name | State/Territory | Office / Position | Party | Start Date | End Date | Accession Mode | Leaving Reason |\n|------|----------------|-------------------|-------|------------|----------|----------------|----------------|\n| Mike Baird | New South Wales | Premier | LIB | 2015-01-01 | 2017-01-23 | other | resignation |\n| Gladys Berejiklian | New South Wales | Premier | LIB | 2017-01-23 | 2021-10-05 | party leadership change | resignation |\n| Dominic Perrottet | New South Wales | Premier | LIB | 2021-10-05 | 2023-03-28 | party leadership change | election defeat |\n| Chris Minns | New South Wales | Premier | ALP | 2023-03-28 | incumbent | general election | - |\n| Daniel Andrews | Victoria | Premier | ALP | 2015-01-01 | 2023-09-27 | other | resignation |\n| Jacinta Allan | Victoria | Premier | ALP | 2023-09-27 | incumbent | party leadership change | - |\n| Annastacia Palaszczuk | Queensland | Premier | ALP | 2015-02-14 | 2023-12-15 | general election | resignation |\n| Steven Miles | Queensland | Premier | ALP | 2023-12-15 | incumbent | party leadership change | - |\n| Colin Barnett | Western Australia | Premier | LIB | 2015-01-01 | 2017-03-17 | other | election defeat |\n| Mark McGowan | Western Australia | Premier | ALP | 2017-03-17 | 2023-06-08 | general election | resignation |\n| Roger Cook | Western Australia | Premier | ALP | 2023-06-08 | incumbent | party leadership change | - |\n| Jay Weatherill | South Australia | Premier | ALP | 2015-01-01 | 2018-03-19 | other | election defeat |\n| Steven Marshall | South Australia | Premier | LIB | 2018-03-19 | 2022-03-21 | general election | election defeat |\n| Peter Malinauskas | South Australia | Premier | ALP | 2022-03-21 | incumbent | general election | - |\n| Will Hodgman | Tasmania | Premier | LIB | 2015-01-01 | 2020-01-20 | other | resignation |\n| Peter Gutwein | Tasmania | Premier | LIB | 2020-01-20 | 2022-04-08 | party leadership change | resignation |\n| Jeremy Rockliff | Tasmania | Premier | LIB | 2022-04-08 | incumbent | party leadership change | - |\n| Andrew Barr | Australian Capital Territory | Chief Minister | ALP | 2015-01-01 | incumbent | other | - |\n| Adam Giles | Northern Territory | Chief Minister | CLP | 2015-01-01 | 2016-08-31 | other | party coup |\n| Michael Gunner | Northern Territory | Chief Minister | ALP | 2016-08-31 | 2022-05-13 | general election | resignation |\n| Natasha Fyles | Northern Territory | Chief Minister | ALP | 2022-05-13 | 2023-12-21 | party leadership change | resignation |\n| Eva Lawler | Northern Territory | Chief Minister | ALP | 2023-12-21 | 2024-08-28 | party leadership change | election defeat |\n| Lia Finocchiaro | Northern Territory | Chief Minister | CLP | 2024-08-28 | incumbent | general election | - |\n```",
+  "rank_score": 2.0934,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4de5f869"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ab81f1d4"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "60b87949"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8a1a703e"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7443ac8d"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781012895.4611545,
+          1781012895.5111544
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.5878
+}

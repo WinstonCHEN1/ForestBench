@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_037_run1",
+  "task_id": "widesearch_ws_en_037",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 4163,
+  "final_answer": "```markdown\n| Season | Couple married at the show | Status |\n|--------|----------------------------|--------|\n| 1 | Lauren & Cameron | Still Married |\n| 1 | Amber & Barnett | Still Married |\n| 2 | Iyanna & Jarrette | Divorced |\n| 2 | Danielle & Nick | Divorced |\n| 3 | Alexa & Brennon | Still Married |\n| 3 | Colleen & Matt | Still Married |\n| 4 | Tiffany & Brett | Still Married |\n| 4 | Chelsea & Kwame | Still Married |\n| 4 | Zack & Bliss | Still Married |\n| 5 | Lydia & Milton | Still Married |\n| 6 | Amy & Johnny | Still Married |\n| 7 | Taylor & Garrett | Still Married |\n| 7 | Ashley & Tyler | Still Married |\n```",
+  "rank_score": 0.1501,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "01aa27da"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0a81dfcf"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "61d4e6f6"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781006724.9203126,
+          1781006724.9803126
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6949
+}

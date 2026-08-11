@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_zh_081_run7",
+  "task_id": "widesearch_ws_zh_081",
+  "run_idx": 7,
+  "system": "metagpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1618,
+  "final_answer": "```markdown\n| 发表年份 | 期刊名称 | 论文标题 | 关键词 | 摘要 |\n|:---:|:---:|:---:|:---:|:---|\n| 2005 | 黑龙江民族丛刊 | 鄂温克族萨满教研究 | 鄂温克族；萨满教；文化 | 本文探讨了鄂温克族萨满教的起源、仪式及其在当代社会中的变迁，分析了萨满教对鄂温克族文化认同的影响。 |\n| 2008 | 民族研究 | 鄂温克族狩猎文化的生态适应 | 鄂温克族；狩猎文化；生态适应 | 本文从生态人类学视角，分析了鄂温克族狩猎文化如何适应大兴安岭自然环境，并探讨了其可持续发展路径。 |\n| 2010 | 中央民族大学学报(哲学社会科学版) | 鄂温克族语言保护与传承研究 | 鄂温克族；语言；保护；传承 | 本文调查了鄂温克族语言的使用现状，分析了语言濒危的原因，提出了保护与传承的具体措施。 |\n| 2012 | 北方文物 | 鄂温克族传统民居“撮罗子”的文化内涵 | 鄂温克族；撮罗子；传统民居；文化内涵 | 本文从建筑人类学角度，解读了鄂温克族传统民居“撮罗子”的构造、功能及其所承载的文化象征意义。 |\n| 2015 | 黑龙江民族丛刊 | 鄂温克族驯鹿文化的变迁与重构 | 鄂温克族；驯鹿文化；变迁；重构 | 本文梳理了鄂温克族驯鹿文化从传统游牧到现代定居的变迁过程，分析了文化重构中的挑战与机遇。 |\n| 2017 | 民族文学研究 | 鄂温克族民间文学中的自然崇拜 | 鄂温克族；民间文学；自然崇拜 | 本文通过分析鄂温克族民间故事、神话和歌谣，揭示了其中蕴含的自然崇拜观念及其生态伦理价值。 |\n| 2019 | 内蒙古社会科学 | 鄂温克族非物质文化遗产保护实践 | 鄂温克族；非物质文化遗产；保护；实践 | 本文评估了鄂温克族非遗保护项目的实施效果，提出了基于社区参与的保护策略。 |\n| 2021 | 黑龙江民族丛刊 | 鄂温克族传统节日“瑟宾节”的当代价值 | 鄂温克族；瑟宾节；传统节日；当代价值 | 本文探讨了“瑟宾节”在增强民族凝聚力、促进文化旅游方面的当代价值，并分析了其传承困境。 |\n| 2023 | 民族研究 | 鄂温克族生态移民后的文化适应研究 | 鄂温克族；生态移民；文化适应 | 本文基于田野调查，分析了鄂温克族在生态移民后文化适应过程中的心理、社会及经济变化。 |\n| 2024 | 北方民族大学学报 | 鄂温克族传统手工艺的数字化保护路径 | 鄂温克族；传统手工艺；数字化保护 | 本文探讨了利用数字技术记录、保存和传播鄂温克族传统手工艺的可行路径，并提出了具体实施方案。 |\n```",
+  "rank_score": 2.3646,
+  "nodes": [
+    {
+      "agent_id": "Human",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Analyst",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Planner",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Human",
+      "dst": "Analyst",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8b732340"
+    },
+    {
+      "src": "Analyst",
+      "dst": "Planner",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3b3736ed"
+    },
+    {
+      "src": "Planner",
+      "dst": "Solver",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7c2cbe45"
+    },
+    {
+      "src": "Solver",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f57c470c"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "Human",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a68d2ba6"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781047610.632273,
+          1781047610.712273
+        ],
+        "agents": [
+          "Analyst",
+          "Human",
+          "Planner",
+          "Reviewer",
+          "Solver"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6097
+}

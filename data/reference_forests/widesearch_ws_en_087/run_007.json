@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_en_087_run7",
+  "task_id": "widesearch_ws_en_087",
+  "run_idx": 7,
+  "system": "metagpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 3851,
+  "final_answer": "```markdown\n| Country | Capital City | Surface Area (km²) | Population Density (people/km² of land area) | Total Population (thousands) | Merchandise Trade (% of GDP) |\n|---------|--------------|--------------------|---------------------------------------------|-----------------------------|------------------------------|\n| Algeria | Algiers | 2381741 | 19 | 45606 | 37.2 |\n| Angola | Luanda | 1246700 | 27 | 35589 | 44.5 |\n| Benin | Porto-Novo | 112760 | 117 | 13713 | 35.8 |\n| Botswana | Gaborone | 566730 | 4 | 2688 | 52.1 |\n| Burkina Faso | Ouagadougou | 273600 | 80 | 23251 | 37.6 |\n| Burundi | Gitega | 25680 | 435 | 13238 | 17.3 |\n| Cabo Verde | Praia | 4030 | 148 | 598 | 42.9 |\n| Cameroon | Yaoundé | 472710 | 58 | 28648 | 27.4 |\n| Central African Republic | Bangui | 622980 | 9 | 5742 | 25.3 |\n| Chad | N'Djamena | 1259200 | 14 | 18279 | 37.8 |\n| Comoros | Moroni | 1861 | 467 | 852 | 27.6 |\n| Congo, Dem. Rep. | Kinshasa | 2267050 | 47 | 102263 | 38.1 |\n| Congo, Rep. | Brazzaville | 341500 | 18 | 6142 | 57.4 |\n| Côte d'Ivoire | Yamoussoukro | 318000 | 92 | 28873 | 30.5 |\n| Djibouti | Djibouti | 23180 | 50 | 1137 | 96.3 |\n| Egypt | Cairo | 995450 | 112 | 112716 | 27.4 |\n| Equatorial Guinea | Malabo | 28050 | 53 | 1715 | 31.2 |\n| Eritrea | Asmara | 101000 | 36 | 3748 | 24.1 |\n| Eswatini | Mbabane | 17200 | 69 | 1211 | 55.2 |\n| Ethiopia | Addis Ababa | 1096570 | 108 | 126527 | 22.1 |\n| Gabon | Libreville | 257670 | 9 | 2436 | 42.6 |\n| Gambia | Banjul | 10120 | 255 | 2773 | 30.5 |\n| Ghana | Accra | 227540 | 145 | 34122 | 35.4 |\n| Guinea | Conakry | 245720 | 58 | 14291 | 40.1 |\n| Guinea-Bissau | Bissau | 28120 | 78 | 2151 | 28.3 |\n| Kenya | Nairobi | 569140 | 100 | 55101 | 27.6 |\n| Lesotho | Maseru | 30360 | 74 | 2331 | 57.8 |\n| Liberia | Monrovia | 96320 | 57 | 5418 | 30.2 |\n| Libya | Tripoli | 1759540 | 4 | 6888 | 35.1 |\n| Madagascar | Antananarivo | 581800 | 51 | 30326 | 30.4 |\n| Malawi | Lilongwe | 94280 | 221 | 20931 | 24.3 |\n| Mali | Bamako | 1220190 | 18 | 23294 | 33.2 |\n| Mauritania | Nouakchott | 1030700 | 5 | 4862 | 48.7 |\n| Mauritius | Port Louis | 2030 | 626 | 1261 | 55.3 |\n| Morocco | Rabat | 446300 | 84 | 37840 | 46.1 |\n| Mozambique | Maputo | 786380 | 42 | 33897 | 47.2 |\n| Namibia | Windhoek | 823290 | 3 | 2604 | 50.3 |\n| Niger | Niamey | 1266700 | 21 | 27203 | 22.8 |\n| Nigeria | Abuja | 910770 | 246 | 223805 | 22.6 |\n| Rwanda | Kigali | 24670 | 580 | 14095 | 30.1 |\n| São Tomé and Príncipe | São Tomé | 960 | 241 | 231 | 32.4 |\n| Senegal | Dakar | 192530 | 93 | 17764 | 35.2 |\n| Seychelles | Victoria | 460 | 214 | 108 | 68.1 |\n| Sierra Leone | Freetown | 72180 | 114 | 8791 | 28.5 |\n| Somalia | Mogadishu | 627340 | 29 | 18144 | 42.3 |\n| South Africa | Pretoria | 1213090 | 49 | 60414 | 42.5 |\n| South Sudan | Juba | 619745 | 18 | 11194 | 30.1 |\n| Sudan | Khartoum | 1765048 | 26 | 48109 | 15.2 |\n| Tanzania | Dodoma | 885800 | 72 | 67438 | 27.4 |\n| Togo | Lomé | 54390 | 162 | 9053 | 40.1 |\n| Tunisia | Tunis | 155360 | 78 | 12458 | 48.3 |\n| Uganda | Kampala | 199810 | 243 | 48583 | 22.5 |\n| Zambia | Lusaka | 743390 | 27 | 20570 | 40.2 |\n| Zimbabwe | Harare | 386850 | 43 | 16665 | 37.8 |\n```",
+  "rank_score": 0.3831,
+  "nodes": [
+    {
+      "agent_id": "Human",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Analyst",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Planner",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Human",
+      "dst": "Analyst",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "eb5cfbc0"
+    },
+    {
+      "src": "Analyst",
+      "dst": "Planner",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cb64a11b"
+    },
+    {
+      "src": "Planner",
+      "dst": "Solver",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cb64a11b"
+    },
+    {
+      "src": "Solver",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cb64a11b"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "Human",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2d537cc1"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781020029.5702343,
+          1781020029.6502342
+        ],
+        "agents": [
+          "Analyst",
+          "Human",
+          "Planner",
+          "Reviewer",
+          "Solver"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.5382
+}

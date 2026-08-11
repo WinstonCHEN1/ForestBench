@@ -1,0 +1,135 @@
+{
+  "graph_id": "widesearch_ws_en_020_run0",
+  "task_id": "widesearch_ws_en_020",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 3708,
+  "final_answer": "```markdown\n| Country | Name of the Heritage Site | Type of Heritage | Location | Area | Year of Recognition |\n|---------|---------------------------|------------------|----------|------|-------------------|\n| United States | Mesa Verde National Park | Cultural | Colorado | 21,043 ha | 1978 |\n| United States | Yellowstone National Park | Natural | Wyoming/Idaho/Montana | 898,349 ha | 1978 |\n| United States | Grand Canyon National Park | Natural | Arizona | 493,077 ha | 1979 |\n| United States | Everglades National Park | Natural | Florida | 592,920 ha | 1979 |\n| United States | Independence Hall | Cultural | Philadelphia, Pennsylvania | 2 ha | 1979 |\n| United States | Redwood National and State Parks | Natural | California | 41,571 ha | 1980 |\n| United States | Mammoth Cave National Park | Natural | Kentucky | 21,380 ha | 1981 |\n| United States | Olympic National Park | Natural | Washington | 373,383 ha | 1981 |\n| United States | Cahokia Mounds State Historic Site | Cultural | Collinsville, Illinois | 891 ha | 1982 |\n| United States | Great Smoky Mountains National Park | Natural | Tennessee/North Carolina | 211,415 ha | 1983 |\n| United States | San Juan National Historic Site | Cultural | San Juan, Puerto Rico | 33 ha | 1983 |\n| United States | Statue of Liberty | Cultural | New York, New York | 5.95 ha | 1984 |\n| United States | Yosemite National Park | Natural | California | 308,283 ha | 1984 |\n| United States | Chaco Culture National Historical Park | Cultural | New Mexico | 8,514 ha | 1987 |\n| United States | Hawaii Volcanoes National Park | Natural | Hawaii County, Hawaii | 93,300 ha | 1987 |\n| United States | Monticello and the University of Virginia in Charlottesville | Cultural | Charlottesville, Virginia | 21.5 ha | 1987 |\n| United States | Taos Pueblo | Cultural | Taos, New Mexico | 19 ha | 1992 |\n| United States | Carlsbad Caverns National Park | Natural | New Mexico | 18,926 ha | 1995 |\n| United States | Waterton Glacier International Peace Park | Natural | Montana (USA) and Alberta (Canada) | 457,614 ha | 1995 |\n| United States | Papahānaumokuākea Marine National Monument | Mixed | Northwestern Hawaiian Islands, Hawaii | 36,207,450 ha | 2010 |\n| United States | Monumental Earthworks of Poverty Point | Cultural | Poverty Point, Louisiana | 163 ha | 2014 |\n| United States | San Antonio Missions | Cultural | San Antonio, Texas | 300.8 ha | 2015 |\n| United States | The 20th-Century Architecture of Frank Lloyd Wright | Cultural | Various (Chicago, New York, Pennsylvania, Wisconsin, Arizona, California) | 26.1 ha | 2019 |\n| United States | Hopewell Ceremonial Earthworks | Cultural | Newark and Chillicothe, Ohio | 320 ha | 2023 |\n| United States | Kluane / Wrangell-St. Elias / Glacier Bay / Tatshenshini-Alsek | Natural | Alaska | 9,839,121 ha | 1979 |",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 102,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781003359.509337,
+          1781003359.6193368
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781003359.6193368,
+          1781003359.719337
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781003359.719337,
+          1781003359.829337
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781003359.829337,
+          1781003359.929337
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781003359.929337,
+          1781003360.039337
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781003360.039337,
+          1781003360.139337
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781003360.139337,
+          1781003360.249337
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781003360.249337,
+          1781003360.3593369
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781003360.3593369,
+          1781003360.459337
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781003360.459337,
+          1781003360.519337
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 10,
+    "parallelism_factor": 0.1
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 0.1,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

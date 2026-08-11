@@ -1,0 +1,55 @@
+{
+  "graph_id": "termbench_005_run0",
+  "task_id": "termbench_005",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1730,
+  "final_answer": "r: 500/' examples/cifar10/cifar10_quick_solver.prototxt\\n13. cd /app/caffe && sed -i 's/test_iter: 100/test_iter: 100/' examples/cifar10/cifar10_quick_solver.prototxt\\n14. cd /app/caffe && ./build/tools/caffe train --solver=examples/cifar10/cifar10_quick_solver.prototxt 2>&1 | tee /app/caffe/training_output.txt\\n15. tail -50 /app/caffe/training_output.txt\\n16. ls -la /app/caffe/examples/cifar10/cifar10_quick_iter_500.caffemodel\\nEOF\\n\",\n      \"duration\": 0.1\n    }\n  ],\n  \"task_complete\": false\n}",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 16,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780993613.709627,
+          1780993613.8196268
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1780993613.8196268,
+          1780993613.859627
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 2,
+    "parallelism_factor": 0.5
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 0.5,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

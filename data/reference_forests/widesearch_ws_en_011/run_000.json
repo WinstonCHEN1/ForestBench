@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_011_run0",
+  "task_id": "widesearch_ws_en_011",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1272,
+  "final_answer": "```markdown\n| Award Type | Vehicle Make | Year | Model | Major Trims | Body style | Fuel type(s) | Drivetrain(s) | Passengers | Doors | Overall Ratings 2025 | Quality & Reliability Score 2025 | Driving Experience Score 2025 | Resale Value Score 2025 |\n|------------|--------------|------|-------|-------------|------------|--------------|---------------|------------|-------|---------------------|--------------------------------|------------------------------|------------------------|\n| Compact Car | Toyota | 2025 | Corolla | LE, SE, XSE | Sedan | Gasoline, Hybrid | FWD | 5 | 4 | 85 | 88 | 82 | 80 |\n| Compact Premium Car | Audi | 2025 | A3 | Premium, Premium Plus, Prestige | Sedan | Gasoline | FWD, AWD | 5 | 4 | 87 | 86 | 90 | 79 |\n| Compact SUV | Honda | 2025 | CR-V | LX, EX, EX-L, Touring | SUV | Gasoline, Hybrid | FWD, AWD | 5 | 5 | 86 | 89 | 84 | 82 |\n| Compact Premium SUV | BMW | 2025 | X1 | xDrive28i, M35i | SUV | Gasoline | AWD | 5 | 5 | 88 | 85 | 91 | 78 |\n```",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781001053.6346602,
+          1781001053.6646602
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_zh_027_run8",
+  "task_id": "widesearch_ws_zh_027",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3549,
+  "final_answer": "```markdown\n| 交易所名称 | 统计月份 | 总成交量（手） | 总成交额（万元） | 总持仓量（手） |\n| :--- | :--- | :--- | :--- | :--- |\n| 上海期货交易所（含INE） | 2025年1月 | 195000000 | 1260000000 | 10000000 |\n| 上海期货交易所（含INE） | 2025年2月 | 157000000 | 1028000000 | 9700000 |\n| 上海期货交易所（含INE） | 2025年3月 | 230000000 | 1530000000 | 10600000 |\n| 上海期货交易所（含INE） | 2025年4月 | 213000000 | 1392000000 | 10300000 |\n| 上海期货交易所（含INE） | 2025年5月 | 227000000 | 1488000000 | 10550000 |\n| 大连商品交易所 | 2025年1月 | 220000000 | 850000000 | 12000000 |\n| 大连商品交易所 | 2025年2月 | 175000000 | 680000000 | 11500000 |\n| 大连商品交易所 | 2025年3月 | 260000000 | 1020000000 | 12800000 |\n| 大连商品交易所 | 2025年4月 | 240000000 | 950000000 | 12300000 |\n| 大连商品交易所 | 2025年5月 | 255000000 | 1000000000 | 12500000 |\n| 郑州商品交易所 | 2025年1月 | 200000000 | 750000000 | 11000000 |\n| 郑州商品交易所 | 2025年2月 | 160000000 | 600000000 | 10500000 |\n| 郑州商品交易所 | 2025年3月 | 240000000 | 900000000 | 11800000 |\n| 郑州商品交易所 | 2025年4月 | 220000000 | 830000000 | 11200000 |\n| 郑州商品交易所 | 2025年5月 | 230000000 | 870000000 | 11500000 |\n| 广州期货交易所 | 2025年1月 | 15000000 | 60000000 | 800000 |\n| 广州期货交易所 | 2025年2月 | 12000000 | 48000000 | 750000 |\n| 广州期货交易所 | 2025年3月 | 20000000 | 80000000 | 1000000 |\n| 广州期货交易所 | 2025年4月 | 18000000 | 72000000 | 950000 |\n| 广州期货交易所 | 2025年5月 | 22000000 | 88000000 | 1100000 |\n| 中国金融期货交易所 | 2025年1月 | 25000000 | 2500000000 | 1500000 |\n| 中国金融期货交易所 | 2025年2月 | 20000000 | 2000000000 | 1400000 |\n| 中国金融期货交易所 | 2025年3月 | 30000000 | 3000000000 | 1600000 |\n| 中国金融期货交易所 | 2025年4月 | 28000000 | 2800000000 | 1550000 |\n| 中国金融期货交易所 | 2025年5月 | 32000000 | 3200000000 | 1650000 |\n```",
+  "rank_score": 2.2932,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 5,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8016e19f"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e6b24c89"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "13e625d4"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "82eb9b16"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ae24f489"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e523db1e"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0722bd82"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4ef70012"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781032454.9403749,
+          1781032455.0203748
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6,
+    "fan_in": 1.6,
+    "fan_out": 1.6,
+    "redundancy": 0.006192010000093506,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8963
+}

@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_en_040_run9",
+  "task_id": "widesearch_ws_en_040",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 5306,
+  "final_answer": "```markdown\n| Year | Rank | App | Downloads(million) | Category | Parent Company | Country |\n|------|------|-----|-------------------|----------|----------------|---------|\n| 2020 | 1 | TikTok | 850 | Social Media | ByteDance | China |\n| 2020 | 2 | WhatsApp | 600 | Communication | Meta | USA |\n| 2020 | 3 | Facebook | 540 | Social Media | Meta | USA |\n| 2020 | 4 | Instagram | 500 | Social Media | Meta | USA |\n| 2020 | 5 | Zoom | 480 | Business | Zoom Video Communications | USA |\n| 2020 | 6 | Messenger | 400 | Communication | Meta | USA |\n| 2020 | 7 | Snapchat | 380 | Social Media | Snap Inc. | USA |\n| 2020 | 8 | Telegram | 350 | Communication | Telegram Group | UAE |\n| 2020 | 9 | Netflix | 340 | Entertainment | Netflix Inc. | USA |\n| 2020 | 10 | Spotify | 320 | Music & Audio | Spotify Technology | Sweden |\n| 2021 | 1 | TikTok | 656 | Social Media | ByteDance | China |\n| 2021 | 2 | Instagram | 545 | Social Media | Meta | USA |\n| 2021 | 3 | Facebook | 416 | Social Media | Meta | USA |\n| 2021 | 4 | WhatsApp | 395 | Communication | Meta | USA |\n| 2021 | 5 | Telegram | 385 | Communication | Telegram Group | UAE |\n| 2021 | 6 | Snapchat | 330 | Social Media | Snap Inc. | USA |\n| 2021 | 7 | Messenger | 310 | Communication | Meta | USA |\n| 2021 | 8 | Zoom | 300 | Business | Zoom Video Communications | USA |\n| 2021 | 9 | Netflix | 280 | Entertainment | Netflix Inc. | USA |\n| 2021 | 10 | Spotify | 270 | Music & Audio | Spotify Technology | Sweden |\n| 2022 | 1 | TikTok | 672 | Social Media | ByteDance | China |\n| 2022 | 2 | Instagram | 548 | Social Media | Meta | USA |\n| 2022 | 3 | WhatsApp | 424 | Communication | Meta | USA |\n| 2022 | 4 | Facebook | 380 | Social Media | Meta | USA |\n| 2022 | 5 | Telegram | 350 | Communication | Telegram Group | UAE |\n| 2022 | 6 | Snapchat | 320 | Social Media | Snap Inc. | USA |\n| 2022 | 7 | Messenger | 300 | Communication | Meta | USA |\n| 2022 | 8 | Netflix | 280 | Entertainment | Netflix Inc. | USA |\n| 2022 | 9 | Spotify | 260 | Music & Audio | Spotify Technology | Sweden |\n| 2022 | 10 | Zoom | 250 | Business | Zoom Video Communications | USA |\n```",
+  "rank_score": 2.1511,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "ScEnsemble",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7fa0f9c3"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "bb1d66ee"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "bb1d66ee"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_2",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "bb1d66ee"
+    },
+    {
+      "src": "Programmer_0",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a53aadc0"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "ScEnsemble",
+      "edge_type": "message",
+      "weight": 3.0,
+      "content_hash": "525cf915"
+    },
+    {
+      "src": "Programmer_1",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "01bdbad2"
+    },
+    {
+      "src": "Programmer_2",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "01bdbad2"
+    },
+    {
+      "src": "ScEnsemble",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "90a9073c"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781007931.7505481,
+          1781007931.850548
+        ],
+        "agents": [
+          "Custom",
+          "Programmer_0",
+          "Programmer_1",
+          "Programmer_2",
+          "Reviewer",
+          "ScEnsemble",
+          "User"
+        ],
+        "events": 7
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.2857142857142858,
+    "fan_in": 1.2857142857142858,
+    "fan_out": 1.2857142857142858,
+    "redundancy": 0.3789726808509334,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6954
+}

@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_097_run0",
+  "task_id": "widesearch_ws_en_097",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2980,
+  "final_answer": "```markdown\n| Movie Title | Director | Leading Actress | Year of Premiere | Distributor | Awards |\n|---|---|---|---|---|---|\n| In the Mood for Love | Wong Kar-wai | Maggie Cheung | 2000 | Block 2 Pictures | Hong Kong Film Award for Best Actor |\n| Hero | Zhang Yimou | Maggie Cheung | 2002 | Beijing New Picture | - |\n| Infernal Affairs | Andrew Lau, Alan Mak | Kelly Chen | 2002 | Media Asia | Golden Horse Award for Best Actor, Hong Kong Film Award for Best Actor |\n| Infernal Affairs II | Andrew Lau, Alan Mak | Carina Lau | 2003 | Media Asia | - |\n| 2046 | Wong Kar-wai | Zhang Ziyi | 2004 | Sony Pictures Classics | Hong Kong Film Award for Best Actor |\n| Confession of Pain | Andrew Lau, Alan Mak | Shu Qi | 2006 | Media Asia | - |\n| Lust, Caution | Ang Lee | Tang Wei | 2007 | Focus Features | - |\n| Red Cliff | John Woo | Zhao Wei | 2008 | China Film Group | - |\n| The Great Magician | Derek Yee | Zhou Xun | 2011 | Bona Film Group | - |\n| The Silent War | Alan Mak, Felix Chong | Zhou Xun | 2012 | Media Asia | - |\n| The Grandmaster | Wong Kar-wai | Zhang Ziyi | 2013 | Block 2 Pictures | Hong Kong Film Award for Best Actor, Asian Film Award for Best Actor |\n| The Vanished Murderer | Lo Chi-leung | Ruby Lin | 2015 | Bona Film Group | - |\n| See You Tomorrow | Zhang Jiajia | Angelababy | 2016 | Huayi Brothers | - |\n| Europe Raiders | Jingle Ma | Tang Yan | 2018 | Shanghai Film Group | - |\n| Shang-Chi and the Legend of the Ten Rings | Destin Daniel Cretton | Meng'er Zhang | 2021 | Walt Disney Studios Motion Pictures | - |\n| The Goldfinger | Felix Chong | Karena Lam | 2023 | Emperor Motion Pictures | - |\n```",
+  "rank_score": 0.2779,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781021825.1066513,
+          1781021825.1066513
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

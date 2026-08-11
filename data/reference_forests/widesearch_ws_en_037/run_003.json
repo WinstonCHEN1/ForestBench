@@ -1,0 +1,183 @@
+{
+  "graph_id": "widesearch_ws_en_037_run3",
+  "task_id": "widesearch_ws_en_037",
+  "run_idx": 3,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2909,
+  "final_answer": "```markdown\n| Season | Couple married at the show | Status |\n|--------|---------------------------|--------|\n| 1 | Cameron Hamilton & Lauren Speed | Still Married |\n| 1 | Barnett Joyner & Amber Pike | Still Married |\n| 1 | Damian Powers & Giannina Gibelli | Divorced |\n| 2 | Iyanna McNeely & Jarrette Jones | Divorced |\n| 2 | Danielle Ruhl & Nick Thompson | Divorced |\n| 3 | Colleen Reed & Matt Bolton | Still Married |\n| 3 | Alexa Alfia & Brennon Lemieux | Still Married |\n| 3 | Zanab Jaffrey & Cole Barnett | Divorced |\n| 4 | Tiffany Pennywell & Brett Brown | Still Married |\n| 4 | Chelsea Griffin & Kwame Appiah | Still Married |\n| 4 | Micah Lussier & Paul Peden | Divorced |\n| 5 | Lydia Velez Gonzalez & Milton Johnson | Still Married |\n| 5 | Stacy Snyder & Izzy Zapata | Divorced |\n| 6 | Amy Cortes & Johnny McIntyre | Still Married |\n| 6 | Chelsea Blackwell & Jimmy Presnell | Divorced |\n| 6 | AD Smith & Clay Gravesande | Divorced |\n| 7 | Taylor Krause & Garrett Josemans | Still Married |\n| 7 | Ashley Adionser & Tyler Francis | Still Married |\n| 7 | Marissa George & Ramses Prashad | Divorced |\n```",
+  "rank_score": 0.2488,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_A",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Workers",
+      "role": "unknown",
+      "msg_count": 0,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_B",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fc305031"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ad4dcb43"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8993a8e1"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3eca284c"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "22259683"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "028020d7"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9c561e34"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a97ff134"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Worker_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3a481a6a"
+    },
+    {
+      "src": "Worker_C",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "53ec2373"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5ba22e4a"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "16cea146"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781006760.7127585,
+          1781006760.8227584
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_A",
+          "TeamLead_B",
+          "User",
+          "Worker_A",
+          "Worker_C"
+        ],
+        "events": 6
+      },
+      {
+        "time_window": [
+          1781006760.8227584,
+          1781006760.8327587
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_B"
+        ],
+        "events": 2
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.7142857142857142,
+    "fan_in": 1.7142857142857142,
+    "fan_out": 1.7142857142857142,
+    "redundancy": 0.21177301800310777,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7298
+}

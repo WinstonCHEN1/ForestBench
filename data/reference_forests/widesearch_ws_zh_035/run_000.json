@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_zh_035_run0",
+  "task_id": "widesearch_ws_zh_035",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1108,
+  "final_answer": "5 | 第3届吴清源杯世界女子围棋赛 | 2020 | 冠军 |\n| 周泓余 | 中国 | 2002 | 2015 | 第4届吴清源杯世界女子围棋赛 | 2021 | 四强 |\n| 周泓余 | 中国 | 2002 | 2015 | 第5届吴清源杯世界女子围棋赛 | 2023 | 四强 |\n| 周泓余 | 中国 | 2002 | 2015 | 第1届湖盘杯世界女子围棋霸王战 | 2022 | 团体赛冠军 |\n| 王晨星 | 中国 | 1991 | 2008 | 第4届吴清源杯世界女子围棋赛 | 2021 | 四强 |\n| 王晨星 | 中国 | 1991 | 2008 | 第1届湖盘杯世界女子围棋霸王战 | 2022 | 团体赛冠军 |\n| 吴侑珍 | 韩国 | 1998 | 2012 | 第3届吴清源杯世界女子围棋赛 | 2020 | 四强 |\n| 吴侑珍 | 韩国 | 1998 | 2012 | 第1届湖盘杯世界女子围棋霸王战 | 2022 | 团体赛亚军 |\n| 吴侑珍 | 韩国 | 1998 | 2012 | 第2届湖盘杯世界女子围棋霸王战 | 2023 | 团体赛冠军 |\n```",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 5,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781034551.5772347,
+          1781034551.6172347
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

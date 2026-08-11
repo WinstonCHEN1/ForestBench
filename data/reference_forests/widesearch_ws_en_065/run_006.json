@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_en_065_run6",
+  "task_id": "widesearch_ws_en_065",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2982,
+  "final_answer": "```markdown\n| Year | Total Population (Million) | Male Population (Million) | Female Population (Million) | Birth Rate | Death Rate |\n|------|----------------------------|---------------------------|-----------------------------|------------|------------|\n| 2012 | 313.87                     | 154.73                    | 159.14                      | 12.6       | 8.1        |\n| 2013 | 316.13                     | 155.94                    | 160.19                      | 12.4       | 8.2        |\n| 2014 | 318.39                     | 157.15                    | 161.24                      | 12.5       | 8.2        |\n| 2015 | 320.74                     | 158.42                    | 162.32                      | 12.4       | 8.3        |\n| 2016 | 323.07                     | 159.69                    | 163.38                      | 12.2       | 8.3        |\n| 2017 | 325.15                     | 160.84                    | 164.31                      | 11.8       | 8.5        |\n| 2018 | 327.17                     | 161.93                    | 165.24                      | 11.6       | 8.6        |\n| 2019 | 328.24                     | 162.51                    | 165.73                      | 11.4       | 8.7        |\n| 2020 | 329.48                     | 163.18                    | 166.30                      | 11.0       | 10.3       |\n| 2021 | 331.89                     | 164.56                    | 167.33                      | 11.0       | 10.4       |\n| 2022 | 333.29                     | 165.28                    | 168.01                      | 11.1       | 9.8        |\n| 2023 | 334.91                     | 166.20                    | 168.71                      | 11.0       | 9.5        |\n```",
+  "rank_score": 2.3503,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_3",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "94113745"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4c2d4b2e"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0dffa9ec"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7eeeb10f"
+    },
+    {
+      "src": "AssistantAgent_3",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "41910684"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "25d537c0"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781014224.1566963,
+          1781014224.2166963
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "AssistantAgent_3",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 7
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8571428571428571,
+    "fan_in": 0.8571428571428571,
+    "fan_out": 0.8571428571428571,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.757
+}

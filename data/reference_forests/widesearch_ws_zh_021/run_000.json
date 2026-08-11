@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_zh_021_run0",
+  "task_id": "widesearch_ws_zh_021",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1625,
+  "final_answer": "21-2024岸田（2024年10月前），2024年10月后石破茂，但岸田干得最久（1-10月），所以2024年日本首相岸田文雄。\n\n国防部长：\n- 美国：2019马克·埃斯珀（但如前所述，冯德莱恩更久？不，美国：2019年埃斯珀从7月到年底，但年初有沙纳汉代理，正式部长埃斯珀7月上任，所以埃斯珀干得最久。2020年埃斯珀至11月，之后代理，埃斯珀最久。2021-2024奥斯汀。\n- 俄罗斯：2019-2023绍伊古，2024别洛乌索夫（更久）。\n- 德国：2019乌尔苏拉·冯德莱恩（更久），2020-2021克兰普-卡伦鲍尔（2021年她至12月，更久），2022兰布雷希特，2023-2024皮斯托瑞斯。\n- 印度：2019-2024拉杰纳特·辛格（2019年5月起，全年看辛格更久）。\n- 日本：2019岩屋毅，2020河野太郎，2021岸信夫，2022岸信夫（更久），2023滨田靖一，2024木原稔。\n\n注意：日本2022年岸信夫1-8月，滨田靖一8-12月，岸信夫更久。2023年滨田靖一全年。2024年木原稔全年。\n\n现在生成Markdown表格。注意格式：```markdown",
+  "rank_score": 0.2859,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781030857.240627,
+          1781030857.240627
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

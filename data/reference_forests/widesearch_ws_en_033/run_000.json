@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_033_run0",
+  "task_id": "widesearch_ws_en_033",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1805,
+  "final_answer": "```markdown\n| Company | Year | Total Revenue(Billion) | Operating Profit(Billion) | Operating Profit Margin | FCF(Billion) |\n|---------|------|------------------------|---------------------------|------------------------|--------------|\n| Apple | 2020 | 274.52 | 66.29 | 24.14% | 73.37 |\n| Apple | 2021 | 365.82 | 108.95 | 29.78% | 92.95 |\n| Apple | 2022 | 394.33 | 119.44 | 30.29% | 111.44 |\n| Apple | 2023 | 383.29 | 114.30 | 29.82% | 99.58 |\n| Apple | 2024 | 391.04 | 123.22 | 31.51% | 108.79 |\n| Amazon | 2020 | 386.06 | 22.90 | 5.93% | 25.89 |\n| Amazon | 2021 | 469.82 | 24.88 | 5.30% | -11.57 |\n| Amazon | 2022 | 513.98 | 12.25 | 2.38% | -11.80 |\n| Amazon | 2023 | 574.79 | 36.85 | 6.41% | 32.18 |\n| Amazon | 2024 | 637.96 | 68.21 | 10.69% | 38.29 |\n| Google | 2020 | 182.53 | 41.22 | 22.58% | 36.52 |\n| Google | 2021 | 257.64 | 66.07 | 25.64% | 60.16 |\n| Google | 2022 | 282.84 | 54.85 | 19.39% | 46.98 |\n| Google | 2023 | 307.39 | 73.80 | 24.01% | 69.47 |\n| Google | 2024 | 350.02 | 87.51 | 25.00% | 76.43 |\n| Microsoft | 2020 | 143.02 | 52.96 | 37.03% | 45.12 |\n| Microsoft | 2021 | 168.09 | 69.92 | 41.60% | 56.12 |\n| Microsoft | 2022 | 198.27 | 83.38 | 42.05% | 62.35 |\n| Microsoft | 2023 | 211.92 | 88.52 | 41.77% | 58.73 |\n| Microsoft | 2024 | 245.12 | 109.43 | 44.64% | 74.07 |\n| Netflix | 2020 | 24.996 | 4.59 | 18.36% | 1.92 |\n| Netflix | 2021 | 29.698 | 6.19 | 20.85% | -0.16 |\n| Netflix | 2022 | 31.616 | 5.63 | 17.81% | 1.62 |\n| Netflix | 2023 | 33.723 | 6.95 | 20.61% | 6.93 |\n| Netflix | 2024 | 38.977 | 10.18 | 26.12% | 8.07 |\n```",
+  "rank_score": 2.2986,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781005933.9419205,
+          1781005933.9719205
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

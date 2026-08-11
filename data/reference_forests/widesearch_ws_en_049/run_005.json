@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_en_049_run5",
+  "task_id": "widesearch_ws_en_049",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 12648,
+  "final_answer": "```markdown\n| Model Name | Price (USD, launch MSRPs) | Dimensions L/W/H (mm) | Wheelbase (mm) | Max Torque (N·m) | Front Suspension | Rear Suspension | Advanced-Driver-Assist Systems (ADAS²) | Intelligent Parking Assist |\n|:---|:---|:---|:---|:---|:---|:---|:---|:---|\n| Ford Fiesta (2011) | 13,200 | 4294/1722/1466 | 2489 | 152 | MacPherson strut | Torsion beam | - | - |\n| Ford Transit Connect (2010) | 21,475 | 4587/1796/1816 | 2911 | 154 | MacPherson strut | Leaf spring | - | - |\n| Ford C-Max (2013) | 25,200 | 4419/1824/1600 | 2649 | 173 | MacPherson strut | Multi-link | - | - |\n| Ford GT (2017) | 450,000 | 4763/2004/1113 | 2710 | 746 | Double wishbone | Double wishbone | - | - |\n| Ford EcoSport (2018) | 19,995 | 4325/1765/1670 | 2519 | 170 | MacPherson strut | Torsion beam | - | - |\n| Ford Ranger (2019) | 24,300 | 5359/1867/1816 | 3226 | 420 | Double wishbone | Leaf spring | Pre-Collision Assist, Lane-Keeping System, BLIS | - |\n| Ford Bronco Sport (2021) | 26,660 | 4387/2088/1814 | 2670 | 203 | MacPherson strut | Multi-link | Pre-Collision Assist, Lane-Keeping System, Auto High-Beam | - |\n| Ford Mustang Mach-E (2021) | 42,895 | 4713/1881/1624 | 2972 | 430 | MacPherson strut | Multi-link | Pre-Collision Assist, Lane-Keeping System, BLIS, Auto High-Beam | - |\n| Ford Bronco (2021) | 28,500 | 4412/1928/1826 | 2550 | 420 | Independent double wishbone | Solid axle | Pre-Collision Assist, Lane-Keeping System, Auto High-Beam | - |\n| Ford Maverick (2022) | 19,995 | 5072/1844/1745 | 3076 | 210 | MacPherson strut | Torsion beam | Pre-Collision Assist, Lane-Keeping System, Auto High-Beam | - |\n```",
+  "rank_score": 0.08,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "de37b76b"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e10a26e5"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "703c784f"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b8e4565d"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "57ff30c3"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781009415.9546862,
+          1781009416.004686
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7012
+}

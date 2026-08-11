@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_zh_084_run9",
+  "task_id": "widesearch_ws_zh_084",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2379,
+  "final_answer": "```markdown\n| 年份 | 平台类型 | 用户规模（亿） | 市场收入（亿元） |\n|------|----------|----------------|------------------|\n| 2015 | 移动游戏 | 3.92 | 514.6 |\n| 2015 | 客户端游戏 | 1.41 | 611.6 |\n| 2015 | 网页游戏 | 2.79 | 219.0 |\n| 2015 | 主机游戏 | - | - |\n| 2016 | 移动游戏 | 4.05 | 819.2 |\n| 2016 | 客户端游戏 | 1.37 | 582.5 |\n| 2016 | 网页游戏 | 2.65 | 187.1 |\n| 2016 | 主机游戏 | - | - |\n| 2017 | 移动游戏 | 5.21 | 1161.2 |\n| 2017 | 客户端游戏 | 1.33 | 648.6 |\n| 2017 | 网页游戏 | 2.43 | 156.0 |\n| 2017 | 主机游戏 | - | - |\n| 2018 | 移动游戏 | 6.05 | 1339.6 |\n| 2018 | 客户端游戏 | 1.28 | 619.6 |\n| 2018 | 网页游戏 | 2.23 | 126.5 |\n| 2018 | 主机游戏 | - | - |\n| 2019 | 移动游戏 | 6.20 | 1581.1 |\n| 2019 | 客户端游戏 | 1.24 | 615.1 |\n| 2019 | 网页游戏 | 1.95 | 98.7 |\n| 2019 | 主机游戏 | - | - |\n| 2020 | 移动游戏 | 6.54 | 2096.8 |\n| 2020 | 客户端游戏 | 1.20 | 559.2 |\n| 2020 | 网页游戏 | 1.63 | 76.5 |\n| 2020 | 主机游戏 | - | - |\n| 2021 | 移动游戏 | 6.56 | 2255.4 |\n| 2021 | 客户端游戏 | 1.18 | 588.0 |\n| 2021 | 网页游戏 | 1.42 | 60.3 |\n| 2021 | 主机游戏 | - | - |\n| 2022 | 移动游戏 | 6.54 | 1930.6 |\n| 2022 | 客户端游戏 | 1.15 | 613.7 |\n| 2022 | 网页游戏 | 1.20 | 52.8 |\n| 2022 | 主机游戏 | - | - |\n| 2023 | 移动游戏 | 6.57 | 2268.6 |\n| 2023 | 客户端游戏 | 1.13 | 662.8 |\n| 2023 | 网页游戏 | 1.05 | 47.2 |\n| 2023 | 主机游戏 | - | - |\n| 2024 | 移动游戏 | 6.59 | 2387.5 |\n| 2024 | 客户端游戏 | 1.12 | 679.1 |\n| 2024 | 网页游戏 | 0.95 | 43.2 |\n| 2024 | 主机游戏 | - | - |\n```",
+  "rank_score": 2.3062,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "ScEnsemble",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9d7e6acd"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "eb66326f"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "eb66326f"
+    },
+    {
+      "src": "Programmer_0",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7b0eec88"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "ScEnsemble",
+      "edge_type": "message",
+      "weight": 2.0,
+      "content_hash": "2a6baa16"
+    },
+    {
+      "src": "Programmer_1",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fcbbf48a"
+    },
+    {
+      "src": "ScEnsemble",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f28e69e1"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781052947.4279833,
+          1781052947.4979832
+        ],
+        "agents": [
+          "Custom",
+          "Programmer_0",
+          "Programmer_1",
+          "Reviewer",
+          "ScEnsemble",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.1666666666666667,
+    "fan_in": 1.1666666666666667,
+    "fan_out": 1.1666666666666667,
+    "redundancy": 0.6127016653792583,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8324
+}

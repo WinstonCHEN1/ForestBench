@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_021_run1",
+  "task_id": "widesearch_ws_en_021",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 6143,
+  "final_answer": "```markdown\n| Restaurant | Main Cuisine Style | Address |\n|------------|-------------------|---------|\n| Le Cinq | French contemporary | 31 Avenue George V, 75008 Paris |\n| L'Ambroisie | Classic French | 9 Place des Vosges, 75004 Paris |\n| Arpège | Vegetarian/Seasonal French | 84 Rue de Varenne, 75007 Paris |\n| Pierre Gagnaire | Innovative French | 6 Rue Balzac, 75008 Paris |\n| Épicure | French gastronomic | 112 Rue du Faubourg Saint-Honoré, 75008 Paris |\n| Alléno Paris au Pavillon Ledoyen | French contemporary | 1 Avenue Dutuit, 75008 Paris |\n| Le Pré Catelan | French gourmet | Route de Sèvres à Neuilly, 75016 Paris |\n| Guy Savoy | French classic | 18 Rue Troyon, 75017 Paris |\n| Kei | Modern French/Japanese influence | 5 Rue Coq Héron, 75001 Paris |\n| Plénitude | Contemporary French | 10 Rue de la Paix, 75002 Paris |\n| Table | Contemporary French | 52 Rue de la Fidélité, 75010 Paris |\n```",
+  "rank_score": 0.1441,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8282fed6"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2dd20d7b"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a0e242cd"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c1e2f477"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781002826.8325467,
+          1781002826.9125466
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6661
+}

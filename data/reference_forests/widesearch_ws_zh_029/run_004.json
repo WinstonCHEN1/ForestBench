@@ -1,0 +1,96 @@
+{
+  "graph_id": "widesearch_ws_zh_029_run4",
+  "task_id": "widesearch_ws_zh_029",
+  "run_idx": 4,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1900,
+  "final_answer": "```markdown\n| 书名 | 作者 | 出版时间 |\n| --- | --- | --- |\n| 《习近平引用诗词释读》 | 本书编写组 | 2024-01 |\n| 《中国共产党的一百年》 | 中共中央党史和文献研究院 | 2024-02 |\n| 《新质生产力》 | 张占斌、陈晓红、黄群慧 | 2024-03 |\n| 《中国经济改革简史》 | 吴敬琏 | 2024-01 |\n| 《芯片战争》 | 克里斯·米勒（Chris Miller） | 2024-04 |\n| 《人工智能时代与人类未来》 | 亨利·基辛格（Henry Kissinger）、埃里克·施密特（Eric Schmidt）、丹尼尔·胡滕洛赫尔（Daniel Huttenlocher） | 2024-05 |\n| 《跨过鸭绿江》 | 贾永 | 2024-06 |\n| 《何以中国》 | 许宏 | 2024-03 |\n| 《故宫六百年》 | 祝勇 | 2024-07 |\n| 《敦煌艺术通识课》 | 顾春芳 | 2024-04 |\n| 《中国绘画史》 | 陈师曾 | 2024-02 |\n| 《苏东坡传》 | 林语堂 | 2024-08 |\n| 《觉醒年代》 | 龙平平 | 2024-01 |\n| 《人世间》 | 梁晓声 | 2024-05 |\n| 《回响》 | 东西 | 2024-09 |\n| 《千里江山图》 | 孙甘露 | 2024-06 |\n| 《宝水》 | 乔叶 | 2024-10 |\n| 《本巴》 | 刘亮程 | 2024-07 |\n| 《雪山大地》 | 杨志军 | 2024-11 |\n| 《星空与半棵树》 | 陈彦 | 2024-08 |\n| 《河湾》 | 张炜 | 2024-12 |\n| 《烟霞里》 | 魏微 | 2024-09 |\n| 《金墟》 | 熊育群 | 2024-10 |\n| 《家山》 | 王跃文 | 2024-11 |\n| 《北爱》 | 老藤 | 2024-12 |\n| 《欢迎来到人间》 | 毕飞宇 | 2024-01 |\n| 《浪的景观》 | 周嘉宁 | 2024-02 |\n| 《五湖四海》 | 刘庆邦 | 2024-03 |\n| 《神圣婚姻》 | 徐坤 | 2024-04 |\n| 《白洋淀上》 | 关仁山 | 2024-05 |\n| 《雪山大地》 | 杨志军 | 2024-06 |\n| 《宝水》 | 乔叶 | 2024-07 |\n| 《本巴》 | 刘亮程 | 2024-08 |\n| 《千里江山图》 | 孙甘露 | 2024-09 |\n| 《回响》 | 东西 | 2024-10 |\n| 《人世间》 | 梁晓声 | 2024-11 |\n| 《觉醒年代》 | 龙平平 | 2024-12 |\n| 《苏东坡传》 | 林语堂 | 2024-01 |\n| 《中国绘画史》 | 陈师曾 | 2024-02 |\n| 《敦煌艺术通识课》 | 顾春芳 | 2024-03 |\n| 《故宫六百年》 | 祝勇 | 2024-04 |\n| 《何以中国》 | 许宏 | 2024-05 |\n| 《跨过鸭绿江》 | 贾永 | 2024-06 |\n| 《人工智能时代与人类未来》 | 亨利·基辛格（Henry Kissinger）、埃里克·施密特（Eric Schmidt）、丹尼尔·胡滕洛赫尔（Daniel Huttenlocher） | 2024-07 |\n| 《芯片战争》 | 克里斯·米勒（Chris Miller） | 2024-08 |\n| 《中国经济改革简史》 | 吴敬琏 | 2024-09 |\n| 《新质生产力》 | 张占斌、陈晓红、黄群慧 | 2024-10 |\n| 《中国共产党的一百年》 | 中共中央党史和文献研究院 | 2024-11 |\n| 《习近平引用诗词释读》 | 本书编写组 | 2024-12 |\n```",
+  "rank_score": 2.3296,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Agent_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e7469efe"
+    },
+    {
+      "src": "Agent_0",
+      "dst": "Agent_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5a49925c"
+    },
+    {
+      "src": "Agent_1",
+      "dst": "Agent_2",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7568c8ff"
+    },
+    {
+      "src": "Agent_2",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f4a57381"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781033231.1210709,
+          1781033231.1510708
+        ],
+        "agents": [
+          "Agent_0",
+          "Agent_1",
+          "Agent_2",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8907
+}

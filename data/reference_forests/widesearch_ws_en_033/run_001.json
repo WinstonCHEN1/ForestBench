@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_033_run1",
+  "task_id": "widesearch_ws_en_033",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 8860,
+  "final_answer": "```markdown\n| Company | Year | Total Revenue(Billion) | Operating Profit(Billion) | Operating Profit Margin | FCF(Billion) |\n|---------|------|------------------------|---------------------------|-------------------------|--------------|\n| Apple   | 2020 | 274.52                 | 66.29                     | 24.14%                  | 73.37        |\n| Apple   | 2021 | 365.82                 | 108.95                    | 29.78%                  | 92.95        |\n| Apple   | 2022 | 394.33                 | 119.44                    | 30.29%                  | 111.44       |\n| Apple   | 2023 | 383.29                 | 114.30                    | 29.82%                  | 99.87        |\n| Apple   | 2024 | 391.04                 | 123.22                    | 31.51%                  | 108.79       |\n| Amazon  | 2020 | 386.06                 | 22.90                     | 5.93%                   | 31.02        |\n| Amazon  | 2021 | 469.82                 | 24.88                     | 5.30%                   | 21.04        |\n| Amazon  | 2022 | 513.98                 | 12.25                     | 2.38%                   | -11.58       |\n| Amazon  | 2023 | 574.79                 | 36.85                     | 6.41%                   | 32.16        |\n| Amazon  | 2024 | 637.96                 | 68.52                     | 10.74%                  | 63.46        |\n| Google  | 2020 | 182.53                 | 41.22                     | 22.58%                  | 36.31        |\n| Google  | 2021 | 257.64                 | 78.71                     | 30.55%                  | 67.08        |\n| Google  | 2022 | 282.84                 | 74.84                     | 26.46%                  | 59.99        |\n| Google  | 2023 | 307.39                 | 84.29                     | 27.42%                  | 69.49        |\n| Google  | 2024 | 350.02                 | 112.73                    | 32.21%                  | 95.36        |\n| Microsoft| 2020| 143.02                 | 52.96                     | 37.03%                  | 45.03        |\n| Microsoft| 2021| 168.09                 | 69.92                     | 41.60%                  | 56.12        |\n| Microsoft| 2022| 198.27                 | 83.38                     | 42.05%                  | 64.44        |\n| Microsoft| 2023| 211.92                 | 88.52                     | 41.77%                  | 57.34        |\n| Microsoft| 2024| 245.12                 | 109.43                    | 44.64%                  | 74.07        |\n| Netflix | 2020 | 24.99                  | 4.59                      | 18.37%                  | 1.92         |\n| Netflix | 2021 | 29.70                  | 6.19                      | 20.84%                  | 0.38         |\n| Netflix | 2022 | 31.62                  | 5.63                      | 17.80%                  | 1.62         |\n| Netflix | 2023 | 33.72                  | 6.95                      | 20.61%                  | 6.93         |\n| Netflix | 2024 | 38.94                  | 10.19                     | 26.17%                  | 7.75         |\n```",
+  "rank_score": 2.144,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5678a621"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b6fb5dce"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e589f7ba"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ec00ba72"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781005948.8815746,
+          1781005948.9615746
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.718
+}

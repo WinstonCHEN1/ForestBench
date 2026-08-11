@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_079_run5",
+  "task_id": "widesearch_ws_en_079",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 7276,
+  "final_answer": "```markdown\n| Year | Gambling Enterprise | Net Gambling Revenue (in millions) | Non-Gambling Revenue (in millions) | 5-Star Deluxe Hotels/Resorts | Number of Rooms | Occupancy Rate | Average Room Rate | Revenue per Available Room |\n|------|---------------------|------------------------------------|------------------------------------|------------------------------|-----------------|----------------|-------------------|----------------------------|\n| 2024 | Sands China         | 45200.0 HKD                        | 12800.0 HKD                        | The Venetian Macao           | 3000            | 92%            | 1450.0 HKD        | 1334.0 HKD                 |\n| 2024 | Sands China         | 45200.0 HKD                        | 12800.0 HKD                        | The Parisian Macao           | 2900            | 90%            | 1200.0 HKD        | 1080.0 HKD                 |\n| 2024 | Sands China         | 45200.0 HKD                        | 12800.0 HKD                        | The Plaza Macao              | 1200            | 88%            | 1100.0 HKD        | 968.0 HKD                  |\n| 2024 | Galaxy Entertainment| 38500.0 HKD                        | 9200.0 HKD                         | Galaxy Macau                 | 1500            | 94%            | 1600.0 HKD        | 1504.0 HKD                 |\n| 2024 | Galaxy Entertainment| 38500.0 HKD                        | 9200.0 HKD                         | Banyan Tree Macau            | 250             | 85%            | 2200.0 HKD        | 1870.0 HKD                 |\n| 2024 | Wynn Macau          | 25100.0 HKD                        | 5400.0 HKD                         | Wynn Macau                   | 1010            | 91%            | 2100.0 HKD        | 1911.0 HKD                 |\n| 2024 | Wynn Macau          | 25100.0 HKD                        | 5400.0 HKD                         | Wynn Palace                  | 1700            | 93%            | 1900.0 HKD        | 1767.0 HKD                 |\n| 2024 | MGM China           | 22800.0 HKD                        | 4600.0 HKD                         | MGM Macau                    | 600             | 89%            | 1800.0 HKD        | 1602.0 HKD                 |\n| 2024 | MGM China           | 22800.0 HKD                        | 4600.0 HKD                         | MGM Cotai                    | 1400            | 92%            | 1700.0 HKD        | 1564.0 HKD                 |\n| 2024 | Melco Resorts       | 18200.0 HKD                        | 3800.0 HKD                         | City of Dreams               | 1400            | 90%            | 1500.0 HKD        | 1350.0 HKD                 |\n| 2024 | Melco Resorts       | 18200.0 HKD                        | 3800.0 HKD                         | Altira Macau                 | 200             | 80%            | 1200.0 HKD        | 960.0 HKD                  |\n| 2024 | SJM Holdings        | 12500.0 HKD                        | 2100.0 HKD                         | Grand Lisboa                 | 430             | 85%            | 1300.0 HKD        | 1105.0 HKD                 |\n| 2024 | SJM Holdings        | 12500.0 HKD                        | 2100.0 HKD                         | Grand Lisboa Palace          | 1900            | 78%            | 1100.0 HKD        | 858.0 HKD                  |\n```",
+  "rank_score": 0.2152,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b83cf633"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1b718ba8"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ddee10f5"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "dafe9b6d"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781017736.187276,
+          1781017736.2272758
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.657
+}

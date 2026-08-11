@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_061_run1",
+  "task_id": "widesearch_ws_en_061",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 12057,
+  "final_answer": "```markdown\n| Name | State/Territory | Office / Position | Party | Start Date | End Date | Accession Mode | Leaving Reason |\n|---|---|---|---|---|---|---|---|\n| Mike Baird | New South Wales | Premier | Lib | 2015-01-01 | 2017-01-23 | General Election | Resignation |\n| Gladys Berejiklian | New South Wales | Premier | Lib | 2017-01-23 | 2021-10-05 | Party leadership change | Resignation |\n| Dominic Perrottet | New South Wales | Premier | Lib | 2021-10-05 | 2023-03-28 | Party leadership change | Election defeat |\n| Chris Minns | New South Wales | Premier | Lab | 2023-03-28 | incumbent | General Election | - |\n| Daniel Andrews | Victoria | Premier | Lab | 2015-01-01 | 2023-09-27 | General Election | Resignation |\n| Jacinta Allan | Victoria | Premier | Lab | 2023-09-27 | incumbent | Party leadership change | - |\n| Campbell Newman | Queensland | Premier | LNP | 2015-01-01 | 2015-02-14 | General Election | Election defeat |\n| Annastacia Palaszczuk | Queensland | Premier | Lab | 2015-02-14 | 2023-12-15 | General Election | Resignation |\n| Steven Miles | Queensland | Premier | Lab | 2023-12-15 | incumbent | Party leadership change | - |\n| Jay Weatherill | South Australia | Premier | Lab | 2015-01-01 | 2018-03-19 | General Election | Election defeat |\n| Steven Marshall | South Australia | Premier | Lib | 2018-03-19 | 2022-03-21 | General Election | Election defeat |\n| Peter Malinauskas | South Australia | Premier | Lab | 2022-03-21 | incumbent | General Election | - |\n| Colin Barnett | Western Australia | Premier | Lib | 2015-01-01 | 2017-03-17 | General Election | Election defeat |\n| Mark McGowan | Western Australia | Premier | Lab | 2017-03-17 | 2023-06-08 | General Election | Resignation |\n| Roger Cook | Western Australia | Premier | Lab | 2023-06-08 | incumbent | Party leadership change | - |\n| Will Hodgman | Tasmania | Premier | Lib | 2015-01-01 | 2020-01-20 | General Election | Resignation |\n| Peter Gutwein | Tasmania | Premier | Lib | 2020-01-20 | 2022-04-08 | Party leadership change | Resignation |\n| Jeremy Rockliff | Tasmania | Premier | Lib | 2022-04-08 | incumbent | Party leadership change | - |\n| Adam Giles | Northern Territory | Chief Minister | CLP | 2015-01-01 | 2016-08-31 | General Election | Election defeat |\n| Michael Gunner | Northern Territory | Chief Minister | Lab | 2016-08-31 | 2022-05-13 | General Election | Resignation |\n| Natasha Fyles | Northern Territory | Chief Minister | Lab | 2022-05-13 | 2023-12-21 | Party leadership change | Resignation |\n| Eva Lawler | Northern Territory | Chief Minister | Lab | 2023-12-21 | 2024-08-28 | Party leadership change | Election defeat |\n| Lia Finocchiaro | Northern Territory | Chief Minister | CLP | 2024-08-28 | incumbent | General Election | - |\n| Andrew Barr | Australian Capital Territory | Chief Minister | Lab | 2015-01-01 | incumbent | General Election | - |\n```",
+  "rank_score": 2.15,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d449a130"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4d906552"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "86f0dac9"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781012802.1099207,
+          1781012802.1699207
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6525
+}

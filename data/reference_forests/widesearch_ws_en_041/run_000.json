@@ -1,0 +1,65 @@
+{
+  "graph_id": "widesearch_ws_en_041_run0",
+  "task_id": "widesearch_ws_en_041",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 4267,
+  "final_answer": "```markdown\n| Award | Award Year | Genre | Book Title | Author | Nationality |\n|-------|------------|-------|------------|--------|-------------|\n| Annual Goodreads Choice Awards | 2022 | Fiction | Tomorrow, and Tomorrow, and Tomorrow | Gabrielle Zevin | American |\n| Annual Goodreads Choice Awards | 2022 | Non-fiction | I'm Glad My Mom Died | Jennette McCurdy | American |\n| Annual Goodreads Choice Awards | 2023 | Fiction | Yellowface | R.F. Kuang | American |\n| Annual Goodreads Choice Awards | 2023 | Non-fiction | The Woman in Me | Britney Spears | American |\n| Annual Goodreads Choice Awards | 2024 | Fiction | The Women | Kristin Hannah | American |\n| Annual Goodreads Choice Awards | 2024 | Non-fiction | The Anxious Generation | Jonathan Haidt | American |\n| Amazon Best Sellers in Books | 2022 | Fiction | Where the Crawdads Sing | Delia Owens | American |\n| Amazon Best Sellers in Books | 2022 | Fiction | It Ends with Us | Colleen Hoover | American |\n| Amazon Best Sellers in Books | 2022 | Fiction | The Seven Husbands of Evelyn Hugo | Taylor Jenkins Reid | American |\n| Amazon Best Sellers in Books | 2022 | Non-fiction | Atomic Habits | James Clear | American |\n| Amazon Best Sellers in Books | 2022 | Fiction | Verity | Colleen Hoover | American |\n| Amazon Best Sellers in Books | 2022 | Fiction | The Alchemist | Paulo Coelho | Brazilian |\n| Amazon Best Sellers in Books | 2022 | Fiction | The Midnight Library | Matt Haig | British |\n| Amazon Best Sellers in Books | 2022 | Non-fiction | The Body Keeps the Score | Bessel van der Kolk | Dutch |\n| Amazon Best Sellers in Books | 2022 | Fiction | A Court of Thorns and Roses | Sarah J. Maas | American |\n| Amazon Best Sellers in Books | 2022 | Non-fiction | The Subtle Art of Not Giving a F*ck | Mark Manson | American |\n| Amazon Best Sellers in Books | 2023 | Fiction | It Starts with Us | Colleen Hoover | American |\n| Amazon Best Sellers in Books | 2023 | Fiction | Fourth Wing | Rebecca Yarros | American |\n| Amazon Best Sellers in Books | 2023 | Fiction | The Covenant of Water | Abraham Verghese | Indian-American |\n| Amazon Best Sellers in Books | 2023 | Non-fiction | Atomic Habits | James Clear | American |\n| Amazon Best Sellers in Books | 2023 | Fiction | Lessons in Chemistry | Bonnie Garmus | American |\n| Amazon Best Sellers in Books | 2023 | Non-fiction | The Woman in Me | Britney Spears | American |\n| Amazon Best Sellers in Books | 2023 | Fiction | Iron Flame | Rebecca Yarros | American |\n| Amazon Best Sellers in Books | 2023 | Fiction | The House in the Cerulean Sea | TJ Klune | American |\n| Amazon Best Sellers in Books | 2023 | Non-fiction | Spare | Prince Harry | British |\n| Amazon Best Sellers in Books | 2023 | Non-fiction | The Creative Act | Rick Rubin | American |\n| Amazon Best Sellers in Books | 2024",
+  "rank_score": 0.2578,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 31,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781007459.200385,
+          1781007459.310385
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781007459.310385,
+          1781007459.4103851
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781007459.4103851,
+          1781007459.500385
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 3,
+    "parallelism_factor": 0.3333333333333333
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 0.3333333333333333,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

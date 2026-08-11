@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_zh_021_run2",
+  "task_id": "widesearch_ws_zh_021",
+  "run_idx": 2,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2457,
+  "final_answer": "以上表格按照斯德哥尔摩国际和平研究所（SIPRI）的统计数据，列出了2019年至2024年美、俄、德、印、日五国的军费支出（以亿美元为单位，无小数点）、当年GDP（以万亿美元为单位，精确到两位小数）、全球军费排名以及当年实际一把手（总统/总理/首相）和国防部长（以当年任职最久者为准，外国姓名提供中文译名）。数据已整合为一个完整的Markdown表格。",
+  "rank_score": 0.4732,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "355979b1"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d5cdfc08"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "85d2cded"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "85d2cded"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781030911.4163125,
+          1781030911.4563124
+        ],
+        "agents": [
+          "Coordinator",
+          "User",
+          "Worker_A"
+        ],
+        "events": 3
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 3.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.3333333333333333,
+    "fan_in": 1.3333333333333333,
+    "fan_out": 1.3333333333333333,
+    "redundancy": 0.3071796769724492,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8461
+}

@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_en_080_run7",
+  "task_id": "widesearch_ws_en_080",
+  "run_idx": 7,
+  "system": "metagpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2684,
+  "final_answer": "```markdown\n| Olympic Games | Country | Number of Gold Medals | Events Won |\n|---------------|---------|-----------------------|------------|\n| 2024 Paris Olympics | Brazil | 3 | Judo (1), Skateboarding (1), Women's Beach Volleyball (1) |\n| 2024 Paris Olympics | Argentina | 1 | Men's Football (1) |\n| 2024 Paris Olympics | Colombia | 1 | Weightlifting (1) |\n| 2024 Paris Olympics | Ecuador | 1 | Race Walking (1) |\n| 2024 Paris Olympics | Guatemala | 1 | Race Walking (1) |\n| 2020 Tokyo Olympics | Brazil | 7 | Sailing (1), Skateboarding (1), Surfing (1), Gymnastics (1), Boxing (1), Women's Football (1), Women's Beach Volleyball (1) |\n| 2020 Tokyo Olympics | Argentina | 0 | None |\n| 2020 Tokyo Olympics | Colombia | 0 | None |\n| 2020 Tokyo Olympics | Ecuador | 1 | Cycling (1) |\n| 2020 Tokyo Olympics | Guatemala | 0 | None |\n| 2020 Tokyo Olympics | Peru | 0 | None |\n| 2020 Tokyo Olympics | Venezuela | 1 | Athletics (1) |\n| 2016 Rio Olympics | Brazil | 7 | Men's Football (1), Women's Football (1), Women's Beach Volleyball (1), Sailing (1), Judo (1), Gymnastics (1), Boxing (1) |\n| 2016 Rio Olympics | Argentina | 3 | Men's Hockey (1), Judo (1), Sailing (1) |\n| 2016 Rio Olympics | Colombia | 3 | Weightlifting (1), Cycling (1), Boxing (1) |\n| 2016 Rio Olympics | Venezuela | 1 | Athletics (1) |\n| 2016 Rio Olympics | Ecuador | 0 | None |\n| 2016 Rio Olympics | Guatemala | 0 | None |\n| 2016 Rio Olympics | Peru | 0 | None |\n```",
+  "rank_score": 0.4427,
+  "nodes": [
+    {
+      "agent_id": "Human",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Analyst",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Planner",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Human",
+      "dst": "Analyst",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5426858c"
+    },
+    {
+      "src": "Analyst",
+      "dst": "Planner",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2de0137f"
+    },
+    {
+      "src": "Planner",
+      "dst": "Solver",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2de0137f"
+    },
+    {
+      "src": "Solver",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2de0137f"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "Human",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6ff9b726"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781017388.3591754,
+          1781017388.4391754
+        ],
+        "agents": [
+          "Analyst",
+          "Human",
+          "Planner",
+          "Reviewer",
+          "Solver"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.5679
+}

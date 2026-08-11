@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_zh_087_run8",
+  "task_id": "widesearch_ws_zh_087",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2573,
+  "final_answer": "```markdown\n| 年份 | 居民类别 | 人均可支配收入(元) | 人均消费支出(元) |\n| :--- | :--- | :--- | :--- |\n| 2000 | 城镇 | 6280 | 4998 |\n| 2000 | 农村 | 2253 | 1670 |\n| 2001 | 城镇 | 6860 | 5309 |\n| 2001 | 农村 | 2366 | 1741 |\n| 2002 | 城镇 | 7703 | 6030 |\n| 2002 | 农村 | 2476 | 1834 |\n| 2003 | 城镇 | 8472 | 6511 |\n| 2003 | 农村 | 2622 | 1943 |\n| 2004 | 城镇 | 9422 | 7182 |\n| 2004 | 农村 | 2936 | 2185 |\n| 2005 | 城镇 | 10493 | 7943 |\n| 2005 | 农村 | 3255 | 2555 |\n| 2006 | 城镇 | 11759 | 8697 |\n| 2006 | 农村 | 3587 | 2829 |\n| 2007 | 城镇 | 13786 | 9997 |\n| 2007 | 农村 | 4140 | 3224 |\n| 2008 | 城镇 | 15781 | 11243 |\n| 2008 | 农村 | 4761 | 3661 |\n| 2009 | 城镇 | 17175 | 12265 |\n| 2009 | 农村 | 5153 | 3993 |\n| 2010 | 城镇 | 19109 | 13471 |\n| 2010 | 农村 | 5919 | 4382 |\n| 2011 | 城镇 | 21810 | 15161 |\n| 2011 | 农村 | 6977 | 5221 |\n| 2012 | 城镇 | 24565 | 16674 |\n| 2012 | 农村 | 7917 | 5908 |\n| 2013 | 城镇 | 26955 | 18488 |\n| 2013 | 农村 | 8896 | 6626 |\n| 2014 | 城镇 | 28844 | 19968 |\n| 2014 | 农村 | 10489 | 8383 |\n| 2015 | 城镇 | 31195 | 21392 |\n| 2015 | 农村 | 11422 | 9223 |\n| 2016 | 城镇 | 33616 | 23079 |\n| 2016 | 农村 | 12363 | 10130 |\n| 2017 | 城镇 | 36396 | 24445 |\n| 2017 | 农村 | 13432 | 10955 |\n| 2018 | 城镇 | 39251 | 26112 |\n| 2018 | 农村 | 14617 | 12124 |\n| 2019 | 城镇 | 42359 | 28063 |\n| 2019 | 农村 | 16021 | 13328 |\n| 2020 | 城镇 | 43834 | 27007 |\n| 2020 | 农村 | 17131 | 13713 |\n| 2021 | 城镇 | 47412 | 30307 |\n| 2021 | 农村 | 18931 | 15916 |\n| 2022 | 城镇 | 49283 | 30391 |\n| 2022 | 农村 | 20133 | 16632 |\n| 2023 | 城镇 | 51821 | 32994 |\n| 2023 | 农村 | 21691 | 18175 |\n| 2024 | 城镇 | 54188 | 34567 |\n| 2024 | 农村 | 23119 | 19283 |\n```",
+  "rank_score": 2.4521,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0dd66802"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "76d5c930"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c4661d61"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0846df9b"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ce90c5a9"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c29f0042"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781049561.8396392,
+          1781049561.8996391
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.5,
+    "fan_in": 1.5,
+    "fan_out": 1.5,
+    "redundancy": 0.1428571428571429,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8638
+}

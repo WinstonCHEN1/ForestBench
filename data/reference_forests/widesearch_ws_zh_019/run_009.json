@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_zh_019_run9",
+  "task_id": "widesearch_ws_zh_019",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 5151,
+  "final_answer": "```markdown\n| 排名 | 车型 | 厂商 | 版本 | 官方指导价(万)(人民币) | 纯电续航里程(km)工信部 | （电动机）最大功率(kW) | （电动机）最大扭矩(N·m) | 百公里耗电量(kWh/100km) |\n|------|------|------|------|----------------------|----------------------|---------------------|----------------------|------------------------|\n| 1 | Model Y | 特斯拉中国 | Model Y 后轮驱动版 | 24.99 | 554 | 220 | 440 | 12.7 |\n| 1 | Model Y | 特斯拉中国 | Model Y 长续航全轮驱动版 | 29.99 | 688 | 331 | 559 | 13.4 |\n| 2 | 宋PLUS DM-i | 比亚迪 | 宋PLUS DM-i 110km 旗舰型 | 14.98 | 110 | 145 | 325 | 5.3 |\n| 2 | 宋PLUS DM-i | 比亚迪 | 宋PLUS DM-i 110km 旗舰PLUS | 15.98 | 110 | 145 | 325 | 5.3 |\n| 2 | 宋PLUS DM-i | 比亚迪 | 宋PLUS DM-i 150km 旗舰PLUS | 16.98 | 150 | 145 | 325 | 5.4 |\n| 2 | 宋PLUS DM-i | 比亚迪 | 宋PLUS DM-i 150km 旗舰PLUS 5G | 17.98 | 150 | 145 | 325 | 5.4 |\n| 3 | 海鸥 | 比亚迪 | 海鸥 305km 活力版 | 6.98 | 305 | 55 | 135 | 9.6 |\n| 3 | 海鸥 | 比亚迪 | 海鸥 305km 自由版 | 7.58 | 305 | 55 | 135 | 9.6 |\n| 3 | 海鸥 | 比亚迪 | 海鸥 405km 飞翔版 | 8.58 | 405 | 55 | 135 | 9.9 |\n| 4 | 秦PLUS DM-i | 比亚迪 | 秦PLUS DM-i 55km 领先型 | 7.98 | 55 | 132 | 316 | 4.6 |\n| 4 | 秦PLUS DM-i | 比亚迪 | 秦PLUS DM-i 55km 超越型 | 8.58 | 55 | 132 | 316 | 4.6 |\n| 4 | 秦PLUS DM-i | 比亚迪 | 秦PLUS DM-i 120km 领先型 | 9.58 | 120 | 132 | 316 | 4.6 |\n| 4 | 秦PLUS DM-i | 比亚迪 | 秦PLUS DM-i 120km 超越型 | 10.58 | 120 | 132 | 316 | 4.6 |\n| 4 | 秦PLUS DM-i | 比亚迪 | 秦PLUS DM-i 120km 卓越型 | 11.58 | 120 | 132 | 316 | 4.6 |\n| 5 | 元PLUS | 比亚迪 | 元PLUS 430km 领先型 | 11.98 | 430 | 150 | 310 | 12.2 |\n| 5 | 元PLUS | 比亚迪 | 元PLUS 430km 超越型 | 12.68 | 430 | 150 | 310 | 12.2 |\n| 5 | 元PLUS | 比亚迪 | 元PLUS 510km 领先型 | 12.98 | 510 | 150 | 310 | 12.5 |\n| 5 | 元PLUS | 比亚迪 | 元PLUS 510km 超越型 | 13.68 | 510 | 150 | 310 | 12.5 |\n| 5 | 元PLUS | 比亚迪 | 元PLUS 510km 卓越型 | 14.68 | 510 | 150 | 310 | 12.5 |\n| 6 | 理想L6 | 理想汽车 | 理想L6 Pro | 24.98 | 212 | 300 | 529 | 6.9 |\n| 6 | 理想L6 | 理想汽车 | 理想L6 Max | 27.98 | 212 | 300 | 529 | 6.9 |\n| 7 | 问界M7 | AITO | 问界M7 Plus五座后驱版 | 24.98 | 240 | 200 | 360 | 6.85 |\n| 7 | 问界M7 | AITO | 问界M7 Plus五座四驱版 | 28.48 | 210 | 330 | 660 | 7.4 |\n| 7 | 问界M7 | AITO | 问界M7 Max五座智驾版 | 27.98 | 240 | 200 | 360 | 6.85 |\n| 7 | 问界M7 | AITO | 问界M7 Max六座智驾版 | 29.98 | 240 | 200 | 360 | 6.85 |\n| 8 | 埃安Y | 广汽埃安 | 埃安Y Younger 430km | 7.98 | 430 | 100 | 176 | 12.6 |\n| 8 | 埃安Y | 广汽埃安 | 埃安Y Plus 510km 智领版 | 10.98 | 510 | 150 | 225 | 12.9 |\n| 8 | 埃安Y | 广汽埃安 | 埃安Y Plus 510km 科技版 | 11.98 | 510 | 150 | 225 | 12.9 |\n| 8 | 埃安Y | 广汽埃安 | 埃安Y Plus 610km 智驾版 | 13.98 | 610 | 150 | 225 | 13.3 |\n| 9 | 汉DM-i | 比亚迪 | 汉DM-i 121km 精英型 | 16.98 | 121 | 145 | 325 | 5.1 |\n| 9 | 汉DM-i | 比亚迪 | 汉DM-i 121km 尊贵型 | 17.98 | 121 | 145 | 325 | 5.1 |\n| 9 | 汉DM-i | 比亚迪 | 汉DM-i 121km 尊荣型 | 18.98 | 121 | 145 | 325 | 5.1 |\n| 9 | 汉DM-i | 比亚迪 | 汉DM-i 121km 尊享型 | 19.98 | 121 | 145 | 325 | 5.1 |\n| 9 | 汉DM-i | 比亚迪 | 汉DM-i 200km 旗舰型 | 24.98 | 200 | 145 | 325 | 5.3 |\n| 10 | 海豚 | 比亚迪 | 海豚 302km 活力版 | 7.98 | 302 | 70 | 180 | 10.5 |\n| 10 | 海豚 | 比亚迪 | 海豚 420km 自由版 | 9.98 | 420 | 70 | 180 | 10.5 |\n| 10 | 海豚 | 比亚迪 | 海豚 420km 时尚版 | 10.68 | 420 | 70 | 180 | 10.5 |\n| 10 | 海豚 | 比亚迪 | 海豚 420km 骑士版 | 11.98 | 420 | 130 | 290 | 11.2 |\n```",
+  "rank_score": 2.1714,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "ScEnsemble",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2b063e66"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e106e620"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e106e620"
+    },
+    {
+      "src": "Programmer_0",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f6b55941"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "ScEnsemble",
+      "edge_type": "message",
+      "weight": 2.0,
+      "content_hash": "10dd8ec8"
+    },
+    {
+      "src": "Programmer_1",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f6b55941"
+    },
+    {
+      "src": "ScEnsemble",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e0181cd4"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781030829.2432475,
+          1781030829.3132474
+        ],
+        "agents": [
+          "Custom",
+          "Programmer_0",
+          "Programmer_1",
+          "Reviewer",
+          "ScEnsemble",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.1666666666666667,
+    "fan_in": 1.1666666666666667,
+    "fan_out": 1.1666666666666667,
+    "redundancy": 0.6127016653792583,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7497
+}

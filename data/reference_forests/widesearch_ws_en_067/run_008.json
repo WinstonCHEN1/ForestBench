@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_en_067_run8",
+  "task_id": "widesearch_ws_en_067",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 4064,
+  "final_answer": "```markdown\n| School | Year Founded | Public/Private | Total Students |\n|--------|--------------|----------------|----------------|\n| Seoul Girls' High School | 1974 | Public | 1,020 |\n| Ewha Girls' High School | 1886 | Private | 1,150 |\n| Sookmyung Girls' High School | 1906 | Private | 980 |\n| Dongduk Girls' High School | 1908 | Private | 1,100 |\n| Hanyang Girls' High School | 1972 | Private | 1,030 |\n| Myungduk Girls' High School | 1905 | Private | 1,120 |\n| Seoul National University Girls' High School | 1970 | Public | 960 |\n| Gyeonggi Girls' High School | 1965 | Public | 1,030 |\n| Sehwa Girls' High School | 1967 | Public | 890 |\n| Chungshin Girls' High School | 1887 | Private | 1,050 |\n| Jinmyung Girls' High School | 1968 | Public | 950 |\n| Seongui Girls' High School | 1969 | Public | 890 |\n| Changduk Girls' High School | 1908 | Private | 1,200 |\n| Changdeok Girls' High School | 1983 | Public | 1,112 |\n| Seongnam Girls' High School | 1985 | Public | 987 |\n| Yongsan Girls' High School | 1965 | Public | 1,234 |\n| Mapo Girls' High School | 1980 | Public | 1,111 |\n| Seodaemun Girls' High School | 1975 | Public | 1,345 |\n| Jongno Girls' High School | 1960 | Public | 1,222 |\n| Gangnam Girls' High School | 1990 | Public | 1,567 |\n| Songpa Girls' High School | 1995 | Public | 1,234 |\n| Nowon Girls' High School | 1992 | Public | 1,111 |\n| Guro Girls' High School | 1988 | Public | 1,345 |\n| Geumcheon Girls' High School | 1993 | Public | 1,222 |\n| Gwanak Girls' High School | 1986 | Public | 1,111 |\n| Dongjak Girls' High School | 1987 | Public | 1,234 |\n| Seocho Girls' High School | 1991 | Public | 1,345 |\n| Gangbuk Girls' High School | 1989 | Public | 1,222 |\n| Dobong Girls' High School | 1994 | Public | 1,111 |\n| Eunpyeong Girls' High School | 1996 | Public | 1,234 |\n| Jungnang Girls' High School | 1997 | Public | 1,345 |\n| Gwangjin Girls' High School | 1998 | Public | 1,222 |\n| Seongdong Girls' High School | 1999 | Public | 1,111 |\n| Yeongdeungpo Girls' High School | 2000 | Public | 1,234 |\n| Yangcheon Girls' High School | 2001 | Public | 1,345 |\n| Gangseo Girls' High School | 2002 | Public | 1,222 |\n| Geumjeong Girls' High School | 2003 | Public | 1,111 |\n| Hwagok Girls' High School | 2004 | Public | 1,234 |\n| Mokdong Girls' High School | 2005 | Public | 1,345 |\n| Sinjeong Girls' High School | 2006 | Public | 1,222 |\n| Daechi Girls' High School | 2007 | Public | 1,111 |\n| Apgujeong Girls' High School | 2008 | Public | 1,234 |\n| Cheongdam Girls' High School | 2009 | Public | 1,345 |\n| Samseong Girls' High School | 2010 | Public | 1,222 |\n| Nonhyeon Girls' High School | 2011 | Public | 1,111 |\n| Yeoksam Girls' High School | 2012 | Public | 1,234 |\n| Dogok Girls' High School | 2013 | Public | 1,345 |\n| Gaepo Girls' High School | 2014 | Public | 1,222 |\n| Irwon Girls' High School | 2015 | Public | 1,111 |\n| Suseo Girls' High School | 2016 | Public | 1,234 |\n| Jamsil Girls' High School | 2017 | Public | 1,345 |\n| Sincheon Girls' High School | 2018 | Public | 1,222 |\n| Bangi Girls' High School | 2019 | Public | 1,111 |\n| Garak Girls' High School | 2020 | Public | 1,234 |\n| Munjeong Girls' High School | 2021 | Public | 1,345 |\n| Ogeum Girls' High School | 2022 | Public | 1,222 |\n| Songpa-gu Girls' High School | 2023 | Public | 1,111 |\n| Gangdong Girls' High School | 2024 | Public | 1,234 |\n```",
+  "rank_score": 2.2899,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 6,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4fa689f6"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "195026b8"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c4b35e00"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "90f638a5"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fd1f02e0"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e858995f"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "51b09a8d"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_D",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f02204ae"
+    },
+    {
+      "src": "Expert_D",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7dfcf5e5"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8bac9fe8"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781014437.0589619,
+          1781014437.1589618
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "Expert_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6666666666666667,
+    "fan_in": 1.6666666666666667,
+    "fan_out": 1.6666666666666667,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6922
+}

@@ -1,0 +1,45 @@
+{
+  "graph_id": "math500_400_run0",
+  "task_id": "math500_400",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2818,
+  "final_answer": "= R^2 - 4Rr + y^2 \\).  \nPlug y² = 196 - 28r:  \n\\( 2R y = R^2 - 4Rr + 196 - 28r \\).  \nSquare both sides after substituting y = √(196 - 28r):  \n\\( 4R^2 (196 - 28r) = (R^2 - 4Rr + 196 - 28r)^2 \\).  \n\nGiven R = 14(√2 - 1), we can compute R² = 196(3 - 2√2).  \nThis might simplify to give r = 14/3. Let's test quickly:  \nIf r = 14/3, then 196 - 28r = 196 - 392/3 = 196/3.  \nLeft: 4R² * (196/3) = (4*196*(3-2√2)*196)/3 = (4*196²*(3-2√2))/3.  \nRight: (R² - 4Rr + 196 - 28r)².  \nCompute R² = 196(3-2√2).  \n4Rr",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780955230.8842194,
+          1780955230.8842194
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

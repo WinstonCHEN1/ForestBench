@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_zh_006_run1",
+  "task_id": "widesearch_ws_zh_006",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 5242,
+  "final_answer": "```markdown\n| 品牌 | 产品系列 | 产品名称 | 香型 | 规格(/瓶) | 酒精度 |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| 贵州茅台 | 飞天茅台 | 飞天茅台酒 | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 飞天茅台 | 飞天茅台酒（小瓶装） | 酱香型 | 50ml | 53%vol |\n| 贵州茅台 | 飞天茅台 | 飞天茅台酒（礼盒） | 酱香型 | 375ml | 53%vol |\n| 贵州茅台 | 飞天茅台 | 飞天茅台酒 | 酱香型 | 1000ml | 53%vol |\n| 贵州茅台 | 生肖茅台 | 甲辰龙年生肖茅台酒 | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 精品茅台 | 精品茅台酒 | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 茅台1935 | 茅台1935 | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 汉酱 | 汉酱酒（铂金版） | 酱香型 | 500ml | 51%vol |\n| 贵州茅台 | 茅台王子酒 | 茅台王子酒（酱香经典） | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 茅台迎宾酒 | 茅台迎宾酒（紫迎宾） | 酱香型 | 500ml | 53%vol |\n| 五粮液 | 第八代五粮液 | 第八代五粮液 | 浓香型 | 500ml | 52%vol |\n| 五粮液 | 第八代五粮液 | 第八代五粮液（小瓶装） | 浓香型 | 50ml | 52%vol |\n| 五粮液 | 第八代五粮液 | 第八代五粮液 | 浓香型 | 375ml | 52%vol |\n| 五粮液 | 经典五粮液 | 经典五粮液（10） | 浓香型 | 500ml | 52%vol |\n| 五粮液 | 五粮液1618 | 五粮液1618 | 浓香型 | 500ml | 52%vol |\n| 五粮液 | 交杯系列 | 五粮液交杯牌 | 浓香型 | 500ml | 52%vol |\n| 五粮液 | 五粮春 | 五粮春（第二代） | 浓香型 | 500ml | 45%vol |\n| 五粮液 | 五粮特曲 | 五粮特曲（精品） | 浓香型 | 500ml | 52%vol |\n| 五粮液 | 尖庄 | 尖庄（大光） | 浓香型 | 500ml | 50%vol |\n| 五粮液 | 五粮醇 | 五粮醇（红淡雅） | 浓香型 | 500ml | 50%vol |\n| 泸州老窖 | 国窖1573 | 国窖1573·经典装 | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 国窖1573 | 国窖1573·中国品味 | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 泸州老窖特曲 | 泸州老窖特曲（第十代） | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 泸州老窖特曲 | 泸州老窖特曲（晶彩） | 浓香型 | 500ml | 45%vol |\n| 泸州老窖 | 泸州老窖头曲 | 泸州老窖头曲（六年窖） | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 泸州老窖窖龄酒 | 泸州老窖窖龄酒（30年） | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 泸州老窖窖龄酒 | 泸州老窖窖龄酒（60年） | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 泸州老窖窖龄酒 | 泸州老窖窖龄酒（90年） | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 泸州老窖黑盖 | 泸州老窖黑盖 | 浓香型 | 500ml | 42%vol |\n```",
+  "rank_score": 2.1441,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "14561f2e"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "30905f1d"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "bc214707"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ea23a6be"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781024911.3800743,
+          1781024911.4600742
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8105
+}

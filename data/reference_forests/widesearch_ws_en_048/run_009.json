@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_en_048_run9",
+  "task_id": "widesearch_ws_en_048",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3390,
+  "final_answer": "```markdown\n| City | FY 2024 Police Budget (USD bn) | Sworn Officers | 2023 Violent-Crime Rate | 2023 Homicides | 2024 Mayor | Party | Population (2020 Census) |\n|------|--------------------------------|----------------|-------------------------|----------------|------------|-------|--------------------------|\n| New York | 5.5 | 36000 | 523 | 5 | Eric Adams | Democratic | 8804190 |\n| Los Angeles | 1.8 | 9500 | 671 | 8 | Karen Bass | Democratic | 3898747 |\n| Chicago | 1.9 | 11500 | 901 | 23 | Brandon Johnson | Democratic | 2746388 |\n| Houston | 0.9 | 5200 | 758 | 15 | John Whitmire | Democratic | 2304580 |\n| Phoenix | 0.5 | 3100 | 491 | 10 | Kate Gallego | Democratic | 1608139 |\n| Philadelphia | 0.8 | 6300 | 769 | 19 | Cherelle Parker | Democratic | 1603797 |\n| San Antonio | 0.5 | 2500 | 632 | 11 | Ron Nirenberg | Independent | 1434625 |\n| San Diego | 0.5 | 2100 | 478 | 5 | Todd Gloria | Democratic | 1386932 |\n| Dallas | 0.6 | 3200 | 789 | 16 | Eric Johnson | Democratic | 1304379 |\n| San Jose | 0.4 | 1100 | 345 | 5 | Matt Mahan | Democratic | 1013240 |\n```",
+  "rank_score": 2.2815,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "ScEnsemble",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e1f41c57"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "23b38793"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "23b38793"
+    },
+    {
+      "src": "Programmer_0",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "660e62cc"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "ScEnsemble",
+      "edge_type": "message",
+      "weight": 2.0,
+      "content_hash": "6aa7bdd9"
+    },
+    {
+      "src": "Programmer_1",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "699494ce"
+    },
+    {
+      "src": "ScEnsemble",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8d98d789"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781009280.735484,
+          1781009280.8054838
+        ],
+        "agents": [
+          "Custom",
+          "Programmer_0",
+          "Programmer_1",
+          "Reviewer",
+          "ScEnsemble",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.1666666666666667,
+    "fan_in": 1.1666666666666667,
+    "fan_out": 1.1666666666666667,
+    "redundancy": 0.6127016653792583,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7089
+}

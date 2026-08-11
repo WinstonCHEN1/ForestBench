@@ -1,0 +1,183 @@
+{
+  "graph_id": "widesearch_ws_en_061_run3",
+  "task_id": "widesearch_ws_en_061",
+  "run_idx": 3,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 6849,
+  "final_answer": "<answer>```markdown\n| Name | State/Territory | Office / Position | Party | Start Date | End Date | Accession Mode | Leaving Reason |\n|------|----------------|-------------------|-------|------------|----------|----------------|----------------|\n| Mike Baird | New South Wales | Premier | Liberal | 2015-01-01 | 2017-01-23 | General election | Resignation |\n| Gladys Berejiklian | New South Wales | Premier | Liberal | 2017-01-23 | 2021-10-05 | Party leadership change | Resignation |\n| Dominic Perrottet | New South Wales | Premier | Liberal | 2021-10-05 | 2023-03-28 | Party leadership change | Election defeat |\n| Chris Minns | New South Wales | Premier | Labor | 2023-03-28 | incumbent | General election | - |\n| Daniel Andrews | Victoria | Premier | Labor | 2015-01-01 | 2023-09-27 | General election | Resignation |\n| Jacinta Allan | Victoria | Premier | Labor | 2023-09-27 | incumbent | Party leadership change | - |\n| Annastacia Palaszczuk | Queensland | Premier | Labor | 2015-02-14 | 2023-12-15 | General election | Resignation |\n| Steven Miles | Queensland | Premier | Labor | 2023-12-15 | incumbent | Party leadership change | - |\n| Jay Weatherill | South Australia | Premier | Labor | 2015-01-01 | 2018-03-19 | General election | Election defeat |\n| Steven Marshall | South Australia | Premier | Liberal | 2018-03-19 | 2022-03-21 | General election | Election defeat |\n| Peter Malinauskas | South Australia | Premier | Labor | 2022-03-21 | incumbent | General election | - |\n| Colin Barnett | Western Australia | Premier | Liberal | 2015-01-01 | 2017-03-17 | General election | Election defeat |\n| Mark McGowan | Western Australia | Premier | Labor | 2017-03-17 | 2023-06-08 | General election | Resignation |\n| Roger Cook | Western Australia | Premier | Labor | 2023-06-08 | incumbent | Party leadership change | - |\n| Will Hodgman | Tasmania | Premier | Liberal | 2015-01-01 | 2020-01-20 | General election | Resignation |\n| Peter Gutwein | Tasmania | Premier | Liberal | 2020-01-20 | 2022-04-08 | Party leadership change | Resignation |\n| Jeremy Rockliff | Tasmania | Premier | Liberal | 2022-04-08 | incumbent | Party leadership change | - |\n| Adam Giles | Northern Territory | Chief Minister | Country Liberal | 2015-01-01 | 2016-08-31 | General election | Election defeat |\n| Michael Gunner | Northern Territory | Chief Minister | ALP | 2016-08-31 | 2022-05-13 | General election | Resignation |\n| Natasha Fyles | Northern Territory | Chief Minister | ALP | 2022-05-13 | 2023-12-21 | Party leadership change | Resignation |\n| Eva Lawler | Northern Territory | Chief Minister | ALP | 2023-12-21 | 2024-08-28 | Party leadership change | Election defeat |\n| Lia Finocchiaro | Northern Territory | Chief Minister | Country Liberal | 2024-08-28 | incumbent | General election | - |\n| Andrew Barr | Australian Capital Territory | Chief Minister | ALP | 2015-01-01 | incumbent | General election | - |\n```</answer>",
+  "rank_score": 2.3068,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_A",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Workers",
+      "role": "unknown",
+      "msg_count": 0,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_B",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e8af032e"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c37cdad5"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "45d8c410"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b52f3691"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5ddd1ba1"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "71694ae2"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f0502ab3"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3a1401a3"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Worker_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ab25fe66"
+    },
+    {
+      "src": "Worker_C",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "70652105"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "139a9993"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "139a9993"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781012841.0581949,
+          1781012841.1681948
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_A",
+          "TeamLead_B",
+          "User",
+          "Worker_A",
+          "Worker_C"
+        ],
+        "events": 6
+      },
+      {
+        "time_window": [
+          1781012841.1681948,
+          1781012841.178195
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_B"
+        ],
+        "events": 2
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.7142857142857142,
+    "fan_in": 1.7142857142857142,
+    "fan_out": 1.7142857142857142,
+    "redundancy": 0.21177301800310777,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7174
+}

@@ -1,0 +1,117 @@
+{
+  "graph_id": "swebench_352_run6",
+  "task_id": "swebench_352",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1795,
+  "final_answer": "The minimal code change is to add `import time` at the top of `sklearn/model_selection/_search.py`, wrap the refit block in `BaseSearchCV.fit()` with timing logic to compute `self.refit_time_`, and document the new attribute in the docstrings of `GridSearchCV` and `RandomizedSearchCV`. The diff sketch is:\n\n```diff\n--- a/sklearn/model_selection/_search.py\n+++ b/sklearn/model_selection/_search.py\n@@ -17,6 +17,7 @@\n from collections import defaultdict\n from functools import partial\n+import time\n from itertools import product\n import numbers\n import warnings\n@@ -767,6 +768,7 @@ class BaseSearchCV(BaseCrossValidator):\n                 # For multi-metric evaluation, the attributes for each\n                 # metric are stored under the key name.\n                 self.best_estimator_ = clone(self.estimator)\n+                refit_start_time = time.time()\n                 self.best_estimator_.fit(\n                     X, y,\n                     **fit_params if fit_params is not None else {}\n                 )\n+                refit_end_time = time.time()\n+                self.refit_time_ = refit_end_time - refit_start_time\n             else:\n                 self.best_estimator_ = None\n```\n\nAnd add `refit_time_` to the `Attributes` section of `GridSearchCV` and `RandomizedSearchCV` docstrings.",
+  "rank_score": 0.3908,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e4bacfb2"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "881187c6"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6d9dddd2"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fbc167e7"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b05446b6"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780988605.2578557,
+          1780988605.3078556
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7852
+}

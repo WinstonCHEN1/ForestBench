@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_zh_063_run1",
+  "task_id": "widesearch_ws_zh_063",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 5909,
+  "final_answer": "```markdown\n| 公司名称 | 出道年份 | 团体英文名 | 初一位时间 | 初一位歌曲名称 |\n| :--- | :--- | :--- | :--- | :--- |\n| SM | 2003 | TVXQ | 2004 | Hug |\n| SM | 2005 | Super Junior | 2006 | U |\n| SM | 2007 | Girls' Generation | 2007 | Into the New World |\n| SM | 2008 | SHINee | 2008 | Replay |\n| SM | 2009 | f(x) | 2010 | Nu ABO |\n| SM | 2012 | EXO | 2013 | Growl |\n| SM | 2014 | Red Velvet | 2015 | Ice Cream Cake |\n| SM | 2020 | aespa | 2021 | Next Level |\n| SM | 2023 | RIIZE | 2024 | Get a Guitar |\n| JYP | 2006 | 2AM | 2008 | This Song |\n| JYP | 2007 | Wonder Girls | 2007 | Tell Me |\n| JYP | 2008 | 2PM | 2009 | Again & Again |\n| JYP | 2010 | miss A | 2010 | Bad Girl Good Girl |\n| JYP | 2014 | GOT7 | 2015 | Just Right |\n| JYP | 2015 | TWICE | 2016 | Cheer Up |\n| JYP | 2017 | Stray Kids | 2019 | Miroh |\n| JYP | 2019 | ITZY | 2019 | DALLA DALLA |\n| JYP | 2022 | NMIXX | 2023 | Love Me Like This |\n```",
+  "rank_score": 2.1838,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0b0f17b8"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9dfcd57f"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "07690122"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781042332.4168682,
+          1781042332.4768682
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7515
+}

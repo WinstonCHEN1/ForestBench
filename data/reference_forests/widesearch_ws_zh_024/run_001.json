@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_zh_024_run1",
+  "task_id": "widesearch_ws_zh_024",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3885,
+  "final_answer": "```markdown\n| 年份 | 博彩企业 | 博彩净收益（百万） | 其他非博彩收益（百万） | 豪华五星级酒店 | 房间数（个） | 入住率 | 平均房租 | 可入住客房收益 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| 2024 | 金沙中国有限公司 | 3462.00 | 2918.00 | 澳门威尼斯人 | 3000 | 92.0% | 1850 | 1702 |\n| 2024 | 金沙中国有限公司 | 3462.00 | 2918.00 | 澳门伦敦人 | 2000 | 91.0% | 2200 | 2002 |\n| 2024 | 金沙中国有限公司 | 3462.00 | 2918.00 | 澳门巴黎人 | 3000 | 89.0% | 1500 | 1335 |\n| 2024 | 银河娱乐集团 | 3580.00 | 1200.00 | 澳门银河综合度假城 | 4000 | 94.0% | 1800 | 1692 |\n| 2024 | 永利澳门有限公司 | 2100.00 | 800.00 | 永利澳门 | 1000 | 95.0% | 2500 | 2375 |\n| 2024 | 永利澳门有限公司 | 2100.00 | 800.00 | 永利皇宫 | 1700 | 96.0% | 2800 | 2688 |\n| 2024 | 美高梅中国 | 1900.00 | 600.00 | 美高梅澳门 | 600 | 90.0% | 2200 | 1980 |\n| 2024 | 美高梅中国 | 1900.00 | 600.00 | 美高梅路氹 | 1400 | 92.0% | 2600 | 2392 |\n| 2024 | 新濠博亚娱乐 | 1850.00 | 550.00 | 新濠天地 | 1500 | 88.0% | 2100 | 1848 |\n| 2024 | 新濠博亚娱乐 | 1850.00 | 550.00 | 新濠影汇 | 1600 | 85.0% | 1700 | 1445 |\n| 2024 | 澳娱综合度假股份 | 2500.00 | 900.00 | 澳门上葡京 | 1350 | 87.0% | 1900 | 1653 |\n| 2024 | 澳娱综合度假股份 | 2500.00 | 900.00 | 新葡京酒店 | 430 | 93.0% | 2100 | 1953 |\n```",
+  "rank_score": 2.1501,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2a567f50"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "294574e7"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "efef8d7e"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781031888.600428,
+          1781031888.660428
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.9032
+}

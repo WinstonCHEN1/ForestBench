@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_zh_076_run5",
+  "task_id": "widesearch_ws_zh_076",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3261,
+  "final_answer": "```markdown\n| 企业名称 | 财年 | 营业收入（元） | 归属于上市公司股东的净利润（元） | 基本每股收益（元/股） | 加权平均净资产收益率（%） |\n| --- | --- | --- | --- | --- | --- |\n| 比亚迪 | 2011 | 48,853,400,000 | 1,385,000,000 | 0.60 | 8.74 |\n| 比亚迪 | 2012 | 46,853,700,000 | 81,300,000 | 0.03 | 0.52 |\n| 比亚迪 | 2013 | 52,863,300,000 | 552,700,000 | 0.23 | 3.50 |\n| 比亚迪 | 2014 | 58,195,900,000 | 433,500,000 | 0.18 | 2.71 |\n| 上汽集团 | 2011 | 434,804,000,000 | 20,226,000,000 | 2.20 | 20.60 |\n| 上汽集团 | 2012 | 480,979,700,000 | 20,751,000,000 | 2.25 | 19.04 |\n| 上汽集团 | 2013 | 565,807,000,000 | 24,803,000,000 | 2.25 | 18.49 |\n| 上汽集团 | 2014 | 630,001,600,000 | 27,973,000,000 | 2.54 | 18.07 |\n| 长城汽车 | 2011 | 30,089,000,000 | 3,426,000,000 | 1.13 | 27.20 |\n| 长城汽车 | 2012 | 43,160,000,000 | 5,684,000,000 | 1.87 | 29.85 |\n| 长城汽车 | 2013 | 56,784,000,000 | 8,224,000,000 | 2.70 | 33.42 |\n| 长城汽车 | 2014 | 62,599,000,000 | 8,041,000,000 | 2.64 | 26.87 |\n```",
+  "rank_score": 2.2151,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7db95800"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "90bab788"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "559a66e0"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6304f09e"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "22ba6bfb"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781046183.190076,
+          1781046183.240076
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8538
+}

@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_019_run2",
+  "task_id": "widesearch_ws_en_019",
+  "run_idx": 2,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1700,
+  "final_answer": "The table above contains the organized data for the five biotechnology and pharmaceutical companies that went public on NASDAQ in 2024, including listing dates, boards, offering prices, funds raised, and financial metrics from their 2024 annual reports.",
+  "rank_score": 0.4784,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ee233c43"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "10257dc6"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "aade8a53"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "aade8a53"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781003257.0654972,
+          1781003257.1054971
+        ],
+        "agents": [
+          "Coordinator",
+          "User",
+          "Worker_A"
+        ],
+        "events": 3
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 3.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.3333333333333333,
+    "fan_in": 1.3333333333333333,
+    "fan_out": 1.3333333333333333,
+    "redundancy": 0.3071796769724492,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6581
+}

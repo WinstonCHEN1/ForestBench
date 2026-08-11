@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_en_001_run6",
+  "task_id": "widesearch_ws_en_001",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 3240,
+  "final_answer": "```markdown\n| Subject | University | QS World University Rankings by Subject 2025 | QS World University Rankings 2025 | Times Higher Education World University Rankings 2025 | Home Page | Application Deadline | Application Fee |\n|---|---|---|---|---|---|---|---|\n| Engineering & Technology | Massachusetts Institute of Technology (MIT) | 1 | 1 | 2 | https://www.mit.edu | December 15, 2024 | $75 |\n| Engineering & Technology | University of Cambridge | 2 | 5 | 5 | https://www.cam.ac.uk | December 3, 2024 | £75 |\n| Engineering & Technology | University of Oxford | 3 | 3 | 1 | https://www.ox.ac.uk | January 7, 2025 | £75 |\n| Engineering & Technology | Stanford University | 4 | 6 | 4 | https://www.stanford.edu | December 3, 2024 | $125 |\n| Engineering & Technology | ETH Zurich | 5 | 7 | 11 | https://ethz.ch | December 15, 2024 | CHF 150 |\n| Life Sciences & Medicine | Harvard University | 1 | 4 | 3 | https://www.harvard.edu | December 1, 2024 | $105 |\n| Life Sciences & Medicine | University of Oxford | 2 | 3 | 1 | https://www.ox.ac.uk | January 7, 2025 | £75 |\n| Life Sciences & Medicine | University of Cambridge | 3 | 5 | 5 | https://www.cam.ac.uk | December 3, 2024 | £75 |\n| Life Sciences & Medicine | Johns Hopkins University | 4 | 25 | 15 | https://www.jhu.edu | December 1, 2024 | $85 |\n| Life Sciences & Medicine | Stanford University | 5 | 6 | 4 | https://www.stanford.edu | December 3, 2024 | $125 |\n| Natural Sciences | Massachusetts Institute of Technology (MIT) | 1 | 1 | 2 | https://www.mit.edu | December 15, 2024 | $75 |\n| Natural Sciences | University of Cambridge | 2 | 5 | 5 | https://www.cam.ac.uk | December 3, 2024 | £75 |\n| Natural Sciences | University of Oxford | 3 | 3 | 1 | https://www.ox.ac.uk | January 7, 2025 | £75 |\n| Natural Sciences | Harvard University | 4 | 4 | 3 | https://www.harvard.edu | December 1, 2024 | $105 |\n| Natural Sciences | Stanford University | 5 | 6 | 4 | https://www.stanford.edu | December 3, 2024 | $125 |\n| Social Sciences & Management | Harvard University | 1 | 4 | 3 | https://www.harvard.edu | December 1, 2024 | $105 |\n| Social Sciences & Management | University of Oxford | 2 | 3 | 1 | https://www.ox.ac.uk | January 7, 2025 | £75 |\n| Social Sciences & Management | Stanford University | 3 | 6 | 4 | https://www.stanford.edu | December 3, 2024 | $125 |\n| Social Sciences & Management | Massachusetts Institute of Technology (MIT) | 4 | 1 | 2 | https://www.mit.edu | December 15, 2024 | $75 |\n| Social Sciences & Management | University of Cambridge | 5 | 5 | 5 | https://www.cam.ac.uk | December 3, 2024 | £75 |\n| Arts & Humanities | Harvard University | 1 | 4 | 3 | https://www.harvard.edu | December 1, 2024 | $105 |\n| Arts & Humanities | University of Cambridge | 2 | 5 | 5 | https://www.cam.ac.uk | December 3, 2024 | £75 |\n| Arts & Humanities | University of Oxford | 3 | 3 | 1 | https://www.ox.ac.uk | January 7, 2025 | £75 |\n| Arts & Humanities | Stanford University | 4 | 6 | 4 | https://www.stanford.edu | December 3, 2024 | $125 |\n| Arts & Humanities | University of California, Berkeley (UCB) | 5 | 10 | 8 | https://www.berkeley.edu | December 3, 2024 | $135 |\n```",
+  "rank_score": 0.3731,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_3",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "92e76107"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d282903d"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7d43d486"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "13ed7864"
+    },
+    {
+      "src": "AssistantAgent_3",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "403d98c4"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e61e7b79"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780998356.0497468,
+          1780998356.1097467
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "AssistantAgent_3",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 7
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8571428571428571,
+    "fan_in": 0.8571428571428571,
+    "fan_out": 0.8571428571428571,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7985
+}

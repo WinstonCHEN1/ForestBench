@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_018_run1",
+  "task_id": "widesearch_ws_en_018",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 7605,
+  "final_answer": "```markdown\n| Fiscal Year | Federal Budget | Federal Spending | Federal Deficit | National Debt | Net Interest Cost |\n|-------------|----------------|------------------|-----------------|---------------|-------------------|\n| FY2015      | 3.25           | 3.69             | 0.44            | 18.15         | 0.40              |\n| FY2016      | 3.27           | 3.85             | 0.59            | 19.57         | 0.43              |\n| FY2017      | 3.30           | 3.98             | 0.67            | 20.24         | 0.46              |\n| FY2018      | 3.41           | 4.11             | 0.78            | 21.52         | 0.52              |\n| FY2019      | 3.46           | 4.45             | 0.98            | 22.72         | 0.58              |\n| FY2020      | 3.42           | 6.55             | 3.13            | 26.95         | 0.53              |\n| FY2021      | 3.47           | 6.82             | 2.77            | 29.62         | 0.56              |\n| FY2022      | 4.90           | 6.27             | 1.38            | 31.42         | 0.72              |\n| FY2023      | 4.80           | 6.13             | 1.70            | 33.17         | 0.88              |\n| FY2024      | 4.90           | 6.75             | 1.83            | 34.80         | 1.03              |\n```",
+  "rank_score": 2.1441,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8ef9464d"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3384377e"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a1a14fa4"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "45c9a0a1"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781002251.3424675,
+          1781002251.4224675
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7685
+}

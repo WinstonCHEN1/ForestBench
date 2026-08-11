@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_zh_045_run2",
+  "task_id": "widesearch_ws_zh_045",
+  "run_idx": 2,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2884,
+  "final_answer": "```markdown\n| 娱乐公司 | 女团名 | 出道日期 | 专辑名 | 发行时间 | 包含歌曲 |\n| --- | --- | --- | --- | --- | --- |\n| SM | aespa | 2020年11月17日 | Savage | 2021年10月5日 | aenergy, Savage, I'll Make You Cry, YEPPI YEPPI, ICONIC, Lucid Dream |\n| SM | aespa | 2020年11月17日 | Girls | 2022年7月8日 | Girls, Illusion, Lingo, Life's Too Short, ICU, Black Mamba (English Ver.) |\n| SM | aespa | 2020年11月17日 | MY WORLD | 2023年5月8日 | Welcome To My World, Spicy, Salty & Sweet, Thirsty, I'm Unhappy, 'Til We Meet Again |\n| SM | aespa | 2020年11月17日 | Drama | 2023年11月10日 | Drama, Trick or Trick, Don't Blink, Hot Air Balloon, YOLO, You |\n| SM | aespa | 2020年11月17日 | Armageddon | 2024年5月27日 | Supernova, Armageddon, Set The Tone, Mine, Licorice, BAHAMA, Long Chat (#♥), Prologue, Live My Life, Melody |\n| YG | BLACKPINK | 2016年8月8日 | SQUARE UP | 2018年6月15日 | DDU-DU DDU-DU, Forever Young, Really, See U Later |\n| YG | BLACKPINK | 2016年8月8日 | KILL THIS LOVE | 2019年4月5日 | Kill This Love, Don't Know What To Do, Kick It, Hope Not, DDU-DU DDU-DU (Remix) |\n| YG | BLACKPINK | 2016年8月8日 | THE ALBUM | 2020年10月2日 | How You Like That, Ice Cream, Pretty Savage, Bet You Wanna, Lovesick Girls, Crazy Over You, Love To Hate Me, You Never Know |\n| YG | BLACKPINK | 2016年8月8日 | BORN PINK | 2022年9月16日 | Pink Venom, Shut Down, Typa Girl, Yeah Yeah Yeah, Hard to Love, The Happiest Girl, Tally, Ready For Love |\n| YG | BABYMONSTER | 2024年4月1日 | BABYMONS7ER | 2024年4月1日 | MONSTERS, Sheesh, Like That, Stuck In The Middle, BATTER UP, Dream |\n| YG | BABYMONSTER | 2024年4月1日 | DRIP | 2024年11月1日 | DRIP, CLIK CLAK, Woke Up In Tokyo, Really Like You, Love In My Heart, Billionaire, Love, Maybe |\n```",
+  "rank_score": 2.4779,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4346a4b6"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "05f3b4ef"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fc7bc2cd"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6af6fdbb"
+    },
+    {
+      "src": "Worker_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c3dc752d"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e1e1369e"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781036771.3890395,
+          1781036771.4490395
+        ],
+        "agents": [
+          "Coordinator",
+          "User",
+          "Worker_A",
+          "Worker_B"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.5,
+    "fan_in": 1.5,
+    "fan_out": 1.5,
+    "redundancy": 0.1428571428571429,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.9659
+}

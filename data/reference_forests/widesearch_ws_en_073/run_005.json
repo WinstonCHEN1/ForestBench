@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_en_073_run5",
+  "task_id": "widesearch_ws_en_073",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 10537,
+  "final_answer": "\n| GeForce 600 | GeForce GT 620 | GF108 | May 15th, 2012 | PCIe 2.0 x16 | 1 GB, 2 GB | DDR3 | 128-bit | 700 MHz | 900 MHz |\n| GeForce 600 | GeForce GT 630 | GF108, GK107 | May 15th, 2012 | PCIe 2.0 x16, PCIe 3.0 x16 | 1 GB, 2 GB, 4 GB | DDR3, GDDR5 | 128-bit | 700 MHz (GF108), 875 MHz (GK107) | 900 MHz (DDR3), 1250 MHz (GDDR5) |\n| GeForce 600 | GeForce GT 640 | GK107 | Jun 5th, 2012 | PCIe 3.0 x16 | 1 GB, 2 GB, 4 GB | DDR3, GDDR5 | 128-bit | 797 MHz | 891 MHz (DDR3), 1250 MHz (GDDR5) |\n| GeForce",
+  "rank_score": 0.2147,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "285675b8"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "21af593b"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3c56686e"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "30ffacd4"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "33062f4c"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781015327.6143117,
+          1781015327.6643116
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.643
+}

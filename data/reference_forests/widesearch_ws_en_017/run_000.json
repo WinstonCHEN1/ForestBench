@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_017_run0",
+  "task_id": "widesearch_ws_en_017",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2589,
+  "final_answer": "```markdown\n| National Park Name | State(s) | 2023 Total Visitor Spending(million dollars) | 2023 Visitors Number(million) | Superintendent | Mailing Address | Hunting Regulations |\n|-------------------|----------|---------------------------------------------|-------------------------------|----------------|-----------------|---------------------|\n| Pearl Harbor National Memorial | Hawaii | 200 | 1.8 | Michael Reynolds | 1 Arizona Memorial Place, Honolulu, HI 96818 | Prohibited |\n| Muir Woods National Monument | California | 85 | 1.2 | Christine Lehnertz | 1 Muir Woods Rd, Mill Valley, CA 94941 | Prohibited |\n| Mount Rushmore National Memorial | South Dakota | 200 | 2.4 | Michelle Wheatley | 13000 Highway 244, Keystone, SD 57751 | Prohibited |\n| Arches National Park | Utah | 500 | 1.8 | Patricia Traub | PO Box 907, Moab, UT 84532 | Prohibited |\n| White Sands National Park | New Mexico | 65 | 0.8 | Marie Sauter | PO Box 1086, Holloman AFB, NM 88330 | Prohibited |\n| Zion National Park | Utah | 900 | 5.0 | Jeff Bradybaugh | 1 Zion Park Blvd, Springdale, UT 84767 | Prohibited |\n| Yellowstone National Park | Wyoming, Montana, Idaho | 800 | 4.5 | Cam Sholly | PO Box 168, Yellowstone National Park, WY 82190 | Prohibited except as authorized by special regulation |\n| Acadia National Park | Maine | 500 | 4.0 | Kevin Schneider | PO Box 177, Bar Harbor, ME 04609 | Allowed in designated areas with state license |\n| Crater Lake National Park | Oregon | 80 | 0.7 | Craig Ackerman | PO Box 7, Crater Lake, OR 97604 | Prohibited |\n| Haleakala National Park | Hawaii | 120 | 1.1 | Nancy Hendricks | PO Box 369, Makawao, HI 96768 | Prohibited (feral animal control by permit only) |\n| Great Smoky Mountains National Park | North Carolina, Tennessee | 1200 | 13.3 | Cassius Cash | 107 Park Headquarters Rd, Gatlinburg, TN 37738 | Prohibited |\n| Redwood National and State Parks | California | 70 | 0.5 | Steve Mietz | 1111 Second St, Crescent City, CA 95531 | Prohibited in national park portion; allowed in state park portion with license |\n| Canyonlands National Park | Utah | 150 | 0.9 | Kate Cannon | 2282 SW Resource Blvd, Moab, UT 84532 | Prohibited |\n```",
+  "rank_score": 0.2884,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781002023.3433285,
+          1781002023.3633285
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

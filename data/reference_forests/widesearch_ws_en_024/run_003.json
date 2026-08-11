@@ -1,0 +1,204 @@
+{
+  "graph_id": "widesearch_ws_en_024_run3",
+  "task_id": "widesearch_ws_en_024",
+  "run_idx": 3,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 7134,
+  "final_answer": "```markdown\n| Year | Champion | Host Stadium | Host City | Nielsen HHLD Rating | Viewership (million) | Half-time Show Sponsors |\n|------|----------|--------------|-----------|---------------------|----------------------|-------------------------|\n| 2001 | Baltimore Ravens | Raymond James Stadium | Tampa | 40.3 | 84.3 | Pepsi |\n| 2002 | New England Patriots | Louisiana Superdome | New Orleans | 40.2 | 86.8 | Pepsi |\n| 2003 | Tampa Bay Buccaneers | Qualcomm Stadium | San Diego | 40.7 | 88.6 | Pepsi |\n| 2004 | New England Patriots | Reliant Stadium | Houston | 41.3 | 89.8 | Pepsi |\n| 2005 | New England Patriots | Alltel Stadium | Jacksonville | 41.1 | 86.1 | Pepsi |\n| 2006 | Pittsburgh Steelers | Ford Field | Detroit | 41.6 | 90.7 | Pepsi |\n| 2007 | Indianapolis Colts | Dolphin Stadium | Miami Gardens | 42.6 | 93.2 | Pepsi |\n| 2008 | New York Giants | University of Phoenix Stadium | Glendale | 43.3 | 97.5 | Pepsi |\n| 2009 | Pittsburgh Steelers | Raymond James Stadium | Tampa | 42.0 | 98.7 | Pepsi |\n| 2010 | New Orleans Saints | Sun Life Stadium | Miami Gardens | 45.0 | 106.5 | Pepsi |\n| 2011 | Green Bay Packers | Cowboys Stadium | Arlington | 46.0 | 111.0 | Pepsi |\n| 2012 | New York Giants | Lucas Oil Stadium | Indianapolis | 47.0 | 111.3 | Pepsi |\n| 2013 | Baltimore Ravens | Mercedes-Benz Superdome | New Orleans | 46.3 | 108.4 | Pepsi |\n| 2014 | Seattle Seahawks | MetLife Stadium | East Rutherford | 46.7 | 112.2 | Pepsi |\n| 2015 | New England Patriots | University of Phoenix Stadium | Glendale | 47.5 | 114.4 | Pepsi |\n| 2016 | Denver Broncos | Levi's Stadium | Santa Clara | 46.6 | 111.9 | Pepsi |\n| 2017 | New England Patriots | NRG Stadium | Houston | 45.3 | 111.3 | Pepsi |\n| 2018 | Philadelphia Eagles | U.S. Bank Stadium | Minneapolis | 47.4 | 103.4 | Pepsi |\n| 2019 | New England Patriots | Mercedes-Benz Stadium | Atlanta | 44.9 | 98.2 | Pepsi |\n| 2020 | Kansas City Chiefs | Hard Rock Stadium | Miami Gardens | 45.3 | 101.0 | Pepsi |\n| 2021 | Tampa Bay Buccaneers | Raymond James Stadium | Tampa | 38.2 | 96.4 | Pepsi |\n| 2022 | Los Angeles Rams | SoFi Stadium | Inglewood | 37.4 | 99.2 | Pepsi |\n| 2023 | Kansas City Chiefs | State Farm Stadium | Glendale | 40.0 | 115.1 | Apple Music |\n| 2024 | Kansas City Chiefs | Allegiant Stadium | Las Vegas | 40.6 | 123.4 | Apple Music |\n| 2025 | Philadelphia Eagles | Caesars Superdome | New Orleans | 41.3 | 126.0 | Apple Music |\n```",
+  "rank_score": 0.2105,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_A",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Workers",
+      "role": "unknown",
+      "msg_count": 0,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_B",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f7c8e4b7"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5963d9bd"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8c3c6cc4"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5963d9bd"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5644f495"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Worker_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5963d9bd"
+    },
+    {
+      "src": "Worker_B",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7aafd77e"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "34363b9a"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f590c768"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "591d0499"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Worker_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "061ffc04"
+    },
+    {
+      "src": "Worker_C",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8519a6c0"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fa3142ae"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "53abca80"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781003891.5837731,
+          1781003891.693773
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_A",
+          "TeamLead_B",
+          "User",
+          "Worker_A",
+          "Worker_B"
+        ],
+        "events": 6
+      },
+      {
+        "time_window": [
+          1781003891.693773,
+          1781003891.7237732
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_B",
+          "Worker_C"
+        ],
+        "events": 3
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 8.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.75,
+    "fan_in": 1.75,
+    "fan_out": 1.75,
+    "redundancy": 0.171921328789175,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.5763
+}

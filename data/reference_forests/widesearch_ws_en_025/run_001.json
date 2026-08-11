@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_025_run1",
+  "task_id": "widesearch_ws_en_025",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 8453,
+  "final_answer": "```markdown\n| Clinic | County | Full Address | Phone Number | Saturday Operation Hours |\n|--------|--------|--------------|--------------|--------------------------|\n| Planned Parenthood - Fresno Health Center | Fresno | 701 E Shaw Ave, Fresno, CA 93710 | (559) 222-0726 | 8:30 AM - 2:00 PM |\n| Planned Parenthood - Visalia Health Center | Tulare | 211 N Court St, Visalia, CA 93291 | (559) 732-4001 | 8:00 AM - 12:00 PM |\n| Planned Parenthood - Merced Health Center | Merced | 100 E 13th St, Merced, CA 95341 | (209) 723-0451 | 8:00 AM - 12:00 PM |\n| Planned Parenthood - Madera Health Center | Madera | 1700 N Schnoor St, Madera, CA 93637 | (559) 673-0106 | Closed |\n| Planned Parenthood - Hanford Health Center | Kings | 148 N Douty St, Hanford, CA 93230 | (559) 582-9311 | 9:00 AM - 12:00 PM |\n| FPA Women's Health - Fresno | Fresno | 1430 E Shaw Ave, Suite 101, Fresno, CA 93710 | (559) 226-7500 | 8:00 AM - 3:00 PM |\n| Women's Health Specialists - Fresno | Fresno | 6125 N Fresno St, Fresno, CA 93710 | (559) 449-9000 | Closed |\n| Family Planning Associates Medical Group - Fresno | Fresno | 1233 E Shaw Ave, Fresno, CA 93710 | (559) 224-4200 | 9:00 AM - 2:00 PM |\n| A Woman's Friend - Fresno | Fresno | 5150 N 6th St, Fresno, CA 93710 | (559) 224-2229 | Closed |\n```",
+  "rank_score": 0.144,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fbf8278c"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fdb89237"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b76e9d3a"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e6ff35d4"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781009573.0816903,
+          1781009573.1616902
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6751
+}

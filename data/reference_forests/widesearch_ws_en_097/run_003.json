@@ -1,0 +1,204 @@
+{
+  "graph_id": "widesearch_ws_en_097_run3",
+  "task_id": "widesearch_ws_en_097",
+  "run_idx": 3,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 7281,
+  "final_answer": "```markdown\n| Movie Title | Director | Leading Actress | Year of Premiere | Distributor | Awards |\n|-------------|----------|-----------------|------------------|-------------|--------|\n| In the Mood for Love | Wong Kar-wai | Maggie Cheung | 2000 | Block 2 Pictures | Best Actor at Cannes Film Festival |\n| Hero | Zhang Yimou | Zhang Ziyi | 2002 | Beijing New Picture Film Co. | - |\n| Infernal Affairs | Andrew Lau, Alan Mak | Kelly Chen | 2002 | Media Asia Films | Best Actor at Hong Kong Film Awards |\n| 2046 | Wong Kar-wai | Zhang Ziyi | 2004 | Block 2 Pictures | Best Actor at Hong Kong Film Awards |\n| Lust, Caution | Ang Lee | Tang Wei | 2007 | Focus Features | Best Actor at Asian Film Awards |\n| Red Cliff | John Woo | Zhao Wei | 2008 | China Film Group | - |\n| The Silent War | Alan Mak, Felix Chong | Zhou Xun | 2012 | Media Asia Films | Best Actor at Hong Kong Film Awards |\n| The Grandmaster | Wong Kar-wai | Zhang Ziyi | 2013 | Block 2 Pictures | Best Actor at Hong Kong Film Awards |\n| Shang-Chi and the Legend of the Ten Rings | Destin Daniel Cretton | Awkwafina | 2021 | Walt Disney Studios Motion Pictures | - |\n| Where the Wind Blows | Philip Yung | Du Juan | 2022 | Emperor Motion Pictures | - |\n| Hidden Blade | Cheng Er | - | 2023 | Shanghai Film Group | - |\n```",
+  "rank_score": 0.1946,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_A",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Workers",
+      "role": "unknown",
+      "msg_count": 0,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_B",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3acd6452"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8038b9ce"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b2b7c279"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8038b9ce"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a2eb4490"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Worker_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8038b9ce"
+    },
+    {
+      "src": "Worker_B",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f0aad3cd"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a2eb4490"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c1bbf700"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "dfd7637a"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Worker_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "47c9e216"
+    },
+    {
+      "src": "Worker_C",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5f736805"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5f736805"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f7120a85"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781021927.437517,
+          1781021927.5475168
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_A",
+          "TeamLead_B",
+          "User",
+          "Worker_A",
+          "Worker_B"
+        ],
+        "events": 6
+      },
+      {
+        "time_window": [
+          1781021927.5475168,
+          1781021927.577517
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_B",
+          "Worker_C"
+        ],
+        "events": 3
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 8.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.75,
+    "fan_in": 1.75,
+    "fan_out": 1.75,
+    "redundancy": 0.171921328789175,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6564
+}

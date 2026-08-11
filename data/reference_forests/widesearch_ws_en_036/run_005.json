@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_036_run5",
+  "task_id": "widesearch_ws_en_036",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 3457,
+  "final_answer": "```markdown\n| Job Position | Hiring Agency | Open Date | Closing Date | Duty Location | Salary (Dollars) | Control number |\n| --- | --- | --- | --- | --- | --- | --- |\n| Trial Attorney | Department of Justice, Criminal Division | 15/01/25 | 15/02/25 | Washington, DC | 100000 - 150000 | 123456 |\n| Attorney-Advisor | Department of Justice, Office of Legal Policy | 01/03/25 | 01/04/25 | unknown | 80000 - 120000 | 789012 |\n| Assistant United States Attorney | Department of Justice, USAO | 10/05/25 | 10/06/25 | New York, NY; Los Angeles, CA | 90000 - 140000 | 345678 |\n| Senior Attorney | Department of Justice, Civil Division | 20/06/25 | 20/07/25 | Washington, DC | - | 901234 |\n| Attorney (General) | Department of Justice, Antitrust Division | 05/02/25 | 05/03/25 | Chicago, IL | 85000 - 130000 | 567890 |\n```",
+  "rank_score": 0.2453,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7442ce82"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3233f1e5"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8bf529f5"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3020904f"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781006661.0246558,
+          1781006661.0646558
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7172
+}

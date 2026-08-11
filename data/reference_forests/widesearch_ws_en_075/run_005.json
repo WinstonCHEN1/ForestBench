@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_en_075_run5",
+  "task_id": "widesearch_ws_en_075",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 14010,
+  "final_answer": "```markdown\n| Annual | Award Category | Winning Song/Album | Performer(s) |\n|--------|----------------|---------------------|--------------|\n| 37 | Best Rap Solo Performance | U.N.I.T.Y. | Queen Latifah |\n| 37 | Best Rap Performance by a Duo or Group | None of Your Business | Salt-N-Pepa |\n| 38 | Best Rap Solo Performance | Gangsta's Paradise | Coolio |\n| 38 | Best Rap Performance by a Duo or Group | I'll Be There for You/You're All I Need to Get By | Method Man (ft. Mary J. Blige) |\n| 38 | Best Rap Album | Poverty's Paradise | Naughty by Nature |\n| 39 | Best Rap Solo Performance | Hey Lover | LL Cool J |\n| 39 | Best Rap Performance by a Duo or Group | Tha Crossroads | Bone Thugs-N-Harmony |\n| 39 | Best Rap Album | The Score | Fugees |\n| 40 | Best Rap Solo Performance | Men in Black | Will Smith |\n| 40 | Best Rap Performance by a Duo or Group | I'll Be Missing You | Puff Daddy & Faith Evans (ft. 112) |\n| 40 | Best Rap Album | No Way Out | Puff Daddy & the Family |\n| 41 | Best Rap Solo Performance | Gettin' Jiggy wit It | Will Smith |\n| 41 | Best Rap Performance by a Duo or Group | Money Ain't a Thang | Jay-Z & DMX |\n| 41 | Best Rap Album | Vol. 2... Hard Knock Life | Jay-Z |\n| 42 | Best Rap Solo Performance | My Name Is | Eminem |\n| 42 | Best Rap Performance by a Duo or Group | You Got Me | The Roots (ft. Erykah Badu) |\n| 42 | Best Rap Album | The Slim Shady LP | Eminem |\n| 43 | Best Rap Solo Performance | The Real Slim Shady | Eminem |\n| 43 | Best Rap Performance by a Duo or Group | Forgot About Dre | Dr. Dre (ft. Eminem) |\n| 43 | Best Rap Album | The Marshall Mathers LP | Eminem |\n| 44 | Best Rap Solo Performance | Get Ur Freak On | Missy Elliott |\n| 44 | Best Rap Performance by a Duo or Group | Let Me Blow Ya Mind | Eve (ft. Gwen Stefani) |\n| 44 | Best Rap Album | Stankonia | OutKast |\n| 45 | Best Rap Solo Performance | Without Me | Eminem |\n| 45 | Best Rap Performance by a Duo or Group | Dilemma | Nelly (ft. Kelly Rowland) |\n| 45 | Best Rap Album | The Eminem Show | Eminem |\n| 46 | Best Rap Solo Performance | Work It | Missy Elliott |\n| 46 | Best Rap Performance by a Duo or Group | Shake Ya Tailfeather | Nelly, P. Diddy & Murphy Lee |\n| 46 | Best Rap Album | Speakerboxxx/The Love Below | OutKast |\n| 46 | Best Rap Song | In da Club | 50 Cent |\n| 47 | Best Rap Solo Performance | 99 Problems | Jay-Z |\n| 47 | Best Rap Performance by a Duo or Group | Let's Get It Started | The Black Eyed Peas |\n| 47 | Best Rap Album | The College Dropout | Kanye West |\n| 47 | Best Rap Song | Jesus Walks | Kanye West |\n| 48 | Best Rap Solo Performance | Gold Digger | Kanye West |\n| 48 | Best Rap Performance by a Duo or Group | Number One | Pharrell (ft. Kanye West) |\n| 48 | Best Rap Album | Late Registration | Kanye West |\n| 48 | Best Rap Song | Diamonds from Sierra Leone | Kanye West |\n| 49 | Best Rap Solo Performance | What You Know | T.I. |\n| 49 | Best Rap Performance by a Duo or Group | Ridin' | Chamillionaire (ft. Krayzie Bone) |\n| 49 | Best Rap Album | Release Therapy | Ludacris |\n| 49 | Best Rap Song | Money Maker | Ludacris (ft. Pharrell) |\n| 50 | Best Rap Solo Performance | Stronger | Kanye West |\n| 50 | Best Rap Performance by a Duo or Group | Southside | Common (ft. Kanye West) |\n| 50 | Best Rap Album | Graduation | Kanye West |\n| 50 | Best Rap Song | Good Life | Kanye West (ft. T-Pain) |\n| 51 | Best Rap Solo Performance | A Milli | Lil Wayne |\n| 51 | Best Rap Performance by a Duo or Group | Swagga Like Us | T.I. (ft. Jay-Z, Lil Wayne & Kanye West) |\n| 51 | Best Rap Album | Tha Carter III | Lil Wayne |\n| 51 | Best Rap Song | Lollipop | Lil Wayne (ft. Static Major) |\n| 52 | Best Rap Solo Performance | D.O.A. (Death of Auto-Tune) | Jay-Z |\n| 52 | Best Rap Performance by a Duo or Group | Crack a Bottle | Eminem, Dr. Dre & 50 Cent |\n| 52 | Best Rap Album | Relapse | Eminem |\n| 52 | Best Rap Song | Run This Town | Jay-Z (ft. Rihanna & Kanye West) |\n| 53 | Best Rap Solo Performance | Not Afraid | Eminem |\n| 53 | Best Rap Performance by a Duo or Group | On to the Next One | Jay-Z & Swizz Beatz |\n| 53 | Best Rap Album | Recovery | Eminem |\n| 53 | Best Rap Song | Empire State of Mind | Jay-Z (ft. Alicia Keys) |\n| 54 | Best Rap Performance | Otis | Jay-Z & Kanye West (ft. Otis Redding) |\n| 54 | Best Rap Album | My Beautiful Dark Twisted Fantasy | Kanye West |\n| 54 |",
+  "rank_score": 0.1098,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8c6a19f8"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6a8a0d29"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "bd540306"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e722ede2"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3b15cc70"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781016123.375242,
+          1781016123.425242
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7131
+}

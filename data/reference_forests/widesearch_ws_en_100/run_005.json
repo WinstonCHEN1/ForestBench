@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_100_run5",
+  "task_id": "widesearch_ws_en_100",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 10239,
+  "final_answer": "```markdown\n| Name | Position | Tenure Start Date | Tenure End Date | Nominating President | President’s Party | Ideological Leaning | Previous Position |\n|------|----------|------------------|----------------|----------------------|-------------------|---------------------|------------------|\n| Warren Burger | Chief Justice | 1969-06-23 | 1986-09-26 | Richard Nixon | Republican | Conservative | Judge, U.S. Court of Appeals for D.C. Circuit |\n| Harry Blackmun | Associate Justice | 1970-06-09 | 1994-08-03 | Richard Nixon | Republican | Conservative | Judge, U.S. Court of Appeals for Eighth Circuit |\n| Lewis Powell | Associate Justice | 1972-01-07 | 1987-06-26 | Richard Nixon | Republican | Conservative | Private practice (partner, Hunton & Williams) |\n| William Rehnquist | Associate Justice | 1972-01-07 | 1986-09-26 | Richard Nixon | Republican | Conservative | Assistant Attorney General, Office of Legal Counsel |\n| William Rehnquist | Chief Justice | 1986-09-26 | 2005-09-03 | Ronald Reagan | Republican | Conservative | Associate Justice of the Supreme Court |\n| John Paul Stevens | Associate Justice | 1975-12-19 | 2010-06-29 | Gerald Ford | Republican | Liberal | Judge, U.S. Court of Appeals for Seventh Circuit |\n| Sandra Day O'Connor | Associate Justice | 1981-09-25 | 2006-01-31 | Ronald Reagan | Republican | Conservative | Judge, Arizona Court of Appeals |\n| Antonin Scalia | Associate Justice | 1986-09-26 | 2016-02-13 | Ronald Reagan | Republican | Conservative | Judge, U.S. Court of Appeals for D.C. Circuit |\n| Anthony Kennedy | Associate Justice | 1988-02-18 | 2018-07-31 | Ronald Reagan | Republican | Conservative | Judge, U.S. Court of Appeals for Ninth Circuit |\n| David Souter | Associate Justice | 1990-10-09 | 2009-06-29 | George H.W. Bush | Republican | Liberal | Judge, U.S. Court of Appeals for First Circuit |\n| Clarence Thomas | Associate Justice | 1991-10-23 | NA | George H.W. Bush | Republican | Conservative | Judge, U.S. Court of Appeals for D.C. Circuit |\n| Ruth Bader Ginsburg | Associate Justice | 1993-08-10 | 2020-09-18 | Bill Clinton | Democratic | Liberal | Judge, U.S. Court of Appeals for D.C. Circuit |\n| Stephen Breyer | Associate Justice | 1994-08-03 | 2022-06-30 | Bill Clinton | Democratic | Liberal | Chief Judge, U.S. Court of Appeals for First Circuit |\n| John Roberts | Chief Justice | 2005-09-29 | NA | George W. Bush | Republican | Conservative | Judge, U.S. Court of Appeals for D.C. Circuit |\n| Samuel Alito | Associate Justice | 2006-01-31 | NA | George W. Bush | Republican | Conservative | Judge, U.S. Court of Appeals for Third Circuit |\n| Sonia Sotomayor | Associate Justice | 2009-08-08 | NA | Barack Obama | Democratic | Liberal | Judge, U.S. Court of Appeals for Second Circuit |\n| Elena Kagan | Associate Justice | 2010-08-07 | NA | Barack Obama | Democratic | Liberal | Solicitor General of the United States |\n| Neil Gorsuch | Associate Justice | 2017-04-10 | NA | Donald Trump | Republican | Conservative | Judge, U.S. Court of Appeals for Tenth Circuit |\n| Brett Kavanaugh | Associate Justice | 2018-10-06 | NA | Donald Trump | Republican | Conservative | Judge, U.S. Court of Appeals for D.C. Circuit |\n| Amy Coney Barrett | Associate Justice | 2020-10-27 | NA | Donald Trump | Republican | Conservative | Judge, U.S. Court of Appeals for Seventh Circuit |\n| Ketanji Brown Jackson | Associate Justice | 2022-06-30 | NA | Joe Biden | Democratic | Liberal | Judge, U.S. Court of Appeals for D.C. Circuit |\n```",
+  "rank_score": 0.1747,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6f418b7b"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b0048eb1"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2569906a"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "158dde82"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781025707.3991737,
+          1781025707.4391737
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6431
+}

@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_092_run0",
+  "task_id": "widesearch_ws_en_092",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2592,
+  "final_answer": "```markdown\n| Company Name | Debut Year | Official Group Name (English) | First Win Date | First Win Song |\n|--------------|------------|-------------------------------|----------------|----------------|\n| SM | 2003 | TVXQ | 2004-02-14 | Hug |\n| SM | 2005 | Super Junior | 2006-06-25 | U |\n| SM | 2008 | SHINee | 2009-06-04 | Juliette |\n| SM | 2012 | EXO | 2013-06-14 | Wolf |\n| SM | 2023 | RIIZE | 2023-09-07 | Get a Guitar |\n| SM | 2007 | Girls' Generation | 2007-11-15 | Girls' Generation |\n| SM | 2009 | f(x) | 2009-11-19 | Chu~♡ |\n| SM | 2014 | Red Velvet | 2015-03-27 | Ice Cream Cake |\n| SM | 2020 | aespa | 2021-01-17 | Black Mamba |\n| JYP | 2008 | 2PM | 2009-05-10 | Again & Again |\n| JYP | 2014 | GOT7 | 2016-04-07 | Fly |\n| JYP | 2018 | Stray Kids | 2019-04-04 | MIROH |\n| JYP | 2007 | Wonder Girls | 2007-10-12 | Tell Me |\n| JYP | 2010 | miss A | 2010-07-22 | Bad Girl Good Girl |\n| JYP | 2015 | TWICE | 2015-11-05 | Like Ooh-Ahh |\n| JYP | 2019 | ITZY | 2019-02-21 | DALLA DALLA |\n| JYP | 2022 | NMIXX | 2023-04-06 | Love Me Like This |\n| YG | 2006 | BIGBANG | 2007-09-09 | Lies |\n| YG | 2014 | WINNER | 2014-08-21 | Empty |\n| YG | 2015 | iKON | 2015-09-17 | My Type |\n| YG | 2020 | TREASURE | 2020-09-11 | I Love You |\n| YG | 2009 | 2NE1 | 2009-05-17 | Fire |\n| YG | 2016 | BLACKPINK | 2016-08-14 | Whistle |\n| YG | 2024 | BABYMONSTER | 2024-04-18 | SHEESH |\n```",
+  "rank_score": 0.2985,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781020804.7478,
+          1781020804.7478
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

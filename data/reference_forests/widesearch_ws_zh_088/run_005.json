@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_zh_088_run5",
+  "task_id": "widesearch_ws_zh_088",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 4361,
+  "final_answer": "```markdown\n| 车型名称 | 车身尺寸 | 最大扭矩 | 前悬架类型 | 后悬架类型 | 辅助驾驶系统及功能 |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| 哈弗H6 1.5T 两驱Pro | 4653x1886x1730 | 275 | 麦弗逊式独立悬架 | 多连杆式独立悬架 | L2级辅助驾驶 |\n| 哈弗H6 1.5T 两驱Max | 4653x1886x1730 | 275 | 麦弗逊式独立悬架 | 多连杆式独立悬架 | L2级辅助驾驶 |\n| 哈弗H6 2.0T 两驱Max | 4653x1886x1730 | 385 | 麦弗逊式独立悬架 | 多连杆式独立悬架 | L2级辅助驾驶 |\n| 哈弗H6 2.0T 四驱Max | 4653x1886x1730 | 385 | 麦弗逊式独立悬架 | 多连杆式独立悬架 | L2级辅助驾驶 |\n| 哈弗大狗 1.5T 两驱边牧版 | 4620x1890x1780 | 275 | 麦弗逊式独立悬架 | 多连杆式独立悬架 | L2级辅助驾驶 |\n| 哈弗大狗 2.0T 四驱中华田园犬版 | 4620x1890x1780 | 385 | 麦弗逊式独立悬架 | 多连杆式独立悬架 | L2级辅助驾驶 |\n| 坦克300 2.0T 挑战者 | 4760x1930x1903 | 387 | 双叉臂式独立悬架 | 多连杆式非独立悬架 | L2级辅助驾驶 |\n| 坦克300 2.0T 征服者 | 4760x1930x1903 | 387 | 双叉臂式独立悬架 | 多连杆式非独立悬架 | L2级辅助驾驶 |\n| 坦克300 2.0T 边境限定版 | 4760x1930x1903 | 387 | 双叉臂式独立悬架 | 多连杆式非独立悬架 | L2级辅助驾驶 |\n| 魏牌摩卡 2.0T 两驱特浓版 | 4875x1960x1690 | 328 | 麦弗逊式独立悬架 | 多连杆式独立悬架 | L2+级辅助驾驶 |\n| 魏牌摩卡 2.0T 四驱特醇版 | 4875x1960x1690 | 328 | 麦弗逊式独立悬架 | 多连杆式独立悬架 | L2+级辅助驾驶 |\n| 魏牌蓝山 四驱超长续航版 | 5156x1980x1805 | 380 | 麦弗逊式独立悬架 | 多连杆式独立悬架 | L2+级辅助驾驶 |\n| 欧拉好猫 400km标准续航 豪华型 | 4235x1825x1596 | 210 | 麦弗逊式独立悬架 | 扭力梁式非独立悬架 | L2级辅助驾驶 |\n| 欧拉好猫 500km长续航 尊贵型 | 4235x1825x1596 | 210 | 麦弗逊式独立悬架 | 扭力梁式非独立悬架 | L2级辅助驾驶 |\n| 长城炮 2.0T 商用版手动两驱 | 5410x1934x1886 | 360 | 双叉臂式独立悬架 | 钢板弹簧非独立悬架 | / |\n| 长城炮 2.0T 商用版自动四驱 | 5410x1934x1886 | 360 | 双叉臂式独立悬架 | 钢板弹簧非独立悬架 | / |\n| 长城炮 2.0T 乘用版自动四驱 | 5410x1934x1886 | 360 | 双叉臂式独立悬架 | 多连杆式独立悬架 | L2级辅助驾驶 |\n| 风骏5 2.0T 手动两驱精英型 | 5095x1800x1730 | 315 | 双叉臂式独立悬架 | 钢板弹簧非独立悬架 | / |\n| 风骏5 2.0T 手动四驱精英型 | 5095x1800x1730 | 315 | 双叉臂式独立悬架 | 钢板弹簧非独立悬架 | / |\n```",
+  "rank_score": 2.1032,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3abd84b8"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ffc0f6aa"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8964702c"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "78ea9cde"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6e198ad8"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781049296.9428515,
+          1781049296.9928515
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8672
+}

@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_zh_072_run8",
+  "task_id": "widesearch_ws_zh_072",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2422,
+  "final_answer": "```markdown\n| 平台名 | 恋综名称 | 节目牵手嘉宾 | 仍未分手cp |\n| :--- | :--- | :--- | :--- |\n| 爱奇艺 | 喜欢你我也是第三季 | 郭熙彧&蒋林伶、陈孝良&王蓓、李俊良&冯雨 | 郭熙彧&蒋林伶、陈孝良&王蓓 |\n| 爱奇艺 | 喜欢你我也是第四季 | 张洋溢&于雯、朱祖雄&郜幸、林宗毅&刘师彤 | 张洋溢&于雯、朱祖雄&郜幸、林宗毅&刘师彤 |\n| 爱奇艺 | 我们恋爱吧第三季 | 俞舜&丹妮、阿兴&阿霜 | 无 |\n| 爱奇艺 | 我们恋爱吧第四季 | 丁克森&徐璐、张晨&梁嘉怡 | 丁克森&徐璐 |\n| 爱奇艺 | 我们恋爱吧第五季 | 王能能&罗拉、赵琦君&杨凯雯 | 王能能&罗拉、赵琦君&杨凯雯 |\n| 爱奇艺 | 机智的恋爱 | 张慧贤&乌兰、吕珊&汪靖宗 | 无 |\n| 爱奇艺 | 一起探恋爱 | 张天&陈强、李浩铭&刘倩 | 无 |\n| 爱奇艺 | 好友好有爱 | 陈强&聂小倩、张天&刘梦 | 无 |\n| 爱奇艺 | 势均力敌的我们 | 无 | 无 |\n| 腾讯视频 | 心动的信号第四季 | 马子佳&孔汝淳、陈思铭&方彬涵、邓凯慰&罗悦嘉 | 无 |\n| 腾讯视频 | 心动的信号第五季 | 张根源&李聂霜玉、薛喆阳&王秋怡、郭浩然&李宛倩 | 张根源&李聂霜玉 |\n| 腾讯视频 | 心动的信号第六季 | 侯斯译&侯卓成、杨汝晴&侯卓成、孙婧钧&张巾 | 侯斯译&侯卓成、杨汝晴&侯卓成 |\n| 腾讯视频 | 心动的信号第七季 | 彭高&翁青雅、赵牧辰&阮小咪、李定豪&刘雨璠 | 彭高&翁青雅、赵牧辰&阮小咪、李定豪&刘雨璠 |\n| 腾讯视频 | 半熟恋人第一季 | 王能能&罗拉、黄瑞恩&罗颖、俞悦&周楠 | 王能能&罗拉、黄瑞恩&罗颖 |\n| 腾讯视频 | 半熟恋人第二季 | 张焱&蒋鹤鸣、余天超&郑语安、孟昭博&宝儿 | 无 |\n| 腾讯视频 | 半熟恋人第三季 | 江俊霖&李梦蝶、马晋隆&凌忆、王震&苏锐 | 江俊霖&李梦蝶、马晋隆&凌忆 |\n| 腾讯视频 | 灿烂的前行 | 无 | 无 |\n| 腾讯视频 | 遇见友情人 | 无 | 无 |\n| 芒果TV | 女儿们的恋爱第三季 | 金莎&盛况、金晨&张继科、萧亚轩&黄皓 | 无 |\n| 芒果TV | 女儿们的恋爱第四季 | 张雨绮&李柄熹、李莎旻子&隔壁老樊、周扬青&罗昊 | 无 |\n| 芒果TV | 恋梦空间第三季 | 张领领&陆政羽、王瑛瑛&杨明鑫 | 无 |\n| 芒果TV | 扑通扑通的心 | 无 | 无 |\n| 芒果TV | 我在你的未来吗 | 无 | 无 |\n| 优酷 | 我们恋爱吧第三季 | 俞舜&丹妮、阿兴&阿霜 | 无 |\n| 优酷 | 我们恋爱吧第四季 | 丁克森&徐璐、张晨&梁嘉怡 | 丁克森&徐璐 |\n| 优酷 | 我们恋爱吧第五季 | 王能能&罗拉、赵琦君&杨凯雯 | 王能能&罗拉、赵琦君&杨凯雯 |\n| 优酷 | 怦然心动20岁第一季 | 董晚辉&张浩昕、王正卓&朱菲儿 | 无 |\n| 优酷 | 怦然心动20岁第二季 | 李志鹏&曾晨晨、蔡林新&夏英歌 | 无 |\n| 优酷 | 怦然心动20岁第三季 | 张张&正正、泽泽&饭饭 | 无 |\n| 优酷 | 怦然心动20岁第四季 | 蔡蔡&小马、小峰&小葛 | 无 |\n| 优酷 | 没谈过恋爱的我 | 无 | 无 |\n| 优酷 | 相遇的夏天 | 无 | 无 |\n```",
+  "rank_score": 2.3733,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 5,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d1b49b4e"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2427f7bd"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "54a5a1c7"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2ca0c582"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4483c729"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a44f5ab6"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2d6a4d02"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3eed6808"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781044964.5724015,
+          1781044964.6524014
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6,
+    "fan_in": 1.6,
+    "fan_out": 1.6,
+    "redundancy": 0.006192010000093506,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.9202
+}

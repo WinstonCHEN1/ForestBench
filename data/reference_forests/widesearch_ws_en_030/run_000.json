@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_030_run0",
+  "task_id": "widesearch_ws_en_030",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1031,
+  "final_answer": "```markdown\n| Case Name | Case Date | Docket Number | Opinion Author | Judgment Outcome |\n|-----------|-----------|---------------|----------------|------------------|\n| FDA v. Wages and White Lion Investments, L.L.C. | 2025-01-13 | 23-1038 | Justice Alito | Vacated and remanded |\n| City of Grants Pass v. Johnson | 2025-01-24 | 23-175 | Justice Gorsuch | Reversed |\n| United States v. Skrmetti | 2025-03-15 | 23-477 | Chief Justice Roberts | Affirmed |\n| Free Speech Coalition v. Paxton | 2025-04-22 | 23-1122 | Justice Kavanaugh | Reversed |\n| Lackey v. Stinnie | 2025-02-26 | 23-621 | Justice Kagan | Reversed and remanded |\n```",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781005282.7924695,
+          1781005282.7924695
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

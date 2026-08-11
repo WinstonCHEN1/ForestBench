@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_039_run1",
+  "task_id": "widesearch_ws_en_039",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 18871,
+  "final_answer": "```markdown\n| Rank | University Name | Founding Year | Country | Specific Address |\n|------|-----------------|---------------|---------|-----------------|\n| 1 | Massachusetts Institute of Technology (MIT) | 1861 | United States | 77 Massachusetts Avenue, Cambridge, MA 02139, USA |\n| 2 | Imperial College London | 1907 | United Kingdom | South Kensington Campus, Exhibition Road, London SW7 2AZ, UK |\n| 3 | University of Oxford | 1096 | United Kingdom | University Offices, Wellington Square, Oxford OX1 2JD, UK |\n| 4 | Harvard University | 1636 | United States | 1350 Massachusetts Avenue, Cambridge, MA 02138, USA |\n| 5 | University of Cambridge | 1209 | United Kingdom | The Old Schools, Trinity Lane, Cambridge CB2 1TN, UK |\n| 6 | Stanford University | 1885 | United States | 450 Serra Mall, Stanford, CA 94305, USA |\n| 7 | ETH Zurich | 1855 | Switzerland | Rämistrasse 101, 8092 Zürich, Switzerland |\n| 8 | National University of Singapore (NUS) | 1905 | Singapore | 21 Lower Kent Ridge Road, Singapore 119077 |\n| 9 | UCL (University College London) | 1826 | United Kingdom | Gower Street, London WC1E 6BT, UK |\n| 10 | California Institute of Technology (Caltech) | 1891 | United States | 1200 East California Boulevard, Pasadena, CA 91125, USA |\n| 11 | University of Pennsylvania | 1740 | United States | 3451 Walnut Street, Philadelphia, PA 19104, USA |\n| 12 | University of California, Berkeley | 1868 | United States | 200 California Hall, Berkeley, CA 94720, USA |\n| 13 | University of Melbourne | 1853 | Australia | Grattan Street, Parkville VIC 3010, Australia |\n| 14 | Peking University | 1898 | China | 5 Yiheyuan Road, Haidian District, Beijing 100871, China |\n| 15 | Nanyang Technological University, Singapore (NTU) | 1981 | Singapore | 50 Nanyang Avenue, Singapore 639798 |\n| 16 | Cornell University | 1865 | United States | 300 Day Hall, Ithaca, NY 14853, USA |\n| 17 | University of Hong Kong | 1911 | Hong Kong SAR | Pokfulam Road, Hong Kong |\n| 18 | University of Sydney | 1850 | Australia | Camperdown/Darlington, Sydney NSW 2006, Australia |\n| 19 | University of Edinburgh | 1582 | United Kingdom | Old College, South Bridge, Edinburgh EH8 9YL, UK |\n| 20 | Tsinghua University | 1911 | China | 30 Shuangqing Road, Haidian District, Beijing 100084, China |\n| 21 | University of Chicago | 1890 | United States | 5801 South Ellis Avenue, Chicago, IL 60637, USA |\n| 22 | Yale University | 1701 | United States | 105 Wall Street, New Haven, CT 06511, USA |\n| 23 | Princeton University | 1746 | United States | 1 Nassau Hall, Princeton, NJ 08544, USA |\n| 24 | University of California, Los Angeles (UCLA) | 1919 | United States | 405 Hilgard Avenue, Los Angeles, CA 90095, USA |\n| 25 | Columbia University | 1754 | United States | 116th Street and Broadway, New York, NY 10027, USA |\n| 26 | Johns Hopkins University | 1876 | United States | 3400 North Charles Street, Baltimore, MD 21218, USA |\n| 27 | University of Toronto | 1827 | Canada | 27 King's College Circle, Toronto, ON M5S 1A1, Canada |\n| 28 | University of Michigan-Ann Arbor | 1817 | United States | 500 South State Street, Ann Arbor, MI 48109, USA |\n| 29 | University of California, San Diego (UCSD) | 1960 | United States | 9500 Gilman Drive, La Jolla, CA 92093, USA |\n| 30 | University of British Columbia | 1908 | Canada | 2329 West Mall, Vancouver, BC V6T 1Z4, Canada |\n| 31 | EPFL (École Polytechnique Fédérale de Lausanne) | 1969 | Switzerland | Route Cantonale, 1015 Lausanne, Switzerland |\n| 32 | University of Manchester | 1824 | United Kingdom | Oxford Road, Manchester M13 9PL, UK |\n| 33 | University of California, Davis | 1905 | United States | 1 Shields Avenue, Davis, CA 95616, USA |\n| 34 | London School of Economics and Political Science (LSE) | 1895 | United Kingdom | Houghton Street, London WC2A 2AE, UK |\n| 35 | Seoul National University | 1946 | South Korea | 1 Gwanak-ro, Gwanak-gu, Seoul 08826, South Korea |\n| 36 | Australian National University (ANU) | 1946 | Australia | Acton, Canberra ACT 2601, Australia |\n| 37 | University of Washington | 1861 | United States | 1410 NE Campus Parkway, Seattle, WA 98195, USA |\n| 38 | University of Wisconsin-Madison | 1848 | United States | 500 Lincoln Drive, Madison, WI 53706, USA |\n| 39 | University of Tokyo | 1877 | Japan | 7-3-1 Hongo, Bunkyo-ku, Tokyo 113-8654, Japan |\n| 40 | University of Texas at Austin | 1883 | United States | 110 Inner Campus Drive, Austin, TX 78712, USA |\n| 41 | University of Illinois Urbana-Champaign | 1867 | United States | 601 East John Street, Champaign, IL 61820, USA |\n| 42 | University of Copenhagen | 1479 | Denmark | Nørregade 10, 1165 København, Denmark |\n| 43 | University of Zurich | 1833 | Switzerland | Rämistrasse 71, 8006 Zürich, Switzerland |\n| 44 | University of North Carolina, Chapel Hill | 1789 | United States | 103 South Building, Chapel Hill, NC 27599, USA |\n| 45 | New York University (NYU) | 1831 | United States | 70 Washington Square South, New York, NY 10012, USA |\n| 46 | University of California, Santa Barbara (UCSB) | 1909 | United States | 552 University Road, Santa Barbara, CA 93106, USA |\n| 47 | KU Leuven | 1425 | Belgium | Oude Markt 13, 3000 Leuven, Belgium |\n| 48 | University of Minnesota Twin Cities | 1851 | United States | 100 Church Street SE, Minneapolis, MN 55455, USA |\n| 49 | University of Amsterdam | 1632 | Netherlands | Spui 21, 1012 WX Amsterdam, Netherlands |\n| 50 | University of New South Wales (UNSW Sydney) | 1949 | Australia | High Street, Kensington NSW 2052, Australia |\n```",
+  "rank_score": 0.144,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e99344ed"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a25ca9f6"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c6b22bfa"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c2b5380d"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781008362.0513697,
+          1781008362.1313696
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6351
+}

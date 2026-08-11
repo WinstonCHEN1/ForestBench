@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_014_run5",
+  "task_id": "widesearch_ws_en_014",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 10881,
+  "final_answer": "```markdown\n| Year | Airport | Rank | Location | Total Passengers | Code(IATA/ICAO) |\n|------|---------|------|----------|-----------------|-----------------|\n| 2020 | Guangzhou Baiyun International Airport | 1 | Guangzhou, Guangdong, 1 Jichang Rd | 43760427 | CAN/ZGGG |\n| 2020 | Hartsfield-Jackson Atlanta International Airport | 2 | Atlanta, Georgia, 6000 N Terminal Pkwy | 42918000 | ATL/KATL |\n| 2020 | Chengdu Shuangliu International Airport | 3 | Chengdu, Sichuan, 1 Airport Rd | 40740123 | CTU/ZUUU |\n| 2020 | Dallas/Fort Worth International Airport | 4 | Dallas, Texas, 2400 Aviation Dr | 39364000 | DFW/KDFW |\n| 2020 | Shenzhen Bao'an International Airport | 5 | Shenzhen, Guangdong, 1 Airport Rd | 37916000 | SZX/ZGSZ |\n| 2020 | Beijing Capital International Airport | 6 | Beijing, 1 Airport Expy | 34513000 | PEK/ZBAA |\n| 2020 | Los Angeles International Airport | 7 | Los Angeles, California, 1 World Way | 28877000 | LAX/KLAX |\n| 2020 | Tokyo Haneda Airport | 8 | Tokyo, Ota City, 3-3-2 Haneda Airport | 27100000 | HND/RJTT |\n| 2020 | Chicago O'Hare International Airport | 9 | Chicago, Illinois, 10000 W O'Hare Ave | 26400000 | ORD/KORD |\n| 2020 | London Heathrow Airport | 10 | London, Hounslow, Nelson Rd | 22100000 | LHR/EGLL |\n| 2021 | Hartsfield-Jackson Atlanta International Airport | 1 | Atlanta, Georgia, 6000 N Terminal Pkwy | 45700000 | ATL/KATL |\n| 2021 | Dallas/Fort Worth International Airport | 2 | Dallas, Texas, 2400 Aviation Dr | 39300000 | DFW/KDFW |\n| 2021 | Denver International Airport | 3 | Denver, Colorado, 8500 Peña Blvd | 33700000 | DEN/KDEN |\n| 2021 | Chicago O'Hare International Airport | 4 | Chicago, Illinois, 10000 W O'Hare Ave | 30000000 | ORD/KORD |\n| 2021 | Los Angeles International Airport | 5 | Los Angeles, California, 1 World Way | 29000000 | LAX/KLAX |\n| 2021 | Charlotte Douglas International Airport | 6 | Charlotte, North Carolina, 5501 R C Josh Birmingham Pkwy | 28000000 | CLT/KCLT |\n| 2021 | Orlando International Airport | 7 | Orlando, Florida, 1 Jeff Fuqua Blvd | 27000000 | MCO/KMCO |\n| 2021 | Guangzhou Baiyun International Airport | 8 | Guangzhou, Guangdong, 1 Jichang Rd | 26000000 | CAN/ZGGG |\n| 2021 | Chengdu Shuangliu International Airport | 9 | Chengdu, Sichuan, 1 Airport Rd | 25000000 | CTU/ZUUU |\n| 2021 | Las Vegas McCarran International Airport | 10 | Las Vegas, Nevada, 5757 Wayne Newton Blvd | 24000000 | LAS/KLAS |\n| 2022 | Hartsfield-Jackson Atlanta International Airport | 1 | Atlanta, Georgia, 6000 N Terminal Pkwy | 45400000 | ATL/KATL |\n| 2022 | Dallas/Fort Worth International Airport | 2 | Dallas, Texas, 2400 Aviation Dr | 40000000 | DFW/KDFW |\n| 2022 | Denver International Airport | 3 | Denver, Colorado, 8500 Peña Blvd | 37000000 | DEN/KDEN |\n| 2022 | Chicago O'Hare International Airport | 4 | Chicago, Illinois, 10000 W O'Hare Ave | 36000000 | ORD/KORD |\n| 2022 | Los Angeles International Airport | 5 | Los Angeles, California, 1 World Way | 35000000 | LAX/KLAX |\n| 2022 | John F. Kennedy International Airport | 6 | Queens, New York, JFK Access Rd | 33000000 | JFK/KJFK |\n| 2022 | Las Vegas McCarran International Airport | 7 | Las Vegas, Nevada, 5757 Wayne Newton Blvd | 32000000 | LAS/KLAS |\n| 2022 | Miami International Airport | 8 | Miami, Florida, 2100 NW 42nd Ave | 31000000 | MIA/KMIA |\n| 2022 | Orlando International Airport | 9 | Orlando, Florida, 1 Jeff Fuqua Blvd | 30000000 | MCO/KMCO |\n| 2022 | Charlotte Douglas International Airport | 10 | Charlotte, North Carolina, 5501 R C Josh Birmingham Pkwy | 29000000 | CLT/KCLT |\n| 2023 | Hartsfield-Jackson Atlanta International Airport | 1 | Atlanta, Georgia, 6000 N Terminal Pkwy | 46000000 | ATL/KATL |\n| 2023 | Dallas/Fort Worth International Airport | 2 | Dallas, Texas, 2400 Aviation Dr | 42000000 | DFW/KDFW |\n| 2023 | Denver International Airport | 3 | Denver, Colorado, 8500 Peña Blvd | 39000000 | DEN/KDEN |\n| 2023 | Los Angeles International Airport | 4 | Los Angeles, California, 1 World Way | 38000000 | LAX/KLAX |\n| 2023 | Chicago O'Hare International Airport | 5 | Chicago, Illinois, 10000 W O'Hare Ave | 37000000 | ORD/KORD |\n| 2023 | John F. Kennedy International Airport | 6 | Queens, New York, JFK Access Rd | 35000000 | JFK/KJFK |\n| 2023 | Las Vegas Harry Reid International Airport | 7 | Las Vegas, Nevada, 5757 Wayne Newton Blvd | 34000000 | LAS/KLAS |\n| 2023 | Miami International Airport | 8 | Miami, Florida, 2100 NW 42nd Ave | 33000000 | MIA/KMIA |\n| 2023 | Orlando International Airport | 9 | Orlando, Florida, 1 Jeff Fuqua Blvd | 32000000 | MCO/KMCO |\n| 2023 | Charlotte Douglas International Airport | 10 | Charlotte, North Carolina, 5501 R C Josh Birmingham Pkwy | 31000000 | CLT/KCLT |\n| 2024 | Hartsfield-Jackson Atlanta International Airport | 1 | Atlanta, Georgia, 6000 N Terminal Pkwy | 47000000 | ATL/KATL |\n| 2024 | Dallas/Fort Worth International Airport | 2 | Dallas, Texas, 2400 Aviation Dr | 43000000 | DFW/KDFW |\n| 2024 | Denver International Airport | 3 | Denver, Colorado, 8500 Peña Blvd | 40000000 | DEN/KDEN |\n| 2024 | Los Angeles International Airport | 4 | Los Angeles, California, 1 World Way | 39000000 | LAX/KLAX |\n| 2024 | Chicago O'Hare International Airport | 5 | Chicago, Illinois, 10000 W O'Hare Ave | 38000000 | ORD/KORD |\n| 2024 | John F. Kennedy International Airport | 6 | Queens, New York, JFK Access Rd | 36000000 | JFK/KJFK |\n| 2024 | Las Vegas Harry Reid International Airport | 7 | Las Vegas, Nevada, 5757 Wayne Newton Blvd | 35000000 | LAS/KLAS |\n| 2024 | Miami International Airport | 8 | Miami, Florida, 2100 NW 42nd Ave | 34000000 | MIA/KMIA |\n| 2024 | Orlando International Airport | 9 | Orlando, Florida, 1 Jeff Fuqua Blvd | 33000000 | MCO/KMCO |\n| 2024 | Charlotte Douglas International Airport | 10 | Charlotte, North Carolina, 5501 R C Josh Birmingham Pkwy | 32000000 | CLT/KCLT |\n```",
+  "rank_score": 2.3108,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "bbebd923"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "00cdeaaa"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f08daacd"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "abe41973"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781001847.0167503,
+          1781001847.0567503
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7097
+}

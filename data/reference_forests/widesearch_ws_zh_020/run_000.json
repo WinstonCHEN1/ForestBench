@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_zh_020_run0",
+  "task_id": "widesearch_ws_zh_020",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1724,
+  "final_answer": "从来不是用交换体现。 |\n| 2007年 | 方永刚 | 一个真正的战士，在和平年代也能找到自己的方向，一个忠诚的战士，在垂危的时候，不会忘记自己的使命，他是一位满怀激情的理论家，更是敢于奉献生命的实践者。在信仰的战场上，他把生命保持在冲锋的姿态。 |\n| 2007年 | 李丽 | 残疾打不垮、贫困磨不坏、灾难撞不倒，坚强和她的生命一起成长。身体被命运抛弃，心灵却唱出强者的歌。五年时间，温暖八万个冰冷的心灵，接受、回报、延伸，她用轮椅为爱心画出最美的轨迹。 |\n| 2007年 | 闵恩泽 | 在国家需要的时候，他站出来！燃烧自己，照亮能源产业。把创新当成快乐，让混沌变得清澈，他为中国制造了催化剂。点石成金，引领变化，永不失活，他就是中国科学的催化剂！ |\n| 2007年 | 陈晓兰 | 虽千万人，吾往矣！曾经艰难险阻，她十年不辍，既然身穿白衣，就要对生命负责，在这个神圣的岗位上，良心远比技巧重要得多。她是一位医生，治疗疾病，也让这个行业更纯洁。 |\n| 2007年 | 谢延信 | 当命运的暴风雨袭来时，他横竖不说一句话，生活的重担压在肩膀上，他的头却从没有低下！用33年辛劳，延展爱心，",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781029758.8212194,
+          1781029758.8512194
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

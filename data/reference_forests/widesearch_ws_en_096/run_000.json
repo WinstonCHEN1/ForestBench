@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_096_run0",
+  "task_id": "widesearch_ws_en_096",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2128,
+  "final_answer": "```markdown\n| Camera Model | Effective Pixels | Weight | Maximum Frames per Second | Shutter Speed Range | Highest Number of Focus Points | Digital Image Processor | ISO Range | In-camera Vibration Reduction Technology |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| Nikon Z5 | 24.3 MP | 675 g | 4.5 fps | 1/8000 - 30 s | 273 | EXPEED 6 | ISO 100-51200 | Sensor-shift (5-axis) |\n| Nikon Z6 | 24.5 MP | 675 g | 12 fps | 1/8000 - 30 s | 273 | EXPEED 6 | ISO 100-51200 | Sensor-shift (5-axis) |\n| Nikon Z6 II | 24.5 MP | 705 g | 14 fps | 1/8000 - 30 s | 273 | EXPEED 6 | ISO 100-51200 | Sensor-shift (5-axis) |\n| Nikon Z6 III | 24.5 MP | 670 g | 14 fps (RAW), 30 fps (JPEG) | 1/8000 - 30 s | 273 | EXPEED 7 | ISO 100-64000 | Sensor-shift (5-axis) |\n| Nikon Z7 | 45.7 MP | 675 g | 9 fps | 1/8000 - 30 s | 493 | EXPEED 6 | ISO 64-25600 | Sensor-shift (5-axis) |\n| Nikon Z7 II | 45.7 MP | 705 g | 10 fps | 1/8000 - 30 s | 493 | EXPEED 6 | ISO 64-25600 | Sensor-shift (5-axis) |\n| Nikon Z8 | 45.7 MP | 910 g | 20 fps (RAW), 30 fps (JPEG) | 1/32000 - 900 s | 493 | EXPEED 7 | ISO 64-25600 | Sensor-shift (5-axis) |\n| Nikon Z9 | 45.7 MP | 1340 g | 20 fps (RAW), 30 fps (JPEG) | 1/32000 - 900 s | 493 | EXPEED 7 | ISO 64-25600 | Sensor-shift (5-axis) |\n| Nikon Z30 | 20.9 MP | 405 g | 11 fps | 1/4000 - 30 s | 209 | EXPEED 6 | ISO 100-51200 | None (electronic VR only) |\n| Nikon Z50 | 20.9 MP | 450 g | 11 fps | 1/4000 - 30 s | 209 | EXPEED 6 | ISO 100-51200 | None (electronic VR only) |\n| Nikon Z fc | 20.9 MP | 445 g | 11 fps | 1/4000 - 30 s | 209 | EXPEED 6 | ISO 100-51200 | None (electronic VR only) |\n| Nikon Zf | 24.5 MP | 710 g | 11 fps (RAW), 14 fps (JPEG) | 1/8000 - 30 s | 273 | EXPEED 7 | ISO 100-64000 | Sensor-shift (5-axis) |\n```",
+  "rank_score": 0.2916,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781021566.2728229,
+          1781021566.2728229
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

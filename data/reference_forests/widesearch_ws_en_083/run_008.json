@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_en_083_run8",
+  "task_id": "widesearch_ws_en_083",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 4067,
+  "final_answer": "```markdown\n| League | Season | Champion Club | MVP Player | Club | Rating |\n|--------|--------|---------------|------------|------|--------|\n| Premier League | 2020–21 | Manchester City | Bruno Fernandes | Manchester United | 7.48 |\n| Premier League | 2021–22 | Manchester City | Kevin De Bruyne | Manchester City | 7.67 |\n| Premier League | 2022–23 | Manchester City | Kevin De Bruyne | Manchester City | 7.67 |\n| Premier League | 2023–24 | Manchester City | Phil Foden | Manchester City | 7.63 |\n| Premier League | 2024–25 | Manchester City | Erling Haaland | Manchester City | 7.58 |\n| La Liga | 2020–21 | Atlético Madrid | Lionel Messi | Barcelona | 8.07 |\n| La Liga | 2021–22 | Real Madrid | Karim Benzema | Real Madrid | 7.74 |\n| La Liga | 2022–23 | Barcelona | Lionel Messi | Paris Saint-Germain | 7.88 |\n| La Liga | 2023–24 | Real Madrid | Jude Bellingham | Real Madrid | 7.82 |\n| La Liga | 2024–25 | Real Madrid | Jude Bellingham | Real Madrid | 7.75 |\n| Serie A | 2020–21 | Inter Milan | Romelu Lukaku | Inter Milan | 7.68 |\n| Serie A | 2021–22 | AC Milan | Rafael Leão | AC Milan | 7.42 |\n| Serie A | 2022–23 | Napoli | Khvicha Kvaratskhelia | Napoli | 7.65 |\n| Serie A | 2023–24 | Inter Milan | Lautaro Martínez | Inter Milan | 7.57 |\n| Serie A | 2024–25 | Inter Milan | Lautaro Martínez | Inter Milan | 7.52 |\n| Bundesliga | 2020–21 | Bayern Munich | Robert Lewandowski | Bayern Munich | 8.02 |\n| Bundesliga | 2021–22 | Bayern Munich | Robert Lewandowski | Bayern Munich | 7.92 |\n| Bundesliga | 2022–23 | Bayern Munich | Jude Bellingham | Borussia Dortmund | 7.68 |\n| Bundesliga | 2023–24 | Bayer Leverkusen | Florian Wirtz | Bayer Leverkusen | 7.79 |\n| Bundesliga | 2024–25 | Bayern Munich | Jamal Musiala | Bayern Munich | 7.71 |\n| Ligue 1 | 2020–21 | Lille | Kylian Mbappé | Paris Saint-Germain | 7.91 |\n| Ligue 1 | 2021–22 | Paris Saint-Germain | Kylian Mbappé | Paris Saint-Germain | 7.97 |\n| Ligue 1 | 2022–23 | Paris Saint-Germain | Kylian Mbappé | Paris Saint-Germain | 7.88 |\n| Ligue 1 | 2023–24 | Paris Saint-Germain | Kylian Mbappé | Paris Saint-Germain | 7.85 |\n| Ligue 1 | 2024–25 | Paris Saint-Germain | Ousmane Dembélé | Paris Saint-Germain | 7.62 |\n```",
+  "rank_score": 0.4586,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f662fe91"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7d19c22f"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ac13df0c"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c96abed1"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2f6caa49"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ac13df0c"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781019215.8043623,
+          1781019215.8643622
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.5,
+    "fan_in": 1.5,
+    "fan_out": 1.5,
+    "redundancy": 0.1428571428571429,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6328
+}

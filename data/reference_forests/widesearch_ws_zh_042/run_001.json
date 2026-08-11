@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_zh_042_run1",
+  "task_id": "widesearch_ws_zh_042",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3652,
+  "final_answer": "```markdown\n| 作品名称 | 导演 | 类型 | 制片国家/地区 | 片长 |\n| :--- | :--- | :--- | :--- | :--- |\n| 小丑 | 托德·菲利普斯 | 剧情/犯罪/惊悚 | 美国/加拿大 | 122分钟 |\n| 婚姻故事 | 诺亚·鲍姆巴赫 | 剧情/爱情 | 美国/英国 | 136分钟 |\n| 我控诉 | 罗曼·波兰斯基 | 剧情/历史 | 法国/意大利 | 132分钟 |\n| 兰心大剧院 | 娄烨 | 剧情/悬疑 | 中国 | 126分钟 |\n| 等待野蛮人 | 西罗·格拉 | 剧情/冒险 | 意大利/美国 | 112分钟 |\n| 马丁·伊登 | 皮耶特罗·马切罗 | 剧情/爱情 | 意大利/法国/德国 | 129分钟 |\n| 完美候选人 | 海法·曼苏尔 | 剧情 | 沙特阿拉伯/德国 | 105分钟 |\n| 自助洗衣店 | 史蒂文·索德伯格 | 剧情/喜剧/犯罪 | 美国 | 96分钟 |\n| 遗产 | 蒂亚戈·盖吉思 | 剧情 | 巴西/法国 | 105分钟 |\n| 关于无尽 | 罗伊·安德森 | 剧情/喜剧 | 瑞典/德国/挪威 | 76分钟 |\n| 黄蜂网络 | 奥利维耶·阿萨亚斯 | 剧情/惊悚 | 法国/西班牙/巴西 | 123分钟 |\n| 世界的胜利 | 罗伯特·格迪基扬 | 剧情 | 法国 | 107分钟 |\n| 被涂污的鸟 | 瓦茨拉夫·马尔豪尔 | 剧情/战争 | 捷克/乌克兰/斯洛伐克 | 169分钟 |\n| 荣誉之客 | 阿托姆·伊戈扬 | 剧情 | 加拿大/希腊 | 105分钟 |\n| 星际探索 | 詹姆斯·格雷 | 科幻/冒险/剧情 | 美国 | 124分钟 |\n| 真相 | 是枝裕和 | 剧情 | 法国/日本 | 106分钟 |\n| 乳牙 | 香农·墨菲 | 剧情/喜剧 | 澳大利亚 | 118分钟 |\n| 继园台七号 | 杨凡 | 动画/剧情 | 中国香港 | 125分钟 |\n| 厄玛 | 帕布罗·拉雷恩 | 剧情/音乐 | 智利/美国 | 102分钟 |\n| 阿德里尤赫与魔鬼 | 若昂·尼科罗 | 剧情 | 巴西/葡萄牙 | 120分钟 |\n| 未来是一个孤独的地方 | 马丁·赞里维特 | 剧情 | 冰岛/德国 | 110分钟 |\n```",
+  "rank_score": 2.1821,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "48e2ba04"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "705826ad"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a13dff22"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781036352.9527788,
+          1781036353.0127788
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7843
+}

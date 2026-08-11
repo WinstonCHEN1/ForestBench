@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_zh_016_run8",
+  "task_id": "widesearch_ws_zh_016",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3552,
+  "final_answer": "```markdown\n| 景区名称 | 所属地区 | 评定年份 | 门票价格 |\n| :--- | :--- | :--- | :--- |\n| 黄河壶口瀑布旅游区（陕西省延安市·山西省临汾市） | 陕西省延安市/山西省临汾市 | 2022 | 约100元（陕西侧）/ 约90元（山西侧） |\n| 台州府城文化旅游区 | 浙江省台州市 | 2022 | 约65元（联票） |\n| 三百山景区 | 江西省赣州市 | 2022 | 约50元 |\n| 微山湖旅游区 | 山东省济宁市 | 2022 | 约60元（含船票） |\n| 鸡公山景区 | 河南省信阳市 | 2022 | 约60元 |\n| 三峡大瀑布景区 | 湖北省宜昌市 | 2022 | 约80元 |\n| 黄姚古镇景区 | 广西壮族自治区贺州市 | 2022 | 约88元 |\n| 白帝城·瞿塘峡景区 | 重庆市奉节县 | 2022 | 约100元 |\n| 安仁古镇景区 | 四川省成都市 | 2022 | 免费（部分场馆收费） |\n| 织金洞景区 | 贵州省毕节市 | 2022 | 约80元 |\n| 官鹅沟景区 | 甘肃省陇南市 | 2022 | 约80元 |\n| 赛里木湖景区 | 新疆维吾尔自治区博尔塔拉蒙古自治州 | 2022 | 约70元（不含区间车） |\n| 南湖·开滦旅游景区 | 河北省唐山市 | 2023 | 免费（部分项目收费） |\n| 洪洞大槐树寻根祭祖园景区 | 山西省临汾市 | 2023 | 约80元 |\n| 呼伦贝尔大草原·莫尔格勒河景区 | 内蒙古自治区呼伦贝尔市 | 2023 | 免费（部分区域收费） |\n| 五女山景区 | 辽宁省本溪市 | 2023 | 约60元 |\n| 前郭查干湖景区 | 吉林省松原市 | 2023 | 免费（部分项目收费） |\n| 周庄古镇景区 | 江苏省苏州市 | 2023 | 约100元 |\n| 云和梯田景区 | 浙江省丽水市 | 2023 | 约80元 |\n| 长江采石矶文化生态旅游区 | 安徽省马鞍山市 | 2023 | 约68元 |\n| 厦门园林植物园景区 | 福建省厦门市 | 2023 | 约30元 |\n| 沂蒙山旅游区（龟蒙景区、云蒙景区） | 山东省临沂市 | 2023 | 约70元（龟蒙）/ 约80元（云蒙） |\n| 太昊伏羲陵文化旅游区 | 河南省周口市 | 2023 | 约60元 |\n| 雁南飞茶田景区 | 广东省梅州市 | 2023 | 约80元 |\n| 衡水湖旅游景区 | 河北省衡水市 | 2024 | 约30元 |\n| 晋祠景区 | 山西省太原市 | 2024 | 约80元 |\n| 老牛湾黄河大峡谷旅游区 | 内蒙古自治区呼和浩特市 | 2024 | 约40元 |\n| 向海景区 | 吉林省白城市 | 2024 | 约50元 |\n| 汤旺河林海奇石景区 | 黑龙江省伊春市 | 2024 | 约70元 |\n| 连岛景区 | 江苏省连云港市 | 2024 | 约50元 |\n| 南浔古镇景区 | 浙江省湖州市 | 2024 | 约95元 |\n| 敬亭山旅游区 | 安徽省宣城市 | 2024 | 约50元 |\n| 古田旅游区 | 福建省龙岩市 | 2024 | 免费 |\n| 婺源江湾景区 | 江西省上饶市 | 2024 | 约60元 |\n| 青岛奥帆海洋文化旅游区 | 山东省青岛市 | 2024 | 约100元（联票） |\n| 殷墟景区 | 河南省安阳市 | 2024 | 约70元 |\n| 恩施大峡谷景区 | 湖北省恩施土家族苗族自治州 | 2024 | 约155元（含景交车） |\n| 东江湖旅游区 | 湖南省郴州市 | 2024 | 约80元 |\n| 连州地下河旅游景区 | 广东省清远市 | 2024 | 约120元 |\n| 德天跨国瀑布景区 | 广西壮族自治区崇左市 | 2024 | 约80元 |\n| 蜈支洲岛旅游区 | 海南省三亚市 | 2024 | 约136元（含船票） |\n| 四姑娘山景区 | 四川省阿坝藏族羌族自治州 | 2024 | 约80元 |\n| 玉龙雪山景区 | 云南省丽江市 | 2024 | 约100元（进山费，不含索道） |\n```",
+  "rank_score": 2.3361,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6ad4c1b3"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0e33c9d6"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5b790773"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "47e47283"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "47e34ccd"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e626a97a"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781029088.844834,
+          1781029088.904834
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.5,
+    "fan_in": 1.5,
+    "fan_out": 1.5,
+    "redundancy": 0.1428571428571429,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8963
+}

@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_en_089_run8",
+  "task_id": "widesearch_ws_en_089",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 9164,
+  "final_answer": "```markdown\n| Product | Launch Year | Capacity | Launch Price (USD) | Core New Technologies/Features |\n|---------|-------------|----------|--------------------|--------------------------------|\n| iPhone | 2007 | 4GB/8GB | $499/$599 | First iPhone with multi-touch interface |\n| iPhone 3G | 2008 | 8GB/16GB | $199/$299 | First to support 3G networks and App Store |\n| iPhone 3GS | 2009 | 8GB/16GB/32GB | $199/$299 | First with video recording and voice control |\n| iPhone 4 | 2010 | 8GB/16GB/32GB | $199/$299 | First Retina display and front-facing camera |\n| iPhone 4S | 2011 | 8GB/16GB/32GB/64GB | $199/$299 | Introduction of Siri voice assistant |\n| iPhone 5 | 2012 | 16GB/32GB/64GB | $199/$299 | First with 4-inch display and Lightning connector |\n| iPhone 5S | 2013 | 16GB/32GB/64GB | $199/$299 | First Touch ID fingerprint sensor |\n| iPhone 6 | 2014 | 16GB/64GB/128GB | $199/$299 | First larger 4.7-inch display and Apple Pay |\n| iPhone 6 Plus | 2014 | 16GB/64GB/128GB | $299/$399 | First Plus model with 5.5-inch display and optical image stabilization |\n| iPhone 6S | 2015 | 16GB/32GB/64GB/128GB | $199/$299 | Introduction of 3D Touch |\n| iPhone 6S Plus | 2015 | 16GB/32GB/64GB/128GB | $299/$399 | First Plus model with 3D Touch and Live Photos |\n| iPhone 7 | 2016 | 32GB/128GB/256GB | $199/$299 | First with water resistance and no headphone jack |\n| iPhone 7 Plus | 2016 | 32GB/128GB/256GB | $299/$399 | First dual-camera system with Portrait mode |\n| iPhone 8 | 2017 | 64GB/256GB | $199/$299 | First with wireless charging and True Tone display |\n| iPhone 8 Plus | 2017 | 64GB/256GB | $299/$399 | First Plus model with wireless charging and Portrait Lighting |\n| iPhone X | 2017 | 64GB/256GB | $999/$1149 | First with Face ID and OLED Super Retina display |\n| iPhone XS | 2018 | 64GB/256GB/512GB | $999/$1149/$1349 | First with 7nm A12 Bionic chip and Smart HDR |\n| iPhone XS Max | 2018 | 64GB/256GB/512GB | $1099/$1249/$1449 | First Max model with 6.5-inch OLED display |\n| iPhone 11 | 2019 | 64GB/128GB/256GB | $699/$749/$849 | First with dual-camera system including Ultra Wide lens |\n| iPhone 11 Pro | 2019 | 64GB/256GB/512GB | $999/$1149/$1349 | First Pro model with triple-camera system and Night mode |\n| iPhone 11 Pro Max | 2019 | 64GB/256GB/512GB | $1099/$1249/$1449 | First Pro Max with largest 6.5-inch display and improved battery |\n| iPhone 12 | 2020 | 64GB/128GB/256GB | $799/$849/$949 | First with 5G support and Ceramic Shield |\n| iPhone 12 Pro | 2020 | 128GB/256GB/512GB | $999/$1099/$1299 | First Pro with LiDAR scanner and Dolby Vision HDR recording |\n| iPhone 12 Pro Max | 2020 | 128GB/256GB/512GB | $1099/$1199/$1399 | First Pro Max with sensor-shift optical image stabilization |\n| iPhone 13 | 2021 | 128GB/256GB/512GB | $799/$899/$1099 | First with Cinematic mode and smaller notch |\n| iPhone 13 Pro | 2021 | 128GB/256GB/512GB/1TB | $999/$1099/$1299/$1499 | First Pro with ProMotion 120Hz display and macro photography |\n| iPhone 13 Pro Max | 2021 | 128GB/256GB/512GB/1TB | $1099/$1199/$1399/$1599 | First Pro Max with ProMotion display and longest battery life |\n| iPhone 14 | 2022 | 128GB/256GB/512GB | $799/$899/$1099 | First with Emergency SOS via satellite and crash detection |\n| iPhone 14 Plus | 2022 | 128GB/256GB/512GB | $899/$999/$1199 | First Plus model with 6.7-inch display and improved thermal design |\n| iPhone 14 Pro | 2022 | 128GB/256GB/512GB/1TB | $999/$1099/$1299/$1499 | First with Dynamic Island and 48MP main camera |\n| iPhone 14 Pro Max | 2022 | 128GB/256GB/512GB/1TB | $1099/$1199/$1399/$1599 | First Pro Max with Dynamic Island and 48MP camera |\n| iPhone 15 | 2023 | 128GB/256GB/512GB | $799/$899/$1099 | First with USB-C and Dynamic Island |\n| iPhone 15 Plus | 2023 | 128GB/256GB/512GB | $899/$999/$1199 | First Plus with USB-C and 48MP main camera |\n| iPhone 15 Pro | 2023 | 128GB/256GB/512GB/1TB | $999/$1099/$1299/$1499 | First with titanium design and A17 Pro chip |\n| iPhone 15 Pro Max | 2023 | 256GB/512GB/1TB | $1199/$1399/$1599 | First Pro Max with tetraprism 5x optical zoom |\n| iPhone 16 | 2024 | 128GB/256GB/512GB | $799/$899/$1099 | First with A18 chip and Camera Control button |\n| iPhone 16 Plus | 2024 | 128GB/256GB/512GB | $899/$999/$1199 | First Plus with A18 chip and improved battery |\n| iPhone 16 Pro | 2024 | 128GB/256GB/512GB/1TB | $999/$1099/$1299/$1499 | First Pro with A18 Pro chip and 5x optical zoom |\n| iPhone 16 Pro Max | 2024 | 256GB/512GB/1TB | $1199/$1399/$1599 | First Pro Max with largest 6.9-inch display and A18 Pro chip |\n```",
+  "rank_score": 0.2737,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 6,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "475d1023"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e9a0cda5"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "78dc8038"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5eb81259"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6e66cca5"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a305d5d3"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "af6a5998"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_D",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "77917650"
+    },
+    {
+      "src": "Expert_D",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cae81d35"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "11d2b92f"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781023936.590046,
+          1781023936.6900458
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "Expert_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6666666666666667,
+    "fan_in": 1.6666666666666667,
+    "fan_out": 1.6666666666666667,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.5599
+}

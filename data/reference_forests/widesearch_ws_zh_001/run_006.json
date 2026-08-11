@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_zh_001_run6",
+  "task_id": "widesearch_ws_zh_001",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3284,
+  "final_answer": "```markdown\n| 年份 | 国家 | 电影名 | 导演 | 本国累计票房收益 | 电影类型 |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| 2020 | 中国 | 八佰 | 管虎 | 31.1亿元 | 战争/历史 |\n| 2020 | 中国 | 我和我的家乡 | 宁浩/徐峥/陈思诚等 | 28.3亿元 | 剧情/喜剧 |\n| 2020 | 中国 | 姜子牙 | 程腾/李炜 | 16.0亿元 | 动画/奇幻 |\n| 2020 | 中国 | 金刚川 | 管虎/郭帆/路阳 | 11.3亿元 | 战争/历史 |\n| 2020 | 中国 | 送你一朵小红花 | 韩延 | 11.1亿元 | 剧情/家庭 |\n| 2020 | 美国 | 绝地战警：疾速追击 | 阿迪尔·埃尔·阿比/比拉勒·法拉赫 | 2.1亿美元 | 动作/喜剧 |\n| 2020 | 美国 | 刺猬索尼克 | 杰夫·福勒 | 1.5亿美元 | 冒险/喜剧 |\n| 2020 | 美国 | 信条 | 克里斯托弗·诺兰 | 0.6亿美元 | 动作/科幻 |\n| 2020 | 美国 | 多力特的奇幻冒险 | 斯蒂芬·加汉 | 0.8亿美元 | 冒险/奇幻 |\n| 2020 | 美国 | 1/2的魔法 | 丹·斯坎隆 | 0.6亿美元 | 动画/冒险 |\n| 2021 | 中国 | 长津湖 | 陈凯歌/徐克/林超贤 | 57.8亿元 | 战争/历史 |\n| 2021 | 中国 | 你好，李焕英 | 贾玲 | 54.1亿元 | 剧情/喜剧 |\n| 2021 | 中国 | 唐人街探案3 | 陈思诚 | 45.2亿元 | 喜剧/悬疑 |\n| 2021 | 中国 | 我和我的父辈 | 吴京/章子怡/徐峥/沈腾 | 14.8亿元 | 剧情/家庭 |\n| 2021 | 中国 | 怒火·重案 | 陈木胜 | 13.3亿元 | 动作/犯罪 |\n| 2021 | 美国 | 蜘蛛侠：英雄无归 | 乔·沃茨 | 8.1亿美元 | 动作/科幻 |\n| 2021 | 美国 | 尚气与十环传奇 | 德斯汀·克里顿 | 2.2亿美元 | 动作/奇幻 |\n| 2021 | 美国 | 毒液2 | 安迪·瑟金斯 | 2.1亿美元 | 动作/科幻 |\n| 2021 | 美国 | 黑寡妇 | 凯特·绍特兰 | 1.8亿美元 | 动作/科幻 |\n| 2021 | 美国 | 速度与激情9 | 林诣彬 | 1.7亿美元 | 动作/犯罪 |\n| 2022 | 中国 | 长津湖之水门桥 | 陈凯歌/徐克/林超贤 | 40.7亿元 | 战争/历史 |\n| 2022 | 中国 | 独行月球 | 张吃鱼 | 31.0亿元 | 喜剧/科幻 |\n| 2022 | 中国 | 这个杀手不太冷静 | 邢文雄 | 26.3亿元 | 喜剧 |\n| 2022 | 中国 | 人生大事 | 刘江江 | 17.1亿元 | 剧情/家庭 |\n| 2022 | 中国 | 奇迹·笨小孩 | 文牧野 | 13.8亿元 | 剧情/励志 |\n| 2022 | 美国 | 壮志凌云2：独行侠 | 约瑟夫·科辛斯基 | 7.2亿美元 | 动作/剧情 |\n| 2022 | 美国 | 阿凡达：水之道 | 詹姆斯·卡梅隆 | 6.8亿美元 | 科幻/冒险 |\n| 2022 | 美国 | 黑豹2 | 瑞恩·库格勒 | 4.5亿美元 | 动作/科幻 |\n| 2022 | 美国 | 奇异博士2：疯狂多元宇宙 | 山姆·雷米 | 4.1亿美元 | 动作/奇幻 |\n| 2022 | 美国 | 侏罗纪世界3 | 科林·特雷沃罗 | 3.8亿美元 | 动作/科幻 |\n| 2023 | 中国 | 满江红 | 张艺谋 | 45.4亿元 | 剧情/悬疑 |\n| 2023 | 中国 | 流浪地球2 | 郭帆 | 40.3亿元 | 科幻/冒险 |\n| 2023 | 中国 | 孤注一掷 | 申奥 | 38.5亿元 | 剧情/犯罪 |\n| 2023 | 中国 | 消失的她 | 崔睿/刘翔 | 35.2亿元 | 悬疑/犯罪 |\n| 2023 | 中国 | 封神第一部：朝歌风云 | 乌尔善 | 26.3亿元 | 奇幻/战争 |\n| 2023 | 美国 | 芭比 | 格蕾塔·葛韦格 | 6.4亿美元 | 喜剧/奇幻 |\n| 2023 | 美国 | 超级马力欧兄弟大电影 | 亚伦·霍瓦斯/迈克尔·杰勒尼克 | 5.7亿美元 | 动画/冒险 |\n| 2023 | 美国 | 蜘蛛侠：纵横宇宙 | 乔伊姆·多斯·桑托斯/凯普·鲍尔斯/贾斯汀·K·汤普森 | 3.8亿美元 | 动画/冒险 |\n| 2023 | 美国 | 银河护卫队3 | 詹姆斯·古恩 | 3.6亿美元 | 动作/科幻 |\n| 2023 | 美国 | 奥本海默 | 克里斯托弗·诺兰 | 3.3亿美元 | 剧情/历史 |\n| 2024 | 中国 | 热辣滚烫 | 贾玲 | 34.6亿元 | 剧情/喜剧 |\n| 2024 | 中国 | 飞驰人生2 | 韩寒 | 33.9亿元 | 喜剧/运动 |\n| 2024 | 中国 | 抓娃娃 | 闫非/彭大魔 | 33.3亿元 | 喜剧 |\n| 2024 | 中国 | 第二十条 | 张艺谋 | 24.5亿元 | 剧情/家庭 |\n| 2024 | 中国 | 熊出没·逆转时空 | 林永长/瞿才佳 | 20.1亿元 | 动画/喜剧 |\n| 2024 | 美国 | 头脑特工队2 | 凯尔西·曼 | 6.5亿美元 | 动画/冒险 |\n| 2024 | 美国 | 死侍与金刚狼 | 肖恩·利维 | 6.4亿美元 | 动作/喜剧 |\n| 2024 | 美国 | 神偷奶爸4 | 克里斯·雷纳德 | 3.6亿美元 | 动画/喜剧 |\n| 2024 | 美国 | 沙丘2 | 丹尼斯·维伦纽瓦 | 2.8亿美元 | 科幻/冒险 |\n| 2024 | 美国 | 哥斯拉大战金刚2：帝国崛起 | 亚当·温加德 | 2.0亿美元 | 动作/科幻 |\n```",
+  "rank_score": 2.3678,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_3",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "36f466bf"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "93fae4a6"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4ebc25b7"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "707a8f3e"
+    },
+    {
+      "src": "AssistantAgent_3",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9bda5036"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4c017e63"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781023252.016479,
+          1781023252.076479
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "AssistantAgent_3",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 7
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8571428571428571,
+    "fan_in": 0.8571428571428571,
+    "fan_out": 0.8571428571428571,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8545
+}

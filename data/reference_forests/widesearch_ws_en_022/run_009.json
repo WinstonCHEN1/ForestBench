@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_en_022_run9",
+  "task_id": "widesearch_ws_en_022",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 6166,
+  "final_answer": "```markdown\n| Category | Rank | Title | Singer | Language | Songwriter(s) | Producer(s) | Release Date |\n|----------|------|-------|--------|----------|---------------|-------------|--------------|\n| Global | 1 | Espresso | Sabrina Carpenter | English | Sabrina Carpenter, Julian Bunetta, Steph Jones, Amy Allen | Julian Bunetta, Ian Kirkpatrick | 2024/04/12 |\n| Global | 2 | Too Sweet | Hozier | English | Andrew Hozier-Byrne, Daniel Tannenbaum, Peter Gonzales, Tyler Mehlenbacher, Luiz Bonfá | Daniel Tannenbaum, Peter Gonzales, Tyler Mehlenbacher | 2024/03/22 |\n| Global | 3 | Beautiful Things | Benson Boone | English | Benson Boone, Jack LaFrantz, Evan Blair | Evan Blair, Jack LaFrantz | 2024/01/18 |\n| Global | 4 | Lose Control | Teddy Swims | English | Teddy Swims, Julian Bunetta, Josh Coleman, Mikky Ekko, Marco Diaz | Julian Bunetta, Josh Coleman, Mikky Ekko | 2023/06/23 |\n| Global | 5 | End of Beginning | Djo | English | Joe Keery, Adam Thein, Eli Hirsch | Adam Thein, Eli Hirsch | 2022/09/16 |\n| Global | 6 | I Had Some Help | Post Malone ft. Morgan Wallen | English | Post Malone, Morgan Wallen, Louis Bell, Charlie Handsome, Ernest K. Smith, Ryan Vojtesak | Louis Bell, Charlie Handsome | 2024/05/10 |\n| Global | 7 | Stick Season | Noah Kahan | English | Noah Kahan | Noah Kahan, Gabe Simon | 2022/07/08 |\n| Global | 8 | Birds of a Feather | Billie Eilish | English | Billie Eilish, Finneas O'Connell | Finneas O'Connell | 2024/05/17 |\n| Global | 9 | Gata Only | FloyyMenor, Cris Mj | Spanish | FloyyMenor, Cris Mj, Magicenelbeat | Magicenelbeat | 2024/02/02 |\n| Global | 10 | We Can't Be Friends (Wait for Your Love) | Ariana Grande | English | Ariana Grande, Max Martin, Ilya Salmanzadeh, Savan Kotecha | Max Martin, Ilya Salmanzadeh | 2024/03/08 |\n| US | 1 | A Bar Song (Tipsy) | Shaboozey | English | Shaboozey, Nevin Sastry, Sean Cook, Jerrel Jones, Joe Kent, Mark Williams, Raul Cubina | Nevin Sastry, Sean Cook | 2024/04/12 |\n| US | 2 | I Had Some Help | Post Malone ft. Morgan Wallen | English | Post Malone, Morgan Wallen, Louis Bell, Charlie Handsome, Ernest K. Smith, Ryan Vojtesak | Louis Bell, Charlie Handsome | 2024/05/10 |\n| US | 3 | Lose Control | Teddy Swims | English | Teddy Swims, Julian Bunetta, Josh Coleman, Mikky Ekko, Marco Diaz | Julian Bunetta, Josh Coleman, Mikky Ekko | 2023/06/23 |\n| US | 4 | Beautiful Things | Benson Boone | English | Benson Boone, Jack LaFrantz, Evan Blair | Evan Blair, Jack LaFrantz | 2024/01/18 |\n| US | 5 | Too Sweet | Hozier | English | Andrew Hozier-Byrne, Daniel Tannenbaum, Peter Gonzales, Tyler Mehlenbacher, Luiz Bonfá | Daniel Tannenbaum, Peter Gonzales, Tyler Mehlenbacher | 2024/03/22 |\n| US | 6 | Stick Season | Noah Kahan | English | Noah Kahan | Noah Kahan, Gabe Simon | 2022/07/08 |\n| US | 7 | Espresso | Sabrina Carpenter | English | Sabrina Carpenter, Julian Bunetta, Steph Jones, Amy Allen | Julian Bunetta, Ian Kirkpatrick | 2024/04/12 |\n| US | 8 | End of Beginning | Djo | English | Joe Keery, Adam Thein, Eli Hirsch | Adam Thein, Eli Hirsch | 2022/09/16 |\n| US | 9 | Birds of a Feather | Billie Eilish | English | Billie Eilish, Finneas O'Connell | Finneas O'Connell | 2024/05/17 |\n| US | 10 | We Can't Be Friends (Wait for Your Love) | Ariana Grande | English | Ariana Grande, Max Martin, Ilya Salmanzadeh, Savan Kotecha | Max Martin, Ilya Salmanzadeh | 2024/03/08 |\n```",
+  "rank_score": 0.2524,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "ScEnsemble",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c357e0d4"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4e87d85e"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4e87d85e"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_2",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4e87d85e"
+    },
+    {
+      "src": "Programmer_0",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f0bf805e"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "ScEnsemble",
+      "edge_type": "message",
+      "weight": 3.0,
+      "content_hash": "905d1647"
+    },
+    {
+      "src": "Programmer_1",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "267d73be"
+    },
+    {
+      "src": "Programmer_2",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5e2fcefd"
+    },
+    {
+      "src": "ScEnsemble",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "123ce91e"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781003192.1674368,
+          1781003192.2674367
+        ],
+        "agents": [
+          "Custom",
+          "Programmer_0",
+          "Programmer_1",
+          "Programmer_2",
+          "Reviewer",
+          "ScEnsemble",
+          "User"
+        ],
+        "events": 7
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.2857142857142858,
+    "fan_in": 1.2857142857142858,
+    "fan_out": 1.2857142857142858,
+    "redundancy": 0.3789726808509334,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6594
+}

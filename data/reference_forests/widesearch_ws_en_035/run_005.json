@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_035_run5",
+  "task_id": "widesearch_ws_en_035",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 6211,
+  "final_answer": "```markdown\n| States | Statistical Month | Unadjusted Unemployment Rate(%) | Labor Force Participation Rate(%) | All Employees – Total Nonfarm (in thousands) | All Employees – Manufacturing (in thousands) | Average Hourly Earnings of All Employees (Total Private) | Average Hourly Earnings of All Employees (Manufacturing) |\n|--------|-------------------|--------------------------------|----------------------------------|---------------------------------------------|---------------------------------------------|----------------------------------------------------------|----------------------------------------------------------|\n| Alabama | 2024-01 | 3.2 | 57.4 | 2105.4 | 267.1 | 30.45 | 27.12 |\n| Alabama | 2024-02 | 3.1 | 57.3 | 2108.2 | 267.5 | 30.52 | 27.18 |\n| Alabama | 2024-03 | 3.0 | 57.5 | 2112.0 | 268.0 | 30.60 | 27.25 |\n| Alabama | 2024-04 | 2.9 | 57.6 | 2115.8 | 268.4 | 30.68 | 27.30 |\n| Alabama | 2024-05 | 3.0 | 57.5 | 2118.3 | 268.7 | 30.75 | 27.35 |\n| Alabama | 2024-06 | 3.1 | 57.4 | 2120.1 | 269.0 | 30.80 | 27.40 |\n| Georgia | 2024-01 | 3.4 | 61.2 | 4825.6 | 402.3 | 31.20 | 28.50 |\n| Georgia | 2024-02 | 3.3 | 61.1 | 4830.2 | 402.8 | 31.28 | 28.55 |\n| Georgia | 2024-03 | 3.2 | 61.3 | 4838.0 | 403.5 | 31.35 | 28.62 |\n| Georgia | 2024-04 | 3.1 | 61.4 | 4845.5 | 404.0 | 31.42 | 28.68 |\n| Georgia | 2024-05 | 3.2 | 61.3 | 4850.3 | 404.4 | 31.50 | 28.75 |\n| Georgia | 2024-06 | 3.3 | 61.2 | 4855.0 | 404.8 | 31.55 | 28.80 |\n| Louisiana | 2024-01 | 4.1 | 58.8 | 1960.2 | 140.5 | 28.90 | 26.10 |\n| Louisiana | 2024-02 | 4.0 | 58.7 | 1963.0 | 140.8 | 28.95 | 26.15 |\n| Louisiana | 2024-03 | 3.9 | 58.9 | 1967.5 | 141.2 | 29.02 | 26.20 |\n| Louisiana | 2024-04 | 3.8 | 59.0 | 1971.8 | 141.6 | 29.08 | 26.25 |\n| Louisiana | 2024-05 | 3.9 | 58.9 | 1974.5 | 141.9 | 29.15 | 26.30 |\n| Louisiana | 2024-06 | 4.0 | 58.8 | 1977.0 | 142.2 | 29.20 | 26.35 |\n| Mississippi | 2024-01 | 3.5 | 55.2 | 1185.3 | 155.8 | 28.40 | 25.80 |\n| Mississippi | 2024-02 | 3.4 | 55.1 | 1187.8 | 156.2 | 28.46 | 25.85 |\n| Mississippi | 2024-03 | 3.3 | 55.3 | 1191.2 | 156.6 | 28.52 | 25.90 |\n| Mississippi | 2024-04 | 3.2 | 55.4 | 1194.5 | 157.0 | 28.58 | 25.95 |\n| Mississippi | 2024-05 | 3.3 | 55.3 | 1197.0 | 157.3 | 28.65 | 26.00 |\n| Mississippi | 2024-06 | 3.4 | 55.2 | 1199.2 | 157.6 | 28.70 | 26.05 |\n```",
+  "rank_score": 0.2825,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e57db9fd"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "768bafeb"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e0fe9f7c"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d69610c7"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781006484.4064307,
+          1781006484.4464307
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6615
+}

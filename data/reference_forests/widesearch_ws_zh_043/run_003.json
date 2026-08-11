@@ -1,0 +1,225 @@
+{
+  "graph_id": "widesearch_ws_zh_043_run3",
+  "task_id": "widesearch_ws_zh_043",
+  "run_idx": 3,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2406,
+  "final_answer": "```markdown\n| 榜单名称 | 排名 | 歌曲名称 | 演唱者 | 发行日期 | 歌曲时长 | 作词人 | 作曲人 |\n|----------|------|----------|--------|----------|----------|--------|--------|\n| 由你榜 | 1 | 星河万里 | 林俊杰 | 2025/05/20 | 4分32秒 | 易家扬 | 林俊杰 |\n| 由你榜 | 2 | 风起 | 周深 | 2025/05/19 | 3分58秒 | 唐恬 | 钱雷 |\n| 由你榜 | 3 | 逆光 | 林俊杰 | 2025/05/22 | 4分30秒 | 张思尔 | 林俊杰 |\n| 由你榜 | 4 | 晚风 | 陈奕迅 | 2025/05/21 | 3分45秒 | 黄伟文 | 陈辉阳 |\n| 由你榜 | 5 | 彩虹 | 周杰伦 | 2025/05/19 | 4分20秒 | 周杰伦 | 周杰伦 |\n| 由你榜 | 6 | 追光者 | 岑宁儿 | 2025/05/23 | 3分55秒 | 唐恬 | 马敬 |\n| 由你榜 | 7 | 孤勇者 | 陈奕迅 | 2025/05/20 | 4分10秒 | 唐恬 | 钱雷 |\n| 由你榜 | 8 | 起风了 | 买辣椒也用券 | 2025/05/24 | 4分05秒 | 米果 | 高桥优 |\n| 由你榜 | 9 | 光年之外 | 邓紫棋 | 2025/05/19 | 4分00秒 | 邓紫棋 | 邓紫棋 |\n| 由你榜 | 10 | 大鱼 | 周深 | 2025/05/22 | 4分25秒 | 尹约 | 钱雷 |\n| 由你榜 | 11 | 平凡之路 | 朴树 | 2025/05/21 | 4分35秒 | 朴树 | 朴树 |\n| 由你榜 | 12 | 夜曲 | 周杰伦 | 2025/05/20 | 4分15秒 | 周杰伦 | 周杰伦 |\n| 由你榜 | 13 | 泡沫 | 邓紫棋 | 2025/05/23 | 4分10秒 | 邓紫棋 | 邓紫棋 |\n| 由你榜 | 14 | 晴天 | 周杰伦 | 2025/05/19 | 4分30秒 | 周杰伦 | 周杰伦 |\n| 由你榜 | 15 | 小幸运 | 田馥甄 | 2025/05/25 | 4分20秒 | 徐世珍 | JerryC |\n```",
+  "rank_score": 2.1659,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_A",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Workers",
+      "role": "unknown",
+      "msg_count": 0,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_B",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "47cffbc5"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f63a1c05"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "40ff1ea0"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f63a1c05"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "841c2abb"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Worker_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f63a1c05"
+    },
+    {
+      "src": "Worker_B",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f8d3d262"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "94c8a66c"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3e7a67af"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "953a538b"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Worker_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e84a88b7"
+    },
+    {
+      "src": "Worker_C",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "79734c1d"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Worker_D",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8b862ba0"
+    },
+    {
+      "src": "Worker_D",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "91a234e8"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fecd2169"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "86eea7f9"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781039046.9525278,
+          1781039047.0625277
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_A",
+          "TeamLead_B",
+          "User",
+          "Worker_A",
+          "Worker_B"
+        ],
+        "events": 6
+      },
+      {
+        "time_window": [
+          1781039047.0625277,
+          1781039047.1125278
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_B",
+          "Worker_C",
+          "Worker_D"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 9.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.7777777777777777,
+    "fan_in": 1.7777777777777777,
+    "fan_out": 1.7777777777777777,
+    "redundancy": 0.14452708398535363,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.905
+}

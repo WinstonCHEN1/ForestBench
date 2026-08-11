@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_en_085_run8",
+  "task_id": "widesearch_ws_en_085",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 4897,
+  "final_answer": "```markdown\n| Title | Director | Genre | Country/Region of Production | Runtime |\n|-------|----------|-------|------------------------------|---------|\n| Joker | Todd Phillips | Crime, Drama, Thriller | United States | 122 min |\n| The Laundromat | Steven Soderbergh | Comedy, Drama, History | United States | 96 min |\n| Marriage Story | Noah Baumbach | Comedy, Drama, Romance | United States, United Kingdom | 136 min |\n| Ad Astra | James Gray | Adventure, Drama, Mystery | United States, Brazil, China | 124 min |\n| The Truth (La vérité) | Hirokazu Kore-eda | Drama | France, Japan | 106 min |\n| Martin Eden | Pietro Marcello | Drama, Romance | Italy, France, Germany | 129 min |\n| The Perfect Candidate | Haifaa al-Mansour | Drama | Saudi Arabia, Germany | 105 min |\n| Waiting for the Barbarians | Ciro Guerra | Drama, History | Italy, United States | 112 min |\n| The Burnt Orange Heresy | Giuseppe Capotondi | Crime, Drama, Mystery | Italy, United Kingdom | 99 min |\n| Ema | Pablo Larraín | Drama, Music | Chile | 102 min |\n| The Painted Bird | Václav Marhoul | Drama, War | Czech Republic, Ukraine, Slovakia | 169 min |\n| A Herdade (The Domain) | Tiago Guedes | Drama | Portugal, France | 168 min |\n| Gloria Mundi | Robert Guédiguian | Drama | France, Italy | 106 min |\n| About Endlessness (Om det oändliga) | Roy Andersson | Comedy, Drama | Sweden, Germany, Norway | 76 min |\n| No. 7 Cherry Lane | Yonfan | Animation, Drama, Romance | Hong Kong, China | 125 min |\n| The Mayor of Rione Sanità | Mario Martone | Crime, Drama | Italy | 117 min |\n| The Mafia Is No Longer What It Used to Be (La mafia non è più quella di una volta) | Franco Maresco | Documentary, Comedy | Italy | 104 min |\n| Saturday Fiction | Lou Ye | Drama, Thriller | China | 126 min |\n| Guest of Honour | Atom Egoyan | Drama | Canada | 105 min |\n| The King | David Michôd | Drama, History | Australia, United States | 140 min |\n| The Traitor (Il traditore) | Marco Bellocchio | Biography, Crime, Drama | Italy, France, Germany, Brazil | 153 min |\n| 5 Is the Perfect Number (5 è il numero perfetto) | Igort | Crime, Drama, Thriller | Italy, Belgium, France | 100 min |\n| Wasp Network | Olivier Assayas | Drama, Thriller | France, Spain, Brazil | 127 min |\n| The New Pope (Episodes 1 & 2) | Paolo Sorrentino | Drama | Italy, France, Spain | 120 min (combined) |\n| The Woman Who Ran (Domangchin yeoja) | Hong Sang-soo | Drama | South Korea | 77 min |\n| The Bears' Famous Invasion of Sicily (La famosa invasione degli orsi in Sicilia) | Lorenzo Mattotti | Animation, Adventure, Drama | Italy, France | 82 min |\n| The Last to See Them (Gli ultimi a vederli) | Sara Fgaier | Documentary | Italy | 70 min |\n| The Shadow of the Sun (L'ombra del sole) | Andrea Segre | Documentary | Italy | 90 min |\n| The Predators (I predatori) | Pietro Castellitto | Comedy, Drama | Italy | 109 min |\n| The Man Who Sold His Skin (L'homme qui a vendu sa peau) | Kaouther Ben Hania | Drama | Tunisia, France, Belgium, Sweden, Germany | 104 min |\n| The Lost Daughter (La figlia oscura) | Maggie Gyllenhaal | Drama | United States, Greece, United Kingdom | 121 min |\n| The Hand of God (È stata la mano di Dio) | Paolo Sorrentino | Drama | Italy | 130 min |\n| The Card Counter | Paul Schrader | Crime, Drama, Thriller | United States, United Kingdom, China | 111 min |\n| The Power of the Dog | Jane Campion | Drama, Western | United Kingdom, New Zealand, Australia, United States, Canada | 126 min |\n```",
+  "rank_score": 0.432,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "facc8933"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6de385e8"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a7bf8628"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f8cd32a1"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d751c911"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4198caf0"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781019447.5037432,
+          1781019447.563743
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.5,
+    "fan_in": 1.5,
+    "fan_out": 1.5,
+    "redundancy": 0.1428571428571429,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7037
+}

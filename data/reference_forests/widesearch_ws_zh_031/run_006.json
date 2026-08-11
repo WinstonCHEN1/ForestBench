@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_zh_031_run6",
+  "task_id": "widesearch_ws_zh_031",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2375,
+  "final_answer": "```markdown\n| 奥运会名称 | 国家 | 金牌数量 | 夺冠项目 |\n| --- | --- | --- | --- |\n| 2024年巴黎奥运会 | 阿根廷 | 1 | 足球 |\n| 2024年巴黎奥运会 | 巴西 | 3 | 柔道、田径、冲浪 |\n| 2024年巴黎奥运会 | 哥伦比亚 | 1 | 举重 |\n| 2024年巴黎奥运会 | 厄瓜多尔 | 1 | 田径 |\n| 2020年东京奥运会 | 巴西 | 7 | 冲浪、滑板、游泳、体操、帆船、足球、拳击 |\n| 2020年东京奥运会 | 厄瓜多尔 | 1 | 自行车 |\n| 2016年里约奥运会 | 阿根廷 | 3 | 柔道、曲棍球、帆船 |\n| 2016年里约奥运会 | 巴西 | 7 | 足球、沙滩排球、田径、柔道、拳击、射击、游泳 |\n```",
+  "rank_score": 2.3357,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "dc3441c6"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "82a74225"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9e3f7940"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "06c8ed12"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cc911a4e"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781033930.305243,
+          1781033930.355243
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8241
+}

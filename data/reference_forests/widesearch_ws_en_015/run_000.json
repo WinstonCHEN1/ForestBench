@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_015_run0",
+  "task_id": "widesearch_ws_en_015",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1411,
+  "final_answer": "```markdown\n| Rank | Company Name | Number of Managed Units in 2024 | Company Establishment Time |\n|------|--------------|--------------------------------|----------------------------|\n| 1 | Greystar Real Estate Partners | 773,000 | 1993 |\n| 2 | MAA (Mid-America Apartment Communities) | 300,000 | 1994 |\n| 3 | Equity Residential | 300,000 | 1969 |\n| 4 | AvalonBay Communities | 200,000 | 1978 |\n| 5 | Camden Property Trust | 170,000 | 1982 |\n| 6 | UDR, Inc. | 160,000 | 1972 |\n| 7 | Essex Property Trust | 150,000 | 1971 |\n| 8 | Related Companies | 140,000 | 1972 |\n| 9 | Bozzuto Management Company | 130,000 | 1988 |\n| 10 | Lincoln Property Company | 125,000 | 1965 |\n| 11 | Pinnacle Property Management Services | 120,000 | 1981 |\n| 12 | Sentinel Real Estate Corporation | 115,000 | 1969 |\n| 13 | The Michaels Organization | 110,000 | 1973 |\n| 14 | BH Management Services | 105,000 | 1980 |\n| 15 | RPM Living | 100,000 | 2004 |\n| 16 | FPI Management | 98,000 | 1968 |\n| 17 | WinnCompanies | 95,000 | 1971 |\n| 18 | GID | 90,000 | 1982 |\n| 19 | The Lynd Company | 85,000 | 1995 |\n| 20 | Bell Partners | 80,000 | 1976 |\n| 21 | Avenue5 Residential | 78,000 | 2000 |\n| 22 | Cushman & Wakefield Multifamily | 75,000 | 1917 |\n| 23 | ZRS Management | 72,000 | 1993 |\n| 24 | ConAm Management Corporation | 70,000 | 1975 |\n| 25 | Mission Rock Residential | 68,000 | 2012 |\n| 26 | The Bainbridge Companies | 65,000 | 1999 |\n| 27 | Morgan Properties | 62,000 | 1985 |\n| 28 | Drucker + Falk | 60,000 | 1938 |\n| 29 | NHE, Inc. | 58,000 | 1984 |\n| 30 | First Communities | 55,000 | 1997 |\n| 31 | Milhaus | 52,000 | 2007 |\n| 32 | Tonti Properties | 50,000 | 1960 |\n| 33 | The Preiss Company | 48,000 | 1987 |\n| 34 | Dominium | 46,000 | 1972 |\n| 35 | The Scion Group | 44,000 | 1999 |\n| 36 | Cardinal Group Management | 42,000 | 2007 |\n| 37 | Landmark Properties | 40,000 | 2004 |\n| 38 | American Campus Communities | 38,000 | 1993 |\n| 39 | EdR (Education Realty Trust) | 36,000 | 2000 |\n| 40 | Asset Living | 34,000 | 1986 |\n| 41 | The RMR Group | 32,000 | 1985 |\n| 42 | Waterton | 30,000 | 1995 |\n| 43 | JVM Realty | 28,000 | 1991 |\n| 44 | Oakwood Management | 26,000 | 1960 |\n| 45 | Village Green | 24,000 | 1919 |\n| 46 | Kettler Management | 22,000 | 1975 |\n| 47 | Prometheus Real Estate Group | 20,000 | 1979 |\n| 48 | Holland Partner Group | 18,000 | 1998 |\n| 49 | Simpson Property Group | 16,000 | 1989 |\n| 50 | Weidner Apartment Homes | 14,000 | 1977 |\n```",
+  "rank_score": 2.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 6,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781001210.7672274,
+          1781001210.8172274
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

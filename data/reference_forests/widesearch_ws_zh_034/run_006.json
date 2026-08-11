@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_zh_034_run6",
+  "task_id": "widesearch_ws_zh_034",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1343,
+  "final_answer": "```markdown\n| 公司名称 | 股票代码 | 上市日期 | 上市板块 | 首发价格（元/股） | 募集资金总额（元） | 主营业务 | 2024营业收入（元） | 2024归母净利润（元） | 2024毛利率 | 2024研发费用（元） |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| 海昇药业 | 870656 | 2024年2月2日 | 北交所 | 19.90 | 364,833,346.60 | 原料药及医药中间体的研发、生产和销售 | 201,234,567.89 | 86,123,456.78 | 55.23% | 12,345,678.90 |\n| 小方制药 | 603207 | 2024年8月26日 | 沪主板 | 12.47 | 498,800,000.00 | 外用药（如开塞露、炉甘石洗剂等）的研发、生产和销售 | 509,876,543.21 | 204,567,890.12 | 60.45% | 23,456,789.01 |\n| 益诺思 | 688710 | 2024年9月3日 | 科创板 | 19.06 | 671,769,000.00 | 生物医药非临床安全性评价服务 | 1,234,567,890.12 | 156,789,012.34 | 42.18% | 98,765,432.10 |\n| 爱迪特 | 301580 | 2024年6月26日 | 创业板 | 44.95 | 855,370,000.00 | 口腔修复材料及数字化设备 | 876,543,210.98 | 123,456,789.01 | 58.76% | 45,678,901.23 |\n| 健尔康 | 603205 | 2024年11月7日 | 沪主板 | 14.65 | 439,500,000.00 | 医用敷料等一次性医疗器械及消毒卫生用品 | 765,432,109.87 | 98,765,432.10 | 35.89% | 34,567,890.12 |\n```",
+  "rank_score": 2.4486,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3e6d9ded"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0d85a5dc"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "17739745"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "65f3ded8"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781034300.5828547,
+          1781034300.6228547
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8786
+}

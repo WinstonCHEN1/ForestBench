@@ -1,0 +1,65 @@
+{
+  "graph_id": "widesearch_ws_en_040_run0",
+  "task_id": "widesearch_ws_en_040",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2882,
+  "final_answer": "```markdown\n| Year | Rank | App           | Downloads(million) | Category        | Parent Company          | Country   |\n|------|------|---------------|-------------------|-----------------|-------------------------|-----------|\n| 2020 | 1    | TikTok        | 850               | Social          | ByteDance               | China     |\n| 2020 | 2    | WhatsApp      | 600               | Messaging       | Meta                    | US        |\n| 2020 | 3    | Facebook      | 540               | Social          | Meta                    | US        |\n| 2020 | 4    | Instagram     | 500               | Social          | Meta                    | US        |\n| 2020 | 5    | Zoom          | 480               | Business        | Zoom Video Communications | US      |\n| 2020 | 6    | Telegram      | 430               | Messaging       | Telegram                | UAE       |\n| 2020 | 7    | Snapchat      | 400               | Social          | Snap Inc.               | US        |\n| 2020 | 8    | CapCut        | 380               | Video Editing   | ByteDance               | China     |\n| 2020 | 9    | Spotify       | 350               | Music           | Spotify                 | Sweden    |\n| 2020 | 10   | Netflix       | 340               | Entertainment   | Netflix                 | US        |\n| 2021 | 1    | TikTok        | 650               | Social          | ByteDance               | China     |\n| 2021 | 2    | Instagram     | 550               | Social          | Meta                    | US        |\n| 2021 | 3    | WhatsApp      | 500               | Messaging       | Meta                    | US        |\n| 2021 | 4    | CapCut        | 480               | Video Editing   | ByteDance               | China     |\n| 2021 | 5    | Snapchat      | 450               | Social          | Snap Inc.               | US        |\n| 2021 | 6    | Telegram      | 420               | Messaging       | Telegram                | UAE       |\n| 2021 | 7    | YouTube       | 400               | Video           | Google                  | US        |\n| 2021 | 8    | Facebook      | 380               | Social          | Meta                    | US        |\n| 2021 | 9    | Spotify       | 360               | Music           | Spotify                 | Sweden    |\n| 2021 | 10   | Shopee        | 340               | Shopping        | Sea Limited             | Singapore |\n| 2022 | 1    | TikTok        | 672               | Social          | ByteDance               | China     |\n| 2022 | 2    | Instagram     | 548               | Social          | Meta                    | US        |\n| 2022 | 3    | WhatsApp      | 424               | Messaging       | Meta                    | US        |\n| 2022 | 4    | CapCut        | 400               | Video Editing   | ByteDance               | China     |\n| 2022 | 5    | Snapchat      | 380               | Social          | Snap Inc.               | US        |\n| 2022 | 6    | Telegram      | 360               | Messaging       | Telegram                | UAE       |\n| 2022 | 7    | YouTube       | 340               | Video           | Google                  | US        |\n| 2022 | 8    | Facebook      | 320               | Social          | Meta                    | US        |\n| 2022 | 9    | Spotify       | 310               | Music           | Spotify                 | Sweden    |\n| 2022 | 10   | Stumble Guys  | 300               | Game            | Kitka Games             | Finland   |\n```",
+  "rank_score": 2.23,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 31,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781007761.7551396,
+          1781007761.8651395
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781007761.8651395,
+          1781007761.9651396
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781007761.9651396,
+          1781007762.0551395
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 3,
+    "parallelism_factor": 0.3333333333333333
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 0.3333333333333333,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

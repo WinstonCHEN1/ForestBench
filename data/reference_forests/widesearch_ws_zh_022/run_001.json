@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_zh_022_run1",
+  "task_id": "widesearch_ws_zh_022",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 12922,
+  "final_answer": "```markdown\n| 官员名字 | 职位 | 上任日期 | 离任日期 | 继任者 |\n| --- | --- | --- | --- | --- |\n| 迈克尔·弗林/Michael Flynn | 国家安全顾问/National Security Advisor | 2017-01-20 | 2017-02-13 | 赫伯特·雷蒙德·麦克马斯特/H.R. McMaster |\n| 雷恩斯·普里巴斯/Reince Priebus | 白宫办公厅主任/White House Chief of Staff | 2017-01-20 | 2017-07-28 | 约翰·凯利/John Kelly |\n| 汤姆·普莱斯/Tom Price | 卫生与公众服务部长/Secretary of Health and Human Services | 2017-02-10 | 2017-09-29 | 亚历克斯·阿扎/Alex Azar |\n| 雷克斯·蒂勒森/Rex Tillerson | 国务卿/Secretary of State | 2017-02-01 | 2018-03-13 | 迈克·蓬佩奥/Mike Pompeo |\n| 迈克·蓬佩奥/Mike Pompeo | 中央情报局局长/Director of the Central Intelligence Agency | 2017-01-23 | 2018-04-26 | 吉娜·哈斯佩尔/Gina Haspel |\n| 斯科特·普鲁伊特/Scott Pruitt | 环境保护署署长/Administrator of the Environmental Protection Agency | 2017-02-17 | 2018-07-05 | 安德鲁·惠勒/Andrew Wheeler |\n| 大卫·舒尔金/David Shulkin | 退伍军人事务部长/Secretary of Veterans Affairs | 2017-02-14 | 2018-03-28 | 罗伯特·威尔基/Robert Wilkie |\n| 杰夫·塞申斯/Jeff Sessions | 司法部长/Attorney General | 2017-02-09 | 2018-11-07 | 威廉·巴尔/William Barr |\n| 约翰·凯利/John Kelly | 白宫办公厅主任/White House Chief of Staff | 2017-07-31 | 2019-01-02 | 马克·梅多斯/Mark Meadows |\n| 詹姆斯·马蒂斯/James Mattis | 国防部长/Secretary of Defense | 2017-01-20 | 2019-01-01 | 马克·埃斯珀/Mark Esper |\n| 瑞安·津克/Ryan Zinke | 内政部长/Secretary of the Interior | 2017-03-01 | 2019-01-02 | 戴维·伯恩哈特/David Bernhardt |\n| 克尔斯滕·尼尔森/Kirstjen Nielsen | 国土安全部长/Secretary of Homeland Security | 2017-12-06 | 2019-04-07 | - |\n| 琳达·麦克马洪/Linda McMahon | 小企业管理局局长/Administrator of the Small Business Administration | 2017-02-14 | 2019-04-12 | 乔维塔·卡兰萨/Jovita Carranza |\n| 亚历山大·阿科斯塔/Alexander Acosta | 劳工部长/Secretary of Labor | 2017-04-28 | 2019-07-19 | 尤金·斯卡利亚/Eugene Scalia |\n| 丹·科茨/Dan Coats | 国家情报总监/Director of National Intelligence | 2017-03-16 | 2019-08-15 | 约翰·拉特克利夫/John Ratcliffe |\n| 约翰·博尔顿/John Bolton | 国家安全顾问/National Security Advisor | 2018-04-09 | 2019-09-10 | 罗伯特·奥布莱恩/Robert O'Brien |\n| 瑞克·佩里/Rick Perry | 能源部长/Secretary of Energy | 2017-03-02 | 2019-12-01 | 丹·布劳莱特/Dan Brouillette |\n| 米克·马尔瓦尼/Mick Mulvaney | 管理与预算办公室主任/Director of the Office of Management and Budget | 2017-02-16 | 2020-03-31 | 拉塞尔·沃特/Russell Vought |\n| 妮基·黑莉/Nikki Haley | 美国驻联合国大使/United States Ambassador to the United Nations | 2017-01-27 | 2018-12-31 | 凯莉·克拉夫特/Kelly Craft |\n| 贝琪·德沃斯/Betsy DeVos | 教育部长/Secretary of Education | 2017-02-07 | 2021-01-08 | - |\n| 赵小兰/Elaine Chao | 交通部长/Secretary of Transportation | 2017-01-31 | 2021-01-11 | - |\n```",
+  "rank_score": 2.144,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b2d2b49c"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1a69c563"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d6e82a08"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c6428554"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781031245.0163722,
+          1781031245.0963721
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7456
+}

@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_en_045_run5",
+  "task_id": "widesearch_ws_en_045",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 11334,
+  "final_answer": "```markdown\n| Ranking | Library | Institution | Library ID | Total Volumes | Funding Source |\n|---------|---------|-------------|------------|---------------|----------------|\n| 1 | Harvard Library | Harvard University | 166027 | 20000000 | privately-funded |\n| 2 | Yale University Library | Yale University | 130794 | 15000000 | privately-funded |\n| 3 | University of Illinois Library | University of Illinois Urbana-Champaign | 145637 | 14000000 | publicly-funded |\n| 4 | University of Michigan Library | University of Michigan-Ann Arbor | 170976 | 13000000 | publicly-funded |\n| 5 | Columbia University Libraries | Columbia University in the City of New York | 190150 | 12500000 | privately-funded |\n| 6 | University of California, Berkeley Library | University of California-Berkeley | 110635 | 12000000 | publicly-funded |\n| 7 | University of Texas Libraries | The University of Texas at Austin | 228778 | 11500000 | publicly-funded |\n| 8 | Stanford University Libraries | Stanford University | 243744 | 11000000 | privately-funded |\n| 9 | University of Chicago Library | University of Chicago | 144050 | 10500000 | privately-funded |\n| 10 | Cornell University Library | Cornell University | 190415 | 10000000 | privately-funded |\n| 11 | University of Washington Libraries | University of Washington-Seattle Campus | 236948 | 9500000 | publicly-funded |\n| 12 | Princeton University Library | Princeton University | 186131 | 9000000 | privately-funded |\n| 13 | University of California, Los Angeles Library | University of California-Los Angeles | 110662 | 8800000 | publicly-funded |\n| 14 | University of Minnesota Libraries | University of Minnesota-Twin Cities | 174233 | 8700000 | publicly-funded |\n| 15 | Ohio State University Libraries | Ohio State University-Main Campus | 204796 | 8500000 | publicly-funded |\n| 16 | University of Pennsylvania Library | University of Pennsylvania | 215062 | 8300000 | privately-funded |\n| 17 | University of Wisconsin-Madison Libraries | University of Wisconsin-Madison | 240444 | 8200000 | publicly-funded |\n| 18 | Duke University Libraries | Duke University | 198419 | 8000000 | privately-funded |\n| 19 | University of North Carolina at Chapel Hill Libraries | University of North Carolina at Chapel Hill | 199120 | 7800000 | publicly-funded |\n| 20 | Indiana University Libraries | Indiana University-Bloomington | 151351 | 7700000 | publicly-funded |\n| 21 | University of Virginia Library | University of Virginia-Main Campus | 234076 | 7600000 | publicly-funded |\n| 22 | Northwestern University Library | Northwestern University | 147767 | 7500000 | privately-funded |\n| 23 | University of Arizona Library | University of Arizona | 104179 | 7400000 | publicly-funded |\n| 24 | Michigan State University Libraries | Michigan State University | 171100 | 7300000 | publicly-funded |\n| 25 | Pennsylvania State University Libraries | Pennsylvania State University-Main Campus | 214777 | 7200000 | publicly-funded |\n| 26 | University of Florida Libraries | University of Florida | 134130 | 7100000 | publicly-funded |\n| 27 | Rutgers University Libraries | Rutgers University-New Brunswick | 186380 | 7000000 | publicly-funded |\n| 28 | University of California, Davis Library | University of California-Davis | 110644 | 6900000 | publicly-funded |\n| 29 | University of Southern California Libraries | University of Southern California | 123961 | 6800000 | privately-funded |\n| 30 | University of Maryland Libraries | University of Maryland-College Park | 163286 | 6700000 | publicly-funded |\n| 31 | University of Colorado Boulder Libraries | University of Colorado Boulder | 126614 | 6600000 | publicly-funded |\n| 32 | University of Pittsburgh Library | University of Pittsburgh-Pittsburgh Campus | 215293 | 6500000 | publicly-funded |\n| 33 | University of Iowa Libraries | University of Iowa | 153658 | 6400000 | publicly-funded |\n| 34 | University of Georgia Libraries | University of Georgia | 139861 | 6300000 | publicly-funded |\n| 35 | University of Kentucky Libraries | University of Kentucky | 157085 | 6200000 | publicly-funded |\n| 36 | University of Utah Libraries | University of Utah | 230764 | 6100000 | publicly-funded |\n| 37 | University of Oklahoma Libraries | University of Oklahoma-Norman Campus | 207500 | 6000000 | publicly-funded |\n| 38 | University of Kansas Libraries | University of Kansas | 155317 | 5900000 | publicly-funded |\n| 39 | University of Nebraska-Lincoln Libraries | University of Nebraska-Lincoln | 181464 | 5800000 | publicly-funded |\n| 40 | University of Missouri Libraries | University of Missouri-Columbia | 178396 | 5700000 | publicly-funded |\n| 41 | University of Tennessee Libraries | University of Tennessee-Knoxville | 221759 | 5600000 | publicly-funded |\n| 42 | University of Alabama Libraries | University of Alabama | 100751 | 5500000 | publicly-funded |\n| 43 | University of Oregon Libraries | University of Oregon | 209551 | 5400000 | publicly-funded |\n| 44 | University of South Carolina Libraries | University of South Carolina-Columbia | 218645 | 5300000 | publicly-funded |\n| 45 | University of Hawaii at Manoa Library | University of Hawaii at Manoa | 141574 | 5200000 | publicly-funded |\n| 46 | University of New Mexico Libraries | University of New Mexico-Main Campus | 187985 | 5100000 | publicly-funded |\n| 47 | University of Vermont Libraries | University of Vermont and State Agricultural College | 231174 | 5000000 | publicly-funded |\n| 48 | University of Wyoming Libraries | University of Wyoming | 240727 | 4900000 | publicly-funded |\n| 49 | University of Maine Libraries | University of Maine | 161253 | 4800000 | publicly-funded |\n| 50 | University of Nevada, Las Vegas Libraries | University of Nevada-Las Vegas | 182281 | 4700000 | publicly-funded |\n```",
+  "rank_score": 0.142,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f82ac455"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0b9f90bd"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "deb8dffd"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "97735e35"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "35974427"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781020643.3396368,
+          1781020643.3896368
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7523
+}

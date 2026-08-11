@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_en_031_run5",
+  "task_id": "widesearch_ws_en_031",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 11766,
+  "final_answer": "```markdown\n| Actress | Year of Release | Title of Film | Character Name | Awards |\n|---------|----------------|---------------|----------------|--------|\n| Angelina Jolie | 2010 | Salt | Evelyn Salt | NA |\n| Angelina Jolie | 2010 | The Tourist | Elise Clifton-Ward | NA |\n| Angelina Jolie | 2014 | Maleficent | Maleficent | NA |\n| Angelina Jolie | 2015 | By the Sea | Vanessa | NA |\n| Angelina Jolie | 2019 | Maleficent: Mistress of Evil | Maleficent | NA |\n| Nicole Kidman | 2010 | Rabbit Hole | Becca Corbett | Golden Globe Award for Best Actress – Drama; AACTA International Award for Best Actress |\n| Nicole Kidman | 2011 | Trespass | Sarah Miller | NA |\n| Nicole Kidman | 2011 | Just Go with It | Devlin Adams | NA |\n| Nicole Kidman | 2012 | The Paperboy | Charlotte Bless | NA |\n| Nicole Kidman | 2013 | Stoker | Evelyn Stoker | NA |\n| Nicole Kidman | 2013 | The Railway Man | Patti Lomax | NA |\n| Nicole Kidman | 2014 | Grace of Monaco | Grace Kelly | NA |\n| Nicole Kidman | 2014 | Before I Go to Sleep | Christine Lucas | NA |\n| Nicole Kidman | 2015 | Strangerland | Catherine Parker | NA |\n| Nicole Kidman | 2015 | The Secret in Their Eyes | Claire | NA |\n| Nicole Kidman | 2015 | Queen of the Desert | Gertrude Bell | NA |\n| Nicole Kidman | 2015 | The Family Fang | Annie Fang | NA |\n| Nicole Kidman | 2016 | Lion | Sue Brierley | NA |\n| Nicole Kidman | 2017 | The Beguiled | Martha Farnsworth | NA |\n| Nicole Kidman | 2017 | How to Talk to Girls at Parties | Queen Boadicea | NA |\n| Nicole Kidman | 2017 | The Killing of a Sacred Deer | Anna Murphy | NA |\n| Nicole Kidman | 2017 | The Upside | Yvonne Pendleton | NA |\n| Nicole Kidman | 2018 | Destroyer | Erin Bell | NA |\n| Nicole Kidman | 2018 | Aquaman | Atlanna | NA |\n| Nicole Kidman | 2018 | Boy Erased | Nancy Eamons | NA |\n| Nicole Kidman | 2019 | The Goldfinch | Mrs. Barbour | NA |\n| Nicole Kidman | 2019 | Bombshell | Gretchen Carlson | NA |\n| Nicole Kidman | 2020 | The Prom | Dee Dee Allen | NA |\n| Cate Blanchett | 2010 | Robin Hood | Lady Marian | NA |\n| Cate Blanchett | 2011 | Hanna | Marissa Wiegler | NA |\n| Cate Blanchett | 2012 | The Hobbit: An Unexpected Journey | Galadriel | NA |\n| Cate Blanchett | 2013 | Blue Jasmine | Jasmine Francis | Academy Award for Best Actress; Golden Globe Award for Best Actress – Drama; BAFTA Award for Best Actress in a Leading Role; Screen Actors Guild Award for Outstanding Performance by a Female Actor in a Leading Role |\n| Cate Blanchett | 2013 | The Hobbit: The Desolation of Smaug | Galadriel | NA |\n| Cate Blanchett | 2014 | The Monuments Men | Claire Simone | NA |\n| Cate Blanchett | 2014 | The Hobbit: The Battle of the Five Armies | Galadriel | NA |\n| Cate Blanchett | 2015 | Carol | Carol Aird | NA |\n| Cate Blanchett | 2015 | Cinderella | Stepmother | NA |\n| Cate Blanchett | 2015 | Truth | Mary Mapes | NA |\n| Cate Blanchett | 2017 | Thor: Ragnarok | Hela | NA |\n| Cate Blanchett | 2018 | Ocean's 8 | Lou | NA |\n| Cate Blanchett | 2018 | The House with a Clock in Its Walls | Mrs. Zimmerman | NA |\n| Cate Blanchett | 2019 | Where'd You Go, Bernadette | Bernadette Fox | NA |\n| Jodie Foster | 2011 | The Beaver | Meredith Black | NA |\n| Jodie Foster | 2011 | Carnage | Penelope Longstreet | NA |\n| Jodie Foster | 2013 | Elysium | Secretary Delacourt | NA |\n| Jodie Foster | 2018 | Hotel Artemis | Jean Thomas | NA |\n| Jodie Foster | 2020 | The Mauritanian | Nancy Hollander | Golden Globe Award for Best Supporting Actress – Motion Picture |\n```",
+  "rank_score": 0.2012,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1d57c479"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1b11be7b"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cf09f8b5"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2ea7eacb"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "85d3ea72"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781005588.959781,
+          1781005589.009781
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6761
+}

@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_zh_070_run6",
+  "task_id": "widesearch_ws_zh_070",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1144,
+  "final_answer": "```markdown\n| 年份 | 电视端收视率 | 导演 | 冠名商 |\n| :--- | :--- | :--- | :--- |\n| 2001 | 21.3% | 王冼平、王宪生、金越 | 哈药六厂 |\n| 2002 | 20.3% | 陈雨露 | 哈药六厂 |\n| 2003 | 18.8% | 金越 | 哈药六厂 |\n| 2004 | 18.5% | 袁德旺 | 哈药六厂 |\n| 2005 | 20.5% | 郎昆 | 美的集团 |\n| 2006 | 21.2% | 郎昆 | 美的集团 |\n| 2007 | 20.0% | 金越 | 美的集团 |\n| 2008 | 21.7% | 张晓海、陈临春 | 美的集团 |\n| 2009 | 22.1% | 郎昆 | 美的集团 |\n| 2010 | 21.6% | 金越 | 美的集团 |\n| 2011 | 21.9% | 陈临春、马东、张晓海 | 美的集团 |\n| 2012 | 22.5% | 哈文 | 美的集团 |\n| 2013 | 22.3% | 哈文 | 美的集团 |\n| 2014 | 22.1% | 冯小刚 | 美的集团 |\n| 2015 | 21.7% | 哈文 | 阿里巴巴（淘宝） |\n| 2016 | 21.6% | 吕逸涛 | 阿里巴巴（天猫） |\n| 2017 | 21.4% | 杨东升 | 阿里巴巴（淘宝） |\n| 2018 | 21.3% | 杨东升 | 阿里巴巴（淘宝） |\n| 2019 | 21.2% | 刘真 | 阿里巴巴（淘宝） |\n| 2020 | 21.0% | 杨东升 | 阿里巴巴（淘宝） |\n| 2021 | 20.8% | 陈临春 | 抖音 |\n| 2022 | 21.3% | 刘真 | 抖音 |\n| 2023 | 20.2% | 于蕾 | 抖音 |\n| 2024 | 21.0% | 于蕾 | 小红书 |\n| 2025 | 20.5% | 于蕾 | 小红书 |\n```",
+  "rank_score": 2.4713,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5c946b25"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e1ba91e4"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "403852f2"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "233cc928"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781047950.2684631,
+          1781047950.308463
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.9412
+}

@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_en_089_run6",
+  "task_id": "widesearch_ws_en_089",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 5763,
+  "final_answer": "```markdown\n| Product | Launch Year | Capacity | Launch Price (USD) | Core New Technologies/Features |\n|---------|-------------|----------|-------------------|--------------------------------|\n| iPhone | 2007 | 4GB/8GB | $499/$599 | Multi-touch display |\n| iPhone 3G | 2008 | 8GB/16GB | $199/$299 | 3G connectivity and App Store |\n| iPhone 3GS | 2009 | 16GB/32GB | $199/$299 | Faster processor and video recording |\n| iPhone 4 | 2010 | 16GB/32GB | $199/$299 | Retina display |\n| iPhone 4S | 2011 | 16GB/32GB/64GB | $199/$299/$399 | Siri voice assistant |\n| iPhone 5 | 2012 | 16GB/32GB/64GB | $199/$299/$399 | Larger 4-inch display and Lightning connector |\n| iPhone 5S | 2013 | 16GB/32GB/64GB | $199/$299/$399 | Touch ID fingerprint sensor |\n| iPhone 6 | 2014 | 16GB/64GB/128GB | $199/$299/$399 | Larger 4.7-inch Retina HD display |\n| iPhone 6 Plus | 2014 | 16GB/64GB/128GB | $299/$399/$499 | Optical image stabilization |\n| iPhone 6S | 2015 | 16GB/64GB/128GB | $199/$299/$399 | 3D Touch pressure-sensitive display |\n| iPhone 6S Plus | 2015 | 16GB/64GB/128GB | $299/$399/$499 | 3D Touch and 12MP camera |\n| iPhone 7 | 2016 | 32GB/128GB/256GB | $649/$749/$849 | Water and splash resistant (IP67) |\n| iPhone 7 Plus | 2016 | 32GB/128GB/256GB | $769/$869/$969 | Dual camera system with Portrait mode |\n| iPhone 8 | 2017 | 64GB/256GB | $699/$849 | Wireless charging (Qi) |\n| iPhone 8 Plus | 2017 | 64GB/256GB | $799/$949 | Portrait Lighting feature |\n| iPhone X | 2017 | 64GB/256GB | $999/$1,149 | Face ID facial recognition |\n| iPhone XS | 2018 | 64GB/256GB/512GB | $999/$1,149/$1,349 | A12 Bionic chip and Smart HDR |\n| iPhone XS Max | 2018 | 64GB/256GB/512GB | $1,099/$1,249/$1,449 | Largest 6.5-inch Super Retina display |\n| iPhone 11 | 2019 | 64GB/128GB/256GB | $699/$749/$849 | Ultra Wide camera with Night mode |\n| iPhone 11 Pro | 2019 | 64GB/256GB/512GB | $999/$1,149/$1,349 | Triple-camera system with Night mode |\n| iPhone 11 Pro Max | 2019 | 64GB/256GB/512GB | $1,099/$1,249/$1,449 | Largest battery and Pro camera system |\n| iPhone 12 | 2020 | 64GB/128GB/256GB | $799/$849/$949 | 5G connectivity and Ceramic Shield |\n| iPhone 12 Pro | 2020 | 128GB/256GB/512GB | $999/$1,099/$1,299 | LiDAR Scanner for AR |\n| iPhone 12 Pro Max | 2020 | 128GB/256GB/512GB | $1,099/$1,199/$1,399 | Sensor-shift optical image stabilization |\n| iPhone 13 | 2021 | 128GB/256GB/512GB | $799/$899/$1,099 | A15 Bionic chip and Cinematic mode |\n| iPhone 13 Pro | 2021 | 128GB/256GB/512GB/1TB | $999/$1,099/$1,299/$1,499 | ProMotion 120Hz display |\n| iPhone 13 Pro Max | 2021 | 128GB/256GB/512GB/1TB | $1,099/$1,199/$1,399/$1,599 | ProMotion 120Hz display |\n| iPhone 14 | 2022 | 128GB/256GB/512GB | $799/$899/$1,099 | Emergency SOS via satellite |\n| iPhone 14 Plus | 2022 | 128GB/256GB/512GB | $899/$999/$1,199 | Larger 6.7-inch display |\n| iPhone 14 Pro | 2022 | 128GB/256GB/512GB/1TB | $999/$1,099/$1,299/$1,499 | Dynamic Island and Always-On display |\n| iPhone 14 Pro Max | 2022 | 128GB/256GB/512GB/1TB | $1,099/$1,199/$1,399/$1,599 | 48MP main camera |\n| iPhone 15 | 2023 | 128GB/256GB/512GB | $799/$899/$1,099 | USB-C port and Dynamic Island |\n| iPhone 15 Plus | 2023 | 128GB/256GB/512GB | $899/$999/$1,199 | USB-C port and 48MP main camera |\n| iPhone 15 Pro | 2023 | 128GB/256GB/512GB/1TB | $999/$1,099/$1,299/$1,499 | Titanium design and Action button |\n| iPhone 15 Pro Max | 2023 | 256GB/512GB/1TB | $1,199/$1,399/$1,599 | Tetraprism 5x optical zoom |\n| iPhone 16 | 2024 | 128GB/256GB/512GB | $799/$899/$1,099 | Camera Control button and A18 chip |\n| iPhone 16 Plus | 2024 | 128GB/256GB/512GB | $899/$999/$1,199 | Camera Control button and A18 chip |\n| iPhone 16 Pro | 2024 | 128GB/256GB/512GB/1TB | $999/$1,099/$1,299/$1,499 | A18 Pro chip and larger display |\n| iPhone 16 Pro Max | 2024 | 256GB/512GB/1TB | $1,199/$1,399/$1,599 | A18 Pro chip and 48MP Ultra Wide camera |\n```",
+  "rank_score": 0.3383,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_3",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "475d1023"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "46bdce50"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "30dfd591"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f8549f15"
+    },
+    {
+      "src": "AssistantAgent_3",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1c851bfa"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "10991afe"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781023858.9804077,
+          1781023859.0404077
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "AssistantAgent_3",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 7
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8571428571428571,
+    "fan_in": 0.8571428571428571,
+    "fan_out": 0.8571428571428571,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7711
+}

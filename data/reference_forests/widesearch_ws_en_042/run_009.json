@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_en_042_run9",
+  "task_id": "widesearch_ws_en_042",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2922,
+  "final_answer": "```markdown\n| Company | Quarter | GMV (USD bn) | Revenue (USD bn) | Net Profit (USD bn) |\n|---------|---------|--------------|------------------|---------------------|\n| Amazon | Q1 | - | 143.31 | 10.43 |\n| Amazon | Q2 | - | 147.98 | 13.49 |\n| Amazon | Q3 | - | 158.88 | 15.33 |\n| Amazon | Q4 | - | 187.79 | 20.04 |\n| eBay | Q1 | 18.62 | 2.56 | 0.44 |\n| eBay | Q2 | 18.42 | 2.57 | 0.23 |\n| eBay | Q3 | 18.30 | 2.57 | 0.63 |\n| eBay | Q4 | 18.60 | 2.58 | 0.73 |\n| Shopee (Sea) | Q1 | 23.60 | 3.74 | -0.23 |\n| Shopee (Sea) | Q2 | 25.50 | 3.82 | 0.30 |\n| Shopee (Sea) | Q3 | 27.80 | 4.33 | 0.15 |\n| Shopee (Sea) | Q4 | 28.90 | 4.68 | 0.44 |\n| Alibaba | Q1 | - | 30.73 | 2.43 |\n| Alibaba | Q2 | - | 33.47 | 3.03 |\n| Alibaba | Q3 | - | 34.69 | 4.35 |\n| Alibaba | Q4 | - | 36.45 | 4.89 |\n```",
+  "rank_score": 2.3392,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "ScEnsemble",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a2e55d72"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4313852d"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4313852d"
+    },
+    {
+      "src": "Programmer_0",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6ba290ce"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "ScEnsemble",
+      "edge_type": "message",
+      "weight": 2.0,
+      "content_hash": "f661ecd0"
+    },
+    {
+      "src": "Programmer_1",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a3976aa6"
+    },
+    {
+      "src": "ScEnsemble",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e982660b"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781008863.4754133,
+          1781008863.5454133
+        ],
+        "agents": [
+          "Custom",
+          "Programmer_0",
+          "Programmer_1",
+          "Reviewer",
+          "ScEnsemble",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.1666666666666667,
+    "fan_in": 1.1666666666666667,
+    "fan_out": 1.1666666666666667,
+    "redundancy": 0.6127016653792583,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7786
+}

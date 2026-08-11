@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_083_run0",
+  "task_id": "widesearch_ws_en_083",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2966,
+  "final_answer": "```markdown\n| League | Season | Champion Club | MVP Player | Club | Rating |\n|--------|--------|---------------|------------|------|--------|\n| Premier League | 2020–21 | Manchester City | Bruno Fernandes | Manchester United | 7.69 |\n| Premier League | 2021–22 | Manchester City | Mohamed Salah | Liverpool | 7.68 |\n| Premier League | 2022–23 | Manchester City | Erling Haaland | Manchester City | 7.68 |\n| Premier League | 2023–24 | Manchester City | Rodri | Manchester City | 7.57 |\n| Premier League | 2024–25 | Liverpool | Mohamed Salah | Liverpool | 7.82 |\n| La Liga | 2020–21 | Atlético Madrid | Lionel Messi | Barcelona | 8.52 |\n| La Liga | 2021–22 | Real Madrid | Karim Benzema | Real Madrid | 7.82 |\n| La Liga | 2022–23 | Barcelona | Vinícius Júnior | Real Madrid | 7.71 |\n| La Liga | 2023–24 | Real Madrid | Jude Bellingham | Real Madrid | 7.84 |\n| La Liga | 2024–25 | Barcelona | Robert Lewandowski | Barcelona | 7.73 |\n| Serie A | 2020–21 | Inter Milan | Romelu Lukaku | Inter Milan | 7.68 |\n| Serie A | 2021–22 | AC Milan | Rafael Leão | AC Milan | 7.43 |\n| Serie A | 2022–23 | Napoli | Khvicha Kvaratskhelia | Napoli | 7.62 |\n| Serie A | 2023–24 | Inter Milan | Lautaro Martínez | Inter Milan | 7.49 |\n| Serie A | 2024–25 | Inter Milan | Lautaro Martínez | Inter Milan | 7.52 |\n| Bundesliga | 2020–21 | Bayern Munich | Robert Lewandowski | Bayern Munich | 8.01 |\n| Bundesliga | 2021–22 | Bayern Munich | Robert Lewandowski | Bayern Munich | 7.82 |\n| Bundesliga | 2022–23 | Bayern Munich | Jude Bellingham | Borussia Dortmund | 7.54 |\n| Bundesliga | 2023–24 | Bayer Leverkusen | Florian Wirtz | Bayer Leverkusen | 7.63 |\n| Bundesliga | 2024–25 | Bayern Munich | Harry Kane | Bayern Munich | 7.81 |\n| Ligue 1 | 2020–21 | Lille | Kylian Mbappé | Paris Saint-Germain | 7.83 |\n| Ligue 1 | 2021–22 | Paris Saint-Germain | Kylian Mbappé | Paris Saint-Germain | 7.82 |\n| Ligue 1 | 2022–23 | Paris Saint-Germain | Kylian Mbappé | Paris Saint-Germain | 7.76 |\n| Ligue 1 | 2023–24 | Paris Saint-Germain | Kylian Mbappé | Paris Saint-Germain | 7.78 |\n| Ligue 1 | 2024–25 | Paris Saint-Germain | Ousmane Dembélé | Paris Saint-Germain | 7.65 |\n```",
+  "rank_score": 0.2606,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781019025.6469176,
+          1781019025.6469176
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

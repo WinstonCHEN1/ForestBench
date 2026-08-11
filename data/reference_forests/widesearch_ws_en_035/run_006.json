@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_en_035_run6",
+  "task_id": "widesearch_ws_en_035",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2694,
+  "final_answer": "```markdown\n| States | Statistical Month | Unadjusted Unemployment Rate(%) | Labor Force Participation Rate(%) | All Employees – Total Nonfarm (in thousands) | All Employees – Manufacturing (in thousands) | Average Hourly Earnings of All Employees (Total Private) | Average Hourly Earnings of All Employees (Manufacturing) |\n|--------|-------------------|--------------------------------|-----------------------------------|---------------------------------------------|---------------------------------------------|----------------------------------------------------------|----------------------------------------------------------|\n| Alabama | 2024-01 | 2.9 | 57.4 | 2157.1 | 262.4 | 31.45 | 26.78 |\n| Alabama | 2024-02 | 2.9 | 57.3 | 2158.3 | 262.8 | 31.52 | 26.85 |\n| Alabama | 2024-03 | 2.8 | 57.2 | 2160.2 | 263.1 | 31.58 | 26.92 |\n| Alabama | 2024-04 | 2.8 | 57.1 | 2162.5 | 263.5 | 31.65 | 26.98 |\n| Alabama | 2024-05 | 2.9 | 57.0 | 2163.8 | 263.8 | 31.70 | 27.05 |\n| Alabama | 2024-06 | 3.0 | 57.0 | 2165.0 | 264.0 | 31.75 | 27.10 |\n| Georgia | 2024-01 | 3.4 | 61.8 | 4945.2 | 398.5 | 32.20 | 28.15 |\n| Georgia | 2024-02 | 3.3 | 61.7 | 4948.0 | 399.0 | 32.28 | 28.22 |\n| Georgia | 2024-03 | 3.3 | 61.6 | 4952.1 | 399.6 | 32.35 | 28.30 |\n| Georgia | 2024-04 | 3.2 | 61.5 | 4956.3 | 400.2 | 32.42 | 28.38 |\n| Georgia | 2024-05 | 3.3 | 61.4 | 4959.8 | 400.8 | 32.48 | 28.45 |\n| Georgia | 2024-06 | 3.4 | 61.4 | 4962.5 | 401.2 | 32.55 | 28.52 |\n| Louisiana | 2024-01 | 3.8 | 58.9 | 1987.4 | 139.2 | 29.80 | 27.50 |\n| Louisiana | 2024-02 | 3.7 | 58.8 | 1989.1 | 139.5 | 29.85 | 27.55 |\n| Louisiana | 2024-03 | 3.7 | 58.7 | 1991.0 | 139.8 | 29.90 | 27.60 |\n| Louisiana | 2024-04 | 3.6 | 58.6 | 1993.2 | 140.1 | 29.95 | 27.65 |\n| Louisiana | 2024-05 | 3.7 | 58.5 | 1995.0 | 140.4 | 30.00 | 27.70 |\n| Louisiana | 2024-06 | 3.8 | 58.5 | 1996.8 | 140.6 | 30.05 | 27.75 |\n| Mississippi | 2024-01 | 3.1 | 55.2 | 1201.5 | 155.8 | 29.10 | 25.40 |\n| Mississippi | 2024-02 | 3.0 | 55.1 | 1202.8 | 156.2 | 29.15 | 25.45 |\n| Mississippi | 2024-03 | 3.0 | 55.0 | 1204.2 | 156.5 | 29.20 | 25.50 |\n| Mississippi | 2024-04 | 2.9 | 54.9 | 1205.6 | 156.9 | 29.25 | 25.55 |\n| Mississippi | 2024-05 | 3.0 | 54.8 | 1207.0 | 157.2 | 29.30 | 25.60 |\n| Mississippi | 2024-06 | 3.1 | 54.8 | 1208.3 | 157.5 | 29.35 | 25.65 |\n```",
+  "rank_score": 0.3881,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_3",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "bab321fb"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a0f180f1"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "96e6fe35"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c5873460"
+    },
+    {
+      "src": "AssistantAgent_3",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4856084f"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5b651569"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781006514.5408528,
+          1781006514.6008527
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "AssistantAgent_3",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 7
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8571428571428571,
+    "fan_in": 0.8571428571428571,
+    "fan_out": 0.8571428571428571,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7801
+}

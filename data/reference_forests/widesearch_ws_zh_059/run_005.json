@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_zh_059_run5",
+  "task_id": "widesearch_ws_zh_059",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 4668,
+  "final_answer": "```markdown\n| 产品名称 | 首发年份 | 容量 | 容量对应售价（美元） | 核心新增技术/功能 |\n| :--- | :--- | :--- | :--- | :--- |\n| iPhone | 2007 | 4GB/8GB | 499$/599$ | 多点触控界面 |\n| iPhone 3G | 2008 | 8GB/16GB | 199$/299$ | 支持3G网络 |\n| iPhone 3GS | 2009 | 8GB/16GB/32GB | 199$/299$/399$ | 视频录制功能 |\n| iPhone 4 | 2010 | 8GB/16GB/32GB | 199$/299$/399$ | Retina显示屏 |\n| iPhone 4S | 2011 | 8GB/16GB/32GB/64GB | 199$/299$/399$/499$ | Siri语音助手 |\n| iPhone 5 | 2012 | 16GB/32GB/64GB | 199$/299$/399$ | 4英寸屏幕 |\n| iPhone 5S | 2013 | 16GB/32GB/64GB | 199$/299$/399$ | Touch ID指纹识别 |\n| iPhone 6 | 2014 | 16GB/64GB/128GB | 199$/299$/399$ | 4.7英寸屏幕 |\n| iPhone 6 Plus | 2014 | 16GB/64GB/128GB | 299$/399$/499$ | 5.5英寸大屏幕 |\n| iPhone 6S | 2015 | 16GB/64GB/128GB | 199$/299$/399$ | 3D Touch |\n| iPhone 6S Plus | 2015 | 16GB/64GB/128GB | 299$/399$/499$ | 3D Touch |\n| iPhone 7 | 2016 | 32GB/128GB/256GB | 199$/299$/399$ | 防水防尘 |\n| iPhone 7 Plus | 2016 | 32GB/128GB/256GB | 299$/399$/499$ | 双摄像头系统 |\n| iPhone 8 | 2017 | 64GB/256GB | 199$/299$ | 无线充电 |\n| iPhone 8 Plus | 2017 | 64GB/256GB | 299$/399$ | 无线充电 |\n| iPhone X | 2017 | 64GB/256GB | 999$/1149$ | Face ID面部识别 |\n| iPhone XS | 2018 | 64GB/256GB/512GB | 999$/1149$/1349$ | 7纳米A12芯片 |\n| iPhone XS Max | 2018 | 64GB/256GB/512GB | 1099$/1249$/1449$ | 6.5英寸OLED屏幕 |\n| iPhone 11 | 2019 | 64GB/128GB/256GB | 699$/749$/849$ | 超广角摄像头 |\n| iPhone 11 Pro | 2019 | 64GB/256GB/512GB | 999$/1099$/1299$ | 后置三摄系统 |\n| iPhone 11 Pro Max | 2019 | 64GB/256GB/512GB | 1099$/1199$/1399$ | 后置三摄系统 |\n| iPhone 12 | 2020 | 64GB/128GB/256GB | 799$/849$/949$ | 5G网络支持 |\n| iPhone 12 Pro | 2020 | 128GB/256GB/512GB | 999$/1099$/1299$ | LiDAR扫描仪 |\n| iPhone 12 Pro Max | 2020 | 128GB/256GB/512GB | 1099$/1199$/1399$ | LiDAR扫描仪 |\n| iPhone 13 | 2021 | 128GB/256GB/512GB | 799$/899$/1099$ | 电影效果模式 |\n| iPhone 13 Pro | 2021 | 128GB/256GB/512GB/1TB | 999$/1099$/1299$/1499$ | ProMotion自适应刷新率 |\n| iPhone 13 Pro Max | 2021 | 128GB/256GB/512GB/1TB | 1099$/1199$/1399$/1599$ | ProMotion自适应刷新率 |\n| iPhone 14 | 2022 | 128GB/256GB/512GB | 799$/899$/1099$ | 车祸检测 |\n| iPhone 14 Plus | 2022 | 128GB/256GB/512GB | 899$/999$/1199$ | 6.7英寸大屏 |\n| iPhone 14 Pro | 2022 | 128GB/256GB/512GB/1TB | 999$/1099$/1299$/1499$ | 灵动岛 |\n| iPhone 14 Pro Max | 2022 | 128GB/256GB/512GB/1TB | 1099$/1199$/1399$/1599$ | 灵动岛 |\n| iPhone 15 | 2023 | 128GB/256GB/512GB | 799$/899$/1099$ | USB-C接口 |\n| iPhone 15 Plus | 2023 | 128GB/256GB/512GB | 899$/999$/1199$ | USB-C接口 |\n| iPhone 15 Pro | 2023 | 128GB/256GB/512GB/1TB | 999$/1099$/1299$/1499$ | 钛金属设计 |\n| iPhone 15 Pro Max | 2023 | 256GB/512GB/1TB | 1199$/1399$/1599$ | 5倍光学变焦 |\n| iPhone 16 | 2024 | 128GB/256GB/512GB | 799$/899$/1099$ | 相机控制按钮 |\n| iPhone 16 Plus | 2024 | 128GB/256GB/512GB | 899$/999$/1199$ | 相机控制按钮 |\n| iPhone 16 Pro | 2024 | 128GB/256GB/512GB/1TB | 999$/1099$/1299$/1499$ | 更大显示屏 |\n| iPhone 16 Pro Max | 2024 | 256GB/512GB/1TB | 1199$/1399$/1599$ | 更大显示屏 |\n```",
+  "rank_score": 2.3551,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "06eebc16"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5b288437"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "233a17c4"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781048578.952974,
+          1781048578.982974
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8372
+}

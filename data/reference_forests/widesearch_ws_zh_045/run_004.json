@@ -1,0 +1,96 @@
+{
+  "graph_id": "widesearch_ws_zh_045_run4",
+  "task_id": "widesearch_ws_zh_045",
+  "run_idx": 4,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2838,
+  "final_answer": "```markdown\n| 娱乐公司 | 女团名 | 出道日期 | 专辑名 | 发行时间 | 包含歌曲 |\n| --- | --- | --- | --- | --- | --- |\n| SM Entertainment | aespa | 2020年11月17日 | Savage | 2021年10月5日 | Savage, I'll Make You Cry, Yeppi Yeppi, ICONIC, Lucid Dream |\n| SM Entertainment | aespa | 2020年11月17日 | Girls | 2022年7月8日 | Girls, Illusion, Lingo, Life's Too Short, ICU, Life's Too Short (English Ver.) |\n| SM Entertainment | aespa | 2020年11月17日 | MY WORLD | 2023年5月8日 | Spicy, Welcome To MY World, Salty & Sweet, Thirsty, I'm Unhappy, 'Til We Meet Again |\n| SM Entertainment | aespa | 2020年11月17日 | Drama | 2023年11月10日 | Drama, Trick or Trick, Don't Blink, Hot Air Balloon, YOLO, You |\n| SM Entertainment | aespa | 2020年11月17日 | Armageddon | 2024年5月27日 | Supernova, Armageddon, Set The Tone, Mine, Licorice, BAHAMA, Long Chat, Prologue, Live My Life, Melody |\n| SM Entertainment | aespa | 2020年11月17日 | Whiplash | 2024年10月21日 | Whiplash, Kill It, Flights, Not Yours, Flowers, Pink Hoodie |\n| YG Entertainment | BLACKPINK | 2016年8月8日 | SQUARE UP | 2018年6月15日 | DDU-DU DDU-DU, Forever Young, Really, See U Later |\n| YG Entertainment | BLACKPINK | 2016年8月8日 | KILL THIS LOVE | 2019年4月5日 | Kill This Love, Don't Know What To Do, Kick It, Hope Not, DDU-DU DDU-DU (Remix) |\n| YG Entertainment | BLACKPINK | 2016年8月8日 | THE ALBUM | 2020年10月2日 | How You Like That, Ice Cream, Pretty Savage, Bet You Wanna, Lovesick Girls, Crazy Over You, Love To Hate Me, You Never Know |\n| YG Entertainment | BLACKPINK | 2016年8月8日 | BORN PINK | 2022年9月16日 | Pink Venom, Shut Down, Typa Girl, Yeah Yeah Yeah, Hard to Love, The Happiest Girl, Tally, Ready For Love |\n| YG Entertainment | BABYMONSTER | 2024年4月1日 | BABYMONS7ER | 2024年4月1日 | SHEESH, BATTER UP, Stuck In The Middle, LIKE THAT, DREAM, MONSTERS (Intro) |\n| YG Entertainment | BABYMONSTER | 2024年4月1日 | DRIP | 2024年11月1日 | DRIP, CLIK CLAK, Woke Up In Tokyo, Really Like You, Love In My Heart, Billionaire, Dream, BATTER UP (Remix), Stuck In The Middle (Remix) |\n```",
+  "rank_score": 2.4013,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Agent_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4346a4b6"
+    },
+    {
+      "src": "Agent_0",
+      "dst": "Agent_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "382c1935"
+    },
+    {
+      "src": "Agent_1",
+      "dst": "Agent_2",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "96790598"
+    },
+    {
+      "src": "Agent_2",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8cfa41da"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781036826.9955585,
+          1781036827.0255585
+        ],
+        "agents": [
+          "Agent_0",
+          "Agent_1",
+          "Agent_2",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6702
+}

@@ -1,0 +1,96 @@
+{
+  "graph_id": "widesearch_ws_en_031_run9",
+  "task_id": "widesearch_ws_en_031",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 4667,
+  "final_answer": "```markdown\n| Actress | Year of Release | Title of Film | Character Name | Awards |\n|---------|----------------|---------------|----------------|--------|\n| Angelina Jolie | 2010 | Salt | Evelyn Salt | NA |\n| Angelina Jolie | 2010 | The Tourist | Elise Clifton-Ward | NA |\n| Angelina Jolie | 2014 | Maleficent | Maleficent | NA |\n| Angelina Jolie | 2015 | By the Sea | Vanessa | NA |\n| Angelina Jolie | 2019 | Maleficent: Mistress of Evil | Maleficent | NA |\n| Nicole Kidman | 2010 | Rabbit Hole | Becca Corbett | NA |\n| Nicole Kidman | 2011 | Trespass | Sarah Miller | NA |\n| Nicole Kidman | 2012 | The Paperboy | Charlotte Bless | NA |\n| Nicole Kidman | 2012 | Stoker | Evelyn Stoker | NA |\n| Nicole Kidman | 2013 | The Railway Man | Patti Lomax | NA |\n| Nicole Kidman | 2014 | Grace of Monaco | Grace Kelly | NA |\n| Nicole Kidman | 2014 | Before I Go to Sleep | Christine Lucas | NA |\n| Nicole Kidman | 2015 | Strangerland | Catherine Parker | NA |\n| Nicole Kidman | 2015 | Queen of the Desert | Gertrude Bell | NA |\n| Nicole Kidman | 2015 | The Family Fang | Annie Fang | NA |\n| Nicole Kidman | 2016 | Lion | Sue Brierley | NA |\n| Nicole Kidman | 2016 | Genius | Aline Bernstein | NA |\n| Nicole Kidman | 2017 | The Beguiled | Martha Farnsworth | NA |\n| Nicole Kidman | 2017 | How to Talk to Girls at Parties | Queen Boadicea | NA |\n| Nicole Kidman | 2017 | The Killing of a Sacred Deer | Anna Murphy | NA |\n| Nicole Kidman | 2018 | Destroyer | Erin Bell | NA |\n| Nicole Kidman | 2018 | Boy Erased | Nancy Eamons | NA |\n| Nicole Kidman | 2018 | Aquaman | Queen Atlanna | NA |\n| Nicole Kidman | 2019 | The Goldfinch | Mrs. Barbour | NA |\n| Nicole Kidman | 2019 | Bombshell | Gretchen Carlson | NA |\n| Nicole Kidman | 2020 | The Prom | Dee Dee Allen | NA |\n| Cate Blanchett | 2010 | Robin Hood | Lady Marian | NA |\n| Cate Blanchett | 2011 | Hanna | Marissa Wiegler | NA |\n| Cate Blanchett | 2012 | The Hobbit: An Unexpected Journey | Galadriel | NA |\n| Cate Blanchett | 2013 | Blue Jasmine | Jeanette \"Jasmine\" Francis | Academy Award for Best Actress |\n| Cate Blanchett | 2013 | The Hobbit: The Desolation of Smaug | Galadriel | NA |\n| Cate Blanchett | 2014 | The Hobbit: The Battle of the Five Armies | Galadriel | NA |\n| Cate Blanchett | 2014 | The Monuments Men | Claire Simone | NA |\n| Cate Blanchett | 2015 | Carol | Carol Aird | NA |\n| Cate Blanchett | 2015 | Cinderella | Lady Tremaine | NA |\n| Cate Blanchett | 2015 | Truth | Mary Mapes | NA |\n| Cate Blanchett | 2017 | Song to Song | Amanda | NA |\n| Cate Blanchett | 2017 | Thor: Ragnarok | Hela | NA |\n| Cate Blanchett | 2018 | Ocean's 8 | Lou | NA |\n| Cate Blanchett | 2018 | The House with a Clock in Its Walls | Florence Zimmerman | NA |\n| Cate Blanchett | 2019 | Where'd You Go, Bernadette | Bernadette Fox | NA |\n| Jodie Foster | 2010 | The Beaver | Meredith Black | NA |\n| Jodie Foster | 2011 | Carnage | Penelope Longstreet | NA |\n| Jodie Foster | 2013 | Elysium | Secretary Jessica Delacourt | NA |\n| Jodie Foster | 2016 | Money Monster | Patty Fenn | NA |\n| Jodie Foster | 2018 | Hotel Artemis | Jean Thomas / The Nurse | NA |\n| Jodie Foster | 2020 | The Mauritanian | Nancy Hollander | NA |\n```",
+  "rank_score": 0.435,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d04b62ae"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "682babc5"
+    },
+    {
+      "src": "Programmer",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ea3cf0c2"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5093ed7c"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781005734.4182894,
+          1781005734.4482894
+        ],
+        "agents": [
+          "Custom",
+          "Programmer",
+          "Reviewer",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8373
+}

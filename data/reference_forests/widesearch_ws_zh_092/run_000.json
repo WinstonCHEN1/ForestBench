@@ -1,0 +1,55 @@
+{
+  "graph_id": "widesearch_ws_zh_092_run0",
+  "task_id": "widesearch_ws_zh_092",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1168,
+  "final_answer": "-|\n| 潜伏 | 2009年4月1日 | 姜伟 | 30 |\n| 琅琊榜 | 2015年9月19日 | 孔笙、李雪 | 54 |\n| 平凡的世界 | 2015年2月26日 | 毛卫宁 | 56 |\n| 芈月传 | 2015年11月30日 | 郑晓龙 | 81 |\n| 欢乐颂 | 2016年4月18日 | 孔笙、简川訸 | 42 |\n| 人民的名义 | 2017年3月28日 | 李路 | 52 |\n| 白鹿原 | 2017年4月16日 | 刘进 | 77 |\n| 大江大河 | 2018年12月10日 | 孔笙、黄伟 | 47 |\n| 都挺好 | 2019年3月1日 | 简川訸 | 46 |\n| 破冰行动 | 2019年5月7日 | 傅东育、刘璋牧 | 48 |\n| 觉醒年代 | 2021年2月1日 | 张永新 | 43 |\n| 山海情 | 2021年1月12日 | 孔笙、孙墨龙 | 23 |\n| 人世间 | 2022年1月28日 | 李路 | 58 |\n| 狂飙 | 2023年1月14日 | 徐纪周 | 39 |\n| 漫长的季节 | 2023年4月22日 | 辛爽 | 12 |\n```",
+  "rank_score": 0.2076,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 16,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781049929.2214956,
+          1781049929.3314955
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781049929.3314955,
+          1781049929.3714957
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 2,
+    "parallelism_factor": 0.5
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 0.5,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

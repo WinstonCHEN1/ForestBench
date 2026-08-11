@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_zh_022_run9",
+  "task_id": "widesearch_ws_zh_022",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 8477,
+  "final_answer": "```markdown\n| 官员名字 | 职位 | 上任日期 | 离任日期 | 继任者 |\n|----------|------|----------|----------|--------|\n| 雷克斯·蒂勒森/Rex Tillerson | 国务卿/Secretary of State | 2017-02-01 | 2018-03-31 | 迈克·蓬佩奥/Mike Pompeo |\n| 迈克·蓬佩奥/Mike Pompeo | 中央情报局局长/Director of the Central Intelligence Agency | 2017-01-23 | 2018-04-26 | 吉娜·哈斯佩尔/Gina Haspel |\n| 吉娜·哈斯佩尔/Gina Haspel | 中央情报局局长/Director of the Central Intelligence Agency | 2018-05-21 | 2021-01-20 | - |\n| 詹姆斯·马蒂斯/James Mattis | 国防部长/Secretary of Defense | 2017-01-20 | 2019-01-01 | 马克·埃斯珀/Mark Esper |\n| 马克·埃斯珀/Mark Esper | 国防部长/Secretary of Defense | 2019-07-23 | 2020-11-09 | - |\n| 史蒂夫·姆努钦/Steven Mnuchin | 财政部长/Secretary of the Treasury | 2017-02-13 | 2021-01-20 | - |\n| 杰夫·塞申斯/Jeff Sessions | 司法部长/Attorney General | 2017-02-09 | 2018-11-07 | 威廉·巴尔/William Barr |\n| 威廉·巴尔/William Barr | 司法部长/Attorney General | 2019-02-14 | 2020-12-23 | - |\n| 瑞安·津克/Ryan Zinke | 内政部长/Secretary of the Interior | 2017-03-01 | 2019-01-02 | 大卫·伯恩哈特/David Bernhardt |\n| 大卫·伯恩哈特/David Bernhardt | 内政部长/Secretary of the Interior | 2019-04-11 | 2021-01-20 | - |\n| 桑尼·珀杜/Sonny Perdue | 农业部长/Secretary of Agriculture | 2017-04-25 | 2021-01-20 | - |\n| 威尔伯·罗斯/Wilbur Ross | 商务部长/Secretary of Commerce | 2017-02-28 | 2021-01-20 | - |\n| 亚历山大·阿科斯塔/Alexander Acosta | 劳工部长/Secretary of Labor | 2017-04-28 | 2019-07-19 | 尤金·斯卡利亚/Eugene Scalia |\n| 尤金·斯卡利亚/Eugene Scalia | 劳工部长/Secretary of Labor | 2019-09-30 | 2021-01-20 | - |\n| 汤姆·普莱斯/Tom Price | 卫生与公众服务部长/Secretary of Health and Human Services | 2017-02-10 | 2017-09-29 | 亚历克斯·阿扎/Alex Azar |\n| 亚历克斯·阿扎/Alex Azar | 卫生与公众服务部长/Secretary of Health and Human Services | 2018-01-29 | 2021-01-20 | - |\n| 本·卡森/Ben Carson | 住房和城市发展部长/Secretary of Housing and Urban Development | 2017-03-02 | 2021-01-20 | - |\n| 赵小兰/Elaine Chao | 交通部长/Secretary of Transportation | 2017-01-31 | 2021-01-20 | - |\n| 里克·佩里/Rick Perry | 能源部长/Secretary of Energy | 2017-03-02 | 2019-12-01 | 丹·布鲁耶特/Dan Brouillette |\n| 丹·布鲁耶特/Dan Brouillette | 能源部长/Secretary of Energy | 2019-12-04 | 2021-01-20 | - |\n| 贝琪·德沃斯/Betsy DeVos | 教育部长/Secretary of Education | 2017-02-07 | 2021-01-08 | - |\n| 大卫·舒尔金/David Shulkin | 退伍军人事务部长/Secretary of Veterans Affairs | 2017-02-14 | 2018-03-28 | 罗伯特·威尔基/Robert Wilkie |\n| 罗伯特·威尔基/Robert Wilkie | 退伍军人事务部长/Secretary of Veterans Affairs | 2018-07-30 | 2021-01-20 | - |\n| 约翰·凯利/John Kelly | 国土安全部长/Secretary of Homeland Security | 2017-01-20 | 2017-07-28 | 克尔斯滕·尼尔森/Kirstjen Nielsen |\n| 克尔斯滕·尼尔森/Kirstjen Nielsen | 国土安全部长/Secretary of Homeland Security | 2017-12-06 | 2019-04-07 | - |\n| 雷恩斯·普里巴斯/Reince Priebus | 白宫办公厅主任/White House Chief of Staff | 2017-01-20 | 2017-07-31 | 约翰·凯利/John Kelly |\n| 约翰·凯利/John Kelly | 白宫办公厅主任/White House Chief of Staff | 2017-07-31 | 2019-01-02 | - |\n| 马克·梅多斯/Mark Meadows | 白宫办公厅主任/White House Chief of Staff | 2020-03-31 | 2021-01-20 | - |\n| 斯科特·普鲁特/Scott Pruitt | 环保署署长/Administrator of the Environmental Protection Agency | 2017-02-17 | 2018-07-05 | 安德鲁·惠勒/Andrew Wheeler |\n| 安德鲁·惠勒/Andrew Wheeler | 环保署署长/Administrator of the Environmental Protection Agency | 2019-02-28 | 2021-01-20 | - |\n| 米克·马尔瓦尼/Mick Mulvaney | 管理和预算办公室主任/Director of the Office of Management and Budget | 2017-02-16 | 2020-03-31 | 拉塞尔·沃特/Russell Vought |\n| 拉塞尔·沃特/Russell Vought | 管理和预算办公室主任/Director of the Office of Management and Budget | 2020-07-22 | 2021-01-20 | - |\n| 罗伯特·莱特希泽/Robert Lighthizer | 美国贸易代表/United States Trade Representative | 2017-05-15 | 2021-01-20 | - |\n| 妮基·黑莉/Nikki Haley | 美国驻联合国大使/United States Ambassador to the United Nations | 2017-01-27 | 2018-12-31 | 凯莉·克拉夫特/Kelly Craft |\n| 凯莉·克拉夫特/Kelly Craft | 美国驻联合国大使/United States Ambassador to the United Nations | 2019-09-12 | 2021-01-20 | - |\n| 琳达·麦克马洪/Linda McMahon | 小企业管理局局长/Administrator of the Small Business Administration | 2017-02-14 | 2019-04-12 | 乔维塔·卡兰萨/Jovita Carranza |\n| 乔维塔·卡兰萨/Jovita Carranza | 小企业管理局局长/Administrator of the Small Business Administration | 2020-01-14 | 2021-01-20 | - |\n| 丹·科茨/Dan Coats | 国家情报总监/Director of National Intelligence | 2017-03-16 | 2019-08-15 | 约翰·拉特克利夫/John Ratcliffe |\n| 约翰·拉特克利夫/John Ratcliffe | 国家情报总监/Director of National Intelligence | 2020-05-26 | 2021-01-20 | - |\n```",
+  "rank_score": 2.2084,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "ScEnsemble",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8ad14d4e"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cc48fd1b"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cc48fd1b"
+    },
+    {
+      "src": "Programmer_0",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "928efc09"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "ScEnsemble",
+      "edge_type": "message",
+      "weight": 2.0,
+      "content_hash": "2cac66ca"
+    },
+    {
+      "src": "Programmer_1",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "bc7c79c9"
+    },
+    {
+      "src": "ScEnsemble",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "11a54313"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781031515.7443442,
+          1781031515.8143442
+        ],
+        "agents": [
+          "Custom",
+          "Programmer_0",
+          "Programmer_1",
+          "Reviewer",
+          "ScEnsemble",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.1666666666666667,
+    "fan_in": 1.1666666666666667,
+    "fan_out": 1.1666666666666667,
+    "redundancy": 0.6127016653792583,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7551
+}

@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_068_run0",
+  "task_id": "widesearch_ws_en_068",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1965,
+  "final_answer": "```markdown\n| Year | Book Title | Author | First Publisher | First Publication Time |\n|------|-----------|--------|----------------|------------------------|\n| 2022 | The Candy House | Jennifer Egan | Scribner | 2022-04-05 |\n| 2022 | Checkout 19 | Claire-Louise Bennett | Riverhead Books | 2022-03-01 |\n| 2022 | Demon Copperhead | Barbara Kingsolver | Harper | 2022-10-18 |\n| 2022 | The Furrows | Namwali Serpell | Hogarth | 2022-09-27 |\n| 2022 | The Rabbit Hutch | Tess Gunty | Knopf | 2022-08-02 |\n| 2022 | An Immense World | Ed Yong | Random House | 2022-06-21 |\n| 2022 | Stay True | Hua Hsu | Doubleday | 2022-09-27 |\n| 2022 | Under the Skin | Linda Villarosa | Doubleday | 2022-06-14 |\n| 2022 | We Don't Know Ourselves | Fintan O'Toole | Liveright | 2022-03-01 |\n| 2022 | The Revolutionary: Samuel Adams | Stacy Schiff | Little, Brown and Company | 2022-10-25 |\n| 2023 | The Bee Sting | Paul Murray | Farrar, Straus and Giroux | 2023-08-15 |\n| 2023 | Chain-Gang All-Stars | Nana Kwame Adjei-Brenyah | Pantheon | 2023-05-02 |\n| 2023 | Eastbound | Maylis de Kerangal | Transit Books | 2023-10-03 |\n| 2023 | The Fraud | Zadie Smith | Penguin Press | 2023-09-05 |\n| 2023 | North Woods | Daniel Mason | Random House | 2023-09-19 |\n| 2023 | The Best Minds | Jonathan Rosen | Random House | 2023-04-18 |\n| 2023 | Bottoms Up and the Devil Laughs | Kerry Howley | Knopf | 2023-07-11 |\n| 2023 | Fire Weather | John Vaillant | Knopf | 2023-06-06 |\n| 2023 | Master Slave Husband Wife | Ilyon Woo | Simon & Schuster | 2023-01-17 |\n| 2023 | Some People Need Killing | Patricia Evangelista | Random House | 2023-10-10 |\n| 2024 | All Fours | Miranda July | Riverhead Books | 2024-05-14 |\n| 2024 | The God of the Woods | Liz Moore | Riverhead Books | 2024-07-09 |\n| 2024 | Headshot | Rita Bullwinkel | Viking | 2024-04-02 |\n| 2024 | James | Percival Everett | Doubleday | 2024-03-19 |\n| 2024 | Martyr! | Kaveh Akbar | Knopf | 2024-01-23 |\n| 2024 | The Achilles Trap | Steve Coll | Penguin Press | 2024-02-20 |\n| 2024 | The Demon of Unrest | Erik Larson | Crown | 2024-04-30 |\n| 2024 | I Heard Her Call My Name | Lucy Sante | Penguin Press | 2024-02-20 |\n| 2024 | The Rebel's Clinic | Adam Shatz | Farrar, Straus and Giroux | 2024-01-16 |\n| 2024 | The Singularity | B.R. Myers | Harper | 2024-03-05 |\n```",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 11,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781014479.6269379,
+          1781014479.7269378
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

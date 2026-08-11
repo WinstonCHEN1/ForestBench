@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_zh_050_run5",
+  "task_id": "widesearch_ws_zh_050",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 12986,
+  "final_answer": "```markdown\n| 年份 | 排名 | 歌曲名称 | 歌手 |\n|------|------|----------|------|\n| 2015 | 1 | Uptown Funk! | Mark Ronson ft. Bruno Mars |\n| 2015 | 2 | Thinking Out Loud | Ed Sheeran |\n| 2015 | 3 | See You Again | Wiz Khalifa ft. Charlie Puth |\n| 2015 | 4 | Trap Queen | Fetty Wap |\n| 2015 | 5 | Sugar | Maroon 5 |\n| 2015 | 6 | Shut Up and Dance | Walk the Moon |\n| 2015 | 7 | Blank Space | Taylor Swift |\n| 2015 | 8 | Watch Me (Whip/Nae Nae) | Silentó |\n| 2015 | 9 | Earned It | The Weeknd |\n| 2015 | 10 | The Hills | The Weeknd |\n| 2016 | 1 | Love Yourself | Justin Bieber |\n| 2016 | 2 | Sorry | Justin Bieber |\n| 2016 | 3 | One Dance | Drake ft. Wizkid & Kyla |\n| 2016 | 4 | Work | Rihanna ft. Drake |\n| 2016 | 5 | Stressed Out | Twenty One Pilots |\n| 2016 | 6 | Panda | Desiigner |\n| 2016 | 7 | Hello | Adele |\n| 2016 | 8 | Don't Let Me Down | The Chainsmokers ft. Daya |\n| 2016 | 9 | Can't Stop the Feeling! | Justin Timberlake |\n| 2016 | 10 | Closer | The Chainsmokers ft. Halsey |\n| 2017 | 1 | Shape of You | Ed Sheeran |\n| 2017 | 2 | Despacito | Luis Fonsi & Daddy Yankee ft. Justin Bieber |\n| 2017 | 3 | That's What I Like | Bruno Mars |\n| 2017 | 4 | Humble | Kendrick Lamar |\n| 2017 | 5 | Something Just Like This | The Chainsmokers & Coldplay |\n| 2017 | 6 | Bad and Boujee | Migos ft. Lil Uzi Vert |\n| 2017 | 7 | Closer | The Chainsmokers ft. Halsey |\n| 2017 | 8 | Body Like a Back Road | Sam Hunt |\n| 2017 | 9 | Believer | Imagine Dragons |\n| 2017 | 10 | Congratulations | Post Malone ft. Quavo |\n| 2018 | 1 | God's Plan | Drake |\n| 2018 | 2 | Perfect | Ed Sheeran |\n| 2018 | 3 | Girls Like You | Maroon 5 ft. Cardi B |\n| 2018 | 4 | Havana | Camila Cabello ft. Young Thug |\n| 2018 | 5 | Rockstar | Post Malone ft. 21 Savage |\n| 2018 | 6 | Psycho | Post Malone ft. Ty Dolla $ign |\n| 2018 | 7 | I Like It | Cardi B, Bad Bunny & J Balvin |\n| 2018 | 8 | Better Now | Post Malone |\n| 2018 | 9 | In My Feelings | Drake |\n| 2018 | 10 | Lucid Dreams | Juice WRLD |\n| 2019 | 1 | Old Town Road | Lil Nas X ft. Billy Ray Cyrus |\n| 2019 | 2 | Sunflower | Post Malone & Swae Lee |\n| 2019 | 3 | Without Me | Halsey |\n| 2019 | 4 | Bad Guy | Billie Eilish |\n| 2019 | 5 | Wow. | Post Malone |\n| 2019 | 6 | Happier | Marshmello & Bastille |\n| 2019 | 7 | 7 Rings | Ariana Grande |\n| 2019 | 8 | Talk | Khalid |\n| 2019 | 9 | Sucker | Jonas Brothers |\n| 2019 | 10 | High Hopes | Panic! at the Disco |\n| 2020 | 1 | Blinding Lights | The Weeknd |\n| 2020 | 2 | Circles | Post Malone |\n| 2020 | 3 | The Box | Roddy Ricch |\n| 2020 | 4 | Don't Start Now | Dua Lipa |\n| 2020 | 5 | Rockstar | DaBaby ft. Roddy Ricch |\n| 2020 | 6 | Watermelon Sugar | Harry Styles |\n| 2020 | 7 | Savage | Megan Thee Stallion ft. Beyoncé |\n| 2020 | 8 | Say So | Doja Cat |\n| 2020 | 9 | I Hope | Gabby Barrett ft. Charlie Puth |\n| 2020 | 10 | Memories | Maroon 5 |\n| 2021 | 1 | Levitating | Dua Lipa |\n| 2021 | 2 | Save Your Tears | The Weeknd & Ariana Grande |\n| 2021 | 3 | Blinding Lights | The Weeknd |\n| 2021 | 4 | Mood | 24kGoldn ft. Iann Dior |\n| 2021 | 5 | Good 4 U | Olivia Rodrigo |\n| 2021 | 6 | Kiss Me More | Doja Cat ft. SZA |\n| 2021 | 7 | Leave the Door Open | Silk Sonic |\n| 2021 | 8 | Drivers License | Olivia Rodrigo |\n| 2021 | 9 | Montero (Call Me by Your Name) | Lil Nas X |\n| 2021 | 10 | Peaches | Justin Bieber ft. Daniel Caesar & Giveon |\n| 2022 | 1 | Heat Waves | Glass Animals |\n| 2022 | 2 | As It Was | Harry Styles |\n| 2022 | 3 | Stay | The Kid LAROI & Justin Bieber |\n| 2022 | 4 | Easy on Me | Adele |\n| 2022 | 5 | Shivers | Ed Sheeran |\n| 2022 | 6 | First Class | Jack Harlow |\n| 2022 | 7 | Big Energy | Latto |\n| 2022 | 8 | Ghost | Justin Bieber |\n| 2022 | 9 | Super Gremlin | Kodak Black |\n| 2022 | 10 | Cold Heart (PNAU Remix) | Elton John & Dua Lipa |\n| 2023 | 1 | Last Night | Morgan Wallen |\n| 2023 | 2 | Flowers | Miley Cyrus |\n| 2023 | 3 | Kill Bill | SZA |\n| 2023 | 4 | Anti-Hero | Taylor Swift |\n| 2023 | 5 | Creepin' | Metro Boomin, The Weeknd & 21 Savage |\n| 2023 | 6 | Calm Down | Rema & Selena Gomez |\n| 2023 | 7 | Snooze | SZA |\n| 2023 | 8 | I Remember Everything | Zach Bryan ft. Kacey Musgraves |\n| 2023 | 9 | Fast Car | Luke Combs |\n| 2023 | 10 | Cruel Summer | Taylor Swift |\n| 2024 | 1 | A Bar Song (Tipsy) | Shaboozey |\n| 2024 | 2 | Lose Control | Teddy Swims |\n| 2024 | 3 | Beautiful Things | Benson Boone |\n| 2024 | 4 | I Had Some Help | Post Malone ft. Morgan Wallen |\n| 2024 | 5 | Lovin on Me | Jack Harlow |\n| 2024 | 6 | Too Sweet | Hozier |\n| 2024 | 7 | Espresso | Sabrina Carpenter |\n| 2024 | 8 | Stick Season | Noah Kahan |\n| 2024 | 9 | We Can't Be Friends (Wait for Your Love) | Ariana Grande |\n| 2024 | 10 | Fortnight | Taylor Swift ft. Post Malone |\n```",
+  "rank_score": 2.2012,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "79ef0116"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d61ac0ef"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1df75c89"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b6509e46"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6b40d11a"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781038748.4485676,
+          1781038748.4985676
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.676
+}

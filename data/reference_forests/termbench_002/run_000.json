@@ -1,0 +1,45 @@
+{
+  "graph_id": "termbench_002_run0",
+  "task_id": "termbench_002",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1140,
+  "final_answer": "d examine the filter.py script to understand what it removes, then create a bypass. Let me start by looking at the existing files.\",\n  \"plan\": \"First, I'll examine the filter.py script to understand its filtering logic. Then I'll look at any test files or examples to understand the expected format.\",\n  \"commands\": [\n    {\n      \"keystrokes\": \"cat /app/filter.py\\n\",\n      \"duration\": 0.1\n    },\n    {\n      \"keystrokes\": \"ls -la /app/\\n\",\n      \"duration\": 0.1\n    }\n  ],\n  \"task_complete\": false\n}",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780995184.6333742,
+          1780995184.6333742
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

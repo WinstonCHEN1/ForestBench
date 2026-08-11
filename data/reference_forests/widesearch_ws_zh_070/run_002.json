@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_zh_070_run2",
+  "task_id": "widesearch_ws_zh_070",
+  "run_idx": 2,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1432,
+  "final_answer": "```markdown\n| 年份 | 电视端收视率 | 导演 | 冠名商 |\n| :--- | :--- | :--- | :--- |\n| 2001 | 39.4% | 王冼平、王宪生、金越 | - |\n| 2002 | 40.0% | 陈雨露 | - |\n| 2003 | 41.2% | 金越 | - |\n| 2004 | 41.6% | 袁德旺 | - |\n| 2005 | 37.6% | 郎昆 | - |\n| 2006 | 34.7% | 郎昆 | - |\n| 2007 | 29.8% | 金越 | - |\n| 2008 | 32.5% | 张晓海、陈临春 | - |\n| 2009 | 34.8% | 郎昆 | - |\n| 2010 | 38.3% | 金越 | - |\n| 2011 | 31.0% | 陈临春、马东、柳钢 | - |\n| 2012 | 32.7% | 哈文 | - |\n| 2013 | 31.3% | 哈文 | - |\n| 2014 | 30.9% | 冯小刚 | - |\n| 2015 | 28.4% | 哈文 | 微信 |\n| 2016 | 30.9% | 吕逸涛 | 支付宝 |\n| 2017 | 31.5% | 杨东升 | 支付宝 |\n| 2018 | 32.5% | 杨东升 | 淘宝 |\n| 2019 | 30.1% | 刘真 | 百度 |\n| 2020 | 20.6% | 杨东升 | 快手 |\n| 2021 | 23.3% | 陈临春 | 抖音 |\n| 2022 | 21.9% | 刘真 | 京东 |\n| 2023 | 20.2% | 于蕾 | 京东 |\n| 2024 | 29.5% | 于蕾 | 小红书 |\n| 2025 | 27.4% | 于蕾 | 小红书 |\n```",
+  "rank_score": 2.4809,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "25d7ceed"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d5498275"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c1aa350b"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "79c48bf2"
+    },
+    {
+      "src": "Worker_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "bc7d0825"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "23449319"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781047887.414488,
+          1781047887.474488
+        ],
+        "agents": [
+          "Coordinator",
+          "User",
+          "Worker_A",
+          "Worker_B"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.5,
+    "fan_in": 1.5,
+    "fan_out": 1.5,
+    "redundancy": 0.1428571428571429,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7965
+}

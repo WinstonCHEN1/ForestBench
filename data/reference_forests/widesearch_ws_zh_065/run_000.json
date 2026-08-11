@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_zh_065_run0",
+  "task_id": "widesearch_ws_zh_065",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 943,
+  "final_answer": "```markdown\n| 车型名称 | 排量[L] | 供油方式 | 发动机最大功率[kW] | 发动机最大扭矩[N·m] | 发动机最大马力[Ps] | 发动机进气方式 | 发动机气缸数 | 电池类型 | 电芯品牌 | 电动机总功率[kW] | 电动机总马力[Ps] | 电动机总扭矩[N·m] | 电池容量 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 秦PLUS DM-i 55km 领先型（智驾版） | 1.5 | 多点电喷 | 81 | 135 | 110 | 自然吸气 | 4 | 磷酸铁锂电池 | 弗迪电池 | 132 | 180 | 316 | 8.32 |\n| 宋PLUS DM-i 110km 旗舰型（智驾版） | 1.5 | 多点电喷 | 81 | 135 | 110 | 自然吸气 | 4 | 磷酸铁锂电池 | 弗迪电池 | 145 | 197 | 325 | 18.3 |\n| 宋L EV 550km 超越型（智驾版） | - | - | - | - | - | - | - | 磷酸铁锂电池 | 弗迪电池 | 150 | 204 | 310 | 71.8 |\n| 元PLUS EV 430km 领先型（智驾版） | - | - | - | - | - | - | - | 磷酸铁锂电池 | 弗迪电池 | 150 | 204 | 310 | 49.92 |\n| 元UP EV 301km 领先型（智驾版） | - | - | - | - | - | - | - | 磷酸铁锂电池 | 弗迪电池 | 70 | 95 | 180 | 30.08 |\n| 汉 DM-i 121km 精英型（智驾版） | 1.5 | 多点电喷 | 102 | 231 | 139 | 自然吸气 | 4 | 磷酸铁锂电池 | 弗迪电池 | 145 | 197 | 316 | 18.3 |\n| 唐 DM-i 112km 尊贵型（智驾版） | 1.5 | 多点电喷 | 102 | 231 | 139 | 自然吸气 | 4 | 磷酸铁锂电池 | 弗迪电池 | 160 | 218 | 325 | 21.5 |\n```",
+  "rank_score": 2.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781043187.987891,
+          1781043188.017891
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

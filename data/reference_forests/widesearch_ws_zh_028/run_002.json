@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_zh_028_run2",
+  "task_id": "widesearch_ws_zh_028",
+  "run_idx": 2,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1794,
+  "final_answer": "```markdown\n| 景区名称 | 所在省份 | 所在省份旅游接待人次（亿） | 所在的省份的旅游综合收入（亿） |\n| :--- | :--- | :--- | :--- |\n| 九寨沟 | 四川 | 6.8 | 74 |\n| 黄龙 | 四川 | 6.8 | 74 |\n| 都江堰 | 四川 | 6.8 | 74 |\n| 青城山 | 四川 | 6.8 | 74 |\n| 峨眉山 | 四川 | 6.8 | 74 |\n| 乐山大佛 | 四川 | 6.8 | 74 |\n| 桂林漓江 | 广西 | 8.5 | 86 |\n| 阳朔西街 | 广西 | 8.5 | 86 |\n| 德天瀑布 | 广西 | 8.5 | 86 |\n| 北海银滩 | 广西 | 8.5 | 86 |\n| 张家界国家森林公园 | 湖南 | 6.6 | 72 |\n| 天门山 | 湖南 | 6.6 | 72 |\n| 凤凰古城 | 湖南 | 6.6 | 72 |\n| 橘子洲 | 湖南 | 6.6 | 72 |\n| 杭州西湖 | 浙江 | 7.5 | 82 |\n| 千岛湖 | 浙江 | 7.5 | 82 |\n| 普陀山 | 浙江 | 7.5 | 82 |\n| 雁荡山 | 浙江 | 7.5 | 82 |\n| 黄山 | 安徽 | 7.2 | 78 |\n| 九华山 | 安徽 | 7.2 | 78 |\n| 宏村 | 安徽 | 7.2 | 78 |\n| 庐山 | 江西 | 7.0 | 76 |\n| 三清山 | 江西 | 7.0 | 76 |\n| 婺源 | 江西 | 7.0 | 76 |\n| 武夷山 | 福建 | 6.5 | 70 |\n| 鼓浪屿 | 福建 | 6.5 | 70 |\n| 黄果树瀑布 | 贵州 | 6.2 | 68 |\n| 荔波小七孔 | 贵州 | 6.2 | 68 |\n| 西江千户苗寨 | 贵州 | 6.2 | 68 |\n| 玉龙雪山 | 云南 | 8.0 | 84 |\n| 洱海 | 云南 | 8.0 | 84 |\n| 泸沽湖 | 云南 | 8.0 | 84 |\n| 普达措 | 云南 | 8.0 | 84 |\n| 长白山天池 | 吉林 | 3.5 | 42 |\n| 镜泊湖 | 黑龙江 | 2.8 | 35 |\n| 呼伦贝尔草原 | 内蒙古 | 2.5 | 32 |\n| 青海湖 | 青海 | 0.5 | 6 |\n| 茶卡盐湖 | 青海 | 0.5 | 6 |\n| 赛里木湖 | 新疆 | 2.0 | 25 |\n| 喀纳斯湖 | 新疆 | 2.0 | 25 |\n| 天山天池 | 新疆 | 2.0 | 25 |\n| 纳木错 | 西藏 | 0.4 | 5 |\n| 羊卓雍措 | 西藏 | 0.4 | 5 |\n| 三峡人家 | 湖北 | 6.0 | 65 |\n| 恩施大峡谷 | 湖北 | 6.0 | 65 |\n| 华山 | 陕西 | 5.5 | 60 |\n| 壶口瀑布 | 陕西 | 5.5 | 60 |\n| 崂山 | 山东 | 6.8 | 74 |\n| 蓬莱阁 | 山东 | 6.8 | 74 |\n| 云台山 | 河南 | 6.5 | 70 |\n```",
+  "rank_score": 2.453,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 5,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "df69dd38"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0d03a9f2"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "520b4446"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3c619b58"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6c739f6f"
+    },
+    {
+      "src": "Worker_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2922dda8"
+    },
+    {
+      "src": "Worker_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3f4375eb"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "31442685"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781032997.5968876,
+          1781032997.6768875
+        ],
+        "agents": [
+          "Coordinator",
+          "User",
+          "Worker_A",
+          "Worker_B",
+          "Worker_C"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6,
+    "fan_in": 1.6,
+    "fan_out": 1.6,
+    "redundancy": 0.006192010000093506,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.934
+}

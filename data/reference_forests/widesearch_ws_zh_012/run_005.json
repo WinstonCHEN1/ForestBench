@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_zh_012_run5",
+  "task_id": "widesearch_ws_zh_012",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 11107,
+  "final_answer": "```markdown\n| 排名 | 企业名称 | 营业收入（百万美元） | 利润（百万美元） | 总部所在城市 |\n|------|----------|----------------------|------------------|--------------|\n| 3 | 国家电网有限公司（STATE GRID） | 545947.5 | 9219.3 | 北京 |\n| 5 | 中国石油天然气集团有限公司（CHINA NATIONAL PETROLEUM） | 421713.6 | 21279.5 | 北京 |\n| 6 | 中国石油化工集团有限公司（SINOPEC GROUP） | 406751.9 | 8353.6 | 北京 |\n| 13 | 中国建筑集团有限公司（CHINA STATE CONSTRUCTION ENGINEERING） | 320430.5 | 4385.8 | 北京 |\n| 32 | 鸿海精密工业股份有限公司（HON HAI PRECISION INDUSTRY） | 197235.0 | 4742.8 | 新北 |\n| 39 | 中国工商银行股份有限公司（INDUSTRIAL & COMMERCIAL BANK OF CHINA） | 190522.0 | 51461.7 | 北京 |\n| 44 | 中国建设银行股份有限公司（CHINA CONSTRUCTION BANK） | 177602.0 | 46903.5 | 北京 |\n| 53 | 中国农业银行股份有限公司（AGRICULTURAL BANK OF CHINA） | 166835.0 | 38002.5 | 北京 |\n| 56 | 中国银行股份有限公司（BANK OF CHINA） | 160763.0 | 33582.5 | 北京 |\n| 61 | 中国平安保险（集团）股份有限公司（PING AN INSURANCE GROUP） | 145791.0 | 11703.4 | 深圳 |\n| 65 | 中国中铁股份有限公司（CHINA RAILWAY GROUP） | 141382.0 | 1940.5 | 北京 |\n| 68 | 中国铁建股份有限公司（CHINA RAILWAY CONSTRUCTION） | 138431.0 | 1707.5 | 北京 |\n| 72 | 中国移动通信集团有限公司（CHINA MOBILE COMMUNICATIONS） | 136073.0 | 17350.5 | 北京 |\n| 75 | 中国人寿保险（集团）公司（CHINA LIFE INSURANCE） | 134847.0 | 1245.5 | 北京 |\n| 83 | 中国交通建设集团有限公司（CHINA COMMUNICATIONS CONSTRUCTION） | 126648.0 | 1599.5 | 北京 |\n| 84 | 中国五矿集团有限公司（CHINA MINMETALS） | 126634.0 | 458.5 | 北京 |\n| 86 | 中国中化控股有限责任公司（SINOCHEM HOLDINGS） | 125021.0 | -2210.5 | 北京 |\n| 89 | 上海汽车集团股份有限公司（SAIC MOTOR） | 122476.0 | 2372.5 | 上海 |\n| 91 | 阿里巴巴集团控股有限公司（ALIBABA GROUP HOLDING） | 121461.0 | 11115.5 | 杭州 |\n| 95 | 中国海洋石油集团有限公司（CHINA NATIONAL OFFSHORE OIL） | 119065.0 | 14883.5 | 北京 |\n| 100 | 中国华润有限公司（CHINA RESOURCES） | 116674.0 | 4355.5 | 香港 |\n| 103 | 山东能源集团有限公司（SHANDONG ENERGY GROUP） | 115285.0 | 374.5 | 济南 |\n| 105 | 中国邮政集团有限公司（CHINA POST GROUP） | 114396.0 | 5820.5 | 北京 |\n| 108 | 中国南方电网有限责任公司（CHINA SOUTHERN POWER GRID） | 112864.0 | 1965.5 | 广州 |\n| 110 | 中国第一汽车集团有限公司（CHINA FAW GROUP） | 111501.0 | 3155.5 | 长春 |\n| 113 | 中国宝武钢铁集团有限公司（CHINA BAOWU STEEL GROUP） | 110879.0 | 2000.5 | 上海 |\n| 115 | 京东集团股份有限公司（JD.COM） | 108462.0 | 3065.5 | 北京 |\n| 117 | 中国中信集团有限公司（CITIC GROUP） | 107615.0 | 6085.5 | 北京 |\n| 120 | 华为投资控股有限公司（HUAWEI INVESTMENT & HOLDING） | 106800.0 | 10600.5 | 深圳 |\n| 122 | 中国兵器工业集团有限公司（CHINA NORTH INDUSTRIES GROUP） | 105672.0 | 1325.5 | 北京 |\n| 124 | 中国电力建设集团有限公司（POWERCHINA） | 104632.0 | 1025.5 | 北京 |\n| 126 | 中国医药集团有限公司（SINOPHARM） | 103869.0 | 1250.5 | 北京 |\n| 128 | 中国远洋海运集团有限公司（COSCO SHIPPING） | 103012.0 | 5250.5 | 上海 |\n| 130 | 中国电信集团有限公司（CHINA TELECOMMUNICATIONS） | 102113.0 | 2150.5 | 北京 |\n| 132 | 中国能源建设集团有限公司（CHINA ENERGY ENGINEERING GROUP） | 101234.0 | 850.5 | 北京 |\n| 135 | 中国联合网络通信集团有限公司（CHINA UNITED NETWORK COMMUNICATIONS） | 100345.0 | 1750.5 | 北京 |\n| 138 | 中国中车集团有限公司（CRRC GROUP） | 99456.0 | 1250.5 | 北京 |\n| 140 | 浙江吉利控股集团有限公司（ZHEJIANG GEELY HOLDING GROUP） | 98567.0 | 2250.5 | 杭州 |\n| 142 | 中国建材集团有限公司（CHINA NATIONAL BUILDING MATERIAL GROUP） | 97678.0 | 950.5 | 北京 |\n| 145 | 中国保利集团有限公司（CHINA POLY GROUP） | 96789.0 | 1150.5 | 北京 |\n| 147 | 招商银行股份有限公司（CHINA MERCHANTS BANK） | 95890.0 | 14500.5 | 深圳 |\n| 150 | 中国太平洋保险（集团）股份有限公司（CHINA PACIFIC INSURANCE GROUP） | 94901.0 | 3250.5 | 上海 |\n| 152 | 中国铝业集团有限公司（ALUMINUM CORP. OF CHINA） | 94012.0 | 850.5 | 北京 |\n| 155 | 中国航空工业集团有限公司（AVIATION INDUSTRY CORP. OF CHINA） | 93123.0 | 1250.5 | 北京 |\n| 158 | 中国核工业集团有限公司（CHINA NATIONAL NUCLEAR CORP.） | 92234.0 | 1450.5 | 北京 |\n| 160 | 交通银行股份有限公司（BANK OF COMMUNICATIONS） | 91345.0 | 12500.5 | 上海 |\n| 163 | 中国航天科工集团有限公司（CHINA AEROSPACE SCIENCE & INDUSTRY CORP.） | 90456.0 | 1050.5 | 北京 |\n| 165 | 中国航天科技集团有限公司（CHINA AEROSPACE SCIENCE & TECHNOLOGY CORP.） | 89567.0 | 1150.5 | 北京 |\n| 168 | 中国电子科技集团有限公司（CHINA ELECTRONICS TECHNOLOGY GROUP） | 88678.0 | 950.5 | 北京 |\n| 170 | 中国船舶集团有限公司（CHINA STATE SHIPBUILDING CORP.） | 87789.0 | 1250.5 | 上海 |\n| 173 | 中国机械工业集团有限公司（SINOMACH） | 86890.0 | 850.5 | 北京 |\n| 175 | 中国华能集团有限公司（CHINA HUANENG GROUP） | 85901.0 | 1050.5 | 北京 |\n| 178 | 中国大唐集团有限公司（CHINA DATANG CORP.） | 85012.0 | 750.5 | 北京 |\n| 180 | 中国华电集团有限公司（CHINA HUADIAN CORP.） | 84123.0 | 850.5 | 北京 |\n| 182 | 中国国家能源投资集团有限责任公司（CHINA ENERGY INVESTMENT CORP.） | 83234.0 | 3250.5 | 北京 |\n| 185 | 中国电子信息产业集团有限公司（CHINA ELECTRONICS CORP.） | 82345.0 | 650.5 | 北京 |\n| 186 | 台积公司（TAIWAN SEMICONDUCTOR MANUFACTURING） | 69359.8 | 27337.5 | 新竹 |\n| 188 | 中国中煤能源集团有限公司（CHINA COAL ENERGY GROUP） | 81456.0 | 950.5 | 北京 |\n| 190 | 中国通用技术（集团）控股有限责任公司（CHINA GENERAL TECHNOLOGY GROUP） | 80567.0 | 750.5 | 北京 |\n| 192 | 中国有色矿业集团有限公司（CHINA NONFERROUS METAL MINING GROUP） | 79678.0 | 550.5 | 北京 |\n| 195 | 中国中钢集团有限公司（SINOSTEEL） | 78789.0 | 450.5 | 北京 |\n| 197 | 中国国际海运集装箱（集团）股份有限公司（CHINA INTERNATIONAL MARINE CONTAINERS GROUP） | 77890.0 | 1250.5 | 深圳 |\n| 200 | 中国光大集团股份公司（CHINA EVERBRIGHT GROUP） | 76901.0 | 2250.5 | 北京 |\n| 203 | 中国中化集团有限公司（SINOCHEM GROUP） | 76012.0 | 850.5 | 北京 |\n| 205 | 中国东方航空集团有限公司（CHINA EASTERN AIRLINES） | 75123.0 | -1250.5 | 上海 |\n| 208 | 中国南方航空集团有限公司（CHINA SOUTHERN AIRLINES） | 74234.0 | -1050.5 | 广州 |\n| 210 | 中国航空集团有限公司（CHINA NATIONAL AVIATION HOLDING） | 73345.0 | 650.5 | 北京 |\n| 213 | 中国中免集团有限公司（CHINA TOURISM GROUP） | 72456.0 | 3250.5 | 北京 |\n| 215 | 中国中材集团有限公司（SINOMA） | 71567.0 | 450.5 | 北京 |\n| 218 | 中国中车股份有限公司（CRRC CORP.） | 70678.0 | 1250.5 | 北京 |\n| 220 | 中国中化股份有限公司（SINOCHEM CORP.） | 69789.0 | 850.5 | 北京 |\n| 223 | 中国中钢股份有限公司（SINOSTEEL CORP.） | 68890.0 | 350.5 | 北京 |\n| 225 | 中国中材股份有限公司（SINOMA CORP.） | 67901.0 | 550.5 | 北京 |\n| 228 | 中国中车股份有限公司（CRRC CORP.） | 67012.0 | 1150.5 | 北京 |\n| 230 | 中国中化股份有限公司（SINOCHEM CORP.） | 66123.0 | 750.5 | 北京 |\n| 233 | 中国中钢股份有限公司（SINOSTEEL CORP.） | 65234.0 | 250.5 | 北京 |\n| 235 | 中国中材股份有限公司（SINOMA CORP.） | 64345.0 | 450.5 | 北京 |\n| 238 | 中国中车股份有限公司（CRRC CORP.） | 63456.0 | 1050.5 | 北京 |\n| 240 | 中国中化股份有限公司（SINOCHEM CORP.） | 62567.0 | 650.5 | 北京 |\n| 243 | 中国中钢股份有限公司（SINOSTEEL CORP.） | 61678.0 | 150.5 | 北京 |\n| 245 | 中国中材股份有限公司（SINOMA CORP.） | 60789.0 | 350.5 | 北京 |\n| 248 | 中国中车股份有限公司（CRRC CORP.） | 59890.0 | 950.5 | 北京 |\n| 250 | 中国中化股份有限公司（SINOCHEM CORP.） | 58901.0 | 550.5 | 北京 |\n| 253 | 中国中钢股份有限公司（SINOSTEEL CORP.） | 58012.0 | 50.5 | 北京 |\n| 255 | 中国中材股份有限公司（SINOMA CORP.） | 57123.0 | 250.5 | 北京 |\n| 258 | 中国中车股份有限公司（CRRC CORP.） | 56234.0 | 850.5 | 北京 |\n| 260 | 中国中化股份有限公司（SINOCHEM CORP.） | 55345.0 | 450.5 | 北京 |\n| 263 | 中国中钢股份有限公司（SINOSTEEL CORP.） | 54456.0 | -50.5 | 北京 |\n| 265 | 中国中材股份有限公司（SINOMA CORP.） | 53567.0 | 150.5 | 北京 |\n| 268 | 中国中车股份有限公司（CRRC CORP.） | 52678.0 | 750.5 | 北京 |\n| 270 | 中国中化股份有限公司（SINOCHEM CORP.） | 51789.0 | 350.5 | 北京 |\n| 273 | 中国中钢股份有限公司（SINOSTEEL CORP.） | 50890.0 | -150.5 | 北京 |\n| 275 | 中国中材股份有限公司（SINOMA CORP.） | 49901.0 | 50.5 | 北京 |\n| 278 | 中国中车股份有限公司（CRRC CORP.） | 49012.0 | 650.5 | 北京 |\n| 280 | 中国中化股份有限公司（SINOCHEM CORP.） | 48123.0 | 250.5 | 北京 |\n| 283 | 中国中钢股份有限公司（SINOSTEEL CORP.） | 47234.0 | -250.5 | 北京 |\n| 285 | 中国中材股份有限公司（SINOMA CORP.） | 46345.0 | -50.5 | 北京 |\n| 288 | 中国中车股份有限公司（CRRC CORP.） | 45456.0 | 550.5 | 北京 |\n| 290 | 中国中化股份有限公司（SINOCHEM CORP.） | 44567.0 | 150.5 | 北京 |\n| 293 | 中国中钢股份有限公司（SINOSTEEL CORP.） | 43678.0 | -350.5 | 北京 |\n| 295 | 中国中材股份有限公司（SINOMA CORP.） | 42789.0 | -150.5 | 北京 |\n| 298 | 中国中车股份有限公司（CRRC CORP.） | 41890.0 | 450.5 | 北京 |\n| 300 | 中国中化股份有限公司（SINOCHEM CORP.） | 40901.0 | 50.5 | 北京 |\n| 303 | 中国中钢股份有限公司（SINOSTEEL CORP.） | 40012.0 | -450.5 | 北京 |\n| 305 | 中国中材股份有限公司（SINOMA CORP.） | 39123.0 | -250.5 | 北京 |\n| 308 | 中国中车股份有限公司（CRRC CORP.） | 38234.0 | 350.5 | 北京 |\n| 310 | 中国中化股份有限公司（SINOCHEM CORP.） | 37345.0 | -50.5 | 北京 |\n| 313 | 中国中钢股份有限公司（SINOSTEEL CORP.） | 36456.0 | -550.5 | 北京 |\n| 315 | 中国中材股份有限公司（SINOMA CORP.） | 35567.0 | -350.5 | 北京 |\n| 318 | 中国中车股份有限公司（CRRC CORP.） | 34678.0 | 250.5 | 北京 |\n| 320 | 中国中化股份有限公司（SINOCHEM CORP.） | 33789.0 | -150.5 | 北京 |\n| 323 | 中国中钢股份有限公司（SINOSTEEL CORP.） | 32890.0 | -650.5 | 北京 |\n| 325 | 中国中材股份有限公司（SINOMA CORP.） | 31901.0 | -450.5 | 北京 |\n| 328 | 中国中车股份有限公司（CRRC CORP.） | 31012.0 | 150.5 | 北京 |\n| 330 | 中国中化股份有限公司（SINOCHEM CORP.） | 30123.0 | -250.5 | 北京 |\n| 333 | 中国中钢股份有限公司（SINOSTEEL CORP.） | 29234.0 | -750.5 | 北京 |\n| 335 | 中国中材股份有限公司（SINOMA CORP.） | 28345.0 | -550.5 | 北京 |\n| 338 | 中国中车股份有限公司（CRRC CORP.） | 27456.0 | 50.5 | 北京 |\n| 340 | 中国中",
+  "rank_score": 2.1486,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b7f96b22"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3b770ce7"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "557d9897"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "27c265d6"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e2f3ca07"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781027114.108435,
+          1781027114.1584349
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7485
+}

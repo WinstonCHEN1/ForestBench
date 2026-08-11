@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_zh_032_run5",
+  "task_id": "widesearch_ws_zh_032",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 5103,
+  "final_answer": "7 | 410000 |\n| 2024年4月 | 西南 | 六盘水月照 | 18 | 380000 |\n| 2024年4月 | 西南 | 攀枝花保安营 | 19 | 350000 |\n| 2024年4月 | 西南 | 甘孜康定 | 20 | 300000 |\n| 2024年5月 | 华东 | 上海浦东 | 1 | 7100000 |\n| 2024年5月 | 华东 | 上海虹桥 | 2 | 4350000 |\n| 2024年5月 | 华东 | 杭州萧山 | 3 | 3950000 |\n| 2024年5月 | 华东 | 南京禄口 | 4 | 2950000 |\n| 2024年5月 | 华东 | 厦门高崎 | 5 | 2650000 |\n| 2024年5月 | 华东 | 青岛胶东 | 6 | 2350000 |\n| 2024年5月 | 华东 | 济南遥墙 | 7 | 1950000 |\n| 2024年5月 | 华东 | 福州长乐 | 8 | 1750000 |\n| 2024年5月 | 华东 | 合肥新桥 | 9 | 1550000 |\n| 2024年5月 | 华东 | 宁波栎社 | 10 |",
+  "rank_score": 0.2997,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "106ec7f6"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "dc1f17a4"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "79cb3d31"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781042699.8683612,
+          1781042699.8983612
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8025
+}

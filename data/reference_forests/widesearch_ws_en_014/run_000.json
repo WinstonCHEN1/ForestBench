@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_014_run0",
+  "task_id": "widesearch_ws_en_014",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3349,
+  "final_answer": "```markdown\n| Year | Airport | Rank | Location | Total Passengers | Code(IATA/ICAO) |\n|------|---------|------|----------|----------------|-----------------|\n| 2020 | Guangzhou Baiyun International Airport | 1 | Baiyun District, Guangzhou, Guangdong, China (Baiyun Ave) | 43,760,000 | CAN/ZGGG |\n| 2020 | Hartsfield-Jackson Atlanta International Airport | 2 | Atlanta, Fulton County, Georgia, USA (6000 N Terminal Pkwy) | 42,918,685 | ATL/KATL |\n| 2020 | Chengdu Shuangliu International Airport | 3 | Shuangliu District, Chengdu, Sichuan, China (Airport Rd) | 40,741,509 | CTU/ZUUU |\n| 2020 | Dallas/Fort Worth International Airport | 4 | Dallas/Fort Worth, Texas, USA (2400 Aviation Dr) | 39,364,990 | DFW/KDFW |\n| 2020 | Shenzhen Bao'an International Airport | 5 | Bao'an District, Shenzhen, Guangdong, China (Airport Rd) | 37,916,000 | SZX/ZGSZ |\n| 2020 | Beijing Capital International Airport | 6 | Chaoyang/Shunyi, Beijing, China (Airport Expwy) | 34,513,827 | PEK/ZBAA |\n| 2020 | London Heathrow Airport | 7 | Hillingdon, London, UK (Longford TW6) | 22,109,726 | LHR/EGLL |\n| 2020 | O'Hare International Airport | 8 | Chicago, Cook County, Illinois, USA (10000 W O'Hare Ave) | 30,860,240 | ORD/KORD |\n| 2020 | Istanbul Airport | 9 | Arnavutköy, Istanbul, Turkey (Tayakadın) | 23,409,132 | IST/LTFM |\n| 2020 | Shanghai Hongqiao International Airport | 10 | Minhang District, Shanghai, China (Hongqiao Rd) | 31,164,000 | SHA/ZSSS |\n| 2021 | Hartsfield-Jackson Atlanta International Airport | 1 | Atlanta, Fulton County, Georgia, USA (6000 N Terminal Pkwy) | 75,704,760 | ATL/KATL |\n| 2021 | Dallas/Fort Worth International Airport | 2 | Dallas/Fort Worth, Texas, USA (2400 Aviation Dr) | 62,465,756 | DFW/KDFW |\n| 2021 | Denver International Airport | 3 | Denver, Colorado, USA (8500 Peña Blvd) | 58,828,552 | DEN/KDEN |\n| 2021 | Chicago O'Hare International Airport | 4 | Chicago, Cook County, Illinois, USA (10000 W O'Hare Ave) | 54,020,399 | ORD/KORD |\n| 2021 | Los Angeles International Airport | 5 | Los Angeles, California, USA (1 World Way) | 48,007,284 | LAX/KLAX |\n| 2021 | Charlotte Douglas International Airport | 6 | Charlotte, Mecklenburg County, North Carolina, USA (5501 Josh Birmingham Pkwy) | 43,302,230 | CLT/KCLT |\n| 2021 | Orlando International Airport | 7 | Orlando, Orange County, Florida, USA (1 Jeff Fuqua Blvd) | 40,351,068 | MCO/KMCO |\n| 2021 | Guangzhou Baiyun International Airport | 8 | Baiyun District, Guangzhou, Guangdong, China (Baiyun Ave) | 40,259,401 | CAN/ZGGG |\n| 2021 | Chengdu Shuangliu International Airport | 9 | Shuangliu District, Chengdu, Sichuan, China (Airport Rd) | 40,117,496 | CTU/ZUUU |\n| 2021 | Las Vegas McCarran International Airport | 10 | Las Vegas, Clark County, Nevada, USA (5757 Wayne Newton Blvd) | 39,754,366 | LAS/KLAS |\n| 2022 | Hartsfield-Jackson Atlanta International Airport | 1 | Atlanta, Fulton County, Georgia, USA (6000 N Terminal Pkwy) | 93,699,630 | ATL/KATL |\n| 2022 | Dallas/Fort Worth International Airport | 2 | Dallas/Fort Worth, Texas, USA (2400 Aviation Dr) | 73,362,946 | DFW/KDFW |\n| 2022 | Denver International Airport | 3 | Denver, Colorado, USA (8500 Peña Blvd) | 69,286,461 | DEN/KDEN |\n| 2022 | Chicago O'Hare International Airport | 4 | Chicago, Cook County, Illinois, USA (10000 W O'Hare Ave) | 68,340,619 | ORD/KORD |\n| 2022 | Dubai International Airport | 5 | Al Garhoud, Dubai, UAE (Airport Rd) | 66,069,981 | DXB/OMDB |\n| 2022 | Los Angeles International Airport | 6 | Los Angeles, California, USA (1 World Way) | 65,924,298 | LAX/KLAX |\n| 2022 | Istanbul Airport | 7 | Arnavutköy, Istanbul, Turkey (Tayakadın) | 64,289,107 | IST/LTFM |\n| 2022 | London Heathrow Airport | 8 | Hillingdon, London, UK (Longford TW6) | 61,614,508 | LHR/EGLL |\n| 2022 | Delhi Indira Gandhi International Airport | 9 | New Delhi, India (Airport Rd, Palam) | 59,490,074 | DEL/VIDP |\n| 2022 | Paris Charles de Gaulle Airport | 10 | Roissy-en-France, Île-de-France, France (Rue de la Haye) | 57,474,033 | CDG/LFPG |\n| 2023 | Hartsfield-Jackson Atlanta International Airport | 1 | Atlanta, Fulton County, Georgia, USA (6000 N Terminal Pkwy) | 104,653,451 | ATL/KATL |\n| 2023 | Dubai International Airport | 2 | Al Garhoud, Dubai, UAE (Airport Rd) | 86,994,365 | DXB/OMDB |\n| 2023 | Dallas/Fort Worth International Airport | 3 | Dallas/Fort Worth, Texas, USA (2400 Aviation Dr) | 81,755,538 | DFW/KDFW |\n| 2023 | London Heathrow Airport | 4 | Hillingdon, London, UK (Longford TW6) | 79,183,364 | LHR/EGLL |\n| 2023 | Tokyo Haneda Airport | 5 | Ōta, Tokyo, Japan (Hanedakuko) | 78,719,302 | HND/RJTT |\n| 2023 | Denver International Airport | 6 | Denver, Colorado, USA (8500 Peña Blvd) | 77,837,917 | DEN/KDEN",
+  "rank_score": 2.2925,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781001662.44084,
+          1781001662.44084
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

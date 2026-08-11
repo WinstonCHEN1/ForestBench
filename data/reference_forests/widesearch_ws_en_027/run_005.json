@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_027_run5",
+  "task_id": "widesearch_ws_en_027",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 5343,
+  "final_answer": "```markdown\n| Museum | Last Entry Time | Ticket Price (Pounds) | Address |\n|--------|----------------|----------------------|---------|\n| Churchill War Rooms | 4:00 pm | 27.00 | Clive Steps, King Charles St, London SW1A 2AQ |\n| London Transport Museum | 5:00 pm | 21.00 | Covent Garden, London WC2E 7BB |\n| The Household Cavalry Museum | 4:00 pm | 10.00 | Horse Guards, Whitehall, London SW1A 2AX |\n| The Postal Museum | 4:30 pm | 16.00 | 15-20 Phoenix Place, London WC1X 0DA |\n| Royal Observatory Greenwich | 4:30 pm | 16.00 | Blackheath Ave, London SE10 8XJ |\n```",
+  "rank_score": 0.372,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7513d627"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "94651024"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "df78e1f0"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ad476346"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781004871.172312,
+          1781004871.212312
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.728
+}

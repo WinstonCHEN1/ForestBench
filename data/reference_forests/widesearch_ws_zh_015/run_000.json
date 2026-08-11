@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_zh_015_run0",
+  "task_id": "widesearch_ws_zh_015",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1183,
+  "final_answer": "舟十五号 | 费俊龙、邓清明、张陆 | 酒泉卫星发射中心 | 2022-11-29 23:08:17 | 2023-06-04 06:33:00 | 东风着陆场 | 186天7小时25分 |\n| 神舟十六号 | 景海鹏、朱杨柱、桂海潮 | 酒泉卫星发射中心 | 2023-05-30 09:31:13 | 2023-10-31 08:11:00 | 东风着陆场 | 153天22小时40分 |\n| 神舟十七号 | 汤洪波、唐胜杰、江新林 | 酒泉卫星发射中心 | 2023-10-26 11:14:02 | 2024-04-30 17:46:00 | 东风着陆场 | 187天6小时32分 |\n| 神舟十八号 | 叶光富、李聪、李广苏 | 酒泉卫星发射中心 | 2024-04-25 20:59:00 | 2024-11-04 01:24:00 | 东风着陆场 | 192天4小时25分 |\n| 神舟十九号 | 蔡旭哲、宋令东、王浩泽 | 酒泉卫星发射中心 | 2024-10-30 04:27:34 | 2025-04-29 17:15:00 | 东风着陆场 | 181天12小时47分 |\n```",
+  "rank_score": 0.296,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781028650.2959733,
+          1781028650.2959733
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

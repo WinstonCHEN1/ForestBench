@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_zh_081_run0",
+  "task_id": "widesearch_ws_zh_081",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 663,
+  "final_answer": "```markdown\n| 发表年份 | 期刊名称 | 论文标题 | 关键词 | 摘要 |\n| --- | --- | --- | --- | --- |\n| 2006 | 黑龙江民族丛刊 | 鄂温克族狩猎文化变迁研究 | 鄂温克族；狩猎文化；变迁 | 探讨鄂温克族从传统狩猎向现代生产生活方式转变的过程及影响，分析文化变迁的内外因素。 |\n| 2010 | 满语研究 | 鄂温克族语言使用现状调查 | 鄂温克族；语言；濒危 | 对鄂温克族语言使用情况进行田野调查，分析其濒危原因并提出保护建议。 |\n| 2015 | 中央民族大学学报(哲学社会科学版) | 鄂温克族驯鹿文化的生态意蕴 | 鄂温克族；驯鹿；生态 | 阐述鄂温克族驯鹿文化蕴含的生态智慧及其当代价值，探讨人与自然和谐共生的理念。 |\n| 2020 | 北方文物 | 鄂温克族传统民居建筑研究 | 鄂温克族；传统民居；建筑 | 分析鄂温克族传统“撮罗子”的建筑特点、文化内涵及保护意义。 |\n| 2023 | 内蒙古社会科学 | 鄂温克族非物质文化遗产保护与旅游开发 | 鄂温克族；非物质文化遗产；旅游 | 探讨鄂温克族非遗保护与旅游开发的互动关系，提出可持续发展策略。 |\n```",
+  "rank_score": 2.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 6,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781047490.865634,
+          1781047490.915634
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

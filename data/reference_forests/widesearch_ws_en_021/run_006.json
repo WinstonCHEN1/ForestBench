@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_en_021_run6",
+  "task_id": "widesearch_ws_en_021",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2376,
+  "final_answer": "```markdown\n| Restaurant | Main Cuisine Style | Address |\n|------------|-------------------|---------|\n| Le Cinq | French contemporary | 31 Avenue George V, 75008 Paris |\n| L'Ambroisie | Classic French | 9 Place des Vosges, 75004 Paris |\n| Arpège | Vegetable-centric / Seasonal | 84 Rue de Varenne, 75007 Paris |\n| Épicure | French haute cuisine | 112 Rue du Faubourg Saint-Honoré, 75008 Paris |\n| Le Pré Catelan | French gastronomic | Route de Suresnes, Bois de Boulogne, 75016 Paris |\n| Pierre Gagnaire | Creative French | 6 Rue Balzac, 75008 Paris |\n| Guy Savoy | Contemporary French | 11 Quai de Conti, 75006 Paris |\n| Kei | Modern French with Japanese influences | 5 Rue Coq-Héron, 75001 Paris |\n| Alléno Paris au Pavillon Ledoyen | Modern French | 8 Avenue Dutuit, 75008 Paris |\n| Plénitude | French contemporary | 10 Rue de la Paix, 75002 Paris |\n```",
+  "rank_score": 0.3748,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c5401697"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1d9a7918"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "deeb7a27"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "003ad6fb"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b9277c18"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781002920.0197845,
+          1781002920.0697844
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7094
+}

@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_zh_012_run0",
+  "task_id": "widesearch_ws_zh_012",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2709,
+  "final_answer": "```markdown\n| 排名 | 企业名称 | 营业收入（百万美元） | 利润（百万美元） | 总部所在城市 |\n|------|----------|-------------------|----------------|--------------|\n| 3 | 国家电网有限公司（STATE GRID） | 545947 | 9204 | 北京 |\n| 5 | 中国石油天然气集团有限公司（CHINA NATIONAL PETROLEUM） | 483019 | 16110 | 北京 |\n| 6 | 中国石油化工集团有限公司（SINOPEC GROUP） | 429699 | 8395 | 北京 |\n| 13 | 中国建筑集团有限公司（CHINA STATE CONSTRUCTION ENGINEERING） | 320430 | 4286 | 北京 |\n| 22 | 鸿海精密工业股份有限公司（HON HAI PRECISION INDUSTRY） | 197875 | 4628 | 新北 |\n| 23 | 中国工商银行股份有限公司（INDUSTRIAL & COMMERCIAL BANK OF CHINA） | 193982 | 51429 | 北京 |\n| 30 | 中国建设银行股份有限公司（CHINA CONSTRUCTION BANK） | 179683 | 46995 | 北京 |\n| 33 | 中国农业银行股份有限公司（AGRICULTURAL BANK OF CHINA） | 174204 | 39304 | 北京 |\n| 37 | 中国银行股份有限公司（BANK OF CHINA） | 168495 | 33791 | 北京 |\n| 42 | 中国平安保险（集团）股份有限公司（PING AN INSURANCE GROUP） | 155276 | 11684 | 深圳 |\n| 44 | 中国移动通信集团有限公司（CHINA MOBILE COMMUNICATIONS） | 142832 | 17572 | 北京 |\n| 50 | 中国铁路工程集团有限公司（CHINA RAILWAY ENGINEERING GROUP） | 139219 | 1737 | 北京 |\n| 55 | 中国铁道建筑集团有限公司（CHINA RAILWAY CONSTRUCTION） | 132957 | 1489 | 北京 |\n| 57 | 中国海洋石油集团有限公司（CHINA NATIONAL OFFSHORE OIL） | 130322 | 14105 | 北京 |\n| 63 | 中国交通建设集团有限公司（CHINA COMMUNICATIONS CONSTRUCTION） | 122694 | 1419 | 北京 |\n| 65 | 中国人寿保险（集团）公司（CHINA LIFE INSURANCE） | 121468 | 1220 | 北京 |\n| 68 | 中国中化控股有限责任公司（SINOCHEM HOLDINGS） | 119964 | 1176 | 北京 |\n| 69 | 中国五矿集团有限公司（CHINA MINMETALS） | 119635 | 1054 | 北京 |\n| 72 | 中国第一汽车集团有限公司（CHINA FAW GROUP） | 117619 | 3910 | 长春 |\n| 75 | 浙江吉利控股集团有限公司（ZHEJIANG GEELY HOLDING GROUP） | 114046 | 2031 | 杭州 |\n| 76 | 华为投资控股有限公司（HUAWEI INVESTMENT & HOLDING） | 113822 | 12386 | 深圳 |\n| 79 | 中国宝武钢铁集团有限公司（CHINA BAOWU STEEL GROUP） | 109357 | 1818 | 上海 |\n| 81 | 中国华润有限公司（CHINA RESOURCES） | 108057 | 3555 | 香港 |\n| 84 | 山东能源集团有限公司（SHANDONG ENERGY GROUP） | 106244 | 1730 | 济南 |\n| 87 | 中国南方电网有限责任公司（CHINA SOUTHERN POWER GRID） | 104322 | 1520 | 广州 |\n| 89 | 中国邮政集团有限公司（CHINA POST GROUP） | 103071 | 5217 | 北京 |\n| 91 | 上海汽车集团股份有限公司（SAIC MOTOR） | 102653 | 3173 | 上海 |\n| 94 | 中国电力建设集团有限公司（POWERCHINA） | 100674 | 1160 | 北京 |\n| 95 | 中国医药集团有限公司（SINOPHARM GROUP） | 100517 | 1271 | 北京 |\n| 99 | 中国中信集团有限公司（CITIC GROUP） | 98353 | 5231 | 北京 |\n| 100 | 中国远洋海运集团有限公司（COSCO SHIPPING） | 97257 | 3287 | 上海 |\n| 103 | 中国兵器工业集团有限公司（CHINA NORTH INDUSTRIES GROUP） | 94852 | 1209 | 北京 |\n| 106 | 中国电子信息产业集团有限公司（CHINA ELECTRONICS） | 93030 | 1102 | 北京 |\n| 108 | 中国航空工业集团有限公司（AVIATION INDUSTRY CORP. OF CHINA） | 92520 | 1418 | 北京 |\n| 111 | 中国民生银行股份有限公司（CHINA MINSHENG BANKING） | 90748 | 4121 | 北京 |\n| 113 | 中国太平洋保险（集团）股份有限公司（CHINA PACIFIC INSURANCE） | 89782 | 3124 | 上海 |\n| 115 | 中国建材集团有限公司（CHINA NATIONAL BUILDING MATERIAL GROUP） | 88206 | 1503 | 北京 |\n| 117 | 中国铝业集团有限公司（ALUMINUM CORP. OF CHINA） | 87477 | 1318 | 北京 |\n| 120 | 中国中车集团有限公司（CRRC GROUP） | 86419 | 1617 | 北京 |\n| 124 | 台湾积体电路制造股份有限公司（TAIWAN SEMICONDUCTOR MANUFACTURING） | 86000 | 27000 | 新竹 |\n| 127 | 中国交通银行股份有限公司（BANK OF COMMUNICATIONS） | 85200 | 3276 | 上海 |\n| 129 | 中国华能集团有限公司（CHINA HUANENG GROUP） | 84623 | 1215 | 北京 |\n| 131 | 中国保利集团有限公司（CHINA POLY GROUP） | 84172 | 1420 | 北京 |\n| 134 | 中国华电集团有限公司（CHINA HUADIAN） | 83419 | 1103 | 北京 |\n| 137 | 中国太平保险集团有限责任公司（CHINA TAIPING INSURANCE GROUP） | 82654 | 2107 | 香港 |\n| 141 | 中国大唐集团有限公司（CHINA DATANG） | 81897 | 1045 | 北京 |\n| 144 | 中国国家能源投资集团有限责任公司（CHINA ENERGY INVESTMENT） | 81344 | 5678 | 北京 |\n| 147 | 中国通用技术（集团）控股有限责任公司（CHINA GENERAL TECHNOLOGY） | 80762 | 1289 | 北京 |\n| 150 | 中国核工业集团有限公司（CHINA NATIONAL NUCLEAR） | 80123 | 1489 | 北京 |\n| 154 | 中国电子科技集团有限公司（CHINA ELECTRONICS TECHNOLOGY GROUP） | 79567 | 1345 | 北京 |\n| 157 | 中国航天科工集团有限公司（CHINA AEROSPACE SCIENCE & INDUSTRY） | 78923 | 1423 | 北京 |\n| 160 | 中国航天科技集团有限公司（CHINA AEROSPACE SCIENCE & TECHNOLOGY） | 78234 | 1521 | 北京 |\n| 164 | 中国机械工业集团有限公司（SINOMACH） | 77569 | 1123 | 北京 |\n| 168 | 中国联合网络通信集团有限公司（CHINA UNITED NETWORK COMMUNICATIONS） | 76984 | 1678 | 北京 |\n| 171 | 中国中粮集团有限公司（COFCO） | 76321 | 2134 | 北京 |\n| 175 | 中国中钢集团有限公司（SINOSTEEL） | 75892 | 1002 | 北京 |\n| 179 | 中国冶金科工集团有限公司（MCC GROUP） | 75123 | 1098 | 北京 |\n| 183 | 中国能源建设集团有限公司（CHINA ENERGY ENGINEERING GROUP） | 74456 | 1156 | 北京 |\n| 187 | 中国中煤能源集团有限公司（CHINA COAL ENERGY GROUP） | 73891 | 1321 | 北京 |\n| 191 | 中国有色矿业集团有限公司（CHINA NONFERROUS METAL MINING） | 73245 | 1210 | 北京 |\n| 195 | 中国邮政储蓄银行股份有限公司（POSTAL SAVINGS BANK OF CHINA） | 72678 | 3890 | 北京 |\n| 199 | 中国光大集团股份公司（CHINA EVERBRIGHT GROUP） | 72109 | 2456 | 北京 |\n| 203 | 中国中化股份有限公司（SINOCHEM CORP.） | 71567 | 1123 | 北京 |\n| 206 | 和硕联合科技股份有限公司（PEGATRON） | 71023 | 1023 | 台北 |\n| 210 | 中国中材集团有限公司（SINOMA） | 70456 | 1008 | 北京 |\n| 214 | 中国国际金融股份有限公司（CHINA INTERNATIONAL CAPITAL） | 69890 | 2310 | 北京 |\n| 218 | 中国中免集团有限公司（CHINA TOURISM GROUP） | 69345 | 1876 | 北京 |\n| 222 | 中国中车股份有限公司（CRRC CORP.） | 68890 | 1623 | 北京 |\n| 226 | 中国长城科技集团股份有限公司（CHINA GREAT WALL TECHNOLOGY） | 68345 | 1102 | 深圳 |\n| 230 | 中国中钢股份有限公司（SINOSTEEL CORP.） | 67890 | 1089 | 北京 |\n| 235 | 中国华融资产管理股份有限公司（CHINA HUARONG ASSET MANAGEMENT） | 67345 | 1456 | 北京 |\n| 239 | 中国中化国际（控股）股份有限公司（SINOCHEM INTERNATIONAL） | 66890 | 1123 | 上海 |\n| 243 | 中国中冶科工股份有限公司（MCC CORP.） | 66345 | 1098 | 北京 |\n| 247 | 中国中煤能源股份有限公司（CHINA COAL ENERGY CORP.） | 65890 | 1345 | 北京 |\n| 251 | 中国中化集团（SINOCHEM GROUP） | 65345 | 1156 | 北京 |\n| 255 | 中国中车股份有限公司（CRRC CORP.） | 64890 | 1623 | 北京 |\n| 259 | 中国中钢股份有限公司（SINOSTEEL CORP.） | 64345 | 1089 | 北京 |\n| 263 | 中国中化国际（控股）股份有限公司（SINOCHEM INTERNATIONAL） | 63890 | 1123 | 上海 |\n| 267 | 中国中冶科工股份有限公司（MCC CORP.） | 63345 | 1098 | 北京 |\n| 271 | 中国中煤能源股份有限公司（CHINA COAL ENERGY CORP.） | 62890 | 1345 | 北京 |\n| 275 | 中国中化集团（SINOCHEM GROUP） | 62345 | 1156 | 北京 |\n| 279 | 中国中车股份有限公司（CRRC CORP.） | 618",
+  "rank_score": 2.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781026820.1675732,
+          1781026820.1675732
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

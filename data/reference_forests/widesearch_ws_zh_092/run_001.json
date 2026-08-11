@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_zh_092_run1",
+  "task_id": "widesearch_ws_zh_092",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2051,
+  "final_answer": "```markdown\n| 电视剧名称 | 首播时间 | 导演 | 集数 |\n| --- | --- | --- | --- |\n| 人世间 | 2022年1月28日 | 李路 | 58 |\n| 山海情 | 2021年1月12日 | 孔笙、孙墨龙 | 23 |\n| 觉醒年代 | 2021年2月1日 | 张永新 | 43 |\n| 大江大河 | 2018年12月10日 | 孔笙、黄伟 | 47 |\n| 父母爱情 | 2014年2月2日 | 孔笙 | 44 |\n| 琅琊榜 | 2015年9月19日 | 孔笙、李雪 | 54 |\n| 平凡的世界 | 2015年2月26日 | 毛卫宁 | 56 |\n| 白鹿原 | 2017年4月16日 | 刘进 | 77 |\n| 都挺好 | 2019年3月1日 | 简川訸 | 46 |\n| 狂飙 | 2023年1月14日 | 徐纪周 | 39 |\n```",
+  "rank_score": 2.2348,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3fa63957"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b70a94e1"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d9e04716"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781049949.680558,
+          1781049949.740558
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8406
+}

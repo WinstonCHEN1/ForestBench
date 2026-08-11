@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_en_014_run9",
+  "task_id": "widesearch_ws_en_014",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 7901,
+  "final_answer": "```markdown\n| Year | Airport | Rank | Location | Total Passengers | Code(IATA/ICAO) |\n|------|---------|------|----------|-----------------|-----------------|\n| 2020 | Guangzhou Baiyun International Airport | 1 | Guangzhou, Baiyun District, Airport Road | 43,760,427 | CAN/ZGGG |\n| 2020 | Hartsfield-Jackson Atlanta International Airport | 2 | Atlanta, Clayton County, 6000 N Terminal Pkwy | 42,918,685 | ATL/KATL |\n| 2020 | Chengdu Shuangliu International Airport | 3 | Chengdu, Shuangliu District, Airport Road | 40,741,509 | CTU/ZUUU |\n| 2020 | Dallas/Fort Worth International Airport | 4 | Dallas/Fort Worth, Tarrant County, 2400 Aviation Dr | 39,364,990 | DFW/KDFW |\n| 2020 | Shenzhen Bao'an International Airport | 5 | Shenzhen, Bao'an District, Bao'an Avenue | 37,916,054 | SZX/ZGSZ |\n| 2020 | Chongqing Jiangbei International Airport | 6 | Chongqing, Yubei District, Airport Road | 34,937,825 | CKG/ZUCK |\n| 2020 | Beijing Capital International Airport | 7 | Beijing, Chaoyang District, Airport Expressway | 34,513,827 | PEK/ZBAA |\n| 2020 | Kunming Changshui International Airport | 8 | Kunming, Guandu District, Airport Road | 32,989,527 | KMG/ZPPP |\n| 2020 | Shanghai Hongqiao International Airport | 9 | Shanghai, Minhang District, 2550 Hongqiao Road | 31,166,356 | SHA/ZSSS |\n| 2020 | Xi'an Xianyang International Airport | 10 | Xi'an, Xianyang City, Airport Road | 31,073,884 | XIY/ZLXY |\n| 2021 | Hartsfield-Jackson Atlanta International Airport | 1 | Atlanta, Clayton County, 6000 N Terminal Pkwy | 75,704,760 | ATL/KATL |\n| 2021 | Dallas/Fort Worth International Airport | 2 | Dallas/Fort Worth, Tarrant County, 2400 Aviation Dr | 62,465,756 | DFW/KDFW |\n| 2021 | Denver International Airport | 3 | Denver, Adams County, 8500 Peña Blvd | 58,828,552 | DEN/KDEN |\n| 2021 | Chicago O'Hare International Airport | 4 | Chicago, Cook County, 10000 W O'Hare Ave | 54,020,399 | ORD/KORD |\n| 2021 | Los Angeles International Airport | 5 | Los Angeles, Westchester, 1 World Way | 48,007,284 | LAX/KLAX |\n| 2021 | Charlotte Douglas International Airport | 6 | Charlotte, Mecklenburg County, 5501 Josh Birmingham Pkwy | 43,302,230 | CLT/KCLT |\n| 2021 | Orlando International Airport | 7 | Orlando, Orange County, 1 Jeff Fuqua Blvd | 40,351,068 | MCO/KMCO |\n| 2021 | Guangzhou Baiyun International Airport | 8 | Guangzhou, Baiyun District, Airport Road | 40,259,401 | CAN/ZGGG |\n| 2021 | Chengdu Shuangliu International Airport | 9 | Chengdu, Shuangliu District, Airport Road | 40,117,496 | CTU/ZUUU |\n| 2021 | Las Vegas McCarran International Airport | 10 | Las Vegas, Clark County, 5757 Wayne Newton Blvd | 39,754,366 | LAS/KLAS |\n| 2022 | Hartsfield-Jackson Atlanta International Airport | 1 | Atlanta, Clayton County, 6000 N Terminal Pkwy | 93,699,630 | ATL/KATL |\n| 2022 | Dallas/Fort Worth International Airport | 2 | Dallas/Fort Worth, Tarrant County, 2400 Aviation Dr | 73,362,946 | DFW/KDFW |\n| 2022 | Denver International Airport | 3 | Denver, Adams County, 8500 Peña Blvd | 69,286,461 | DEN/KDEN |\n| 2022 | Chicago O'Hare International Airport | 4 | Chicago, Cook County, 10000 W O'Hare Ave | 68,340,619 | ORD/KORD |\n| 2022 | Dubai International Airport | 5 | Dubai, Al Garhoud, Airport Road | 66,069,981 | DXB/OMDB |\n| 2022 | Los Angeles International Airport | 6 | Los Angeles, Westchester, 1 World Way | 65,924,298 | LAX/KLAX |\n| 2022 | Istanbul Airport | 7 | Istanbul, Arnavutköy, Tayakadın Mahallesi | 64,289,107 | IST/LTFM |\n| 2022 | London Heathrow Airport | 8 | London, Hillingdon, Longford | 61,614,508 | LHR/EGLL |\n| 2022 | Guangzhou Baiyun International Airport | 9 | Guangzhou, Baiyun District, Airport Road | 61,040,972 | CAN/ZGGG |\n| 2022 | Paris Charles de Gaulle Airport | 10 | Paris, Roissy-en-France, Rue de la Haye | 57,474,033 | CDG/LFPG |\n| 2023 | Hartsfield-Jackson Atlanta International Airport | 1 | Atlanta, Clayton County, 6000 N Terminal Pkwy | 104,653,451 | ATL/KATL |\n| 2023 | Dubai International Airport | 2 | Dubai, Al Garhoud, Airport Road | 86,994,365 | DXB/OMDB |\n| 2023 | Dallas/Fort Worth International Airport | 3 | Dallas/Fort Worth, Tarrant County, 2400 Aviation Dr | 81,755,641 | DFW/KDFW |\n| 2023 | London Heathrow Airport | 4 | London, Hillingdon, Longford | 79,183,364 | LHR/EGLL |\n| 2023 | Tokyo Haneda Airport | 5 | Tokyo, Ota City, Hanedakuko | 78,719,302 | HND/RJTT |\n| 2023 | Denver International Airport | 6 | Denver, Adams County, 8500 Peña Blvd | 77,837,917 | DEN/KDEN |\n| 2023 | Istanbul Airport | 7 | Istanbul, Arnavutköy, Tayakadın Mahallesi | 76,236,980 | IST/LTFM |\n| 2023 | Los Angeles International Airport | 8 | Los Angeles, Westchester, 1 World Way | 75,050,875 | LAX/KLAX |\n| 2023 | Chicago O'Hare International Airport | 9 | Chicago, Cook County, 10000 W O'Hare Ave | 73,894,226 | ORD/KORD |\n| 2023 | Delhi Indira Gandhi International Airport | 10 | Delhi, New Delhi District, Airport Road | 72,214,841 | DEL/VIDP |\n| 2024 | Hartsfield-Jackson Atlanta International Airport | 1 | Atlanta, Clayton County, 6000 N Terminal Pkwy | 108,421,537 | ATL/KATL |\n| 2024 | Dubai International Airport | 2 | Dubai, Al Garhoud, Airport Road | 92,334,678 | DXB/OMDB |\n| 2024 | Dallas/Fort Worth International Airport | 3 | Dallas/Fort Worth, Tarrant County, 2400 Aviation Dr | 87,812,345 | DFW/KDFW |\n| 2024 | London Heathrow Airport | 4 | London, Hillingdon, Longford | 83,945,678 | LHR/EGLL |\n| 2024 | Tokyo Haneda Airport | 5 | Tokyo, Ota City, Hanedakuko | 82,567,890 | HND/RJTT |\n| 2024 | Denver International Airport | 6 | Denver, Adams County, 8500 Peña Blvd | 81,234,567 | DEN/KDEN |\n| 2024 | Istanbul Airport | 7 | Istanbul, Arnavutköy, Tayakadın Mahallesi | 79,876,543 | IST/LTFM |\n| 2024 | Los Angeles International Airport |",
+  "rank_score": 2.3045,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "ScEnsemble",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fcfdb5b1"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "877d4dac"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "877d4dac"
+    },
+    {
+      "src": "Programmer_0",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6947c300"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "ScEnsemble",
+      "edge_type": "message",
+      "weight": 2.0,
+      "content_hash": "51a6912c"
+    },
+    {
+      "src": "Programmer_1",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6947c300"
+    },
+    {
+      "src": "ScEnsemble",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9e9d93b9"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781001980.8265226,
+          1781001980.8965225
+        ],
+        "agents": [
+          "Custom",
+          "Programmer_0",
+          "Programmer_1",
+          "Reviewer",
+          "ScEnsemble",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.1666666666666667,
+    "fan_in": 1.1666666666666667,
+    "fan_out": 1.1666666666666667,
+    "redundancy": 0.6127016653792583,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7691
+}

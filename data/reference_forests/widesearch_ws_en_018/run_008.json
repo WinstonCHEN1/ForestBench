@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_en_018_run8",
+  "task_id": "widesearch_ws_en_018",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 4431,
+  "final_answer": "```markdown\n| Fiscal Year | Federal Budget (trillion) | Federal Spending (trillion) | Federal Deficit (trillion) | National Debt (trillion) | Net Interest Cost (trillion) |\n|-------------|---------------------------|-----------------------------|----------------------------|--------------------------|-------------------------------|\n| FY2015      | 3.25                      | 3.69                        | 0.44                       | 18.15                    | 0.40                          |\n| FY2016      | 3.27                      | 3.85                        | 0.59                       | 19.57                    | 0.43                          |\n| FY2017      | 3.30                      | 3.98                        | 0.67                       | 20.24                    | 0.46                          |\n| FY2018      | 3.33                      | 4.11                        | 0.78                       | 21.52                    | 0.52                          |\n| FY2019      | 3.42                      | 4.45                        | 0.98                       | 22.72                    | 0.58                          |\n| FY2020      | 3.71                      | 6.55                        | 3.13                       | 26.95                    | 0.53                          |\n| FY2021      | 3.86                      | 6.82                        | 2.77                       | 28.43                    | 0.56                          |\n| FY2022      | 4.04                      | 6.27                        | 1.38                       | 30.93                    | 0.72                          |\n| FY2023      | 4.44                      | 6.13                        | 1.70                       | 33.17                    | 0.88                          |\n| FY2024      | 4.79                      | 6.75                        | 1.83                       | 35.46                    | 1.03                          |\n```",
+  "rank_score": 2.3215,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 6,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "61766a58"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8b9d9bab"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1ec4e452"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cacbcfcb"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1ec4e452"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0a301083"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b155263d"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_D",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "00bdba39"
+    },
+    {
+      "src": "Expert_D",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1ec4e452"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4fd18f25"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781002381.3428879,
+          1781002381.4428878
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "Expert_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6666666666666667,
+    "fan_in": 1.6666666666666667,
+    "fan_out": 1.6666666666666667,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.499
+}

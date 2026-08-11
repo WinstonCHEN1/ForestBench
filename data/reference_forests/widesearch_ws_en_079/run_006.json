@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_en_079_run6",
+  "task_id": "widesearch_ws_en_079",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 3253,
+  "final_answer": "```markdown\n| Year | Gambling Enterprise | Net Gambling Revenue (in millions) | Non-Gambling Revenue (in millions) | 5-Star Deluxe Hotels/Resorts | Number of Rooms | Occupancy Rate | Average Room Rate | Revenue per Available Room |\n|------|---------------------|------------------------------------|------------------------------------|------------------------------|-----------------|----------------|-------------------|----------------------------|\n| 2024 | Sands China Ltd. | 2,156.0 | 1,234.0 | The Venetian Macao | 3,000 | 89.5% | 1,570.0 | 1,404.7 |\n| 2024 | Sands China Ltd. | 2,156.0 | 1,234.0 | The Parisian Macao | 2,500 | 87.2% | 1,340.0 | 1,168.5 |\n| 2024 | Sands China Ltd. | 2,156.0 | 1,234.0 | The Plaza Macao (Four Seasons) | 1,800 | 91.0% | 2,100.0 | 1,911.0 |\n| 2024 | Galaxy Entertainment Group | 1,890.0 | 890.0 | Banyan Tree Macau | 250 | 85.0% | 3,140.0 | 2,669.0 |\n| 2024 | Galaxy Entertainment Group | 1,890.0 | 890.0 | Ritz-Carlton Macau | 250 | 88.0% | 3,920.0 | 3,449.6 |\n| 2024 | Galaxy Entertainment Group | 1,890.0 | 890.0 | JW Marriott Hotel Macau | 1,015 | 90.0% | 1,570.0 | 1,413.0 |\n| 2024 | Wynn Macau, Limited | 1,450.0 | 670.0 | Wynn Macau | 1,008 | 92.0% | 2,040.0 | 1,876.8 |\n| 2024 | Wynn Macau, Limited | 1,450.0 | 670.0 | Wynn Palace | 1,706 | 93.5% | 2,350.0 | 2,197.3 |\n| 2024 | MGM China Holdings | 1,320.0 | 540.0 | MGM Macau | 583 | 88.5% | 1,880.0 | 1,663.8 |\n| 2024 | MGM China Holdings | 1,320.0 | 540.0 | MGM Cotai | 1,390 | 91.0% | 1,960.0 | 1,783.6 |\n| 2024 | Melco Resorts & Entertainment | 1,100.0 | 480.0 | Nüwa (City of Dreams) | 290 | 86.0% | 2,750.0 | 2,365.0 |\n| 2024 | Melco Resorts & Entertainment | 1,100.0 | 480.0 | Morpheus (City of Dreams) | 772 | 89.0% | 3,140.0 | 2,794.6 |\n| 2024 | Melco Resorts & Entertainment | 1,100.0 | 480.0 | Studio City | 1,600 | 87.5% | 1,490.0 | 1,303.8 |\n| 2024 | SJM Holdings Limited | 980.0 | 350.0 | Grand Lisboa | 430 | 82.0% | 1,570.0 | 1,287.4 |\n| 2024 | SJM Holdings Limited | 980.0 | 350.0 | Grand Lisboa Palace | 1,892 | 78.5% | 1,410.0 | 1,106.9 |\n```",
+  "rank_score": 0.3601,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_3",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6428644e"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a44a90ab"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c7cbb969"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c2820f58"
+    },
+    {
+      "src": "AssistantAgent_3",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8a2516c4"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a16876fb"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781017748.2455425,
+          1781017748.3055425
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "AssistantAgent_3",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 7
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8571428571428571,
+    "fan_in": 0.8571428571428571,
+    "fan_out": 0.8571428571428571,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7396
+}

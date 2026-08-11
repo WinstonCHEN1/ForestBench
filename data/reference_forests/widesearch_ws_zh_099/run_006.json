@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_zh_099_run6",
+  "task_id": "widesearch_ws_zh_099",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1462,
+  "final_answer": "```markdown\n| 景区名称 | 所在城市 | 旺季成人全价门票价格 | 是否属于世界文化和自然遗产 |\n| :--- | :--- | :--- | :--- |\n| 承德避暑山庄及周围寺庙景区 | 承德市 | 130 | 是 |\n| 山海关景区 | 秦皇岛市 | 40 | 是 |\n| 天津古文化街旅游区 | 天津市 | 0 | 否 |\n| 盘山风景名胜区 | 天津市 | 78 | 否 |\n| 野三坡风景区 | 保定市 | 100 | 否 |\n| 白石山风景区 | 保定市 | 135 | 否 |\n| 清西陵景区 | 保定市 | 108 | 是 |\n| 白洋淀景区 | 保定市 | 40 | 否 |\n| 西柏坡景区 | 石家庄市 | 0 | 否 |\n| 清东陵景区 | 唐山市 | 108 | 是 |\n| 天下第一泉景区 | 济南市 | 40 | 否 |\n```",
+  "rank_score": 2.4094,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4a9c3ded"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a2e69236"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "51a30fb5"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7e072785"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6884056d"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781052363.154049,
+          1781052363.2040489
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.896
+}

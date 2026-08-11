@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_en_081_run8",
+  "task_id": "widesearch_ws_en_081",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 3374,
+  "final_answer": "```markdown\n| 2024 Steam Best-Selling Games | Publisher | Award-Winning Games |\n|-------------------------------|-----------|---------------------|\n| Counter-Strike 2              | Valve     | None                |\n| Dota 2                        | Valve     | None                |\n| PUBG: Battlegrounds           | Krafton   | None                |\n| Apex Legends                  | Electronic Arts | None           |\n| Destiny 2                     | Bungie    | None                |\n| Elden Ring                    | Bandai Namco Entertainment | Elden Ring (Best Action/Adventure 2022), Sekiro: Shadows Die Twice (Best Action Game 2019) |\n| Baldur's Gate 3               | Larian Studios | None            |\n| Call of Duty: Modern Warfare III | Activision | None            |\n| Helldivers 2                  | Sony Interactive Entertainment | None            |\n| Palworld                      | Pocketpair | None                |\n| Grand Theft Auto V            | Take-Two Interactive | None            |\n| Warframe                      | Digital Extremes | None            |\n| Tom Clancy's Rainbow Six Siege | Ubisoft | None                |\n| Dead by Daylight              | Behaviour Interactive | None            |\n| The Witcher 3: Wild Hunt      | CD Projekt | None                |\n| Rust                          | Facepunch Studios | None            |\n| Team Fortress 2               | Valve     | None                |\n| Stardew Valley                | ConcernedApe | None              |\n| Terraria                      | 505 Games | None                |\n| Football Manager 2024         | Sega      | None                |\n```",
+  "rank_score": 0.4542,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fd4fbc5a"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fe7f146a"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0a0fe37e"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d8b9cd21"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "67d944ab"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f15961af"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781017585.3052683,
+          1781017585.3652682
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.5,
+    "fan_in": 1.5,
+    "fan_out": 1.5,
+    "redundancy": 0.1428571428571429,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7305
+}

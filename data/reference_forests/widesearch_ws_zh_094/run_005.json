@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_zh_094_run5",
+  "task_id": "widesearch_ws_zh_094",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3930,
+  "final_answer": "```markdown\n| 年份 | 网络基础设施类别 | 新增数量/长度(万个/万公里) | 总计数量/长度(万个/万公里) |\n|------|------------------|----------------------------|----------------------------|\n| 2015 | 移动通信基站 | 52.6 | 466.8 |\n| 2015 | 4G基站数 | 92.2 | 177.1 |\n| 2015 | 5G基站数 | / | / |\n| 2015 | 光缆线路 | 441.0 | 2487.0 |\n| 2016 | 移动通信基站 | 74.1 | 540.9 |\n| 2016 | 4G基站数 | 86.1 | 263.2 |\n| 2016 | 5G基站数 | / | / |\n| 2016 | 光缆线路 | 554.0 | 3041.0 |\n| 2017 | 移动通信基站 | 87.0 | 627.9 |\n| 2017 | 4G基站数 | 65.2 | 328.4 |\n| 2017 | 5G基站数 | / | / |\n| 2017 | 光缆线路 | 724.0 | 3765.0 |\n| 2018 | 移动通信基站 | 79.0 | 706.9 |\n| 2018 | 4G基站数 | 43.7 | 372.1 |\n| 2018 | 5G基站数 | / | / |\n| 2018 | 光缆线路 | 578.0 | 4343.0 |\n| 2019 | 移动通信基站 | 56.0 | 762.9 |\n| 2019 | 4G基站数 | 17.0 | 389.1 |\n| 2019 | 5G基站数 | 13.0 | 13.0 |\n| 2019 | 光缆线路 | 434.0 | 4777.0 |\n| 2020 | 移动通信基站 | 90.0 | 852.9 |\n| 2020 | 4G基站数 | 10.0 | 399.1 |\n| 2020 | 5G基站数 | 58.0 | 71.0 |\n| 2020 | 光缆线路 | 428.0 | 5205.0 |\n| 2021 | 移动通信基站 | 97.0 | 949.9 |\n| 2021 | 4G基站数 | 8.0 | 407.1 |\n| 2021 | 5G基站数 | 71.0 | 142.0 |\n| 2021 | 光缆线路 | 398.0 | 5603.0 |\n| 2022 | 移动通信基站 | 87.0 | 1036.9 |\n| 2022 | 4G基站数 | 6.0 | 413.1 |\n| 2022 | 5G基站数 | 88.0 | 230.0 |\n| 2022 | 光缆线路 | 377.0 | 5980.0 |\n| 2023 | 移动通信基站 | 92.0 | 1128.9 |\n| 2023 | 4G基站数 | 5.0 | 418.1 |\n| 2023 | 5G基站数 | 106.0 | 336.0 |\n| 2023 | 光缆线路 | 361.0 | 6341.0 |\n| 2024 | 移动通信基站 | 95.0 | 1223.9 |\n| 2024 | 4G基站数 | 4.0 | 422.1 |\n| 2024 | 5G基站数 | 120.0 | 456.0 |\n| 2024 | 光缆线路 | 350.0 | 6691.0 |\n```",
+  "rank_score": 2.1249,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e9f0173f"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "59c470df"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "569b758f"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "bce91f9b"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3a3989a8"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781050452.8940365,
+          1781050452.9440365
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8164
+}

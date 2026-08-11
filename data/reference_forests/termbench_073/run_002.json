@@ -1,0 +1,89 @@
+{
+  "graph_id": "termbench_073_run2",
+  "task_id": "termbench_073",
+  "run_idx": 2,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1746,
+  "final_answer": "```sparql\nPREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl: <http://www.w3.org/2002/07/owl#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nPREFIX univ: <http://example.org/university/>\n\nSELECT DISTINCT ?professor ?professorName\nWHERE {\n  # Criteria 1: Full professors\n  ?professor rdf:type univ:FullProfessor .\n  ?professor univ:name ?professorName .\n  \n  # Criteria 2: Work in at least one department of a university in an EU country\n  ?professor univ:worksIn ?department .\n  ?department univ:belongsTo ?university .\n  ?university univ:locatedIn ?country .\n  ?country rdf:type univ:EuropeanUnionCountry .\n  \n  # Criteria 3: At least one department has >10 students enrolled in classes taught in that department\n  ?department univ:hasClass ?class .\n  ?class univ:hasEnrollment ?enrollment .\n  FILTER(?enrollment > 10)\n}\n```",
+  "rank_score": 2.4624,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "24318e9f"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "71335eaf"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1d6735ed"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8d545a0b"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780997473.7721899,
+          1780997473.8121898
+        ],
+        "agents": [
+          "Coordinator",
+          "User",
+          "Worker_A"
+        ],
+        "events": 3
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 3.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.3333333333333333,
+    "fan_in": 1.3333333333333333,
+    "fan_out": 1.3333333333333333,
+    "redundancy": 0.3071796769724492,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.9338
+}

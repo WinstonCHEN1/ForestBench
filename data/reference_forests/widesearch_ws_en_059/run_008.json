@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_en_059_run8",
+  "task_id": "widesearch_ws_en_059",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 4156,
+  "final_answer": "```markdown\n| Award Year | Laureate | Talk Title | Event City |\n|------------|----------|------------|------------|\n| 2005 | Bono | The good news on poverty (Yes, there's good news) | Monterey |\n| 2005 | Edward Burtynsky | My wish: Manufactured landscapes and green education | Monterey |\n| 2005 | Robert Fischell | My wish: Three unusual medical inventions | Monterey |\n| 2006 | Larry Brilliant | My wish: Help stop the next pandemic | Monterey |\n| 2006 | Jehane Noujaim | My wish: A global day of film | Monterey |\n| 2006 | Cameron Sinclair | My wish: A call for open-source architecture | Monterey |\n| 2007 | Bill Clinton | My wish: Rebuilding Rwanda | Monterey |\n| 2007 | Edward O. Wilson | My wish: Help build a global park system | Monterey |\n| 2007 | James Nachtwey | My wish: Let my photographs bear witness | Monterey |\n| 2008 | Neil Turok | My wish: Unlock the genius of African science | Monterey |\n| 2008 | Dave Eggers | My wish: Once Upon a School | Monterey |\n| 2008 | Karen Armstrong | My wish: The Charter for Compassion | Monterey |\n| 2009 | Sylvia Earle | My wish: Protect our oceans | Long Beach |\n| 2009 | Jill Tarter | My wish: Join the SETI search | Long Beach |\n| 2009 | José Antonio Abreu | My wish: Help bring music to children's lives | Long Beach |\n| 2010 | Jamie Oliver | Teach every child about food | Long Beach |\n| 2010 | Sarah Kaminsky | My wish: Use my father's art to fight injustice | Long Beach |\n| 2010 | Michael Pritchard | My wish: Make clean water for everyone | Long Beach |\n| 2011 | JR | My wish: Use art to turn the world inside out | Long Beach |\n| 2011 | Sugata Mitra | Build a School in the Cloud | Long Beach |\n| 2011 | Salman Khan | Let's use video to reinvent education | Long Beach |\n| 2012 | City of the Future (The Living) | My wish: Build a city of the future | Long Beach |\n| 2012 | The Plastic Bag (Rethink the bag) | My wish: End the age of plastic | Long Beach |\n| 2012 | The Ocean Cleanup (Boyan Slat) | My wish: Clean our oceans | Long Beach |\n| 2013 | Sugata Mitra | Build a School in the Cloud | Long Beach |\n| 2013 | Alexis Ohanian | My wish: Help make the internet a force for good | Long Beach |\n| 2013 | Shimon Schocken | My wish: Help build a national park in Israel | Long Beach |\n| 2014 | Charmian Gooch | My wish: Help end the era of anonymous companies | Vancouver |\n| 2014 | Edward Snowden | Here's how we take back the internet | Vancouver |\n| 2014 | Dave Isay | My wish: Record the stories of everyone on Earth | Vancouver |\n| 2015 | David Macaulay | My wish: Help build a better world through illustration | Vancouver |\n| 2015 | Sarah Parcak | My wish: Help find lost ancient cities | Vancouver |\n| 2015 | Gary Haugen | My wish: Help end modern slavery | Vancouver |\n```",
+  "rank_score": 0.3801,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 5,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4509c2bb"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e829ff6f"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cbd2f327"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "97cee709"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e8f02851"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c6b34100"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b655fd96"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5bcea972"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781012504.8075008,
+          1781012504.8875008
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6,
+    "fan_in": 1.6,
+    "fan_out": 1.6,
+    "redundancy": 0.006192010000093506,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6255
+}

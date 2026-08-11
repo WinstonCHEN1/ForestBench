@@ -1,0 +1,103 @@
+{
+  "graph_id": "swebench_441_run1",
+  "task_id": "swebench_441",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 19763,
+  "final_answer": "diff --git a/sympy/stats/crv_types.py b/sympy/stats/crv_types.py\n--- a/sympy/stats/crv_types.py\n+++ b/sympy/stats/crv_types.py\n@@ -47,7 +47,7 @@\n \n from sympy import (log, sqrt, pi, S, Dummy, Interval, sympify, gamma,\n                    Piecewise, And, Eq, binomial, factorial, Sum, floor, Abs,\n-                   Lambda, Basic, lowergamma, erf, erfc, I)\n+                   Lambda, Basic, lowergamma, erf, erfc, I, uppergamma, hyper)\n from sympy import beta as beta_fn\n from sympy import cos, exp, besseli\n from sympy.stats.crv import (SingleContinuousPSpace, SingleContinuousDistribution,\n@@ -133,6 +133,7 @@ def ContinuousRV(symbol, density, set=Interval(-oo, oo)):\n     dist = ContinuousDistributionHandmade(pdf, set)\n     return SingleContinuousPSpace(symbol, dist).value\n \n+\n def rv(symbol, cls, args):\n     args = list(map(sympify, args))\n     dist = cls(*args)\n@@ -153,6 +154,15 @@ class ArcsinDistribution(SingleContinuousDistribution):\n     def pdf(self, x):\n         return 1/(pi*sqrt((x - self.a)*(self.b - x)))\n \n+    def _cdf(self, x):\n+        from sympy import asin\n+        a, b = self.a, self.b\n+        return Piecewise(\n+            (S.Zero, x < a),\n+            (2*asin(sqrt((x - a)/(b - a)))/pi, x <= b),\n+            (S.One, True))\n+\n+\n def Arcsin(name, a=0, b=1):\n     r\"\"\"\n     Create a Continuous Random Variable with an arcsin distribution.\n@@ -178,7 +188,7 @@ def Arcsin(name, a=0, b=1):\n     Examples\n     ========\n \n-    >>> from sympy.stats import Arcsin, density\n+    >>> from sympy.stats import Arcsin, density, cdf\n     >>> from sympy import Symbol, simplify\n \n     >>> a = Symbol(\"a\", real=True)\n@@ -190,6 +200,12 @@ def Arcsin(name, a=0, b=1):\n     >>> density(X)(z)\n     1/(pi*sqrt((-a + z)*(b - z)))\n \n+    >>> cdf(X)(z)\n+    Piecewise((0, a > z),\n+            (2*asin(sqrt((-a + z)/(-a + b)))/pi, b >= z),\n+            (1, True))\n+\n+\n     References\n     ==========\n \n@@ -603,7 +619,7 @@ def pdf(self, x):\n     def _cdf(self, x):\n         k = self.k\n         return Piecewise(\n-                (S.One/gamma(k/2)*lowergamma(k/2, x/2), x>=0),\n+                (S.One/gamma(k/2)*lowergamma(k/2, x/2), x >= 0),\n                 (0, True)\n         )\n \n@@ -670,6 +686,11 @@ def pdf(self, x):\n         p, a, b = self.p, self.a, self.b\n         return a*p/x*((x/b)**(a*p)/(((x/b)**a + 1)**(p + 1)))\n \n+    def _cdf(self, x):\n+        p, a, b = self.p, self.a, self.b\n+        return Piecewise(((S.One + (S(x)/b)**-a)**-p, x>=0),\n+                    (S.Zero, True))\n+\n \n def Dagum(name, p, a, b):\n     r\"\"\"\n@@ -698,7 +719,7 @@ def Dagum(name, p, a, b):\n     Examples\n     ========\n \n-    >>> from sympy.stats import Dagum, density\n+    >>> from sympy.stats import Dagum, density, cdf\n     >>> from sympy import Symbol, simplify\n \n     >>> p = Symbol(\"p\", positive=True)\n@@ -711,6 +732,10 @@ def Dagum(name, p, a, b):\n     >>> density(X)(z)\n     a*p*(z/b)**(a*p)*((z/b)**a + 1)**(-p - 1)/z\n \n+    >>> cdf(X)(z)\n+    Piecewise(((1 + (z/b)**(-a))**(-p), z >= 0), (0, True))\n+\n+\n     References\n     ==========\n \n@@ -722,6 +747,7 @@ def Dagum(name, p, a, b):\n #-------------------------------------------------------------------------------\n # Erlang distribution ----------------------------------------------------------\n \n+\n def Erlang(name, k, l):\n     r\"\"\"\n     Create a continuous random variable with an Erlang distribution.\n@@ -786,7 +812,7 @@ def Erlang(name, k, l):\n     .. [2] http://mathworld.wolfram.com/ErlangDistribution.html\n     \"\"\"\n \n-    return rv(name, GammaDistribution, (k, 1/l))\n+    return rv(name, GammaDistribution, (k, S.One/l))\n \n #-------------------------------------------------------------------------------\n # Exponential distribution -----------------------------------------------------\n@@ -809,7 +835,7 @@ def sample(self):\n \n     def _cdf(self, x):\n         return Piecewise(\n-                (S.One - exp(-self.rate*x), x>=0),\n+                (S.One - exp(-self.rate*x), x >= 0),\n                 (0, True),\n         )\n \n@@ -1042,6 +1068,11 @@ class FrechetDistribution(SingleContinuousDistribution):\n     def pdf(self, x):\n         return self.a*self.s**(-self.a)*(x - self.m)**(-self.a - 1)*exp(-((x - self.m)/self.s)**(-self.a))\n \n+    def _cdf(self, x):\n+        a, s, m = self.a, self.s, self.m\n+        return Piecewise((exp(-((x - m)/s)**(-a)), x >= m),\n+                        (S.Zero, True))\n+\n \n def Frechet(name, a, s=1, m=0):\n     r\"\"\"\n@@ -1073,6 +1104,11 @@ class GammaDistribution(SingleContinuousDistribution):\n     def pdf(self, x):\n         return x**(self.a - 1)*exp(-x/self.b)/(self.b**self.a*gamma(self.a))\n \n+    def _cdf(self, x):\n+        a, b = self.a, self.b\n+        return Piecewise((lowergamma(a, x/b)/gamma(a), x >= 0),\n+                        (S.Zero, True))\n+\n \n def Gamma(name, a, b):\n     r\"\"\"\n@@ -1125,6 +1161,11 @@ class GammaInverseDistribution(SingleContinuousDistribution):\n     def pdf(self, x):\n         return x**(-self.a - 1)*exp(-self.b/x)/(self.b**(-self.a)*gamma(self.a))\n \n+    def _cdf(self, x):\n+        a, b = self.a, self.b\n+        return Piecewise((uppergamma(a, b/x)/gamma(a), x >= 0),\n+                        (S.Zero, True))\n+\n \n def GammaInverse(name, a, b):\n     r\"\"\"\n@@ -1170,6 +1211,11 @@ class KumaraswamyDistribution(SingleContinuousDistribution):\n     def pdf(self, x):\n         return self.a*self.b*x**(self.a - 1)*(1 - x**self.a)**(self.b - 1)\n \n+    def _cdf(self, x):\n+        a, b = self.a, self.b\n+        return Piecewise((S.Zero, x < 0),\n+                        (S.One - (1 - x**a)**b, x <= 1),\n+                        (S.One, True))\n \n def Kumaraswamy(name, a, b):\n     r\"\"\"\n@@ -1227,6 +1273,13 @@ class LaplaceDistribution(SingleContinuousDistribution):\n     def pdf(self, x):\n         return exp(-Abs(x - self.mu)/self.b)/(2*self.b)\n \n+    def _cdf(self, x):\n+        mu, b = self.mu, self.b\n+        return Piecewise(\n+            (exp((x - mu)/b)/2, x < mu),\n+            (S.One - exp(-(x - mu)/b)/2, True)\n+        )\n+\n \n def Laplace(name, mu, b):\n     r\"\"\"\n@@ -1305,6 +1358,11 @@ class LogisticDistribution(SingleContinuousDistribution):\n     def pdf(self, x):\n         return exp(-(x - self.mu)/self.s)/(self.s*(1 + exp(-(x - self.mu)/self.s))**2)\n \n+    def _cdf(self, x):\n+        mu, s = self.mu, self.s\n+        return S.One/(1 + exp(-(x - mu)/s))\n+\n+\n def Logistic(name, mu, s):\n     r\"\"\"\n     Create a continuous random variable with a logistic distribution.\n@@ -1477,6 +1535,11 @@ class NakagamiDistribution(SingleContinuousDistribution):\n     def pdf(self, x):\n         return 2*self.mu**self.mu/(gamma(self.mu)*self.omega**self.mu)*x**(2*self.mu - 1)*exp(-self.mu*x**2/self.omega)\n \n+    def _cdf(self, x):\n+        mu, omega = self.mu, self.omega\n+        return Piecewise((lowergamma(mu, mu*x**2/omega)/gamma(mu), x >= 0),\n+                        (S.Zero, True))\n+\n \n def Nakagami(name, mu, omega):\n     r\"\"\"\n@@ -1772,6 +1835,11 @@ class StudentTDistribution(SingleContinuousDistribution):\n     def pdf(self, x):\n         return (1 + x**2/self.nu)**(-(self.nu + 1)/2)/(sqrt(self.nu)*beta_fn(S(1)/2, self.nu/2))\n \n+    def _cdf(self, x):\n+        nu = self.nu\n+        return S.Half + x*hyper((S.Half, (nu + 1)/2), (S(3)/2,), -x**2/nu)/(sqrt(pi)*sqrt(nu)*gamma((nu + 1)/2)/gamma(nu/2))\n+\n+\n def StudentT(name, nu):\n     r\"\"\"\n     Create a continuous random variable with a student's t distribution.\n@@ -1997,6 +2065,12 @@ class UniformSumDistribution(SingleContinuousDistribution):\n     def pdf(self, x):\n         return Sum((-1)**k*binomial(self.n, k)*(x - k)**(self.n - 1), (k, 0, floor(x)))/(factorial(self.n - 1))\n \n+    def _cdf(self, x):\n+        n = self.n\n+        return Sum((-1)**k*binomial(n, k)*(x - k)**n, (k, 0, floor(x)))/(factorial(n))\n+\n \n def UniformSum(name, n):\n     r\"\"\"\n@@ -2029,6 +2103,7 @@ def UniformSum(name, n):\n     >>> density(X)(z)\n     Sum((-1)**_k*binomial(n, _k)*(-_k + z)**(n - 1), (_k, 0, floor(z)))/factorial(n - 1)\n \n+\n     References\n     ==========",
+  "rank_score": 2.144,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e1f3c77e"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4b689ff1"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ed4d748f"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a8dd18e0"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780992414.3111057,
+          1780992414.3911057
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6005
+}

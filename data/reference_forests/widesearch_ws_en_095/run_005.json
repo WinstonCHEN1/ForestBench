@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_en_095_run5",
+  "task_id": "widesearch_ws_en_095",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 8866,
+  "final_answer": "```markdown\n| Drama Title | Premiere Date | Director | Number of Episodes | Awards |\n|-------------|---------------|----------|-------------------|--------|\n| A Killer Paradox | 2024-02-09 | Lee Chang-hee | 8 | / |\n| The 8 Show | 2024-05-17 | Han Jae-rim | 8 | / |\n| Hierarchy | 2024-06-07 | Bae Hyeon-jin | 7 | / |\n| The Whirlwind | 2024-06-28 | Kim Yong-wan | 12 | / |\n| Sweet Home 3 | 2024-07-19 | Lee Eung-bok | 8 | / |\n| The Frog | 2024-08-23 | Mo Wan-il | 8 | / |\n| Gyeongseong Creature Season 2 | 2024-09-27 | Jung Dong-yoon | 7 | / |\n| Hellbound Season 2 | 2024-10-25 | Yeon Sang-ho | 6 | / |\n| Mr. Plankton | 2024-11-08 | Hong Jong-chan | 10 | / |\n| The Trunk | 2024-11-29 | Kim Kyu-tae | 8 | / |\n| Squid Game Season 2 | 2024-12-26 | Hwang Dong-hyuk | 7 | Baeksang Art Awards: Best Director (Hwang Dong-hyuk) |\n```",
+  "rank_score": 0.128,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e2f0b084"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "971c79d0"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fa90074a"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4f801e1a"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d72bec81"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781022282.5626383,
+          1781022282.6126382
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7147
+}

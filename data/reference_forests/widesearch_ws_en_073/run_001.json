@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_073_run1",
+  "task_id": "widesearch_ws_en_073",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 17371,
+  "final_answer": "```markdown\n| Product Series | Product Name | Chip Name | Release Date | Bus Interface | Memory Capacity | Memory Type | Memory Bit Width | Core Frequency | Memory Frequency |\n|---|---|---|---|---|---|---|---|---|---|\n| GeForce 256 | GeForce 256 | NV10 | Oct 11th, 1999 | AGP 4x | 32 MB / 64 MB | SDRAM / DDR | 128-bit / 128-bit | 120 MHz | 150 MHz / 150 MHz |\n| GeForce 2 Series | GeForce 2 GTS | NV15 | Apr 26th, 2000 | AGP 4x | 32 MB / 64 MB | DDR | 128-bit / 128-bit | 200 MHz | 166 MHz / 166 MHz |\n| GeForce 2 Series | GeForce 2 Ultra | NV15 | Aug 14th, 2000 | AGP 4x | 64 MB | DDR | 128-bit | 250 MHz | 230 MHz |\n| GeForce 2 Series | GeForce 2 MX | NV11 | Jun 28th, 2000 | AGP 4x | 32 MB / 64 MB | SDRAM / DDR | 64-bit / 128-bit | 175 MHz | 166 MHz / 166 MHz |\n| GeForce 3 Series | GeForce 3 | NV20 | Feb 27th, 2001 | AGP 4x | 64 MB / 128 MB | DDR | 128-bit / 128-bit | 200 MHz | 230 MHz / 230 MHz |\n| GeForce 3 Series | GeForce 3 Ti 500 | NV20 | Oct 1st, 2001 | AGP 4x | 64 MB / 128 MB | DDR | 128-bit / 128-bit | 240 MHz | 250 MHz / 250 MHz |\n| GeForce 3 Series | GeForce 3 Ti 200 | NV20 | Oct 1st, 2001 | AGP 4x | 64 MB / 128 MB | DDR | 128-bit / 128-bit | 175 MHz | 200 MHz / 200 MHz |\n| GeForce 4 Series | GeForce 4 Ti 4600 | NV25 | Feb 6th, 2002 | AGP 4x | 128 MB | DDR | 128-bit | 300 MHz | 325 MHz |\n| GeForce 4 Series | GeForce 4 Ti 4400 | NV25 | Feb 6th, 2002 | AGP 4x | 128 MB | DDR | 128-bit | 275 MHz | 275 MHz |\n| GeForce 4 Series | GeForce 4 Ti 4200 | NV25 | Apr 16th, 2002 | AGP 4x | 64 MB / 128 MB | DDR | 128-bit / 128-bit | 250 MHz | 222 MHz / 250 MHz |\n| GeForce 4 Series | GeForce 4 MX 460 | NV17 | Feb 6th, 2002 | AGP 4x | 64 MB | DDR | 128-bit | 300 MHz | 275 MHz |\n| GeForce 4 Series | GeForce 4 MX 440 | NV17 | Feb 6th, 2002 | AGP 4x | 64 MB / 128 MB | DDR | 128-bit / 128-bit | 270 MHz | 200 MHz / 200 MHz |\n| GeForce 4 Series | GeForce 4 MX 420 | NV17 | Feb 6th, 2002 | AGP 4x | 64 MB | SDRAM | 128-bit | 250 MHz | 166 MHz |\n| GeForce FX Series | GeForce FX 5800 Ultra | NV30 | Jan 27th, 2003 | AGP 8x | 128 MB | DDR II | 128-bit | 500 MHz | 500 MHz |\n| GeForce FX Series | GeForce FX 5800 | NV30 | Jan 27th, 2003 | AGP 8x | 128 MB | DDR II | 128-bit | 400 MHz | 400 MHz |\n| GeForce FX Series | GeForce FX 5600 Ultra | NV31 | Mar 6th, 2003 | AGP 8x | 128 MB | DDR | 128-bit | 350 MHz | 350 MHz |\n| GeForce FX Series | GeForce FX 5600 | NV31 | Mar 6th, 2003 | AGP 8x | 128 MB / 256 MB | DDR | 128-bit / 128-bit | 325 MHz | 275 MHz / 275 MHz |\n| GeForce FX Series | GeForce FX 5200 Ultra | NV34 | Mar 6th, 2003 | AGP 8x | 128 MB | DDR | 128-bit | 325 MHz | 325 MHz |\n| GeForce FX Series | GeForce FX 5200 | NV34 | Mar 6th, 2003 | AGP 8x | 64 MB / 128 MB / 256 MB | DDR / SDRAM | 64-bit / 128-bit / 128-bit | 250 MHz | 200 MHz / 200 MHz / 200 MHz |\n| GeForce FX Series | GeForce FX 5900 Ultra | NV35 | May 12th, 2003 | AGP 8x | 256 MB | DDR | 256-bit | 450 MHz | 425 MHz |\n| GeForce FX Series | GeForce FX 5900 | NV35 | May 12th, 2003 | AGP 8x | 128 MB / 256 MB | DDR | 256-bit / 256-bit | 400 MHz | 350 MHz / 350 MHz |\n| GeForce 6 Series | GeForce 6800 Ultra | NV40 | Apr 14th, 2004 | AGP 8x / PCIe x16 | 256 MB | GDDR3 | 256-bit | 400 MHz | 550 MHz |\n| GeForce 6 Series | GeForce 6800 GT | NV40 | Apr 14th, 2004 | AGP 8x / PCIe x16 | 256 MB | GDDR3 | 256-bit | 350 MHz | 500 MHz |\n| GeForce 6 Series | GeForce 6800 | NV40 | Apr 14th, 2004 | AGP 8x / PCIe x16 | 128 MB / 256 MB | GDDR3 | 256-bit / 256-bit | 325 MHz | 350 MHz / 350 MHz |\n| GeForce 6 Series | GeForce 6600 GT | NV43 | Aug 12th, 2004 | PCIe x16 | 128 MB | GDDR3 | 128-bit | 500 MHz | 500 MHz |\n| GeForce 6 Series | GeForce 6600 | NV43 | Aug 12th, 2004 | PCIe x16 | 128 MB / 256 MB | DDR / GDDR3 | 128-bit / 128-bit | 300 MHz | 275 MHz / 400 MHz |\n| GeForce 6 Series | GeForce 6200 | NV44 | Oct 11th, 2004 | PCIe x16 / AGP 8x | 64 MB / 128 MB / 256 MB | DDR | 64-bit / 128-bit / 128-bit | 300 MHz | 275 MHz / 275 MHz / 275 MHz |\n| GeForce 7 Series | GeForce 7800 GTX | G70 | Jun 22nd, 2005 | PCIe x16 | 256 MB | GDDR3 | 256-bit | 430 MHz | 600 MHz |\n| GeForce 7 Series | GeForce 7800 GT | G70 | Aug 11th, 2005 | PCIe x16 | 256 MB | GDDR3 | 256-bit | 400 MHz | 500 MHz |\n| GeForce 7 Series | GeForce 7600 GT | G73 | Mar 9th, 2006 | PCIe x16 | 256 MB | GDDR3 | 128-bit | 560 MHz | 700 MHz |\n| GeForce 7 Series | GeForce 7600 GS | G73 | Mar 22nd, 2006 | PCIe x16 | 256 MB | DDR2 | 128-bit | 400 MHz | 400 MHz |\n| GeForce 7 Series | GeForce 7300 GT | G73 | May 15th, 2006 | PCIe x16 / AGP 8x | 256 MB | DDR2 | 128-bit | 350 MHz | 333 MHz |\n| GeForce 7 Series | GeForce 7300 GS | G72 | Jan 18th, 2006 | PCIe x16 | 64 MB / 128 MB / 256 MB | DDR2 | 64-bit | 450 MHz | 400 MHz |\n| GeForce 8 Series | GeForce 8800 GTX | G80 | Nov 8th, 2006 | PCIe x16 | 768 MB | GDDR3 | 384-bit | 575 MHz | 900 MHz |\n| GeForce 8 Series | GeForce 8800 GTS | G80 | Nov 8th, 2006 | PCIe x16 | 640 MB | GDDR3 | 320-bit | 500 MHz | 800 MHz |\n| GeForce 8 Series | GeForce 8600 GTS | G84 | Apr 17th, 2007 | PCIe x16 | 256 MB | GDDR3 | 128-bit | 675 MHz | 1000 MHz |\n| GeForce 8 Series | GeForce 8600 GT | G84 | Apr 17th, 2007 | PCIe x16 | 256 MB / 512 MB | GDDR3 | 128-bit / 128-bit | 540 MHz | 700 MHz / 700 MHz |\n| GeForce 8 Series | GeForce 8500 GT | G86 | Apr 17th, 2007 | PCIe x16 | 256 MB / 512 MB | DDR2 | 128-bit / 128-bit | 450 MHz | 400 MHz / 400 MHz |\n| GeForce 9 Series | GeForce 9800 GTX | G92 | Apr 1st, 2008 | PCIe x16 | 512 MB | GDDR3 | 256-bit | 675 MHz | 1100 MHz |\n| GeForce 9 Series | GeForce 9800 GT | G92 | Jul 29th, 2008 | PCIe x16 | 512 MB / 1 GB | GDDR3 | 256-bit / 256-bit | 600 MHz | 900 MHz / 900 MHz |\n| GeForce 9 Series | GeForce 9600 GT | G94 | Feb 21st, 2008 | PCIe x16 | 512 MB / 1 GB | GDDR3 | 256-bit / 256-bit | 650 MHz | 900 MHz / 900 MHz |\n| GeForce 9 Series | GeForce 9500 GT | G96 | Jul 29th, 2008 | PCIe x16 | 512 MB / 1 GB | DDR2 / GDDR3 | 128-bit / 128-bit | 550 MHz | 500 MHz / 800 MHz |\n| GeForce 200 Series | GeForce GTX 280 | GT200 | Jun 17th, 2008 | PCIe x16 | 1 GB | GDDR3 | 512-bit | 602 MHz | 1107 MHz |\n| GeForce 200 Series | GeForce GTX 260 | GT200 | Jun 17th, 2008 | PCIe x16 | 896 MB | GDDR3 | 448-bit | 576 MHz | 999 MHz |\n| GeForce 200 Series | GeForce GTS 250 | G92b | Mar 3rd, 2009 | PCIe x16 | 512 MB / 1 GB | GDDR3 | 256-bit / 256-bit | 738 MHz | 1100 MHz / 1100 MHz |\n| GeForce 200 Series | GeForce GT 240 | GT215 | Nov 17th, 2009 | PCIe x16 | 512 MB / 1 GB | GDDR3 / GDDR5 | 128-bit / 128-bit | 550 MHz | 900 MHz / 1700 MHz |\n| GeForce 400 Series | GeForce GTX 480 | GF100 | Mar 26th, 2010 | PCIe x16 | 1.5 GB | GDDR5 | 384-bit | 700 MHz | 1848 MHz |\n| GeForce 400 Series | GeForce GTX 470 | GF100 | Mar 26th, 2010 | PCIe x16 | 1.25 GB | GDDR5 | 320-bit | 607 MHz | 1674 MHz |\n| GeForce 400 Series | GeForce GTX 460 | GF104 | Jul 12th, 2010 | PCIe x16 | 768 MB / 1 GB | GDDR5 | 192-bit / 256-bit | 675 MHz | 1800 MHz / 1800 MHz |\n| GeForce 500 Series | GeForce GTX 580 | GF110 | Nov 9th, 2010 | PCIe x16 | 1.5 GB / 3 GB | GDDR5 | 384-bit / 384-bit | 772 MHz | 2004 MHz / 2004 MHz |\n| GeForce 500 Series | GeForce GTX 570 | GF110 | Dec 7th, 2010 | PCIe x16 | 1.25 GB | GDDR5 | 320-bit | 732 MHz | 1900 MHz |\n| GeForce 500 Series | GeForce GTX 560 Ti | GF114 | Jan 25th, 2011 | PCIe x16 | 1 GB | GDDR5 | 256-bit | 822 MHz | 2004 MHz |\n| GeForce 500 Series | GeForce GTX 560 | GF114 | May 17th, 2011 | PCIe x16 | 1 GB | GDDR5 | 256-bit | 810 MHz | 2004 MHz |\n| GeForce 600 Series | GeForce GTX 680 | GK104 | Mar 22nd, 2012 | PCIe x16 | 2 GB / 4 GB | GDDR5 | 256-bit / 256-bit | 1006 MHz | 1502 MHz / 1502 MHz |\n| GeForce 600 Series | GeForce GTX 670 | GK104 | May 10th, 2012 | PCIe x16 | 2 GB | GDDR5 | 256-bit | 915 MHz | 1502 MHz |\n| GeForce 600 Series | GeForce GTX 660 Ti | GK104 | Aug 16th, 2012 | PCIe x16 | 2 GB | GDDR5 | 192-bit | 915 MHz | 1502 MHz |\n| GeForce 600 Series | GeForce GTX 660 | GK106 | Sep 13th, 2012 | PCIe x16 | 2 GB | GDDR5 | 192-bit | 980 MHz | 1502 MHz |\n| GeForce 600 Series | GeForce GTX 650 Ti | GK106 | Oct 9th, 2012 | PCIe x16 | 1 GB / 2 GB | GDDR5 | 128-bit / 128-bit | 928 MHz | 1350 MHz / 1350 MHz |\n| GeForce 600 Series | GeForce GTX 650 | GK107 | Sep 13th, 2012 | PCIe x16 | 1 GB / 2 GB | GDDR5 | 128-bit / 128-bit | 1058 MHz | 1250 MHz / 1250 MHz |\n| GeForce 700 Series | GeForce GTX 780 Ti | GK110 | Nov 7th, 2013 | PCIe x16 | 3 GB | GDDR5 | 384-bit | 875 MHz | 1750 MHz |\n| GeForce 700 Series | GeForce GTX 780 | GK110 | May 23rd, 2013 | PCIe x16 | 3 GB | GDDR5 | 384-bit | 863 MHz | 1502 MHz |\n| GeForce 700 Series | GeForce GTX 770 | GK104 | May 30th, 2013 | PCIe x16 | 2 GB / 4 GB | GDDR5 | 256-bit / 256-bit | 1046 MHz | 1753 MHz / 1753 MHz |\n| GeForce 700 Series | GeForce GTX 760 | GK104 | Jun 25th, 2013 | PCIe x16 | 2 GB / 4 GB | GDDR5 | 256-bit / 256-bit | 980 MHz | 1502 MHz / 1502 MHz |\n| GeForce 700 Series | GeForce GTX 750 Ti | GM107 | Feb 18th, 2014 | PCIe x16 | 2 GB | GDDR5 | 128-bit | 1020 MHz | 1350 MHz |\n| GeForce 700 Series | GeForce GTX 750 | GM107 | Feb 18th, 2014 | PCIe x16 | 1",
+  "rank_score": 0.144,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "dfd9beb6"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7eb236e3"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "57e9ccb4"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b7719737"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781015169.952439,
+          1781015170.032439
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6993
+}

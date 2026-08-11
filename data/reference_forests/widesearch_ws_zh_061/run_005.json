@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_zh_061_run5",
+  "task_id": "widesearch_ws_zh_061",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 5722,
+  "final_answer": "```markdown\n| 时间 | 核心架构 | 产品系列 | 处理器型号 | 制造工艺 | 核心 | 线程 | 核心频率(GHz) | 二级缓存(MB) | 三级缓存(MB) | 显卡型号 | 显卡核心数 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| 2017年3月 | Zen | Ryzen 7 | 1800X | 14nm | 8 | 16 | 3.6 | 4 | 16 | NA | NA |\n| 2017年3月 | Zen | Ryzen 7 | 1700X | 14nm | 8 | 16 | 3.4 | 4 | 16 | NA | NA |\n| 2017年3月 | Zen | Ryzen 7 | 1700 | 14nm | 8 | 16 | 3.0 | 4 | 16 | NA | NA |\n| 2017年4月 | Zen | Ryzen 5 | 1600X | 14nm | 6 | 12 | 3.6 | 3 | 16 | NA | NA |\n| 2017年4月 | Zen | Ryzen 5 | 1600 | 14nm | 6 | 12 | 3.2 | 3 | 16 | NA | NA |\n| 2017年4月 | Zen | Ryzen 5 | 1500X | 14nm | 4 | 8 | 3.5 | 2 | 16 | NA | NA |\n| 2017年4月 | Zen | Ryzen 5 | 1400 | 14nm | 4 | 8 | 3.2 | 2 | 8 | NA | NA |\n| 2017年7月 | Zen | Ryzen 3 | 1300X | 14nm | 4 | 4 | 3.5 | 2 | 8 | NA | NA |\n| 2017年7月 | Zen | Ryzen 3 | 1200 | 14nm | 4 | 4 | 3.1 | 2 | 8 | NA | NA |\n| 2017年8月 | Zen | Threadripper | 1950X | 14nm | 16 | 32 | 3.4 | 8 | 32 | NA | NA |\n| 2018年4月 | Zen+ | Ryzen 7 | 2700X | 12nm | 8 | 16 | 3.7 | 4 | 16 | NA | NA |\n| 2018年4月 | Zen+ | Ryzen 7 | 2700 | 12nm | 8 | 16 | 3.2 | 4 | 16 | NA | NA |\n| 2018年4月 | Zen+ | Ryzen 5 | 2600X | 12nm | 6 | 12 | 3.6 | 3 | 16 | NA | NA |\n| 2018年4月 | Zen+ | Ryzen 5 | 2600 | 12nm | 6 | 12 | 3.4 | 3 | 16 | NA | NA |\n| 2018年4月 | Zen+ | Ryzen 3 | 2200G | 14nm | 4 | 4 | 3.5 | 2 | 4 | Radeon Vega 8 | 8 |\n| 2019年7月 | Zen 2 | Ryzen 9 | 3900X | 7nm | 12 | 24 | 3.8 | 6 | 64 | NA | NA |\n| 2019年7月 | Zen 2 | Ryzen 7 | 3700X | 7nm | 8 | 16 | 3.6 | 4 | 32 | NA | NA |\n| 2019年7月 | Zen 2 | Ryzen 5 | 3600 | 7nm | 6 | 12 | 3.6 | 3 | 32 | NA | NA |\n| 2019年11月 | Zen 2 | Ryzen 9 | 3950X | 7nm | 16 | 32 | 3.5 | 8 | 64 | NA | NA |\n| 2020年11月 | Zen 3 | Ryzen 9 | 5950X | 7nm | 16 | 32 | 3.4 | 8 | 64 | NA | NA |\n| 2020年11月 | Zen 3 | Ryzen 9 | 5900X | 7nm | 12 | 24 | 3.7 | 6 | 64 | NA | NA |\n| 2020年11月 | Zen 3 | Ryzen 7 | 5800X | 7nm | 8 | 16 | 3.8 | 4 | 32 | NA | NA |\n| 2020年11月 | Zen 3 | Ryzen 5 | 5600X | 7nm | 6 | 12 | 3.7 | 3 | 32 | NA | NA |\n| 2021年8月 | Zen 3 | Ryzen 7 | 5700G | 7nm | 8 | 16 | 3.8 | 4 | 16 | Radeon Graphics | 8 |\n| 2021年8月 | Zen 3 | Ryzen 5 | 5600G | 7nm | 6 | 12 | 3.9 | 3 | 16 | Radeon Graphics | 7 |\n| 2022年4月 | Zen 3 | Ryzen 7 | 5800X3D | 7nm | 8 | 16 | 3.4 | 4 | 96 | NA | NA |\n| 2022年9月 | Zen 4 | Ryzen 9 | 7950X | 5nm | 16 | 32 | 4.5 | 16 | 64 | NA | NA |\n| 2022年9月 | Zen 4 | Ryzen 9 | 7900X | 5nm | 12 | 24 | 4.7 | 12 | 64 | NA | NA |\n| 2022年9月 | Zen 4 | Ryzen 7 | 7700X | 5nm | 8 | 16 | 4.5 | 8 | 32 | NA | NA |\n| 2022年9月 | Zen 4 | Ryzen 5 | 7600X | 5nm | 6 | 12 | 4.7 | 6 | 32 | NA | NA |\n| 2023年1月 | Zen 4 | Ryzen 9 | 7950X3D | 5nm | 16 | 32 | 4.2 | 16 | 128 | NA | NA |\n| 2023年1月 | Zen 4 | Ryzen 9 | 7900X3D | 5nm | 12 | 24 | 4.4 | 12 | 128 | NA | NA |\n| 2023年1月 | Zen 4 | Ryzen 7 | 7800X3D | 5nm | 8 | 16 | 4.2 | 8 | 96 | NA | NA |\n| 2023年2月 | Zen 4 | Ryzen 7 | 7700 | 5nm | 8 | 16 | 3.8 | 8 | 32 | NA | NA |\n| 2023年2月 | Zen 4 | Ryzen 5 | 7600 | 5nm | 6 | 12 | 3.8 | 6 | 32 | NA | NA |\n| 2023年9月 | Zen 4 | Ryzen 5 | 7500F | 5nm | 6 | 12 | 3.7 | 6 | 32 | NA | NA |\n```",
+  "rank_score": 2.3075,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2761b37e"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "10b6d43f"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2e729802"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7440278a"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781042170.7691107,
+          1781042170.8091106
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8284
+}

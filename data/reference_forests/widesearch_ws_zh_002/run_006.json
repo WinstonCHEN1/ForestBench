@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_zh_002_run6",
+  "task_id": "widesearch_ws_zh_002",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2667,
+  "final_answer": "```markdown\n| 学校名称 | 专业 | 学费（万港元） | 入学要求 |\n| :--- | :--- | :--- | :--- |\n| 香港大学 | 会计学硕士 | 36.0 | 持有认可学士学位；雅思6.0（单项不低于5.5）或托福80；GMAT/GRE强烈建议提交；有工作经验者优先 |\n| 香港大学 | 经济学硕士 | 36.0 | 持有认可学士学位；雅思6.0（单项不低于5.5）或托福80；GMAT/GRE强烈建议提交 |\n| 香港大学 | 金融学硕士 | 46.2 | 持有认可学士学位；雅思6.0（单项不低于5.5）或托福80；GMAT/GRE强烈建议提交 |\n| 香港大学 | 商业分析硕士 | 39.0 | 持有认可学士学位；雅思6.0（单项不低于5.5）或托福80；GMAT/GRE强烈建议提交 |\n| 香港大学 | 市场营销硕士 | 36.0 | 持有认可学士学位；雅思6.0（单项不低于5.5）或托福80；GMAT/GRE强烈建议提交 |\n| 香港中文大学 | 会计学硕士 | 39.0 | 持有认可学士学位；雅思6.5或托福79；必须提交GMAT或GRE；需提交个人陈述 |\n| 香港中文大学 | 金融学硕士 | 42.0 | 持有认可学士学位；雅思6.5或托福79；必须提交GMAT或GRE；需提交个人陈述 |\n| 香港中文大学 | 商业分析硕士 | 34.0 | 持有认可学士学位；雅思6.5或托福79；必须提交GMAT或GRE；需提交个人陈述 |\n| 香港中文大学 | 市场营销硕士 | 32.0 | 持有认可学士学位；雅思6.5或托福79；必须提交GMAT或GRE；需提交个人陈述 |\n| 香港中文大学 | 信息与技术管理硕士 | 29.0 | 持有认可学士学位；雅思6.5或托福79；必须提交GMAT或GRE；需提交个人陈述 |\n| 香港中文大学 | 管理学硕士 | 39.5 | 持有认可学士学位；雅思6.5或托福79；必须提交GMAT或GRE；需提交个人陈述 |\n| 香港科技大学 | 会计学硕士 | 38.0 | 持有认可学士学位；雅思6.5（单项不低于5.5）或托福80；GMAT/GRE强烈建议提交；有工作经验者优先 |\n| 香港科技大学 | 经济学硕士 | 29.0 | 持有认可学士学位；雅思6.5（单项不低于5.5）或托福80；GMAT/GRE强烈建议提交 |\n| 香港科技大学 | 金融学硕士 | 40.8 | 持有认可学士学位；雅思6.5（单项不低于5.5）或托福80；GMAT/GRE强烈建议提交 |\n| 香港科技大学 | 商业分析硕士 | 36.0 | 持有认可学士学位；雅思6.5（单项不低于5.5）或托福80；GMAT/GRE强烈建议提交 |\n| 香港科技大学 | 全球运营硕士 | 32.0 | 持有认可学士学位；雅思6.5（单项不低于5.5）或托福80；GMAT/GRE强烈建议提交 |\n| 香港科技大学 | 信息系统管理硕士 | 32.0 | 持有认可学士学位；雅思6.5（单项不低于5.5）或托福80；GMAT/GRE强烈建议提交 |\n```",
+  "rank_score": 2.261,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_3",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8f9a8446"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ab857458"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3eee9a0c"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8a331447"
+    },
+    {
+      "src": "AssistantAgent_3",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "08bec332"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "924760a4"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781023541.5597935,
+          1781023541.6197934
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "AssistantAgent_3",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 7
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8571428571428571,
+    "fan_in": 0.8571428571428571,
+    "fan_out": 0.8571428571428571,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8341
+}

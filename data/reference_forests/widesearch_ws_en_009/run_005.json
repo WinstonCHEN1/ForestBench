@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_en_009_run5",
+  "task_id": "widesearch_ws_en_009",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 5955,
+  "final_answer": "```markdown\n| Program Name | Length | Annual International Tuition Fees | IELTS Score Requirement | Compulsory Module Titles | Credits |\n| --- | --- | --- | --- | --- | --- |\n| MA Media & Communications | 1 year | £18,500 | 7.0 overall (7.0 writing, min 6.5 each) | Media & Communications Theory; Research Methods; Dissertation | 180 |\n| MA Digital Media | 1 year | £18,500 | 7.0 overall (7.0 writing, min 6.5 each) | Digital Media: Theory & Practice; Research Methods; Dissertation | 180 |\n| MA Film & Screen Studies | 1 year | £18,500 | 7.0 overall (7.0 writing, min 6.5 each) | Film & Screen Studies Core; Research Methods; Dissertation | 180 |\n| MA Cultural Studies | 1 year | £18,500 | 7.0 overall (7.0 writing, min 6.5 each) | Cultural Studies: Key Concepts; Research Methods; Dissertation | 180 |\n| MA Journalism | 1 year | £20,500 | 7.0 overall (7.0 writing, min 6.5 each) | Journalism Practice; Research Methods; Dissertation | 180 |\n| MA Promotional Media | 1 year | £18,500 | 7.0 overall (7.0 writing, min 6.5 each) | Promotional Media: Culture & Power; Research Methods; Dissertation | 180 |\n| MA Race, Media & Social Justice | 1 year | £18,500 | 7.0 overall (7.0 writing, min 6.5 each) | Race, Media & Social Justice Core; Research Methods; Dissertation | 180 |\n| MA Television Journalism | 1 year | £20,500 | 7.0 overall (7.0 writing, min 6.5 each) | Television Journalism Practice; Research Methods; Dissertation | 180 |\n```",
+  "rank_score": 0.1387,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b65e9de0"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "479e3fc5"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6422640b"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3cb3412f"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "03674e47"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781000661.7935357,
+          1781000661.8435357
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6423
+}

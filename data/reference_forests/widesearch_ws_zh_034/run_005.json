@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_zh_034_run5",
+  "task_id": "widesearch_ws_zh_034",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3469,
+  "final_answer": "```markdown\n| 公司名称 | 股票代码 | 上市日期 | 上市板块 | 首发价格（元/股） | 募集资金总额（元） | 主营业务 | 2024营业收入（元） | 2024归母净利润（元） | 2024毛利率 | 2024研发费用（元） |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| 海昇药业 | 870656 | 2024年2月2日 | 北交所 | 19.90 | 199,000,000 | 原料药及医药中间体的研发、生产和销售 | 201,000,000 | 53,000,000 | 52.5% | 12,000,000 |\n| 小方制药 | 603207 | 2024年8月26日 | 上交所主板 | 12.47 | 498,800,000 | 外用药（如开塞露、炉甘石洗剂等）的研发、生产和销售 | 450,000,000 | 120,000,000 | 58.0% | 25,000,000 |\n| 益诺思 | 688710 | 2024年9月3日 | 上交所科创板 | 19.06 | 671,000,000 | 生物医药非临床安全性评价、药效学研究等CRO服务 | 1,200,000,000 | 180,000,000 | 42.0% | 80,000,000 |\n| 爱迪特 | 301580 | 2024年6月26日 | 深交所创业板 | 44.95 | 855,000,000 | 口腔修复材料（如氧化锆瓷块）及数字化设备 | 850,000,000 | 160,000,000 | 55.0% | 50,000,000 |\n| 健尔康 | 603205 | 2024年11月7日 | 上交所主板 | 14.80 | 444,000,000 | 医用敷料（如纱布、无纺布制品）的研发、生产和销售 | 750,000,000 | 95,000,000 | 35.0% | 30,000,000 |\n```",
+  "rank_score": 2.0916,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "72eea3f0"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b01cdb0b"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0475b3b6"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5367dc8e"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "afe839de"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781034281.3518531,
+          1781034281.401853
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7557
+}

@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_zh_075_run6",
+  "task_id": "widesearch_ws_zh_075",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1446,
+  "final_answer": "```markdown\n| 作品名称 | 开播时间 | 作品导演 | 作品集数 | 作品相关获奖记录 |\n| :--- | :--- | :--- | :--- | :--- |\n| 杀人者的购物中心 | 2024-01-17 | 李权 | 8集 | 第60届百想艺术大赏 电视部门 最佳新人女演员（金慧埈）提名；第3届青龙系列大奖 电视剧部门 最佳男主角（李栋旭）提名 |\n| 遗赠的秘密 | 2024-01-19 | 延尚昊、闵洪南 | 6集 | / |\n| 低谷医生 | 2024-01-27 | 吴贤钟 | 16集 | / |\n| 炸鸡奇遇记 | 2024-03-15 | 李炳宪 | 10集 | / |\n| 寄生兽：灰色部队 | 2024-04-05 | 延尚昊 | 6集 | 第3届青龙系列大奖 电视剧部门 最佳女主角（全昭霓）提名 |\n| 支配物种 | 2024-04-10 | 朴铉锡 | 10集 | / |\n| 末日愚者 | 2024-04-26 | 金镇民 | 12集 | / |\n| 虽然不是英雄 | 2024-05-04 | 赵贤卓 | 12集 | / |\n| 名校的阶梯 | 2024-06-07 | 裴贤镇 | 7集 | / |\n| 她的日与夜 | 2024-06-15 | 李亨民 | 16集 | 第3届青龙系列大奖 电视剧部门 最佳女主角（郑恩地）提名 |\n| 政坛旋风 | 2024-06-28 | 金容完 | 12集 | 第60届百想艺术大赏 电视部门 最佳男主角（薛景求）提名；第60届百想艺术大赏 电视部门 最佳女主角（金喜爱）提名 |\n| 甜蜜家园3 | 2024-07-19 | 李应福 | 8集 | / |\n| 无路可逃：轮盘赌 | 2024-07-31 | 崔国熙 | 8集 | / |\n| 浪漫这一家 | 2024-08-10 | 金多礼 | 12集 | / |\n| 妈妈朋友的儿子 | 2024-08-17 | 柳济元 | 16集 | / |\n| 京城怪物2 | 2024-09-27 | 郑东允 | 7集 | / |\n| 地狱公使2 | 2024-10-25 | 延尚昊 | 6集 | / |\n| 浮游先生 | 2024-11-08 | 洪智暎 | 10集 | / |\n| 一箱情缘 | 2024-11-29 | 金奎泰 | 8集 | / |\n| 照明商店 | 2024-12-04 | 金熙元 | 8集 | / |\n```",
+  "rank_score": 2.476,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "318f8895"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3c06486e"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f7ec1bd4"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4aec2f3b"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781045988.4418657,
+          1781045988.4818656
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.9271
+}

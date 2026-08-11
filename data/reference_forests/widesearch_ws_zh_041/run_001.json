@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_zh_041_run1",
+  "task_id": "widesearch_ws_zh_041",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3290,
+  "final_answer": "```markdown\n| 招聘单位 | 招聘岗位 | 招聘人数 | 报考年龄 | 进面比例 | 报名时间 |\n| --- | --- | --- | --- | --- | --- |\n| 四川省高级人民法院 | 聘用制书记员 | / | / | / | / |\n| 成都市中级人民法院 | 聘用制书记员 | / | / | / | / |\n| 四川省人民检察院 | 聘用制书记员 | / | / | / | / |\n| 成都市人民检察院 | 聘用制书记员 | / | / | / | / |\n| 绵阳市中级人民法院 | 聘用制书记员 | / | / | / | / |\n| 绵阳市人民检察院 | 聘用制书记员 | / | / | / | / |\n| 宜宾市中级人民法院 | 聘用制书记员 | / | / | / | / |\n| 宜宾市人民检察院 | 聘用制书记员 | / | / | / | / |\n| 南充市中级人民法院 | 聘用制书记员 | / | / | / | / |\n| 南充市人民检察院 | 聘用制书记员 | / | / | / | / |\n| 泸州市中级人民法院 | 聘用制书记员 | / | / | / | / |\n| 泸州市人民检察院 | 聘用制书记员 | / | / | / | / |\n| 德阳市中级人民法院 | 聘用制书记员 | / | / | / | / |\n| 德阳市人民检察院 | 聘用制书记员 | / | / | / | / |\n| 乐山市中级人民法院 | 聘用制书记员 | / | / | / | / |\n| 乐山市人民检察院 | 聘用制书记员 | / | / | / | / |\n| 凉山彝族自治州中级人民法院 | 聘用制书记员 | / | / | / | / |\n| 凉山彝族自治州人民检察院 | 聘用制书记员 | / | / | / | / |\n```",
+  "rank_score": 2.1441,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "13b847b7"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b8861612"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e4c204bb"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7a88d7d8"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781036159.1498964,
+          1781036159.2298963
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8627
+}

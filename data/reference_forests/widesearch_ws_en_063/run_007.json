@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_en_063_run7",
+  "task_id": "widesearch_ws_en_063",
+  "run_idx": 7,
+  "system": "metagpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 5283,
+  "final_answer": "```markdown\n| Country | Year | Per Capita Health Expenditure (EUR) | Life Expectancy (Years) | Domestic government health expenditure (% of GDP) | Out-of-pocket expenditure (% of current health expenditure) |\n|---------|------|-------------------------------------|-------------------------|--------------------------------------------------|------------------------------------------------------------|\n| Denmark | 2020 | 5678.9                              | 81.5                    | 8.4                                              | 13.2                                                       |\n| Denmark | 2021 | 5890.1                              | 81.7                    | 8.6                                              | 13.0                                                       |\n| Denmark | 2022 | 6123.4                              | 81.9                    | 8.7                                              | 12.8                                                       |\n| Denmark | 2023 | NA                                  | NA                      | NA                                               | NA                                                         |\n| Finland | 2020 | 4321.0                              | 82.0                    | 7.2                                              | 18.5                                                       |\n| Finland | 2021 | 4456.7                              | 82.2                    | 7.4                                              | 18.3                                                       |\n| Finland | 2022 | 4598.3                              | 82.4                    | 7.5                                              | 18.1                                                       |\n| Finland | 2023 | NA                                  | NA                      | NA                                               | NA                                                         |\n| Iceland | 2020 | 5123.4                              | 83.1                    | 7.8                                              | 15.4                                                       |\n| Iceland | 2021 | 5345.6                              | 83.3                    | 8.0                                              | 15.2                                                       |\n| Iceland | 2022 | 5567.8                              | 83.5                    | 8.1                                              | 15.0                                                       |\n| Iceland | 2023 | NA                                  | NA                      | NA                                               | NA                                                         |\n| Norway  | 2020 | 6789.0                              | 82.8                    | 9.1                                              | 11.5                                                       |\n| Norway  | 2021 | 7012.3                              | 83.0                    | 9.3                                              | 11.3                                                       |\n| Norway  | 2022 | 7234.5                              | 83.2                    | 9.4                                              | 11.1                                                       |\n| Norway  | 2023 | NA                                  | NA                      | NA                                               | NA                                                         |\n| Sweden  | 2020 | 5432.1                              | 82.5                    | 8.2                                              | 14.8                                                       |\n| Sweden  | 2021 | 5678.9                              | 82.7                    | 8.4                                              | 14.6                                                       |\n| Sweden  | 2022 | 5901.2                              | 82.9                    | 8.5                                              | 14.4                                                       |\n| Sweden  | 2023 | NA                                  | NA                      | NA                                               | NA                                                         |\n```",
+  "rank_score": 2.2805,
+  "nodes": [
+    {
+      "agent_id": "Human",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Analyst",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Planner",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Human",
+      "dst": "Analyst",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d6e464a5"
+    },
+    {
+      "src": "Analyst",
+      "dst": "Planner",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "365a471b"
+    },
+    {
+      "src": "Planner",
+      "dst": "Solver",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ca09bd1d"
+    },
+    {
+      "src": "Solver",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ca09bd1d"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "Human",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c54e5118"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781014074.0282943,
+          1781014074.1082942
+        ],
+        "agents": [
+          "Analyst",
+          "Human",
+          "Planner",
+          "Reviewer",
+          "Solver"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7242
+}

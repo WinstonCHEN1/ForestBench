@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_zh_072_run6",
+  "task_id": "widesearch_ws_zh_072",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1884,
+  "final_answer": "```markdown\n| 平台名 | 恋综名称 | 节目牵手嘉宾 | 仍未分手cp |\n| :--- | :--- | :--- | :--- |\n| 爱奇艺 | 喜欢你我也是 第三季 | 郭熙彧&蒋林伶、陈俊男&王蓓 | 郭熙彧&蒋林伶 |\n| 爱奇艺 | 喜欢你我也是 第四季 | 张洋溢&于雯、郜幸&朱俊畅 | 张洋溢&于雯、郜幸&朱俊畅 |\n| 爱奇艺 | 机智的恋爱 | 汪靖宗&吕珊、林诗博&张慧贤 | 无 |\n| 爱奇艺 | 我们恋爱吧 第二季 | 夏侯政一&赵嘉祺、张岑&冷冷 | 无 |\n| 爱奇艺 | 我们恋爱吧 第三季 | 俞舜&丹妮、阿兴&羊羊 | 无 |\n| 爱奇艺 | 我们恋爱吧 第四季 | 无 | 无 |\n| 爱奇艺 | 我们恋爱吧 第五季 | 无 | 无 |\n| 腾讯视频 | 心动的信号 第三季 | 姚沐希&彭措、钟佩妍&薛逸星 | 无 |\n| 腾讯视频 | 心动的信号 第四季 | 方彬涵&陈思铭、洪成成&马子佳 | 无 |\n| 腾讯视频 | 心动的信号 第五季 | 张根源&李聂霜玉、薛喆阳&王秋怡、郭浩然&李宛倩 | 张根源&李聂霜玉 |\n| 腾讯视频 | 心动的信号 第六季 | 杨汝晴&侯卓成、张巾&曾昭颢、刘祖君&侯斯译 | 杨汝晴&侯卓成、张巾&曾昭颢 |\n| 腾讯视频 | 半熟恋人 第一季 | 黄瑞恩&罗颖、王能能&杨梦婧、俞悦&周楠 | 黄瑞恩&罗颖、王能能&杨梦婧 |\n| 腾讯视频 | 半熟恋人 第二季 | 余天超&郑语安、孟昭博&张宝儿 | 无 |\n| 腾讯视频 | 半熟恋人 第三季 | 江俊霖&李梦蝶、王震&苏锐 | 江俊霖&李梦蝶 |\n| 腾讯视频 | 遇见友情人 | 无 | 无 |\n| 芒果TV | 恋梦空间 第二季 | 张领领&陆政羽 | 无 |\n| 芒果TV | 恋梦空间 第三季 | 无 | 无 |\n| 芒果TV | 女儿们的恋爱 第三季 | 金莎&盛况、金晨&张继科 | 无 |\n| 芒果TV | 女儿们的恋爱 第四季 | 李莎旻子&隔壁老樊、周扬青&罗昊 | 无 |\n| 芒果TV | 春日迟迟再出发 | 陆莹&赵亚楠、莫非&David | 无 |\n| 芒果TV | 再见爱人 第一季 | 无 | 无 |\n| 芒果TV | 再见爱人 第二季 | 无 | 无 |\n| 芒果TV | 再见爱人 第三季 | 无 | 无 |\n| 优酷 | 我们恋爱吧 第一季 | 陈强&聂墨仪、南方&金浦 | 无 |\n| 优酷 | 我们恋爱吧 第二季 | 夏侯政一&赵嘉祺、张岑&冷冷 | 无 |\n| 优酷 | 我们恋爱吧 第三季 | 俞舜&丹妮、阿兴&羊羊 | 无 |\n| 优酷 | 我们恋爱吧 第四季 | 无 | 无 |\n| 优酷 | 我们恋爱吧 第五季 | 无 | 无 |\n| 优酷 | 怦然心动20岁 第一季 | 王正卓&张浩昕、董晚辉&阿卓 | 无 |\n| 优酷 | 怦然心动20岁 第二季 | 李志鹏&曾晨晨、蔡林新&夏英歌 | 无 |\n| 优酷 | 怦然心动20岁 第三季 | 张张&葛昀珀、泽泽&饭饭 | 无 |\n| 优酷 | 怦然心动20岁 第四季 | 无 | 无 |\n```",
+  "rank_score": 2.3216,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_3",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d1b49b4e"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "31881278"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7b5c8ac5"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cc37aef6"
+    },
+    {
+      "src": "AssistantAgent_3",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "bd784849"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "57bcea8d"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781044913.4075167,
+          1781044913.4675167
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "AssistantAgent_3",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 7
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8571428571428571,
+    "fan_in": 0.8571428571428571,
+    "fan_out": 0.8571428571428571,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8898
+}

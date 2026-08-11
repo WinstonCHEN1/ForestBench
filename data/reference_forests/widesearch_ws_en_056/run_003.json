@@ -1,0 +1,183 @@
+{
+  "graph_id": "widesearch_ws_en_056_run3",
+  "task_id": "widesearch_ws_en_056",
+  "run_idx": 3,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 9339,
+  "final_answer": "```markdown\n| Season Number | Premiere Date (Ep 1, YYYY-MM-DD) | Finale Date (YYYY-MM-DD) | Total Episode Count | Host(s) | Coaches Line-up | Mega Mentor | Winner | Winner’s Final Coach | Winner’s Blind-Audition Song | Winner’s Finale Song | Winning Coach’s Cumulative Titles |\n|---------------|----------------------------------|--------------------------|---------------------|---------|-----------------|-------------|--------|----------------------|------------------------------|---------------------|----------------------------------|\n| 1 | 2011-04-26 | 2011-06-21 | 12 | Carson Daly | Christina Aguilera, CeeLo Green, Adam Levine, Blake Shelton | N/A | Javier Colon | Adam Levine | \"Time After Time\" | \"Stitch by Stitch\" | 1 |\n| 2 | 2012-02-05 | 2012-05-08 | 22 | Carson Daly | Christina Aguilera, CeeLo Green, Adam Levine, Blake Shelton | N/A | Jermaine Paul | Blake Shelton | \"I Believe I Can Fly\" | \"I Believe I Can Fly\" | 1 |\n| 3 | 2012-09-10 | 2012-12-18 | 32 | Carson Daly | Christina Aguilera, CeeLo Green, Adam Levine, Blake Shelton | N/A | Cassadee Pope | Blake Shelton | \"Torn\" | \"Over You\" | 2 |\n| 4 | 2013-03-25 | 2013-06-18 | 28 | Carson Daly | Christina Aguilera, CeeLo Green, Adam Levine, Blake Shelton | N/A | Danielle Bradbery | Blake Shelton | \"Born to Fly\" | \"Maybe It Was Memphis\" | 3 |\n| 5 | 2013-09-23 | 2013-12-17 | 28 | Carson Daly | Christina Aguilera, CeeLo Green, Adam Levine, Blake Shelton | N/A | Tessanne Chin | Adam Levine | \"Try\" | \"I Have Nothing\" | 2 |\n| 6 | 2014-02-24 | 2014-05-20 | 28 | Carson Daly | Shakira, Usher, Adam Levine, Blake Shelton | N/A | Josh Kaufman | Usher | \"One More Try\" | \"Stay With Me\" | 1 |\n| 7 | 2014-09-22 | 2014-12-16 | 28 | Carson Daly | Gwen Stefani, Pharrell Williams, Adam Levine, Blake Shelton | N/A | Craig Wayne Boyd | Blake Shelton | \"The Old Rugged Cross\" | \"My Baby's Got a Smile on Her Face\" | 4 |\n| 8 | 2015-02-23 | 2015-05-19 | 28 | Carson Daly | Christina Aguilera, Pharrell Williams, Adam Levine, Blake Shelton | N/A | Sawyer Fredericks | Pharrell Williams | \"I'm a Man of Constant Sorrow\" | \"Simple Man\" | 1 |\n| 9 | 2015-09-21 | 2015-12-15 | 28 | Carson Daly | Gwen Stefani, Pharrell Williams, Adam Levine, Blake Shelton | N/A | Jordan Smith | Adam Levine | \"Chandelier\" | \"Great Is Thy Faithfulness\" | 3 |\n| 10 | 2016-02-29 | 2016-05-24 | 28 | Carson Daly | Christina Aguilera, Pharrell Williams, Adam Levine, Blake Shelton | N/A | Alisan Porter | Christina Aguilera | \"Blue Bayou\" | \"Down That Road\" | 1 |\n| 11 | 2016-09-19 | 2016-12-13 | 28 | Carson Daly | Miley Cyrus, Alicia Keys, Adam Levine, Blake Shelton | N/A | Sundance Head | Blake Shelton | \"I've Been Loving You Too Long\" | \"Darlin' Don't Go\" | 5 |\n| 12 | 2017-02-27 | 2017-05-23 | 28 | Carson Daly | Gwen Stefani, Alicia Keys, Adam Levine, Blake Shelton | N/A | Chris Blue | Alicia Keys | \"The Tracks of My Tears\" | \"Money on You\" | 1 |\n| 13 | 2017-09-25 | 2017-12-19 | 28 | Carson Daly | Miley Cyrus, Jennifer Hudson, Adam Levine, Blake Shelton | N/A | Chloe Kohanski | Blake Shelton | \"The Chain\" | \"Wish I Didn't Love You\" | 6 |\n| 14 | 2018-02-26 | 2018-05-22 | 28 | Carson Daly | Kelly Clarkson, Alicia Keys, Adam Levine, Blake Shelton | N/A | Brynn Cartelli | Kelly Clarkson | \"Beneath Your Beautiful\" | \"Last Dance\" | 1 |\n| 15 | 2018-09-24 | 2018-12-18 | 28 | Carson Daly | Kelly Clarkson, Jennifer Hudson, Adam Levine, Blake Shelton | N/A | Chevel Shepherd | Kelly Clarkson | \"If I Die Young\" | \"Broken Hearts\" | 2 |\n| 16 | 2019-02-25 | 2019-05-21 | 28 | Carson Daly | Kelly Clarkson, John Legend, Adam Levine, Blake Shelton | N/A | Maelyn Jarmon | John Legend | \"Fields of Gold\" | \"Wait for You\" | 1 |\n| 17 | 2019-09-23 | 2019-12-17 | 28 | Carson Daly | Kelly Clarkson, John Legend, Gwen Stefani, Blake Shelton | N/A | Jake Hoot | Kelly Clarkson | \"Cover Me Up\" | \"Desperado\" | 3 |\n| 18 | 2020-02-24 | 2020-05-19 | 28 | Carson Daly | Kelly Clarkson, John Legend, Nick Jonas, Blake Shelton | N/A | Todd Tilghman | Blake Shelton | \"Anymore\" | \"Glory of Love\" | 7 |\n| 19 | 2020-10-19 | 2020-12-15 | 20 | Carson Daly | Kelly Clarkson, John Legend, Gwen Stefani, Blake Shelton | N/A | Carter Rubin | Gwen Stefani | \"You Say\" | \"Rainbow Connection\" | 1 |\n| 20 | 2021-03-01 | 2021-05-25 | 18 | Carson Daly | Kelly Clarkson, John Legend, Nick Jonas, Blake Shelton | N/A | Cam Anthony | Blake Shelton | \"Lay Me Down\" | \"Wanted Dead or Alive\" | 8 |\n| 21 | 2021-09-20 | 2021-12-14 | 18 | Carson Daly | Kelly Clarkson, John Legend, Ariana Grande, Blake Shelton | N/A | Girl Named Tom | Kelly Clarkson | \"Helplessly Hoping\" | \"River\" | 4 |\n| 22 | 2022-09-19 | 2022-12-13 | 18 | Carson Daly | Camila Cabello, John Legend, Gwen Stefani, Blake Shelton | N/A | Bryce Leatherwood | Blake Shelton | \"Goodbye Time\" | \"Don't Close Your Eyes\" | 9 |\n| 23 | 2023-03-06 | 2023-05-23 | 18 | Carson Daly | Kelly Clarkson, Chance the Rapper, Niall Horan, Blake Shelton | N/A | Gina Miles | Kelly Clarkson | \"All I Want\" | \"The One That Got Away\" | 5 |\n| 24 | 2023-09-25 | 2023-12-19 | 18 | Carson Daly | Gwen Stefani, John Legend, Niall Horan, Reba McEntire | N/A | Huntley | Niall Horan | \"She Talks to Angels\" | \"What About Us\" | 1 |\n| 25 | 2024-02-26 | 2024-05-21 | 18 | Carson Daly | Chance the Rapper, John Legend, Niall Horan, Reba McEntire | N/A | Asher HaVon | Reba McEntire | \"I'll Always Love You\" | \"Last Dance\" | 1 |\n| 26 | 2024-09-23 | 2024-12-10 | 18 | Carson Daly | Gwen Stefani, Michael Bublé, Snoop Dogg, Reba McEntire | N/A | Sofronio Vasquez | Michael Bublé | \"I'm Your Man\" | \"Unstoppable\" | 1 |\n```",
+  "rank_score": 0.2899,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_A",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Workers",
+      "role": "unknown",
+      "msg_count": 0,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_B",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c3eab191"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "75a8b617"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "02695a59"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f9631a96"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "37e6240c"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "90f76dab"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3a3594cd"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a2dc48cd"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Worker_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1e774d3d"
+    },
+    {
+      "src": "Worker_C",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d585f9f8"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "89f870ad"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cf37da34"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781011699.040712,
+          1781011699.150712
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_A",
+          "TeamLead_B",
+          "User",
+          "Worker_A",
+          "Worker_C"
+        ],
+        "events": 6
+      },
+      {
+        "time_window": [
+          1781011699.150712,
+          1781011699.1607122
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_B"
+        ],
+        "events": 2
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.7142857142857142,
+    "fan_in": 1.7142857142857142,
+    "fan_out": 1.7142857142857142,
+    "redundancy": 0.21177301800310777,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7745
+}

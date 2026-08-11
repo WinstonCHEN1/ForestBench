@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_zh_059_run0",
+  "task_id": "widesearch_ws_zh_059",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1846,
+  "final_answer": "```markdown\n| 产品名称 | 首发年份 | 容量 | 容量对应售价（美元） | 核心新增技术/功能 |\n| :--- | :--- | :--- | :--- | :--- |\n| iPhone | 2007 | 4GB/8GB | $499/$599 | 多点触控界面 |\n| iPhone 3G | 2008 | 8GB/16GB | $199/$299 | 3G网络支持 |\n| iPhone 3GS | 2009 | 8GB/16GB/32GB | $99/$199/$299 | 更快运行速度与视频录制 |\n| iPhone 4 | 2010 | 16GB/32GB | $199/$299 | Retina显示屏 |\n| iPhone 4S | 2011 | 16GB/32GB/64GB | $199/$299/$399 | Siri语音助手 |\n| iPhone 5 | 2012 | 16GB/32GB/64GB | $199/$299/$399 | 4英寸屏幕与Lightning接口 |\n| iPhone 5S | 2013 | 16GB/32GB/64GB | $199/$299/$399 | Touch ID指纹识别 |\n| iPhone 6 | 2014 | 16GB/64GB/128GB | $199/$299/$399 | 更大4.7英寸屏幕 |\n| iPhone 6 Plus | 2014 | 16GB/64GB/128GB | $299/$399/$499 | 5.5英寸大屏与光学防抖 |\n| iPhone 6S | 2015 | 16GB/64GB/128GB | $199/$299/$399 | 3D Touch压力触控 |\n| iPhone 6S Plus | 2015 | 16GB/64GB/128GB | $299/$399/$499 | 3D Touch压力触控 |\n| iPhone 7 | 2016 | 32GB/128GB/256GB | $199/$299/$399 | 取消耳机接口，IP67防水 |\n| iPhone 7 Plus | 2016 | 32GB/128GB/256GB | $269/$369/$469 | 双摄像头系统与人像模式 |\n| iPhone 8 | 2017 | 64GB/256GB | $199/$299 | 无线充电与玻璃背板 |\n| iPhone 8 Plus | 2017 | 64GB/256GB | $299/$399 | 无线充电与玻璃背板 |\n| iPhone X | 2017 | 64GB/256GB | $299/$399 | Face ID面容识别 |\n| iPhone XS | 2018 | 64GB/256GB/512GB | $299/$399/$499 | 7纳米A12仿生芯片 |\n| iPhone XS Max | 2018 | 64GB/256GB/512GB | $399/$499/$599 | 6.5英寸Super Retina显示屏 |\n| iPhone XR | 2018 | 64GB/128GB/256GB | $199/$299/$399 | Liquid Retina LCD全面屏 |\n| iPhone 11 | 2019 | 64GB/128GB/256GB | $199/$299/$399 | 超广角双摄系统 |\n| iPhone 11 Pro | 2019 | 64GB/256GB/512GB | $299/$499/$599 | 首款三摄系统与Pro命名 |\n| iPhone 11 Pro Max | 2019 | 64GB/256GB/512GB | $399/$599/$699 | 首款三摄系统与Pro命名 |\n| iPhone 12 | 2020 | 64GB/128GB/256GB | $199/$299/$399 | 首款支持5G网络 |\n| iPhone 12 Pro | 2020 | 128GB/256GB/512GB | $399/$499/$599 | 激光雷达扫描仪 |\n| iPhone 12 Pro Max | 2020 | 128GB/256GB/512GB | $499/$599/$699 | 传感器位移式光学防抖 |\n| iPhone 13 | 2021 | 128GB/256GB/512GB | $199/$299/$399 | 更小刘海与A15仿生芯片 |\n| iPhone 13 Pro | 2021 | 128GB/256GB/512GB/1TB | $399/$499/$599/$699 | ProMotion 120Hz自适应刷新率 |\n| iPhone 13 Pro Max | 2021 | 128GB/256GB/512GB/1TB | $499/$599/$699/$799 | ProMotion 120Hz自适应刷新率 |\n| iPhone 14 | 2022 | 128GB/256GB/512GB | $199/$299/$399 | 车祸检测与卫星SOS紧急联络 |\n| iPhone 14 Pro | 2022 | 128GB/256GB/512GB/1TB | $399/$499/$599/$699 | 灵动岛与全天候显示屏 |\n| iPhone 14 Pro Max | 2022 | 128GB/256GB/512GB/1TB | $499/$599/$699/$799 | 灵动岛与全天候显示屏 |\n| iPhone 15 | 2023 | 128GB/256GB/512GB | $199/$299/$399 | 首款USB-C接口与4800万像素主摄 |\n| iPhone 15 Pro | 2023 | 128GB/256GB/512GB/1TB | $399/$499/$599/$699 | 钛金属设计与A17 Pro芯片 |\n| iPhone 15 Pro Max | 2023 | 256GB/512GB/1TB | $499/$599/$699 | 首款5倍光学变焦长焦镜头 |\n| iPhone 16 | 2024 | 128GB/256GB/512GB | $199/$299/$399 | 相机控制按钮与A18芯片 |\n| iPhone 16 Pro | 2024 | 128GB/256GB/512GB/1TB | $399/$499/$599/$699 | 更大屏幕与A18 Pro芯片 |\n| iPhone 16 Pro Max | 2024 | 256GB/512GB/1TB | $499/$599/$699 | 更大屏幕与A18 Pro芯片 |\n```",
+  "rank_score": 2.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 5,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781048457.863341,
+          1781048457.903341
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

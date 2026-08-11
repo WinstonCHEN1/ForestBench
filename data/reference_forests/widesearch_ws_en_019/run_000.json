@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_019_run0",
+  "task_id": "widesearch_ws_en_019",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1649,
+  "final_answer": "```markdown\n| Company Name | Listing board | Bloomberg ticker | Listing Date | Initial Offering Price(per share) | Total Funds Raised in 2024(million) | Revenue in 2024(million) | Net Income Attributable to Shareholders(million) | R&D Expenses(million) |\n|--------------|---------------|------------------|--------------|-----------------------------------|-------------------------------------|--------------------------|-------------------------------------------------|-----------------------|\n| CG Oncology | NASDAQ Global Select | CGON | 2024/01/25 | 19.00 | 380.00 | 0.00 | -55.20 | 48.70 |\n| Zenas BioPharma | NASDAQ Global Select | ZBIO | 2024/05/30 | 17.00 | 225.00 | 0.00 | -70.40 | 54.80 |\n| Upstream Bio | NASDAQ Global Select | UPB | 2024/10/24 | 17.00 | 200.00 | 0.00 | -39.50 | 34.20 |\n| MBX Biosciences | NASDAQ Global Select | MBX | 2024/09/13 | 18.00 | 150.00 | 0.00 | -48.90 | 39.10 |\n| Metagenomi | NASDAQ Global Select | MGX | 2024/02/09 | 15.00 | 175.00 | 0.00 | -62.30 | 51.40 |\n```",
+  "rank_score": 0.2624,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781003213.7408664,
+          1781003213.7708664
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

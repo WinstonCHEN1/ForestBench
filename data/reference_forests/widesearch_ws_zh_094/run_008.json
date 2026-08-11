@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_zh_094_run8",
+  "task_id": "widesearch_ws_zh_094",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2387,
+  "final_answer": "```markdown\n| 年份 | 网络基础设施类别 | 新增数量/长度(万个/万公里) | 总计数量/长度(万个/万公里) |\n| :--- | :--- | :--- | :--- |\n| 2015 | 移动通信基站 | 127.1 | 466.8 |\n| 2015 | 4G基站数 | 92.2 | 177.1 |\n| 2015 | 5G基站数 | / | / |\n| 2015 | 光缆线路 | 441.3 | 2487.6 |\n| 2016 | 移动通信基站 | 92.6 | 559.4 |\n| 2016 | 4G基站数 | 85.9 | 263.0 |\n| 2016 | 5G基站数 | / | / |\n| 2016 | 光缆线路 | 553.4 | 3041.0 |\n| 2017 | 移动通信基站 | 59.6 | 619.0 |\n| 2017 | 4G基站数 | 65.0 | 328.0 |\n| 2017 | 5G基站数 | / | / |\n| 2017 | 光缆线路 | 706.0 | 3747.0 |\n| 2018 | 移动通信基站 | 48.0 | 667.0 |\n| 2018 | 4G基站数 | 44.0 | 372.0 |\n| 2018 | 5G基站数 | / | / |\n| 2018 | 光缆线路 | 611.0 | 4358.0 |\n| 2019 | 移动通信基站 | 174.0 | 841.0 |\n| 2019 | 4G基站数 | 172.0 | 544.0 |\n| 2019 | 5G基站数 | 13.0 | 13.0 |\n| 2019 | 光缆线路 | 383.0 | 4741.0 |\n| 2020 | 移动通信基站 | 90.0 | 931.0 |\n| 2020 | 4G基站数 | 31.0 | 575.0 |\n| 2020 | 5G基站数 | 58.8 | 71.8 |\n| 2020 | 光缆线路 | 428.0 | 5169.0 |\n| 2021 | 移动通信基站 | 65.0 | 996.0 |\n| 2021 | 4G基站数 | 15.0 | 590.0 |\n| 2021 | 5G基站数 | 70.7 | 142.5 |\n| 2021 | 光缆线路 | 319.0 | 5488.0 |\n| 2022 | 移动通信基站 | 87.0 | 1083.0 |\n| 2022 | 4G基站数 | 13.0 | 603.0 |\n| 2022 | 5G基站数 | 88.7 | 231.2 |\n| 2022 | 光缆线路 | 470.0 | 5958.0 |\n| 2023 | 移动通信基站 | 79.0 | 1162.0 |\n| 2023 | 4G基站数 | 7.0 | 610.0 |\n| 2023 | 5G基站数 | 106.5 | 337.7 |\n| 2023 | 光缆线路 | 474.0 | 6432.0 |\n| 2024 | 移动通信基站 | 103.0 | 1265.0 |\n| 2024 | 4G基站数 | 10.0 | 620.0 |\n| 2024 | 5G基站数 | 87.3 | 425.0 |\n| 2024 | 光缆线路 | 468.0 | 6900.0 |\n```",
+  "rank_score": 2.4272,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e506f62d"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3243f14d"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3c18a32a"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0cb43b87"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "71d09734"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "83f321ad"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781050510.862893,
+          1781050510.922893
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.5,
+    "fan_in": 1.5,
+    "fan_out": 1.5,
+    "redundancy": 0.1428571428571429,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8924
+}

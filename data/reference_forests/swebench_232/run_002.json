@@ -1,0 +1,110 @@
+{
+  "graph_id": "swebench_232_run2",
+  "task_id": "swebench_232",
+  "run_idx": 2,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1886,
+  "final_answer": "The minimal code changes are:\n\n1. In `django/db/models/constraints.py`, modify `BaseConstraint.__init__`:\n```python\ndef __init__(self, *, name, violation_error_message=None, violation_error_code=None):\n    self.name = name\n    self.violation_error_message = violation_error_message or self.default_violation_error_message\n    self.violation_error_code = violation_error_code\n```\n\n2. In `django/contrib/postgres/constraints.py`, modify `ExclusionConstraint`:\n   - Update `__init__` to accept and pass `violation_error_code`:\n     ```python\n     def __init__(self, *, name, expressions, index_type='GIST', condition=None, deferrable=None, include=None, opclasses=(), violation_error_message=None, violation_error_code=None):\n         super().__init__(name=name, violation_error_message=violation_error_message, violation_error_code=violation_error_code)\n     ```\n   - Update `validate` to use the code:\n     ```python\n     raise ValidationError(\n         self.violation_error_message,\n         code=self.violation_error_code,\n     )\n     ```\n   - Update `__eq__` and `__repr__` to include `violation_error_code`.",
+  "rank_score": 0.5313,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3dcbf438"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6736f80c"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4dd607ca"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4c4ad98d"
+    },
+    {
+      "src": "Worker_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "56734524"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c7afe6bd"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780984987.2867305,
+          1780984987.3467305
+        ],
+        "agents": [
+          "Coordinator",
+          "User",
+          "Worker_A",
+          "Worker_B"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.5,
+    "fan_in": 1.5,
+    "fan_out": 1.5,
+    "redundancy": 0.1428571428571429,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8571
+}

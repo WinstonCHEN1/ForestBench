@@ -1,0 +1,45 @@
+{
+  "graph_id": "gpqa_089_run0",
+  "task_id": "gpqa_089",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 3206,
+  "final_answer": "ed to C5 and C2. After cleavage, C1 is now bonded to C5 and =O, and also H. C2 is bonded to C3 and =O and H. So the structure:  \n  C1: O=CH–C5–  \n  C2: O=CH–C3–  \n  So the chain is:  \n  OHC–C5–C4–C3–CHO  \n  with C5 also attached to C(=O)–CH₂CH₃ from step 3.  \n  So the full molecule:  \n  OHC–CH(CH₃)–CH(CH₃)–CH(C(=O)CH₂CH₃)–CHO? Wait ordering:  \n  C5 is the carbon that had the side chain ketone. So the chain is:  \n  OHC–C5(–C(=O)CH₂CH₃)–C4(CH₃)–C3(CH₃)–CHO  \n  That is 3,4-dimethyl-5-(propionyl)hex",
+  "rank_score": 0.136,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780966548.7447507,
+          1780966548.7447507
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

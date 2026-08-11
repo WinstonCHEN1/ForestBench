@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_en_077_run9",
+  "task_id": "widesearch_ws_en_077",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 5879,
+  "final_answer": "```markdown\n| Name | Position | Start Date | End Date | Successor |\n|------|----------|------------|----------|-----------|\n| Tom Price | Secretary of Health and Human Services | 2017-02-10 | 2017-09-29 | Alex Azar |\n| Rex Tillerson | Secretary of State | 2017-02-01 | 2018-03-31 | Mike Pompeo |\n| H.R. McMaster | National Security Advisor | 2017-02-20 | 2018-04-09 | John Bolton |\n| Scott Pruitt | Administrator of the Environmental Protection Agency | 2017-02-17 | 2018-07-09 | Andrew Wheeler |\n| John Kelly | White House Chief of Staff | 2017-07-31 | 2019-01-02 | Mick Mulvaney |\n| James Mattis | Secretary of Defense | 2017-01-20 | 2019-01-01 | Mark Esper |\n| Jeff Sessions | Attorney General | 2017-02-09 | 2018-11-07 | William Barr |\n| Kirstjen Nielsen | Secretary of Homeland Security | 2017-12-06 | 2019-04-07 | Kevin McAleenan |\n| Ryan Zinke | Secretary of the Interior | 2017-03-01 | 2019-01-02 | David Bernhardt |\n| Nikki Haley | Ambassador to the United Nations | 2017-01-27 | 2018-12-31 | Kelly Craft |\n| Dan Coats | Director of National Intelligence | 2017-03-16 | 2019-08-15 | John Ratcliffe |\n| Mick Mulvaney | Director of the Office of Management and Budget | 2017-02-16 | 2020-03-31 | Russell Vought |\n| John Bolton | National Security Advisor | 2018-04-09 | 2019-09-10 | Robert O'Brien |\n| Jim Bridenstine | Administrator of NASA | 2018-04-23 | 2021-01-20 | - |\n| Alex Azar | Secretary of Health and Human Services | 2018-01-29 | 2021-01-20 | - |\n| Mike Pompeo | Secretary of State | 2018-04-26 | 2021-01-20 | - |\n| Andrew Wheeler | Administrator of the Environmental Protection Agency | 2019-02-28 | 2021-01-20 | - |\n| Mark Esper | Secretary of Defense | 2019-07-23 | 2020-11-09 | - |\n| William Barr | Attorney General | 2019-02-14 | 2020-12-23 | - |\n| David Bernhardt | Secretary of the Interior | 2019-04-11 | 2021-01-20 | - |\n| Kelly Craft | Ambassador to the United Nations | 2019-09-12 | 2021-01-20 | - |\n| John Ratcliffe | Director of National Intelligence | 2020-05-26 | 2021-01-20 | - |\n| Russell Vought | Director of the Office of Management and Budget | 2020-07-22 | 2021-01-20 | - |\n| Robert O'Brien | National Security Advisor | 2019-09-18 | 2021-01-20 | - |\n| Kevin McAleenan | Secretary of Homeland Security | 2019-11-13 | 2021-01-20 | - |\n```",
+  "rank_score": 0.2709,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "ScEnsemble",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b95c316d"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e6041b6a"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e6041b6a"
+    },
+    {
+      "src": "Programmer_0",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f7eed4b0"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "ScEnsemble",
+      "edge_type": "message",
+      "weight": 2.0,
+      "content_hash": "69fd1610"
+    },
+    {
+      "src": "Programmer_1",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f7eed4b0"
+    },
+    {
+      "src": "ScEnsemble",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2fde17f3"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781016551.384521,
+          1781016551.454521
+        ],
+        "agents": [
+          "Custom",
+          "Programmer_0",
+          "Programmer_1",
+          "Reviewer",
+          "ScEnsemble",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.1666666666666667,
+    "fan_in": 1.1666666666666667,
+    "fan_out": 1.1666666666666667,
+    "redundancy": 0.6127016653792583,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.711
+}

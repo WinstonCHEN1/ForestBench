@@ -1,0 +1,103 @@
+{
+  "graph_id": "math500_154_run6",
+  "task_id": "math500_154",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 7214,
+  "final_answer": "bottom edge of front wall (z=0). Right wall: (12 + (8 - 0) + (12 - y), 8 + x) = (32 - y, 8 + x).  \n\nFly: (y=11, x=10, z=1) → (32 - 11, 8 + 10) = (21, 18).  \nGecko: (1, 7).  \nDistance:  \n\\[\n\\sqrt{(21 - 1)^2 + (18 - 7)^2} = \\sqrt{20^2 + 11^2} = \\sqrt{400 + 121} = \\sqrt{521}.\n\\]\n\n---\n\n### Test unfolding: left wall → ceiling → back wall → right wall (with right wall attached to back wall along z=0 edge)\n\n- Left wall: (y, z) gecko (1, 7).  \n- Ceiling: attach along top edge (z=8). Ceiling: (y, 8 + x).",
+  "rank_score": 0.286,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "bb69972d"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f23c7d26"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c95df879"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7c1de9ee"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780940575.441227,
+          1780940575.481227
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7683
+}

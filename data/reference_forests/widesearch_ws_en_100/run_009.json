@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_en_100_run9",
+  "task_id": "widesearch_ws_en_100",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 7074,
+  "final_answer": "```markdown\n| Name | Position | Tenure Start Date | Tenure End Date | Nominating President | President’s Party | Ideological Leaning | Previous Position |\n|------|----------|------------------|----------------|----------------------|-------------------|---------------------|-------------------|\n| Warren E. Burger | Chief Justice | 1969-06-23 | 1986-09-26 | Richard Nixon | Republican | Conservative | Judge of the United States Court of Appeals for the District of Columbia Circuit |\n| Harry A. Blackmun | Associate Justice | 1970-06-09 | 1994-08-03 | Richard Nixon | Republican | Liberal | Judge of the United States Court of Appeals for the Eighth Circuit |\n| Lewis F. Powell Jr. | Associate Justice | 1972-01-07 | 1987-06-26 | Richard Nixon | Republican | Conservative | President of the American Bar Association |\n| William Rehnquist | Associate Justice | 1972-01-07 | 1986-09-26 | Richard Nixon | Republican | Conservative | United States Assistant Attorney General for the Office of Legal Counsel |\n| William Rehnquist | Chief Justice | 1986-09-26 | 2005-09-03 | Ronald Reagan | Republican | Conservative | Associate Justice of the Supreme Court of the United States |\n| John Paul Stevens | Associate Justice | 1975-12-19 | 2010-06-29 | Gerald Ford | Republican | Liberal | Judge of the United States Court of Appeals for the Seventh Circuit |\n| Sandra Day O'Connor | Associate Justice | 1981-09-25 | 2006-01-31 | Ronald Reagan | Republican | Conservative | Judge of the Arizona Court of Appeals |\n| Antonin Scalia | Associate Justice | 1986-09-26 | 2016-02-13 | Ronald Reagan | Republican | Conservative | Judge of the United States Court of Appeals for the District of Columbia Circuit |\n| Anthony Kennedy | Associate Justice | 1988-02-18 | 2018-07-31 | Ronald Reagan | Republican | Conservative | Judge of the United States Court of Appeals for the Ninth Circuit |\n| David Souter | Associate Justice | 1990-10-09 | 2009-06-29 | George H. W. Bush | Republican | Liberal | Judge of the United States Court of Appeals for the First Circuit |\n| Clarence Thomas | Associate Justice | 1991-10-23 | NA | George H. W. Bush | Republican | Conservative | Judge of the United States Court of Appeals for the District of Columbia Circuit |\n| Ruth Bader Ginsburg | Associate Justice | 1993-08-10 | 2020-09-18 | Bill Clinton | Democratic | Liberal | Judge of the United States Court of Appeals for the District of Columbia Circuit |\n| Stephen Breyer | Associate Justice | 1994-08-03 | 2022-06-30 | Bill Clinton | Democratic | Liberal | Chief Judge of the United States Court of Appeals for the First Circuit |\n| John Roberts | Chief Justice | 2005-09-29 | NA | George W. Bush | Republican | Conservative | Judge of the United States Court of Appeals for the District of Columbia Circuit |\n| Samuel Alito | Associate Justice | 2006-01-31 | NA | George W. Bush | Republican | Conservative | Judge of the United States Court of Appeals for the Third Circuit |\n| Sonia Sotomayor | Associate Justice | 2009-08-08 | NA | Barack Obama | Democratic | Liberal | Judge of the United States Court of Appeals for the Second Circuit |\n| Elena Kagan | Associate Justice | 2010-08-07 | NA | Barack Obama | Democratic | Liberal | Solicitor General of the United States |\n| Neil Gorsuch | Associate Justice | 2017-04-10 | NA | Donald Trump | Republican | Conservative | Judge of the United States Court of Appeals for the Tenth Circuit |\n| Brett Kavanaugh | Associate Justice | 2018-10-06 | NA | Donald Trump | Republican | Conservative | Judge of the United States Court of Appeals for the District of Columbia Circuit |\n| Amy Coney Barrett | Associate Justice | 2020-10-27 | NA | Donald Trump | Republican | Conservative | Judge of the United States Court of Appeals for the Seventh Circuit |\n| Ketanji Brown Jackson | Associate Justice | 2022-06-30 | NA | Joe Biden | Democratic | Liberal | Judge of the United States Court of Appeals for the District of Columbia Circuit |\n```",
+  "rank_score": 0.251,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "ScEnsemble",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "35ac33d8"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "312a5116"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "312a5116"
+    },
+    {
+      "src": "Programmer_0",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4fa41740"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "ScEnsemble",
+      "edge_type": "message",
+      "weight": 2.0,
+      "content_hash": "0eae8ac5"
+    },
+    {
+      "src": "Programmer_1",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "411d71fa"
+    },
+    {
+      "src": "ScEnsemble",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6e144ac0"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781025805.8684208,
+          1781025805.9384208
+        ],
+        "agents": [
+          "Custom",
+          "Programmer_0",
+          "Programmer_1",
+          "Reviewer",
+          "ScEnsemble",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.1666666666666667,
+    "fan_in": 1.1666666666666667,
+    "fan_out": 1.1666666666666667,
+    "redundancy": 0.6127016653792583,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6297
+}

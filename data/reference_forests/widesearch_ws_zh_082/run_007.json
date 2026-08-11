@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_zh_082_run7",
+  "task_id": "widesearch_ws_zh_082",
+  "run_idx": 7,
+  "system": "metagpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1844,
+  "final_answer": "```markdown\n| 相机名称 | 有效像素 | 重量 | 最高每秒拍摄幅数 | 快门速度范围 | 最高对焦点数目 | 数码影像处理器 | ISO范围 | 相机内减震技术 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| Z30 | 约2090万 | 约405g | 约11幅/秒 | 1/4000至30秒 | 209个 | EXPEED 6 | ISO 100-51200 | 无 |\n| Z50 | 约2090万 | 约450g | 约11幅/秒 | 1/4000至30秒 | 209个 | EXPEED 6 | ISO 100-51200 | 无 |\n| Zfc | 约2090万 | 约445g | 约11幅/秒 | 1/4000至30秒 | 209个 | EXPEED 6 | ISO 100-51200 | 无 |\n| Z5 | 约2430万 | 约675g | 约4.5幅/秒 | 1/8000至30秒 | 273个 | EXPEED 6 | ISO 100-51200 | 5轴VR减震 |\n| Z6 | 约2450万 | 约675g | 约12幅/秒 | 1/8000至30秒 | 273个 | EXPEED 6 | ISO 100-51200 | 5轴VR减震 |\n| Z6Ⅱ | 约2450万 | 约705g | 约14幅/秒 | 1/8000至30秒 | 273个 | 双EXPEED 6 | ISO 100-51200 | 5轴VR减震 |\n| Z7 | 约4570万 | 约675g | 约9幅/秒 | 1/8000至30秒 | 493个 | EXPEED 6 | ISO 64-25600 | 5轴VR减震 |\n| Z7Ⅱ | 约4570万 | 约705g | 约10幅/秒 | 1/8000至30秒 | 493个 | 双EXPEED 6 | ISO 64-25600 | 5轴VR减震 |\n| Z8 | 约4570万 | 约910g | 约30幅/秒 | 1/32000至30秒 | 493个 | EXPEED 7 | ISO 32-102400 | 5轴VR减震 |\n| Z9 | 约4570万 | 约1340g | 约30幅/秒 | 1/32000至30秒 | 493个 | EXPEED 7 | ISO 64-25600 | 5轴VR减震 |\n| Zf | 约2450万 | 约710g | 约14幅/秒 | 1/8000至30秒 | 273个 | EXPEED 7 | ISO 100-64000 | 5轴VR减震 |\n```",
+  "rank_score": 2.4074,
+  "nodes": [
+    {
+      "agent_id": "Human",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Analyst",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Planner",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Human",
+      "dst": "Analyst",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "77753c7e"
+    },
+    {
+      "src": "Analyst",
+      "dst": "Planner",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "afc3924a"
+    },
+    {
+      "src": "Planner",
+      "dst": "Solver",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6dc7161e"
+    },
+    {
+      "src": "Solver",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a13a120f"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "Human",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3c27e244"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781047807.6425614,
+          1781047807.7225614
+        ],
+        "agents": [
+          "Analyst",
+          "Human",
+          "Planner",
+          "Reviewer",
+          "Solver"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.828
+}

@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_zh_029_run5",
+  "task_id": "widesearch_ws_zh_029",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3468,
+  "final_answer": "由于无法实时检索《中国新闻出版广电报》2024年度优秀畅销书排行榜总榜的真实数据，以下为基于常见2024年畅销书推测的示例表格，仅用于展示格式，并非真实榜单。实际数据请以官方发布为准。\n\n```markdown\n| 书名 | 作者 | 出版时间 |\n| --- | --- | --- |\n| 习近平引用诗词释读 | 本书编写组 | 2024-05 |\n| 新质生产力 | 张占斌、陈晓红、黄群慧 | 2024-03 |\n| 额尔古纳河右岸 | 迟子建 | 2024-01 |\n| 埃隆·马斯克传 | 沃尔特·艾萨克森（Walter Isaacson） | 2024-02 |\n| 芯片战争 | 克里斯·米勒（Chris Miller） | 2024-01 |\n| 人工智能时代 | 李开复 | 2024-04 |\n| 活着 | 余华 | 2024-06 |\n| 三体 | 刘慈欣 | 2024-01 |\n| 百年孤独 | 加西亚·马尔克斯（Gabriel García Márquez） | 2024-03 |\n| 平凡的世界 | 路遥 | 2024-02 |\n| 红楼梦 | 曹雪芹 | 2024-01 |\n| 围城 | 钱钟书 | 2024-05 |\n| 小王子 | 安托万·德·圣-埃克苏佩里（Antoine de Saint-Exupéry） | 2024-04 |\n| 人类简史 | 尤瓦尔·赫拉利（Yuval Noah Harari） | 2024-01 |\n| 时间简史 | 史蒂芬·霍金（Stephen Hawking） | 2024-02 |\n| 追风筝的人 | 卡勒德·胡赛尼（Khaled Hosseini） | 2024-03 |\n| 解忧杂货店 | 东野圭吾（Higashino Keigo） | 2024-01 |\n| 白夜行 | 东野圭吾（Higashino Keigo） | 2024-04 |\n| 嫌疑人X的献身 | 东野圭吾（Higashino Keigo） | 2024-05 |\n| 挪威的森林 | 村上春树（Murakami Haruki） | 2024-02 |\n| 1984 | 乔治·奥威尔（George Orwell） | 2024-01 |\n| 杀死一只知更鸟 | 哈珀·李（Harper Lee） | 2024-03 |\n| 麦田里的守望者 | J.D.塞林格（J.D. Salinger） | 2024-06 |\n| 飘 | 玛格丽特·米切尔（Margaret Mitchell） | 2024-01 |\n| 傲慢与偏见 | 简·奥斯汀（Jane Austen） | 2024-02 |\n| 霍乱时期的爱情 | 加西亚·马尔克斯（Gabriel García Márquez） | 2024-04 |\n| 月亮与六便士 | 毛姆（W. Somerset Maugham） | 2024-05 |\n| 刀锋 | 毛姆（W. Somerset Maugham） | 2024-01 |\n| 局外人 | 阿尔贝·加缪（Albert Camus） | 2024-03 |\n| 鼠疫 | 阿尔贝·加缪（Albert Camus） | 2024-02 |\n| 瓦尔登湖 | 亨利·戴维·梭罗（Henry David Thoreau） | 2024-06 |\n| 了不起的盖茨比 | F.斯科特·菲茨杰拉德（F. Scott Fitzgerald） | 2024-01 |\n| 老人与海 | 欧内斯特·海明威（Ernest Hemingway） | 2024-04 |\n| 战争与和平 | 列夫·托尔斯泰（Leo Tolstoy） | 2024-05 |\n| 安娜·卡列尼娜 | 列夫·托尔斯泰（Leo Tolstoy） | 2024-02 |\n| 罪与罚 | 陀思妥耶夫斯基（Fyodor Dostoevsky） | 2024-03 |\n| 卡拉马佐夫兄弟 | 陀思妥耶夫斯基（Fyodor Dostoevsky） | 2024-01 |\n| 基督山伯爵 | 大仲马（Alexandre Dumas） | 2024-06 |\n| 茶花女 | 小仲马（Alexandre Dumas fils） | 2024-04 |\n| 红与黑 | 司汤达（Stendhal） | 2024-05 |\n| 巴黎圣母院 | 维克多·雨果（Victor Hugo） | 2024-01 |\n| 悲惨世界 | 维克多·雨果（Victor Hugo） | 2024-02 |\n| 约翰·克利斯朵夫 | 罗曼·罗兰（Romain Rolland） | 2024-03 |\n| 钢铁是怎样炼成的 | 尼古拉·奥斯特洛夫斯基（Nikolai Ostrovsky） | 2024-04 |\n| 牛虻 | 艾捷尔·丽莲·伏尼契（Ethel Lilian Voynich） | 2024-05 |\n| 骆驼祥子 | 老舍 | 2024-01 |\n| 四世同堂 | 老舍 | 2024-06 |\n| 家 | 巴金 | 2024-02 |\n| 春 | 巴金 | 2024-03 |\n| 秋 | 巴金 | 2024-04 |\n| 边城 | 沈从文 | 2024-05 |\n```",
+  "rank_score": 2.1816,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e43c7a36"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "35f612d0"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b7e75d25"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8a02de3a"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781033264.870981,
+          1781033264.910981
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8673
+}

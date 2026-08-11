@@ -1,0 +1,96 @@
+{
+  "graph_id": "widesearch_ws_en_081_run4",
+  "task_id": "widesearch_ws_en_081",
+  "run_idx": 4,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1280,
+  "final_answer": "```markdown\n| 2024 Steam Best-Selling Games | Publisher | Award-Winning Games |\n| :--- | :--- | :--- |\n| Counter-Strike 2 | Valve | None |\n| PUBG: Battlegrounds | Krafton | None |\n| Apex Legends | Electronic Arts | None |\n| Destiny 2 | Bungie | None |\n| Elden Ring | Bandai Namco Entertainment | Elden Ring (Best Action/Adventure, 2022) |\n| Baldur's Gate 3 | Larian Studios | None |\n| Call of Duty: Modern Warfare III | Activision | None |\n| Dota 2 | Valve | None |\n| Grand Theft Auto V | Rockstar Games | Grand Theft Auto V (Best Action/Adventure, 2014) |\n| Helldivers 2 | Sony Interactive Entertainment | None |\n| Palworld | Pocketpair | None |\n| Warframe | Digital Extremes | None |\n| Tom Clancy's Rainbow Six Siege | Ubisoft | None |\n| Lost Ark | Amazon Games | None |\n| Naraka: Bladepoint | NetEase Games | None |\n```",
+  "rank_score": 0.46,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Agent_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fd4fbc5a"
+    },
+    {
+      "src": "Agent_0",
+      "dst": "Agent_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1031413b"
+    },
+    {
+      "src": "Agent_1",
+      "dst": "Agent_2",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1031413b"
+    },
+    {
+      "src": "Agent_2",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1031413b"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781017539.128947,
+          1781017539.158947
+        ],
+        "agents": [
+          "Agent_0",
+          "Agent_1",
+          "Agent_2",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.5668
+}

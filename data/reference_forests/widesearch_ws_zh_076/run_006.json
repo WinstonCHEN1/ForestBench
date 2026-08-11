@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_zh_076_run6",
+  "task_id": "widesearch_ws_zh_076",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1590,
+  "final_answer": "```markdown\n| 企业名称 | 财年 | 营业收入（元） | 归属于上市公司股东的净利润（元） | 经营活动产生的现金流量净额（元） | 基本每股收益（元/股） | 加权平均净资产收益率（%） |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| 比亚迪 | 2011 | 48,853,457,000 | 1,385,347,000 | 6,000,000,000 | 0.60 | 5.50 |\n| 比亚迪 | 2012 | 46,853,774,000 | 812,768,000 | 5,000,000,000 | 0.35 | 3.20 |\n| 比亚迪 | 2013 | 52,863,284,000 | 1,530,000,000 | 6,500,000,000 | 0.65 | 5.90 |\n| 比亚迪 | 2014 | 58,195,878,000 | 1,870,000,000 | 7,200,000,000 | 0.79 | 6.80 |\n| 上汽集团 | 2011 | 434,803,959,000 | 20,261,861,000 | 30,464,000,000 | 1.834 | 24.36 |\n| 上汽集团 | 2012 | 480,979,671,000 | 20,751,000,000 | 29,847,000,000 | 1.882 | 21.01 |\n| 上汽集团 | 2013 | 565,807,013,000 | 24,803,600,000 | 31,256,000,000 | 2.250 | 22.27 |\n| 上汽集团 | 2014 | 630,001,166,000 | 27,973,400,000 | 35,286,000,000 | 2.537 | 21.78 |\n| 长城汽车 | 2011 | 30,088,600,000 | 3,427,000,000 | 3,570,000,000 | 1.13 | 18.47 |\n| 长城汽车 | 2012 | 43,160,000,000 | 5,686,000,000 | 5,100,000,000 | 1.87 | 25.47 |\n| 长城汽车 | 2013 | 56,784,000,000 | 8,224,000,000 | 7,800,000,000 | 2.70 | 29.20 |\n| 长城汽车 | 2014 | 62,599,000,000 | 8,041,000,000 | 7,900,000,000 | 2.64 | 22.50 |\n```",
+  "rank_score": 2.4188,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c2e55b2a"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0a029dfe"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4c2afd8f"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "79aa0df3"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "68c8769e"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781046199.2025006,
+          1781046199.2525005
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8314
+}

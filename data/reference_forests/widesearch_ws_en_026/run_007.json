@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_en_026_run7",
+  "task_id": "widesearch_ws_en_026",
+  "run_idx": 7,
+  "system": "metagpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 5929,
+  "final_answer": "```markdown\n| State | Number of Congressional Districts | Number of Electors | Governor (Party) | Senator 1 (Party) & Senator 2 (Party) |\n|-------|-----------------------------------|--------------------|------------------|----------------------------------------|\n| Alabama | 7 | 9 | Kay Ivey (R) | Tommy Tuberville (R) & Katie Britt (R) |\n| Alaska | 1 | 3 | Mike Dunleavy (R) | Lisa Murkowski (R) & Dan Sullivan (R) |\n| Arizona | 9 | 11 | Katie Hobbs (D) | Kyrsten Sinema (I) & Mark Kelly (D) |\n| Arkansas | 4 | 6 | Sarah Huckabee Sanders (R) | John Boozman (R) & Tom Cotton (R) |\n| California | 52 | 54 | Gavin Newsom (D) | Laphonza Butler (D) & Alex Padilla (D) |\n| Colorado | 8 | 10 | Jared Polis (D) | Michael Bennet (D) & John Hickenlooper (D) |\n| Connecticut | 5 | 7 | Ned Lamont (D) | Richard Blumenthal (D) & Chris Murphy (D) |\n| Delaware | 1 | 3 | John Carney (D) | Tom Carper (D) & Chris Coons (D) |\n| Florida | 28 | 30 | Ron DeSantis (R) | Marco Rubio (R) & Rick Scott (R) |\n| Georgia | 14 | 16 | Brian Kemp (R) | Jon Ossoff (D) & Raphael Warnock (D) |\n| Hawaii | 2 | 4 | Josh Green (D) | Brian Schatz (D) & Mazie Hirono (D) |\n| Idaho | 2 | 4 | Brad Little (R) | Mike Crapo (R) & Jim Risch (R) |\n| Illinois | 17 | 19 | J.B. Pritzker (D) | Dick Durbin (D) & Tammy Duckworth (D) |\n| Indiana | 9 | 11 | Eric Holcomb (R) | Todd Young (R) & Mike Braun (R) |\n| Iowa | 4 | 6 | Kim Reynolds (R) | Chuck Grassley (R) & Joni Ernst (R) |\n| Kansas | 4 | 6 | Laura Kelly (D) | Jerry Moran (R) & Roger Marshall (R) |\n| Kentucky | 6 | 8 | Andy Beshear (D) | Mitch McConnell (R) & Rand Paul (R) |\n| Louisiana | 6 | 8 | Jeff Landry (R) | Bill Cassidy (R) & John Kennedy (R) |\n| Maine | 2 | 4 | Janet Mills (D) | Susan Collins (R) & Angus King (I) |\n| Maryland | 8 | 10 | Wes Moore (D) | Ben Cardin (D) & Chris Van Hollen (D) |\n| Massachusetts | 9 | 11 | Maura Healey (D) | Elizabeth Warren (D) & Ed Markey (D) |\n| Michigan | 13 | 15 | Gretchen Whitmer (D) | Debbie Stabenow (D) & Gary Peters (D) |\n| Minnesota | 8 | 10 | Tim Walz (D) | Amy Klobuchar (D) & Tina Smith (D) |\n| Mississippi | 4 | 6 | Tate Reeves (R) | Roger Wicker (R) & Cindy Hyde-Smith (R) |\n| Missouri | 8 | 10 | Mike Parson (R) | Josh Hawley (R) & Eric Schmitt (R) |\n| Montana | 2 | 4 | Greg Gianforte (R) | Jon Tester (D) & Steve Daines (R) |\n| Nebraska | 3 | 5 | Jim Pillen (R) | Deb Fischer (R) & Pete Ricketts (R) |\n| Nevada | 4 | 6 | Joe Lombardo (R) | Catherine Cortez Masto (D) & Jacky Rosen (D) |\n| New Hampshire | 2 | 4 | Chris Sununu (R) | Jeanne Shaheen (D) & Maggie Hassan (D) |\n| New Jersey | 12 | 14 | Phil Murphy (D) | Bob Menendez (D) & Cory Booker (D) |\n| New Mexico | 3 | 5 | Michelle Lujan Grisham (D) | Martin Heinrich (D) & Ben Ray Luján (D) |\n| New York | 26 | 28 | Kathy Hochul (D) | Chuck Schumer (D) & Kirsten Gillibrand (D) |\n| North Carolina | 14 | 16 | Roy Cooper (D) | Thom Tillis (R) & Ted Budd (R) |\n| North Dakota | 1 | 3 | Doug Burgum (R) | John Hoeven (R) & Kevin Cramer (R) |\n| Ohio | 15 | 17 | Mike DeWine (R) | Sherrod Brown (D) & J.D. Vance (R) |\n| Oklahoma | 5 | 7 | Kevin Stitt (R) | James Lankford (R) & Markwayne Mullin (R) |\n| Oregon | 6 | 8 | Tina Kotek (D) | Ron Wyden (D) & Jeff Merkley (D) |\n| Pennsylvania | 17 | 19 | Josh Shapiro (D) | Bob Casey Jr. (D) & John Fetterman (D) |\n| Rhode Island | 2 | 4 | Dan McKee (D) | Jack Reed (D) & Sheldon Whitehouse (D) |\n| South Carolina | 7 | 9 | Henry McMaster (R) | Lindsey Graham (R) & Tim Scott (R) |\n| South Dakota | 1 | 3 | Kristi Noem (R) | John Thune (R) & Mike Rounds (R) |\n| Tennessee | 9 | 11 | Bill Lee (R) | Marsha Blackburn (R) & Bill Hagerty (R) |\n| Texas | 38 | 40 | Greg Abbott (R) | John Cornyn (R) & Ted Cruz (R) |\n| Utah | 4 | 6 | Spencer Cox (R) | Mike Lee (R) & Mitt Romney (R) |\n| Vermont | 1 | 3 | Phil Scott (R) | Bernie Sanders (I) & Peter Welch (D) |\n| Virginia | 11 | 13 | Glenn Youngkin (R) | Mark Warner (D) & Tim Kaine (D) |\n| Washington | 10 | 12 | Jay Inslee (D) | Patty Murray (D) & Maria Cantwell (D) |\n| West Virginia | 2 | 4 | Jim Justice (R) | Joe Manchin (I) & Shelley Moore Capito (R) |\n| Wisconsin | 8 | 10 | Tony Evers (D) | Ron Johnson (R) & Tammy Baldwin (D) |\n| Wyoming | 1 | 3 | Mark Gordon (R) | John Barrasso (R) & Cynthia Lummis (R) |\n```",
+  "rank_score": 0.3904,
+  "nodes": [
+    {
+      "agent_id": "Human",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Analyst",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Planner",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Human",
+      "dst": "Analyst",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "380cd9e2"
+    },
+    {
+      "src": "Analyst",
+      "dst": "Planner",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "afb94883"
+    },
+    {
+      "src": "Planner",
+      "dst": "Solver",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "afb94883"
+    },
+    {
+      "src": "Solver",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "afb94883"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "Human",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1739fae8"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781004466.8235064,
+          1781004466.9035063
+        ],
+        "agents": [
+          "Analyst",
+          "Human",
+          "Planner",
+          "Reviewer",
+          "Solver"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.4995
+}

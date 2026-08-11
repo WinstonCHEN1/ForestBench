@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_zh_085_run1",
+  "task_id": "widesearch_ws_zh_085",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2759,
+  "final_answer": "```markdown\n| 国家 | 项目名称 | 承包公司 | 启动时间 | 竣工时间 |\n|------|----------|----------|----------|----------|\n| 柬埔寨 | 31号公路升级改造项目 | 中国路桥工程有限责任公司 | 2022年3月 | 2025年3月 |\n| 柬埔寨 | 33号公路升级改造项目 | 中国路桥工程有限责任公司 | 2022年3月 | 2025年3月 |\n| 柬埔寨 | 41号公路升级改造项目 | 中国路桥工程有限责任公司 | 2022年3月 | 2025年3月 |\n| 印度尼西亚 | 雅万高铁正式商业运营 | 中国铁路国际有限公司等联合体 | 2018年6月 | 2025年1月 |\n| 巴基斯坦 | 卡拉奇核电站K-3机组 | 中国中原对外工程有限公司 | 2016年6月 | 2025年4月 |\n| 孟加拉国 | 帕德玛大桥铁路连接线项目（部分段） | 中国中铁股份有限公司 | 2018年1月 | 2025年5月 |\n| 肯尼亚 | 内罗毕快速路项目 | 中国路桥工程有限责任公司 | 2020年3月 | 2025年2月 |\n| 塞尔维亚 | 匈塞铁路塞尔维亚段（诺维萨德至苏博蒂察） | 中国铁路国际有限公司等联合体 | 2021年10月 | 2025年4月 |\n| 埃及 | 埃及新行政首都中央商务区项目（部分楼宇） | 中国建筑股份有限公司 | 2018年3月 | 2025年5月 |\n| 老挝 | 中老铁路磨丁至万象段（运营完善期竣工） | 中国中铁股份有限公司等联合体 | 2016年12月 | 2025年3月 |\n```",
+  "rank_score": 2.1441,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "65741e61"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ab9daa9d"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b5aa19b8"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "421963c5"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781049048.7923021,
+          1781049048.872302
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8745
+}

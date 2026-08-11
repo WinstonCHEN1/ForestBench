@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_zh_035_run6",
+  "task_id": "widesearch_ws_zh_035",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2360,
+  "final_answer": "```markdown\n| 姓名 | 国籍 | 出生年份 | 定段年份 | 赛事名称 | 参赛年份 | 参赛成绩 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| 崔精 | 韩国 | 1996 | 2010 | 第2届吴清源杯世界女子围棋赛 | 2020 | 冠军 |\n| 崔精 | 韩国 | 1996 | 2010 | 第9届穹窿山兵圣杯世界女子围棋锦标赛 | 2020 | 冠军 |\n| 崔精 | 韩国 | 1996 | 2010 | 第3届吴清源杯世界女子围棋赛 | 2021 | 冠军 |\n| 崔精 | 韩国 | 1996 | 2010 | 第4届吴清源杯世界女子围棋赛 | 2022 | 冠军 |\n| 崔精 | 韩国 | 1996 | 2010 | 第5届吴清源杯世界女子围棋赛 | 2023 | 亚军 |\n| 崔精 | 韩国 | 1996 | 2010 | 杭州第19届亚运会围棋女子团体赛 | 2023 | 冠军 |\n| 崔精 | 韩国 | 1996 | 2010 | 第6届吴清源杯世界女子围棋赛 | 2024 | 四强 |\n| 崔精 | 韩国 | 1996 | 2010 | 第7届吴清源杯世界女子围棋赛 | 2024 | 冠军 |\n| 於之莹 | 中国 | 1997 | 2010 | 第2届吴清源杯世界女子围棋赛 | 2020 | 亚军 |\n| 於之莹 | 中国 | 1997 | 2010 | 第9届穹窿山兵圣杯世界女子围棋锦标赛 | 2020 | 亚军 |\n| 於之莹 | 中国 | 1997 | 2010 | 第3届吴清源杯世界女子围棋赛 | 2021 | 四强 |\n| 於之莹 | 中国 | 1997 | 2010 | 第4届吴清源杯世界女子围棋赛 | 2022 | 四强 |\n| 於之莹 | 中国 | 1997 | 2010 | 杭州第19届亚运会围棋女子团体赛 | 2023 | 亚军 |\n| 於之莹 | 中国 | 1997 | 2010 | 第6届吴清源杯世界女子围棋赛 | 2024 | 四强 |\n| 周泓余 | 中国 | 2002 | 2015 | 第2届吴清源杯世界女子围棋赛 | 2020 | 冠军 |\n| 周泓余 | 中国 | 2002 | 2015 | 第3届吴清源杯世界女子围棋赛 | 2021 | 四强 |\n| 周泓余 | 中国 | 2002 | 2015 | 杭州第19届亚运会围棋女子团体赛 | 2023 | 亚军 |\n| 吴侑珍 | 韩国 | 1998 | 2012 | 第2届吴清源杯世界女子围棋赛 | 2020 | 亚军 |\n| 吴侑珍 | 韩国 | 1998 | 2012 | 第3届吴清源杯世界女子围棋赛 | 2021 | 四强 |\n| 吴侑珍 | 韩国 | 1998 | 2012 | 第4届吴清源杯世界女子围棋赛 | 2022 | 四强 |\n| 吴侑珍 | 韩国 | 1998 | 2012 | 杭州第19届亚运会围棋女子团体赛 | 2023 | 冠军 |\n| 藤泽里菜 | 日本 | 1998 | 2010 | 第2届吴清源杯世界女子围棋赛 | 2020 | 四强 |\n| 藤泽里菜 | 日本 | 1998 | 2010 | 第3届吴清源杯世界女子围棋赛 | 2021 | 四强 |\n| 藤泽里菜 | 日本 | 1998 | 2010 | 杭州第19届亚运会围棋女子团体赛 | 2023 | 季军 |\n| 藤泽里菜 | 日本 | 1998 | 2010 | 第6届吴清源杯世界女子围棋赛 | 2024 | 四强 |\n```",
+  "rank_score": 2.3495,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_3",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a25f0e63"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "614eb112"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "eabbe549"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b3db7c0c"
+    },
+    {
+      "src": "AssistantAgent_3",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cc07cce4"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a59387f9"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781034711.790694,
+          1781034711.850694
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "AssistantAgent_3",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 7
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8571428571428571,
+    "fan_in": 0.8571428571428571,
+    "fan_out": 0.8571428571428571,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8244
+}

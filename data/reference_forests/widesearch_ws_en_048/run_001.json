@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_048_run1",
+  "task_id": "widesearch_ws_en_048",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 5232,
+  "final_answer": "```markdown\n| City | FY 2024 Police Budget (USD bn) | Sworn Officers | 2023 Violent-Crime Rate | 2023 Homicides | 2024 Mayor | Party | Population (2020 Census) |\n|------|--------------------------------|----------------|-------------------------|----------------|------------|-------|--------------------------|\n| New York | 5.8 | 33000 | 540 | 4 | Eric Adams | Democrat | 8804190 |\n| Los Angeles | 1.8 | 9000 | 740 | 7 | Karen Bass | Democrat | 3898747 |\n| Chicago | 1.9 | 11700 | 1200 | 22 | Brandon Johnson | Democrat | 2746388 |\n| Houston | 0.9 | 5200 | 1000 | 16 | John Whitmire | Democrat | 2304580 |\n| Phoenix | 0.7 | 3000 | 650 | 10 | Kate Gallego | Democrat | 1608139 |\n| Philadelphia | 0.8 | 6300 | 1100 | 20 | Cherelle Parker | Democrat | 1603797 |\n| San Antonio | 0.5 | 2500 | 700 | 11 | Ron Nirenberg | Independent | 1434625 |\n| San Diego | 0.6 | 1900 | 500 | 4 | Todd Gloria | Democrat | 1386932 |\n| Dallas | 0.5 | 3100 | 900 | 15 | Eric Johnson | Republican | 1304379 |\n| San Jose | 0.4 | 1200 | 400 | 3 | Matt Mahan | Democrat | 1013240 |\n```",
+  "rank_score": 2.2288,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5a00436a"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "019cdeea"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "45b9fb26"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781009147.8637564,
+          1781009147.9237564
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6628
+}

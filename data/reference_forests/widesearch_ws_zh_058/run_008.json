@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_zh_058_run8",
+  "task_id": "widesearch_ws_zh_058",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2770,
+  "final_answer": "```markdown\n| 列入年份 | 世界遗产名称 | 所在省份（直辖市/自治区） | 遗产类别 |\n| :--- | :--- | :--- | :--- |\n| 1992 | 武陵源风景名胜区 | 湖南省 | 自然遗产 |\n| 1992 | 九寨沟风景名胜区 | 四川省 | 自然遗产 |\n| 1992 | 黄龙风景名胜区 | 四川省 | 自然遗产 |\n| 2003 | 云南三江并流保护区 | 云南省 | 自然遗产 |\n| 2006 | 四川大熊猫栖息地 | 四川省 | 自然遗产 |\n| 2007 | 中国南方喀斯特（第一期） | 云南省、贵州省、重庆市、广西壮族自治区 | 自然遗产 |\n| 2014 | 中国南方喀斯特（第二期） | 广西壮族自治区、重庆市、贵州省、云南省 | 自然遗产 |\n| 2008 | 三清山国家公园 | 江西省 | 自然遗产 |\n| 2010 | 中国丹霞（赤水） | 贵州省 | 自然遗产 |\n| 2010 | 中国丹霞（泰宁） | 福建省 | 自然遗产 |\n| 2010 | 中国丹霞（崀山） | 湖南省 | 自然遗产 |\n| 2010 | 中国丹霞（丹霞山） | 广东省 | 自然遗产 |\n| 2010 | 中国丹霞（龙虎山） | 江西省 | 自然遗产 |\n| 2010 | 中国丹霞（江郎山） | 浙江省 | 自然遗产 |\n| 2012 | 澄江化石遗址 | 云南省 | 自然遗产 |\n| 2013 | 新疆天山 | 新疆维吾尔自治区 | 自然遗产 |\n| 2016 | 湖北神农架 | 湖北省 | 自然遗产 |\n| 2017 | 青海可可西里 | 青海省 | 自然遗产 |\n| 2018 | 梵净山 | 贵州省 | 自然遗产 |\n| 2019 | 中国黄（渤）海候鸟栖息地（第一期） | 江苏省 | 自然遗产 |\n| 2021 | 中国黄（渤）海候鸟栖息地（第二期） | 上海市、山东省、辽宁省、河北省、天津市 | 自然遗产 |\n| 2024 | 中国黄（渤）海候鸟栖息地（第三期） | 浙江省、福建省、广东省、广西壮族自治区、海南省 | 自然遗产 |\n| 2024 | 巴丹吉林沙漠-沙山湖泊群 | 内蒙古自治区 | 自然遗产 |\n| 1987 | 泰山 | 山东省 | 自然与文化混合遗产 |\n| 1990 | 黄山 | 安徽省 | 自然与文化混合遗产 |\n| 1996 | 峨眉山—乐山大佛 | 四川省 | 自然与文化混合遗产 |\n| 1999 | 武夷山 | 福建省 | 自然与文化混合遗产 |\n| 2023 | 普洱景迈山古茶林文化景观 | 云南省 | 自然与文化混合遗产 |\n```",
+  "rank_score": 2.4213,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 5,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "776d4ec4"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a541461a"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4d13e915"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0cb83d15"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3b3622ef"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6cbc6610"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "88648928"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2db1b714"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781041776.1085567,
+          1781041776.1885567
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6,
+    "fan_in": 1.6,
+    "fan_out": 1.6,
+    "redundancy": 0.006192010000093506,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7936
+}

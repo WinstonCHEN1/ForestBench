@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_095_run6",
+  "task_id": "widesearch_ws_en_095",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1970,
+  "final_answer": "```markdown\n| Drama Title | Premiere Date | Director | Number of Episodes | Awards |\n|---|---|---|---|---|\n| A Killer Paradox | 2024-02-09 | Lee Chang-hee | 8 | / |\n| The 8 Show | 2024-05-17 | Han Jae-rim | 8 | / |\n| Hierarchy | 2024-06-07 | Bae Hyun-jin | 7 | / |\n| The Whirlwind | 2024-06-28 | Kim Yong-wan | 12 | / |\n| The Atypical Family | 2024-05-04 | Jo Hyun-tak | 12 | / |\n| Blood Free | 2024-04-10 | Park Chul-hwan | 10 | / |\n| Doona! | 2024-10-18 | Lee Jung-hyo | 9 | / |\n| Mr. Plankton | 2024-11-08 | Hong Jong-chan | 10 | / |\n| When the Phone Rings | 2024-11-22 | Park Sang-woo | 12 | / |\n| Gyeongseong Creature Season 2 | 2024-09-27 | Jung Dong-yoon | 7 | / |\n| The Trauma Code: Heroes on Call | 2024-12-13 | Lee Do-yoon | 8 | / |\n| Squid Game Season 2 | 2024-12-26 | Hwang Dong-hyuk | 7 | / |\n```",
+  "rank_score": 0.504,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b28918ce"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cd3f8382"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1cc93ba5"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "080a6e52"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781022320.569068,
+          1781022320.609068
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7993
+}

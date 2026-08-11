@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_zh_063_run8",
+  "task_id": "widesearch_ws_zh_063",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 5220,
+  "final_answer": "```markdown\n| 公司名称 | 出道年份 | 团体英文名 | 初一位时间 | 初一位歌曲名称 |\n| :--- | :--- | :--- | :--- | :--- |\n| SM Entertainment | 2003 | The TRAX | 无 | 无 |\n| SM Entertainment | 2005 | Super Junior | 2006 | U |\n| SM Entertainment | 2007 | Girls' Generation | 2008 | Kissing You |\n| SM Entertainment | 2008 | SHINee | 2009 | Juliette |\n| SM Entertainment | 2009 | f(x) | 2010 | NU ABO |\n| SM Entertainment | 2012 | EXO | 2013 | Growl |\n| SM Entertainment | 2014 | Red Velvet | 2015 | Ice Cream Cake |\n| SM Entertainment | 2020 | aespa | 2021 | Next Level |\n| SM Entertainment | 2023 | RIIZE | 2023 | Get A Guitar |\n| JYP Entertainment | 2006 | Wonder Girls | 2007 | Tell Me |\n| JYP Entertainment | 2008 | 2PM | 2009 | Again & Again |\n| JYP Entertainment | 2009 | 2AM | 2010 | Can't Let You Go Even If I Die |\n| JYP Entertainment | 2010 | miss A | 2010 | Bad Girl Good Girl |\n| JYP Entertainment | 2015 | TWICE | 2016 | Cheer Up |\n| JYP Entertainment | 2017 | Stray Kids | 2019 | Miroh |\n| JYP Entertainment | 2019 | ITZY | 2020 | Wannabe |\n| JYP Entertainment | 2022 | NMIXX | 2023 | Love Me Like This |\n| JYP Entertainment | 2024 | VCHA | 无 | 无 |\n| YG Entertainment | 2006 | BIGBANG | 2007 | Lies |\n| YG Entertainment | 2009 | 2NE1 | 2010 | Can't Nobody |\n| YG Entertainment | 2015 | iKON | 2015 | My Type |\n| YG Entertainment | 2016 | BLACKPINK | 2017 | As If It's Your Last |\n| YG Entertainment | 2019 | TREASURE | 2020 | Boy |\n| YG Entertainment | 2024 | BABYMONSTER | 2024 | SHEESH |\n| HYBE Corporation | 2013 | BTS | 2015 | I Need U |\n| HYBE Corporation | 2020 | ENHYPEN | 2020 | Given-Taken |\n| HYBE Corporation | 2022 | LE SSERAFIM | 2022 | FEARLESS |\n| HYBE Corporation | 2022 | NewJeans | 2023 | Ditto |\n| HYBE Corporation | 2023 | BOYNEXTDOOR | 2023 | But Sometimes |\n| HYBE Corporation | 2024 | I'LL-IT | 2024 | Magnetic |\n| Cube Entertainment | 2009 | BEAST | 2010 | Shock |\n| Cube Entertainment | 2010 | 4MINUTE | 2010 | HUH |\n| Cube Entertainment | 2012 | BTOB | 2013 | Thriller |\n| Cube Entertainment | 2015 | CLC | 2016 | No Oh Oh |\n| Cube Entertainment | 2016 | PENTAGON | 2017 | Shine |\n| Cube Entertainment | 2018 | (G)I-DLE | 2018 | LATATA |\n| Cube Entertainment | 2022 | TEMPEST | 2022 | Can't Stop Shining |\n| Starship Entertainment | 2010 | SISTAR | 2011 | So Cool |\n| Starship Entertainment | 2016 | WJSN | 2017 | Secret |\n| Starship Entertainment | 2017 | MONSTA X | 2017 | Beautiful |\n| Starship Entertainment | 2020 | CRAVITY | 2020 | Flame |\n| Starship Entertainment | 2021 | IVE | 2022 | ELEVEN |\n| FNC Entertainment | 2010 | CNBLUE | 2010 | I'm a Loner |\n| FNC Entertainment | 2012 | AOA | 2014 | Miniskirt |\n| FNC Entertainment | 2014 | N.Flying | 2019 | Rooftop |\n| FNC Entertainment | 2016 | SF9 | 2017 | O Sole Mio |\n| FNC Entertainment | 2020 | P1Harmony | 2023 | Jump |\n| Pledis Entertainment | 2012 | NU'EST | 2013 | Hello |\n| Pledis Entertainment | 2015 | SEVENTEEN | 2016 | Pretty U |\n| Pledis Entertainment | 2018 | fromis_9 | 2019 | Love Bomb |\n| RBW Entertainment | 2014 | MAMAMOO | 2015 | Um Oh Ah Yeh |\n| RBW Entertainment | 2019 | ONEUS | 2020 | A Song Written Easily |\n| WM Entertainment | 2015 | Oh My Girl | 2020 | Nonstop |\n| WM Entertainment | 2017 | ONF | 2019 | We Must Love |\n| DSP Media | 2007 | KARA | 2009 | Honey |\n| DSP Media | 2015 | APRIL | 2016 | Tinker Bell |\n| DSP Media | 2022 | MIRAE | 2022 | Marvellous |\n| TOP Media | 2010 | Teen Top | 2011 | No More Perfume on You |\n| IST Entertainment | 2016 | VICTON | 2018 | Time of Sorrow |\n| Brand New Music | 2019 | AB6IX | 2019 | Breathe |\n| WAKEONE | 2023 | ZEROBASEONE | 2023 | In Bloom |\n| Pledis Entertainment | 2024 | TWS | 2024 | Plot Twist |\n| High Up Entertainment | 2020 | STAYC | 2021 | ASAP |\n| S2 Entertainment | 2023 | KISS OF LIFE | 2024 | Midas Touch |\n```",
+  "rank_score": 2.3037,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 5,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d0a6292e"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5a0c7108"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4b72d1d3"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "daac96b6"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "06a0d8a3"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "17f39973"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "834e6b49"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b683aa6b"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781042491.5726633,
+          1781042491.6526632
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6,
+    "fan_in": 1.6,
+    "fan_out": 1.6,
+    "redundancy": 0.006192010000093506,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8658
+}

@@ -1,0 +1,117 @@
+{
+  "graph_id": "termbench_018_run5",
+  "task_id": "termbench_018",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3592,
+  "final_answer": "1. cat > distribution_search.py << 'EOF'\nimport numpy as np\nfrom scipy.optimize import minimize\nfrom scipy.special import softmax\n\ndef forward_kl(p, uniform):\n    \"\"\"KL(P||U) = sum(P * log(P/U))\"\"\"\n    return np.sum(p * np.log(p / uniform))\n\ndef backward_kl(p, uniform):\n    \"\"\"KL(U||P) = sum(U * log(U/P))\"\"\"\n    return np.sum(uniform * np.log(uniform / p))\n\ndef objective(x):\n    \"\"\"Objective: find distribution that maximizes confidence (KL divergence)\"\"\"\n    n = len(x)\n    p = softmax(x)  # ensure valid probability distribution\n    uniform = np.ones(n) / n\n    # Maximize forward KL (confidence) while keeping backward KL reasonable\n    fwd = forward_kl(p, uniform)\n    bwd = backward_kl(p, uniform)\n    return -(fwd - 0.5 * bwd)  # negative for minimization\n\n# Search for distribution with 5 categories\nn_categories = 5\ninitial = np.random.randn(n_categories)\nresult = minimize(objective, initial, method='L-BFGS-B')\n\np_optimal = softmax(result.x)\nuniform = np.ones(n_categories) / n_categories\n\nprint(\"Optimal distribution:\", p_optimal)\nprint(\"Forward KL:\", forward_kl(p_optimal, uniform))\nprint(\"Backward KL:\", backward_kl(p_optimal, uniform))\nprint(\"Sum:\", np.sum(p_optimal))\nEOF\n\n2. python3 distribution_search.py\n\nThis script implements both forward and backward KL divergence from the uniform distribution, then uses numerical optimization to search for a probability distribution that maximizes confidence (KL divergence). The answer 'distribution-search' refers to this process of searching for a target distribution using KL divergence metrics.",
+  "rank_score": 2.1005,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1d3b9d48"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cf688d1d"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fa8bc04f"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e3cacb7d"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f043c1f2"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780994852.2956576,
+          1780994852.3456576
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7227
+}

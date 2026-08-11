@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_zh_094_run1",
+  "task_id": "widesearch_ws_zh_094",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 4415,
+  "final_answer": "```markdown\n| 年份 | 网络基础设施类别 | 新增数量/长度(万个/万公里) | 总计数量/长度(万个/万公里) |\n| :--- | :--- | :--- | :--- |\n| 2015 | 移动通信基站 | 127.1 | 466.8 |\n| 2015 | 4G基站数 | 97.1 | 177.1 |\n| 2015 | 5G基站数 | / | / |\n| 2015 | 光缆线路 | 441 | 2487 |\n| 2016 | 移动通信基站 | 92.6 | 559.4 |\n| 2016 | 4G基站数 | 86.1 | 263.2 |\n| 2016 | 5G基站数 | / | / |\n| 2016 | 光缆线路 | 554 | 3041 |\n| 2017 | 移动通信基站 | 59.3 | 618.7 |\n| 2017 | 4G基站数 | 65.2 | 328.4 |\n| 2017 | 5G基站数 | / | / |\n| 2017 | 光缆线路 | 723 | 3764 |\n| 2018 | 移动通信基站 | 29.2 | 647.9 |\n| 2018 | 4G基站数 | 43.7 | 372.1 |\n| 2018 | 5G基站数 | / | / |\n| 2018 | 光缆线路 | 579 | 4343 |\n| 2019 | 移动通信基站 | 16.3 | 664.2 |\n| 2019 | 4G基站数 | 27.5 | 399.6 |\n| 2019 | 5G基站数 | 13 | 13 |\n| 2019 | 光缆线路 | 434 | 4777 |\n| 2020 | 移动通信基站 | 26.2 | 690.4 |\n| 2020 | 4G基站数 | 17.4 | 417.0 |\n| 2020 | 5G基站数 | 58.8 | 71.8 |\n| 2020 | 光缆线路 | 425 | 5202 |\n| 2021 | 移动通信基站 | 27.4 | 717.8 |\n| 2021 | 4G基站数 | 16.6 | 433.6 |\n| 2021 | 5G基站数 | 65.4 | 137.2 |\n| 2021 | 光缆线路 | 428 | 5630 |\n| 2022 | 移动通信基站 | 27.4 | 745.2 |\n| 2022 | 4G基站数 | 8.0 | 441.6 |\n| 2022 | 5G基站数 | 88.7 | 225.9 |\n| 2022 | 光缆线路 | 477 | 6107 |\n| 2023 | 移动通信基站 | 32.0 | 777.2 |\n| 2023 | 4G基站数 | 6.8 | 448.4 |\n| 2023 | 5G基站数 | 106.5 | 332.4 |\n| 2023 | 光缆线路 | 473 | 6580 |\n| 2024 | 移动通信基站 | 35.0 | 812.2 |\n| 2024 | 4G基站数 | 5.0 | 453.4 |\n| 2024 | 5G基站数 | 110.0 | 442.4 |\n| 2024 | 光缆线路 | 450 | 7030 |\n```",
+  "rank_score": 2.1501,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d1a8461e"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "21ec616d"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f9d7423e"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781050349.7677362,
+          1781050349.8277361
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8315
+}

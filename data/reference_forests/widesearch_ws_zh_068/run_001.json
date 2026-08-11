@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_zh_068_run1",
+  "task_id": "widesearch_ws_zh_068",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 9038,
+  "final_answer": "```markdown\n| 调整年份 | 调整生效日期 | 调整前的一年期LPR | 调整后的一年期LPR | 调整前的五年期LPR | 调整后的五年期LPR | 调整前的7天逆回购操作利率 | 调整后的7天逆回购操作利率 | 调整前的金融机构存款准备金率 | 调整后的金融机构存款准备金率 |\n|----------|--------------|-------------------|-------------------|-------------------|-------------------|---------------------------|---------------------------|-----------------------------|-----------------------------|\n| 2020 | 2020-01-06 | NA | NA | NA | NA | NA | NA | 13.00% | 12.50% |\n| 2020 | 2020-02-20 | 4.15% | 4.05% | 4.80% | 4.75% | NA | NA | NA | NA |\n| 2020 | 2020-03-30 | NA | NA | NA | NA | 2.40% | 2.20% | NA | NA |\n| 2020 | 2020-04-15 | NA | NA | NA | NA | NA | NA | 12.50% | 11.50% |\n| 2020 | 2020-04-20 | 4.05% | 3.85% | 4.75% | 4.65% | NA | NA | NA | NA |\n| 2020 | 2020-05-15 | NA | NA | NA | NA | NA | NA | 11.50% | 11.00% |\n| 2021 | 2021-07-15 | NA | NA | NA | NA | NA | NA | 11.00% | 10.50% |\n| 2021 | 2021-12-15 | NA | NA | NA | NA | NA | NA | 10.50% | 10.00% |\n| 2021 | 2021-12-20 | 3.85% | 3.80% | 4.65% | 4.65% | NA | NA | NA | NA |\n| 2022 | 2022-01-17 | NA | NA | NA | NA | 2.20% | 2.10% | NA | NA |\n| 2022 | 2022-01-20 | 3.80% | 3.70% | 4.65% | 4.60% | NA | NA | NA | NA |\n| 2022 | 2022-04-25 | NA | NA | NA | NA | NA | NA | 10.00% | 9.50% |\n| 2022 | 2022-05-20 | 3.70% | 3.70% | 4.60% | 4.45% | NA | NA | NA | NA |\n| 2022 | 2022-08-15 | NA | NA | NA | NA | 2.10% | 2.00% | NA | NA |\n| 2022 | 2022-08-22 | 3.70% | 3.65% | 4.45% | 4.30% | NA | NA | NA | NA |\n| 2022 | 2022-12-05 | NA | NA | NA | NA | NA | NA | 9.50% | 9.00% |\n| 2023 | 2023-06-13 | NA | NA | NA | NA | 2.00% | 1.90% | NA | NA |\n| 2023 | 2023-06-20 | 3.65% | 3.55% | 4.30% | 4.20% | NA | NA | NA | NA |\n| 2023 | 2023-08-15 | NA | NA | NA | NA | 1.90% | 1.80% | NA | NA |\n| 2023 | 2023-08-21 | 3.55% | 3.45% | 4.20% | 4.20% | NA | NA | NA | NA |\n| 2023 | 2023-09-15 | NA | NA | NA | NA | NA | NA | 9.00% | 8.50% |\n| 2024 | 2024-02-05 | NA | NA | NA | NA | NA | NA | 8.50% | 8.00% |\n| 2024 | 2024-02-20 | 3.45% | 3.45% | 4.20% | 3.95% | NA | NA | NA | NA |\n| 2024 | 2024-07-22 | NA | NA | NA | NA | 1.80% | 1.70% | NA | NA |\n| 2024 | 2024-07-22 | 3.45% | 3.35% | 3.95% | 3.85% | NA | NA | NA | NA |\n| 2024 | 2024-09-27 | NA | NA | NA | NA | 1.70% | 1.50% | NA | NA |\n| 2024 | 2024-09-27 | NA | NA | NA | NA | NA | NA | 8.00% | 7.50% |\n| 2024 | 2024-10-21 | 3.35% | 3.10% | 3.85% | 3.60% | NA | NA | NA | NA |\n| 2025 | 2025-01-06 | NA | NA | NA | NA | NA | NA | 7.50% | 7.00% |\n| 2025 | 2025-03-20 | 3.10% | 3.00% | 3.60% | 3.50% | NA | NA | NA | NA |\n| 2025 | 2025-04-21 | NA | NA | NA | NA | 1.70% | 1.60% | NA | NA |\n```",
+  "rank_score": 2.144,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f94cc9f7"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "50bb7453"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "50e5ab5a"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b911f911"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781043910.341621,
+          1781043910.4216208
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8884
+}

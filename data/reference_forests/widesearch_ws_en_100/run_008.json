@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_en_100_run8",
+  "task_id": "widesearch_ws_en_100",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 7486,
+  "final_answer": "```markdown\n| Name | Position | Tenure Start Date | Tenure End Date | Nominating President | President’s Party | Ideological Leaning | Previous Position |\n|------|----------|------------------|----------------|----------------------|-------------------|---------------------|------------------|\n| Warren E. Burger | Chief Justice | 1969-06-23 | 1986-09-26 | Richard Nixon | Republican | Conservative | Judge, U.S. Court of Appeals for the District of Columbia Circuit |\n| Harry A. Blackmun | Associate Justice | 1970-06-09 | 1994-08-03 | Richard Nixon | Republican | Conservative (later Liberal) | Judge, U.S. Court of Appeals for the Eighth Circuit |\n| Lewis F. Powell Jr. | Associate Justice | 1972-01-07 | 1987-06-26 | Richard Nixon | Republican | Conservative | President, American Bar Association; private practice |\n| William H. Rehnquist | Associate Justice | 1972-01-07 | 1986-09-26 | Richard Nixon | Republican | Conservative | Assistant Attorney General, Office of Legal Counsel |\n| William H. Rehnquist | Chief Justice | 1986-09-26 | 2005-09-03 | Ronald Reagan | Republican | Conservative | Associate Justice, U.S. Supreme Court |\n| John Paul Stevens | Associate Justice | 1975-12-19 | 2010-06-29 | Gerald Ford | Republican | Liberal | Judge, U.S. Court of Appeals for the Seventh Circuit |\n| Sandra Day O'Connor | Associate Justice | 1981-09-25 | 2006-01-31 | Ronald Reagan | Republican | Conservative | Judge, Arizona Court of Appeals |\n| Antonin Scalia | Associate Justice | 1986-09-26 | 2016-02-13 | Ronald Reagan | Republican | Conservative | Judge, U.S. Court of Appeals for the District of Columbia Circuit |\n| Anthony M. Kennedy | Associate Justice | 1988-02-18 | 2018-07-31 | Ronald Reagan | Republican | Conservative | Judge, U.S. Court of Appeals for the Ninth Circuit |\n| David H. Souter | Associate Justice | 1990-10-09 | 2009-06-29 | George H.W. Bush | Republican | Liberal | Judge, U.S. Court of Appeals for the First Circuit |\n| Clarence Thomas | Associate Justice | 1991-10-23 | NA | George H.W. Bush | Republican | Conservative | Judge, U.S. Court of Appeals for the District of Columbia Circuit |\n| Ruth Bader Ginsburg | Associate Justice | 1993-08-10 | 2020-09-18 | Bill Clinton | Democratic | Liberal | Judge, U.S. Court of Appeals for the District of Columbia Circuit |\n| Stephen G. Breyer | Associate Justice | 1994-08-03 | 2022-06-30 | Bill Clinton | Democratic | Liberal | Chief Judge, U.S. Court of Appeals for the First Circuit |\n| John G. Roberts Jr. | Chief Justice | 2005-09-29 | NA | George W. Bush | Republican | Conservative | Judge, U.S. Court of Appeals for the District of Columbia Circuit |\n| Samuel A. Alito Jr. | Associate Justice | 2006-01-31 | NA | George W. Bush | Republican | Conservative | Judge, U.S. Court of Appeals for the Third Circuit |\n| Sonia Sotomayor | Associate Justice | 2009-08-08 | NA | Barack Obama | Democratic | Liberal | Judge, U.S. Court of Appeals for the Second Circuit |\n| Elena Kagan | Associate Justice | 2010-08-07 | NA | Barack Obama | Democratic | Liberal | Solicitor General of the United States |\n| Neil M. Gorsuch | Associate Justice | 2017-04-10 | NA | Donald Trump | Republican | Conservative | Judge, U.S. Court of Appeals for the Tenth Circuit |\n| Brett M. Kavanaugh | Associate Justice | 2018-10-06 | NA | Donald Trump | Republican | Conservative | Judge, U.S. Court of Appeals for the District of Columbia Circuit |\n| Amy Coney Barrett | Associate Justice | 2020-10-27 | NA | Donald Trump | Republican | Conservative | Judge, U.S. Court of Appeals for the Seventh Circuit |\n| Ketanji Brown Jackson | Associate Justice | 2022-06-30 | NA | Joe Biden | Democratic | Liberal | Judge, U.S. Court of Appeals for the District of Columbia Circuit |\n```",
+  "rank_score": 0.3058,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 6,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "35ac33d8"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "83adfe9c"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "81b1d72d"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f638c5e5"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c33c2cd0"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7fc93212"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "af5625c8"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_D",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "67c2a007"
+    },
+    {
+      "src": "Expert_D",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "06ccbbeb"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ce5c0af3"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781025797.8636088,
+          1781025797.9636087
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "Expert_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6666666666666667,
+    "fan_in": 1.6666666666666667,
+    "fan_out": 1.6666666666666667,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.448
+}

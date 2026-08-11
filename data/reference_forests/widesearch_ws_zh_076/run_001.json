@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_zh_076_run1",
+  "task_id": "widesearch_ws_zh_076",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 4831,
+  "final_answer": "```markdown\n| 企业名称 | 财年 | 营业收入（元） | 归属于上市公司股东的净利润（元） | 基本每股收益（元/股） | 加权平均净资产收益率（%） |\n| --- | --- | --- | --- | --- | --- |\n| 比亚迪 | 2011 | 48,853,417,000 | 1,385,347,000 | 0.60 | 8.74 |\n| 比亚迪 | 2012 | 46,853,774,000 | 813,748,000 | 0.35 | 5.13 |\n| 比亚迪 | 2013 | 52,863,284,000 | 2,061,466,000 | 0.88 | 12.38 |\n| 比亚迪 | 2014 | 58,195,880,000 | 4,337,637,000 | 1.85 | 22.65 |\n| 上汽集团 | 2011 | 434,804,398,000 | 20,261,624,000 | 2.20 | 19.56 |\n| 上汽集团 | 2012 | 480,979,720,000 | 20,751,846,000 | 2.25 | 17.91 |\n| 上汽集团 | 2013 | 565,807,013,000 | 24,835,753,000 | 2.70 | 18.62 |\n| 上汽集团 | 2014 | 630,001,180,000 | 27,973,417,000 | 3.04 | 18.31 |\n| 长城汽车 | 2011 | 30,089,114,000 | 3,425,852,000 | 1.13 | 25.76 |\n| 长城汽车 | 2012 | 43,160,014,000 | 5,682,035,000 | 1.87 | 29.85 |\n| 长城汽车 | 2013 | 56,784,244,000 | 8,223,517,000 | 2.70 | 32.73 |\n| 长城汽车 | 2014 | 62,590,021,000 | 8,041,687,000 | 2.64 | 25.60 |\n```",
+  "rank_score": 2.1441,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "aa2fec71"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "31c82025"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0e573dc4"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "418495f1"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781046105.004201,
+          1781046105.0842009
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8945
+}

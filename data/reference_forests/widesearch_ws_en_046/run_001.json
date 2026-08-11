@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_046_run1",
+  "task_id": "widesearch_ws_en_046",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 10833,
+  "final_answer": "```markdown\n| Year | Event | Event Venue | Roster of Female Competitors | Final Position |\n|------|-------|-------------|------------------------------|----------------|\n| 2005 | Montreux Volley Masters | Switzerland | Logan Tom, Ogonna Nnamani, Tayyiba Haneef-Park, Heather Bown, Danielle Scott-Arruda, Robyn Ah Mow-Santos, Stacy Sykora, Lindsey Berg, Sarah Noriega, Therese Crawford, Elisabeth Bachman, Jennifer Joines | Silver Medal |\n| 2005 | FIVB Volleyball Women's World Grand Champions Cup | Japan | Logan Tom, Ogonna Nnamani, Tayyiba Haneef-Park, Heather Bown, Danielle Scott-Arruda, Robyn Ah Mow-Santos, Stacy Sykora, Lindsey Berg, Sarah Noriega, Therese Crawford, Elisabeth Bachman, Jennifer Joines | Silver Medal |\n| 2005 | FIVB Volleyball World Grand Prix | Japan | Logan Tom, Ogonna Nnamani, Tayyiba Haneef-Park, Heather Bown, Danielle Scott-Arruda, Robyn Ah Mow-Santos, Stacy Sykora, Lindsey Berg, Sarah Noriega, Therese Crawford, Elisabeth Bachman, Jennifer Joines | Gold Medal |\n| 2006 | Montreux Volley Masters | Switzerland | Logan Tom, Ogonna Nnamani, Tayyiba Haneef-Park, Heather Bown, Danielle Scott-Arruda, Robyn Ah Mow-Santos, Stacy Sykora, Lindsey Berg, Sarah Noriega, Therese Crawford, Elisabeth Bachman, Jennifer Joines | Bronze Medal |\n| 2006 | FIVB Volleyball Women's World Championship | Japan | Robyn Ah Mow, Lindsey Berg, Heather Bown, Tayyiba Haneef-Park, Jennifer Joines, Sarah Noriega, Ogonna Nnamani, Danielle Scott, Stacy Sykora, Cassandra Busse, Therese Crawford, Nancy Metcalf | 9th Place |\n| 2006 | FIVB Volleyball World Grand Prix | Italy | Logan Tom, Ogonna Nnamani, Tayyiba Haneef-Park, Heather Bown, Danielle Scott-Arruda, Robyn Ah Mow-Santos, Stacy Sykora, Lindsey Berg, Sarah Noriega, Therese Crawford, Elisabeth Bachman, Jennifer Joines | 7th Place |\n| 2007 | Montreux Volley Masters | Switzerland | Logan Tom, Ogonna Nnamani, Kim Glass, Heather Bown, Danielle Scott-Arruda, Robyn Ah Mow-Santos, Stacy Sykora, Tayyiba Haneef-Park, Lindsey Berg, Jennifer Joines, Cynthia Barboza, Nancy Metcalf | Gold Medal |\n| 2007 | FIVB Volleyball Women's World Cup | Japan | Logan Tom, Ogonna Nnamani, Kim Glass, Heather Bown, Danielle Scott-Arruda, Robyn Ah Mow-Santos, Stacy Sykora, Tayyiba Haneef-Park, Lindsey Berg, Jennifer Joines, Cynthia Barboza, Nancy Metcalf | Bronze Medal |\n| 2007 | FIVB Volleyball World Grand Prix | China | Robyn Ah Mow, Lindsey Berg, Heather Bown, Tayyiba Haneef-Park, Jennifer Joines, Sarah Noriega, Ogonna Nnamani, Danielle Scott, Stacy Sykora, Cassandra Busse, Nancy Metcalf, Kim Glass | 8th Place |\n| 2008 | FIVB Volleyball World Grand Prix | Japan | Logan Tom, Kim Glass, Tayyiba Haneef-Park, Ogonna Nnamani, Heather Bown, Jennifer Tamas, Danielle Scott-Arruda, Lindsey Berg, Robyn Ah Mow-Santos, Stacy Sykora, Nicole Davis, Cassie Busse | 4th Place |\n| 2008 | Olympic Games | China (Beijing) | Logan Tom, Kim Glass, Tayyiba Haneef-Park, Ogonna Nnamani, Heather Bown, Jennifer Tamas, Danielle Scott-Arruda, Lindsey Berg, Robyn Ah Mow-Santos, Stacy Sykora, Nicole Davis, Cassie Busse | Silver Medal |\n```",
+  "rank_score": 0.15,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8912d316"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1ac900c3"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "92f1bb74"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781011215.4796581,
+          1781011215.539658
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6556
+}

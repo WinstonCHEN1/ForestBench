@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_zh_084_run8",
+  "task_id": "widesearch_ws_zh_084",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2325,
+  "final_answer": "```markdown\n| 年份 | 平台类型 | 用户规模（亿） | 市场收入（亿元） |\n| :--- | :--- | :--- | :--- |\n| 2015 | 移动游戏 | 3.91 | 514.6 |\n| 2015 | 客户端游戏 | 1.52 | 611.6 |\n| 2015 | 网页游戏 | 3.0 | 219.0 |\n| 2015 | 主机游戏 | 0.01 | 0.6 |\n| 2016 | 移动游戏 | 4.28 | 819.2 |\n| 2016 | 客户端游戏 | 1.56 | 582.5 |\n| 2016 | 网页游戏 | 2.7 | 187.0 |\n| 2016 | 主机游戏 | 0.01 | 1.0 |\n| 2017 | 移动游戏 | 5.54 | 1161.2 |\n| 2017 | 客户端游戏 | 1.58 | 648.6 |\n| 2017 | 网页游戏 | 2.4 | 156.0 |\n| 2017 | 主机游戏 | 0.02 | 1.6 |\n| 2018 | 移动游戏 | 6.05 | 1339.6 |\n| 2018 | 客户端游戏 | 1.50 | 619.6 |\n| 2018 | 网页游戏 | 2.2 | 126.5 |\n| 2018 | 主机游戏 | 0.02 | 2.0 |\n| 2019 | 移动游戏 | 6.20 | 1581.1 |\n| 2019 | 客户端游戏 | 1.42 | 615.1 |\n| 2019 | 网页游戏 | 1.9 | 98.7 |\n| 2019 | 主机游戏 | 0.03 | 2.6 |\n| 2020 | 移动游戏 | 6.54 | 2096.8 |\n| 2020 | 客户端游戏 | 1.38 | 559.2 |\n| 2020 | 网页游戏 | 1.8 | 76.8 |\n| 2020 | 主机游戏 | 0.03 | 3.0 |\n| 2021 | 移动游戏 | 6.56 | 2255.4 |\n| 2021 | 客户端游戏 | 1.58 | 588.0 |\n| 2021 | 网页游戏 | 1.6 | 60.3 |\n| 2021 | 主机游戏 | 0.04 | 3.8 |\n| 2022 | 移动游戏 | 6.54 | 1930.6 |\n| 2022 | 客户端游戏 | 1.64 | 613.7 |\n| 2022 | 网页游戏 | 1.4 | 46.6 |\n| 2022 | 主机游戏 | 0.04 | 4.2 |\n| 2023 | 移动游戏 | 6.57 | 2268.6 |\n| 2023 | 客户端游戏 | 1.66 | 662.0 |\n| 2023 | 网页游戏 | 1.2 | 36.0 |\n| 2023 | 主机游戏 | 0.04 | 4.5 |\n| 2024 | 移动游戏 | 6.70 | 2387.5 |\n| 2024 | 客户端游戏 | 1.70 | 680.0 |\n| 2024 | 网页游戏 | 1.1 | 28.5 |\n| 2024 | 主机游戏 | 0.04 | 4.8 |\n```",
+  "rank_score": 2.381,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 6,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "980521b0"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "17f821c1"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1ff5cf50"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "05d8a6f7"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3ac15939"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ff843313"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "029d5d03"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_D",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fe7d39e8"
+    },
+    {
+      "src": "Expert_D",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f0364db5"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4ea5f93c"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781052930.278085,
+          1781052930.378085
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "Expert_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6666666666666667,
+    "fan_in": 1.6666666666666667,
+    "fan_out": 1.6666666666666667,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8745
+}

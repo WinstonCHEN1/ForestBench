@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_zh_099_run8",
+  "task_id": "widesearch_ws_zh_099",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3119,
+  "final_answer": "```markdown\n| 景区名称 | 所在城市 | 旺季成人全价门票价格 | 是否属于世界文化和自然遗产 |\n| :--- | :--- | :--- | :--- |\n| 承德避暑山庄及周围寺庙景区 | 承德市 | 130 | 是 |\n| 山海关景区 | 秦皇岛市 | 40 | 否 |\n| 清东陵景区 | 唐山市 | 108 | 是 |\n| 野三坡景区 | 保定市 | 100 | 否 |\n| 白洋淀景区 | 保定市 | 40 | 否 |\n| 西柏坡景区 | 石家庄市 | 0 | 否 |\n| 白石山景区 | 保定市 | 135 | 否 |\n| 天津古文化街旅游区 | 天津市 | 0 | 否 |\n| 盘山风景名胜区 | 天津市 | 78 | 否 |\n| 天下第一关景区 | 秦皇岛市 | 40 | 否 |\n| 南湖·开滦旅游景区 | 唐山市 | 0 | 否 |\n```",
+  "rank_score": 2.4055,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4a9c3ded"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5dbd34c5"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "65c391ff"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "80c3dcf8"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "332b2fc8"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9e00fe79"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781052392.8117115,
+          1781052392.8717115
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.5,
+    "fan_in": 1.5,
+    "fan_out": 1.5,
+    "redundancy": 0.1428571428571429,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8921
+}

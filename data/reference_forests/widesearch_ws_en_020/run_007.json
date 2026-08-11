@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_en_020_run7",
+  "task_id": "widesearch_ws_en_020",
+  "run_idx": 7,
+  "system": "metagpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 8973,
+  "final_answer": "```markdown\n| Country | Name of the Heritage Site | Type of Heritage | Location | Area | Year of Recognition |\n|---------|---------------------------|------------------|----------|------|---------------------|\n| Canada | L’Anse aux Meadows National Historic Site | Cultural | Newfoundland and Labrador (St. Anthony) | NA | 1978 |\n| Canada | Nahanni National Park | Natural | Northwest Territories (Fort Simpson) | 476560 | 1978 |\n| Canada | Dinosaur Provincial Park | Natural | Alberta (Brooks) | 7493 | 1979 |\n| Canada | Kluane / Wrangell-St. Elias / Glacier Bay / Tatshenshini-Alsek | Natural | Yukon (Haines Junction) | 9839121 | 1979 |\n| Canada | Head-Smashed-In Buffalo Jump | Cultural | Alberta (Fort Macleod) | 737 | 1981 |\n| Canada | SGang Gwaay | Cultural | British Columbia (Skidegate) | 710 | 1981 |\n| Canada | Wood Buffalo National Park | Natural | Alberta (Fort Smith) | 4480700 | 1983 |\n| Canada | Canadian Rocky Mountain Parks | Natural | Alberta/British Columbia (Banff) | 2306884 | 1984 |\n| Canada | Historic District of Old Québec | Cultural | Quebec (Quebec City) | 135 | 1985 |\n| Canada | Gros Morne National Park | Natural | Newfoundland and Labrador (Rocky Harbour) | 180500 | 1987 |\n| Canada | Old Town Lunenburg | Cultural | Nova Scotia (Lunenburg) | 40 | 1995 |\n| Canada | Waterton Glacier International Peace Park | Natural | Alberta (Waterton Park) | 457614 | 1995 |\n| Canada | Miguasha National Park | Natural | Quebec (Nouvelle) | 87 | 1999 |\n| Canada | Rideau Canal | Cultural | Ontario (Ottawa) | 21427 | 2007 |\n| Canada | Joggins Fossil Cliffs | Natural | Nova Scotia (Joggins) | 689 | 2008 |\n| Canada | Landscape of Grand Pré | Cultural | Nova Scotia (Grand Pré) | 1323 | 2012 |\n| Canada | Red Bay Basque Whaling Station | Cultural | Newfoundland and Labrador (Red Bay) | 3500 | 2013 |\n| Canada | Mistaken Point | Natural | Newfoundland and Labrador (Portugal Cove South) | 5700 | 2016 |\n| Canada | Pimachiowin Aki | Mixed | Manitoba/Ontario (Poplar River) | 2904000 | 2018 |\n| Canada | Writing-on-Stone / Áísínai’pi | Cultural | Alberta (Milk River) | 1106 | 2019 |\n| Canada | Anticosti | Natural | Quebec (Anticosti Island) | 18240 | 2023 |\n| Mexico | Sian Ka’an | Natural | Quintana Roo (Tulum) | 528000 | 1987 |\n| Mexico | Pre-Hispanic City of Teotihuacan | Cultural | State of Mexico (Teotihuacán) | 3381 | 1987 |\n| Mexico | Historic Centre of Mexico City and Xochimilco | Cultural | Mexico City (Mexico City) | 3010 | 1987 |\n| Mexico | Historic Centre of Oaxaca and Archaeological Site of Monte Albán | Cultural | Oaxaca (Oaxaca City) | 375 | 1987 |\n| Mexico | Historic Centre of Puebla | Cultural | Puebla (Puebla City) | 690 | 1987 |\n| Mexico | Pre-Hispanic City of Chichen-Itza | Cultural | Yucatán (Chichen Itza) | 1200 | 1988 |\n| Mexico | El Tajín, Pre-Hispanic City | Cultural | Veracruz (Papantla) | 1221 | 1992 |\n| Mexico | Whale Sanctuary of El Vizcaino | Natural | Baja California Sur (San Ignacio) | 3695000 | 1993 |\n| Mexico | Earliest 16th-Century Monasteries on the Slopes of Popocatepetl | Cultural | Morelos/Puebla (Various) | 1200 | 1994 |\n| Mexico | Historic Monuments Zone of Querétaro | Cultural | Querétaro (Querétaro City) | 40 | 1996 |\n| Mexico | Pre-Hispanic Town of Uxmal | Cultural | Yucatán (Uxmal) | 1500 | 1996 |\n| Mexico | Hospicio Cabañas, Guadalajara | Cultural | Jalisco (Guadalajara) | 2 | 1997 |\n| Mexico | Archaeological Zone of Paquimé, Casas Grandes | Cultural | Chihuahua (Casas Grandes) | 147 | 1998 |\n| Mexico | Historic Monuments Zone of Tlacotalpan | Cultural | Veracruz (Tlacotalpan) | 75 | 1998 |\n| Mexico | Archaeological Monuments Zone of Xochicalco | Cultural | Morelos (Cuernavaca) | 708 | 1999 |\n| Mexico | Historic Fortified Town of Campeche | Cultural | Campeche (Campeche City) | 181 | 1999 |\n| Mexico | Ancient Maya City of Calakmul, Campeche | Mixed | Campeche (Calakmul) | 331397 | 2002 |\n| Mexico | Franciscan Missions in the Sierra Gorda of Querétaro | Cultural | Querétaro (Jalpan) | 104 | 2003 |\n| Mexico | Luis Barragán House and Studio | Cultural | Mexico City (Mexico City) | 1 | 2004 |\n| Mexico | Islands and Protected Areas of the Gulf of California | Natural | Baja California/Sonora (Various) | 688558 | 2005 |\n| Mexico | Agave Landscape and Ancient Industrial Facilities of Tequila | Cultural | Jalisco (Tequila) | 34658 | 2006 |\n| Mexico | Central University City Campus of the Universidad Nacional Autónoma de México (UNAM) | Cultural | Mexico City (Mexico City) | 177 | 2007 |\n| Mexico | Monarch Butterfly Biosphere Reserve | Natural | Michoacán/State of Mexico (Angangueo) | 13552 | 2008 |\n| Mexico | Protective Town of San Miguel and the Sanctuary of Jesús Nazareno de Atotonilco | Cultural | Guanajuato (San Miguel de Allende) | 47 | 2008 |\n| Mexico | Camino Real de Tierra Adentro | Cultural | Various (Mexico City) | 1400 | 2010 |\n| Mexico | Prehistoric Caves of Yagul and Mitla in the Central Valley of Oaxaca | Cultural | Oaxaca (Tlacolula) | 1515 | 2010 |\n| Mexico | El Pinacate and Gran Desierto de Altar Biosphere Reserve | Natural | Sonora (Puerto Peñasco) | 714566 | 2013 |\n| Mexico | Aqueduct of Padre Tembleque Hydraulic System | Cultural | Hidalgo/State of Mexico (Zempoala) | 6540 | 2015 |\n| Mexico | Archipiélago de Revillagigedo | Natural | Colima (Manzanillo) | 14808780 | 2016 |\n| Mexico | Tehuacán-Cuicatlán Valley: originary habitat of Mesoamerica | Mixed | Puebla/Oaxaca (Tehuacán) | 145255 | 2018 |\n| United States | Mesa Verde National Park | Cultural | Colorado (Cortez) | 21043 | 1978 |\n| United States | Yellowstone National Park | Natural | Wyoming/Idaho/Montana (Yellowstone) | 898349 | 1978 |\n| United States | Grand Canyon National Park | Natural | Arizona (Grand Canyon Village) | 492609 | 1979 |\n| United States | Everglades National Park | Natural | Florida (Homestead) | 610497 | 1979 |\n| United States | Independence Hall | Cultural | Pennsylvania (Philadelphia) | 2 | 1979 |\n| United States | Kluane / Wrangell-St. Elias / Glacier Bay / Tatshenshini-Alsek | Natural | Alaska (Yakutat) | 9839121 | 1979 |\n| United States | Redwood National and State Parks | Natural | California (Crescent City) | 56262 | 1980 |\n| United States | Mammoth Cave National Park | Natural | Kentucky (Mammoth Cave) | 21380 | 1981 |\n| United States | Olympic National Park | Natural | Washington (Port Angeles) | 373383 | 1981 |\n| United States | Cahokia Mounds State Historic Site | Cultural | Illinois (Collinsville) | 890 | 1982 |\n| United States | Great Smoky Mountains National Park | Natural | Tennessee/North Carolina (Gatlinburg) | 211415 | 1983 |\n| United States | La Fortaleza and San Juan National Historic Site | Cultural | Puerto Rico (San Juan) | 33 | 1983 |\n| United States | Statue of Liberty | Cultural | New York (New York City) | 12 | 1984 |\n| United States | Yosemite National Park | Natural | California (Yosemite Valley) | 308283 | 1984 |\n| United States | Chaco Culture National Historical Park | Cultural | New Mexico (Nageezi) | 13753 | 1987 |\n| United States | Hawaii Volcanoes National Park | Natural | Hawaii (Volcano) | 130880 | 1987 |\n| United States | Monticello and the University of Virginia in Charlottesville | Cultural | Virginia (Charlottesville) | 1765 | 1987 |\n| United States | Pueblo de Taos | Cultural | New Mexico (Taos) | 19 | 1992 |\n| United States | Carlsbad Caverns National Park | Natural | New Mexico (Carlsbad) | 18926 | 1995 |\n| United States | Waterton Glacier International Peace Park | Natural | Montana (West Glacier) | 457614 | 1995 |\n| United States | Papahānaumokuākea Marine National Monument | Mixed | Hawaii (Honolulu) | 36207490 | 2010 |\n| United States | Monumental Earthworks of Poverty Point | Cultural | Louisiana (Epps) | 163 | 2014 |\n| United States | San Antonio Missions | Cultural | Texas (San Antonio) | 301 | 2015 |\n| United States | The 20th-Century Architecture of Frank Lloyd Wright | Cultural | Various (Spring Green, WI; Oak Park, IL; etc.) | 26 | 2019 |\n| United States | Hopewell Ceremonial Earthworks | Cultural | Ohio (Newark) | 320 | 2023 |\n```",
+  "rank_score": 0.3489,
+  "nodes": [
+    {
+      "agent_id": "Human",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Analyst",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Planner",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Human",
+      "dst": "Analyst",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e17a69ba"
+    },
+    {
+      "src": "Analyst",
+      "dst": "Planner",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "56f8a91a"
+    },
+    {
+      "src": "Planner",
+      "dst": "Solver",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0d7056ad"
+    },
+    {
+      "src": "Solver",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0e614260"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "Human",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7d15f1d7"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781003696.969707,
+          1781003697.049707
+        ],
+        "agents": [
+          "Analyst",
+          "Human",
+          "Planner",
+          "Reviewer",
+          "Solver"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.5918
+}

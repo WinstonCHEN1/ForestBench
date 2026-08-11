@@ -1,0 +1,65 @@
+{
+  "graph_id": "widesearch_ws_en_069_run0",
+  "task_id": "widesearch_ws_en_069",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2143,
+  "final_answer": "```markdown\n| Year | Film | Director | Lifetime Gross in Domestic Box Office (USD Billion) | Genre |\n|------|------|----------|---------------------------------------------------|-------|\n| 2020 | Bad Boys for Life | Adil El Arbi & Bilall Fallah | 0.206 | Action/Comedy |\n| 2020 | Sonic the Hedgehog | Jeff Fowler | 0.146 | Family/Adventure |\n| 2020 | Birds of Prey | Cathy Yan | 0.084 | Action/Crime |\n| 2020 | Dolittle | Stephen Gaghan | 0.077 | Fantasy/Adventure |\n| 2020 | The Invisible Man | Leigh Whannell | 0.064 | Horror/Thriller |\n| 2021 | Spider-Man: No Way Home | Jon Watts | 0.814 | Superhero/Action |\n| 2021 | Shang-Chi and the Legend of the Ten Rings | Destin Daniel Cretton | 0.224 | Superhero/Action |\n| 2021 | Venom: Let There Be Carnage | Andy Serkis | 0.213 | Superhero/Action |\n| 2021 | Black Widow | Cate Shortland | 0.183 | Superhero/Action |\n| 2021 | F9 | Justin Lin | 0.173 | Action |\n| 2022 | Top Gun: Maverick | Joseph Kosinski | 0.718 | Action/Drama |\n| 2022 | Black Panther: Wakanda Forever | Ryan Coogler | 0.453 | Superhero/Drama |\n| 2022 | Doctor Strange in the Multiverse of Madness | Sam Raimi | 0.411 | Superhero/Horror |\n| 2022 | Minions: The Rise of Gru | Kyle Balda | 0.369 | Animation/Comedy |\n| 2022 | The Batman | Matt Reeves | 0.369 | Superhero/Crime |\n| 2023 | Barbie | Greta Gerwig | 0.636 | Comedy/Fantasy |\n| 2023 | The Super Mario Bros. Movie | Aaron Horvath & Michael Jelenic | 0.574 | Animation/Adventure |\n| 2023 | Spider-Man: Across the Spider-Verse | Joaquim Dos Santos, Kemp Powers, Justin K. Thompson | 0.381 | Animation/Superhero |\n| 2023 | Guardians of the Galaxy Vol. 3 | James Gunn | 0.358 | Superhero/Sci-Fi |\n| 2023 | Oppenheimer | Christopher Nolan | 0.329 | Historical/Drama |\n| 2024 | Inside Out 2 | Kelsey Mann | 0.652 | Animation/Adventure |\n| 2024 | Deadpool & Wolverine | Shawn Levy | 0.636 | Superhero/Comedy |\n| 2024 | Despicable Me 4 | Chris Renaud | 0.361 | Animation/Comedy |\n| 2024 | Dune: Part Two | Denis Villeneuve | 0.282 | Sci-Fi/Adventure |\n| 2024 | Twisters | Lee Isaac Chung | 0.267 | Action/Disaster |\n```",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 26,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781014734.8113244,
+          1781014734.9213243
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781014734.9213243,
+          1781014735.0213244
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781014735.0213244,
+          1781014735.0613244
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 3,
+    "parallelism_factor": 0.3333333333333333
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 0.3333333333333333,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

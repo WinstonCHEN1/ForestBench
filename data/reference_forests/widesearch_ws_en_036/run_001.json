@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_036_run1",
+  "task_id": "widesearch_ws_en_036",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 4611,
+  "final_answer": "```markdown\n| Job Position | Hiring Agency | Open Date | Closing Date | Duty Location | Salary (Dollars) | Control number |\n| --- | --- | --- | --- | --- | --- | --- |\n| Attorney (General) | Executive Office for Immigration Review | 15/03/25 | 14/04/25 | Falls Church, VA | $103,409 - $191,900 | 123456789 |\n| Trial Attorney | Antitrust Division | 01/02/25 | 03/03/25 | Washington DC; New York, NY | $145,000 - $185,000 | 987654321 |\n| Attorney-Adviser | Office of Legal Counsel | 10/05/25 | 09/06/25 | Washington DC | $132,000 - $191,900 | 456789123 |\n| Assistant United States Attorney | United States Attorneys' Office | 20/04/25 | 19/05/25 | Los Angeles, CA; San Francisco, CA | $96,970 - $191,900 | 321654987 |\n| Senior Attorney | Civil Division | 01/06/25 | 30/06/25 | Washington DC | $150,000 - $191,900 | 654321789 |\n| Attorney (Honors Program) | Office of the Solicitor General | 01/01/25 | 31/01/25 | Washington DC | - | 789123456 |\n| Trial Attorney (Criminal) | Criminal Division | 15/05/25 | 14/06/25 | Miami, FL; Chicago, IL | $130,000 - $180,000 | 147258369 |\n| Attorney (FOIA) | Office of Information Policy | 22/04/25 | 21/05/25 | unknown | $103,409 - $155,000 | 258369147 |\n| Deputy Chief Counsel | Executive Office for U.S. Attorneys | 03/03/25 | 02/04/25 | Washington DC | $155,000 - $191,900 | 369147258 |\n| Attorney (Immigration) | Executive Office for Immigration Review | 10/06/25 | 09/07/25 | Houston, TX; Dallas, TX | $110,000 - $170,000 | 741852963 |\n```",
+  "rank_score": 0.1501,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "374a7ca1"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2f82a4db"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2e685a03"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781006598.9621346,
+          1781006599.0221345
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6745
+}

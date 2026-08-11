@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_zh_096_run0",
+  "task_id": "widesearch_ws_zh_096",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2640,
+  "final_answer": "```markdown\n| 电影名称 | 导演 | 上映年份 | 梁朝伟通过该电影所获奖项 |\n|----------|------|----------|--------------------------|\n| 花样年华 | 王家卫 | 2000 | 第20届香港电影金像奖最佳男主角 |\n| 无间道 | 刘伟强、麦兆辉 | 2002 | 第22届香港电影金像奖最佳男主角、第40届金马奖最佳男主角 |\n| 英雄 | 张艺谋 | 2002 | - |\n| 2046 | 王家卫 | 2004 | - |\n| 韩城攻略 | 马楚成 | 2005 | - |\n| 伤城 | 刘伟强、麦兆辉 | 2006 | - |\n| 色，戒 | 李安 | 2007 | - |\n| 赤壁 | 吴宇森 | 2008 | - |\n| 建国大业 | 韩三平、黄建新 | 2009 | - |\n| 大魔术师 | 尔冬升 | 2011 | - |\n| 听风者 | 麦兆辉、庄文强 | 2012 | - |\n| 一代宗师 | 王家卫 | 2013 | 第33届香港电影金像奖最佳男主角 |\n| 窃听风云3 | 麦兆辉、庄文强 | 2014 | - |\n| 消失的凶手 | 罗志良 | 2015 | - |\n| 摆渡人 | 张嘉佳 | 2016 | - |\n| 长城 | 张艺谋 | 2016 | - |\n| 欧洲攻略 | 马楚成 | 2018 | - |\n| 捉妖记2 | 许诚毅 | 2018 | - |\n| 灯火阑珊 | 曾宪宁 | 2022 | - |\n| 风再起时 | 翁子光 | 2023 | - |\n| 金手指 | 庄文强 | 2023 | - |\n```",
+  "rank_score": 2.1253,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781050813.8468,
+          1781050813.8468
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

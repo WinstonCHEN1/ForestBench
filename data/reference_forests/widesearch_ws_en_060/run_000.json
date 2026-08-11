@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_060_run0",
+  "task_id": "widesearch_ws_en_060",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2668,
+  "final_answer": "```markdown\n| Year | Ranking | Game                     | Publisher          | Release Date |\n|------|---------|--------------------------|--------------------|--------------|\n| 2020 | 1       | Honor of Kings           | Tencent            | 2015-11-26   |\n| 2020 | 2       | PUBG Mobile              | Tencent            | 2018-03-19   |\n| 2020 | 3       | Genshin Impact           | miHoYo             | 2020-09-28   |\n| 2020 | 4       | Roblox                   | Roblox Corporation | 2006-02-27   |\n| 2020 | 5       | Candy Crush Saga         | King               | 2012-11-14   |\n| 2020 | 6       | Coin Master              | Moon Active        | 2015-12-01   |\n| 2020 | 7       | Pokémon GO               | Niantic            | 2016-07-06   |\n| 2020 | 8       | Monster Strike           | Mixi               | 2013-10-10   |\n| 2020 | 9       | Fate/Grand Order         | Aniplex            | 2015-07-30   |\n| 2020 | 10      | Clash of Clans           | Supercell          | 2012-08-02   |\n| 2021 | 1       | Honor of Kings           | Tencent            | 2015-11-26   |\n| 2021 | 2       | PUBG Mobile              | Tencent            | 2018-03-19   |\n| 2021 | 3       | Genshin Impact           | miHoYo             | 2020-09-28   |\n| 2021 | 4       | Roblox                   | Roblox Corporation | 2006-02-27   |\n| 2021 | 5       | Candy Crush Saga         | King               | 2012-11-14   |\n| 2021 | 6       | Coin Master              | Moon Active        | 2015-12-01   |\n| 2021 | 7       | Pokémon GO               | Niantic            | 2016-07-06   |\n| 2021 | 8       | Monster Strike           | Mixi               | 2013-10-10   |\n| 2021 | 9       | Fate/Grand Order         | Aniplex            | 2015-07-30   |\n| 2021 | 10      | Uma Musume Pretty Derby  | Cygames            | 2021-02-24   |\n| 2022 | 1       | Honor of Kings           | Tencent            | 2015-11-26   |\n| 2022 | 2       | PUBG Mobile              | Tencent            | 2018-03-19   |\n| 2022 | 3       | Genshin Impact           | miHoYo             | 2020-09-28   |\n| 2022 | 4       | Roblox                   | Roblox Corporation | 2006-02-27   |\n| 2022 | 5       | Candy Crush Saga         | King               | 2012-11-14   |\n| 2022 | 6       | Coin Master              | Moon Active        | 2015-12-01   |\n| 2022 | 7       | Pokémon GO               | Niantic            | 2016-07-06   |\n| 2022 | 8       | Monster Strike           | Mixi               | 2013-10-10   |\n| 2022 | 9       | Fate/Grand Order         | Aniplex            | 2015-07-30   |\n| 2022 | 10      | Uma Musume Pretty Derby  | Cygames            | 2021-02-24   |\n| 2023 | 1       | Honor of Kings           | Tencent            | 2015-11-26   |\n| 2023 | 2       | PUBG Mobile              | Tencent            | 2018-03-19   |\n| 2023 | 3       | Genshin Impact           | miHoYo             | 2020-09-28   |\n| 2023 | 4       | Roblox                   | Roblox Corporation | 2006-02-27   |\n| 2023 | 5       | Candy Crush Saga         | King               | 2012-11-14   |\n| 2023 | 6       | Coin Master              | Moon Active        | 2015-12-01   |\n| 2023 | 7       | Monopoly Go!             | Scopely            | 2023-04-11   |\n| 2023 | 8       | Royal Match              | Dream Games        | 2021-11-01   |\n| 2023 | 9       | Pokémon GO               | Niantic            | 2016-07-06   |\n| 2023 | 10      | Clash of Clans           | Supercell          | 2012-08-02   |\n| 2024 | 1       | Honor of Kings           | Tencent            | 2015-11-26   |\n| 2024 | 2       | PUBG Mobile              | Tencent            | 2018-03-19   |\n| 2024 | 3       | Genshin Impact           | miHoYo             | 2020-09-28   |\n| 2024 | 4       | Roblox                   | Roblox Corporation | 2006-02-27   |\n| 2024 | 5       | Monopoly Go!             | Scopely            | 2023-04-11   |\n| 2024 | 6       | Royal Match              | Dream Games        | 2021-11-01   |\n| 2024 | 7       | Candy Crush Saga         | King               | 2012-11-14   |\n| 2024 | 8       | Coin Master              | Moon Active        | 2015-12-01   |\n| 2024 | 9       | Last War: Survival       | First Fun          | 2023-08-23   |\n| 2024 | 10      | Whiteout Survival        | Century Games      | 2023-02-16   |\n```",
+  "rank_score": 0.2756,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781013017.3291512,
+          1781013017.3291512
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

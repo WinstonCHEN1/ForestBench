@@ -1,0 +1,117 @@
+{
+  "graph_id": "swebench_241_run5",
+  "task_id": "swebench_241",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 4740,
+  "final_answer": "The issue is that `ImageField` always connects a `post_init` signal handler (`update_dimension_fields`) regardless of whether `width_field` or `height_field` are set. When these fields aren't used, the handler is a no-op but still gets called on every model initialization, causing significant overhead.\n\nThe minimal fix involves two changes in `django/db/models/fields/files.py`:\n\n1. **In `contribute_to_class`**: Only connect the signal when dimension fields are actually specified, by adding `and (self.width_field or self.height_field)` to the existing condition.\n\n2. **In `update_dimension_fields`**: Remove the now-redundant check for `has_dimension_fields`, since the signal will only fire when dimension fields exist. Keep only the check for deferred fields (`self.attname not in instance.__dict__`).\n\nThis eliminates unnecessary signal dispatch entirely when no dimension fields are configured, while maintaining full backward compatibility for cases where they are used.\n\n```diff\n--- a/django/db/models/fields/files.py\n+++ b/django/db/models/fields/files.py\n@@ -441,7 +441,8 @@ def contribute_to_class(self, cls, name, **kwargs):\n         # after their corresponding image field don't stay cleared by\n         # Model.__init__, see bug #11196.\n         # Only run post-initialization dimension update on non-abstract models\n-        if not cls._meta.abstract:\n+        # with width_field/height_field.\n+        if not cls._meta.abstract and (self.width_field or self.height_field):\n             signals.post_init.connect(self.update_dimension_fields, sender=cls)\n \n     def update_dimension_fields(self, instance, force=False, *args, **kwargs):\n@@ -457,10 +458,8 @@ def update_dimension_fields(self, instance, force=False, *args, **kwargs):\n         Dimensions can be forced to update with force=True, which is how\n         ImageFileDescriptor.__set__ calls this method.\n         \"\"\"\n-        # Nothing to update if the field doesn't have dimension fields or if\n-        # the field is deferred.\n-        has_dimension_fields = self.width_field or self.height_field\n-        if not has_dimension_fields or self.attname not in instance.__dict__:\n+        # Nothing to update if the field is deferred.\n+        if self.attname not in instance.__dict__:\n             return\n \n         # getattr will call the ImageFileDescriptor's __get__ method, which\n```\n\nFINAL_ANSWER: diff --git a/django/db/models/fields/files.py b/django/db/models/fields/files.py\n--- a/django/db/models/fields/files.py\n+++ b/django/db/models/fields/files.py\n@@ -441,7 +441,8 @@ def contribute_to_class(self, cls, name, **kwargs):\n         # after their corresponding image field don't stay cleared by\n         # Model.__init__, see bug #11196.\n         # Only run post-initialization dimension update on non-abstract models\n-        if not cls._meta.abstract:\n+        # with width_field/height_field.\n+        if not cls._meta.abstract and (self.width_field or self.height_field):\n             signals.post_init.connect(self.update_dimension_fields, sender=cls)\n \n     def update_dimension_fields(self, instance, force=False, *args, **kwargs):\n@@ -457,10 +458,8 @@ def update_dimension_fields(self, instance, force=False, *args, **kwargs):\n         Dimensions can be forced to update with force=True, which is how\n         ImageFileDescriptor.__set__ calls this method.\n         \"\"\"\n-        # Nothing to update if the field doesn't have dimension fields or if\n-        # the field is deferred.\n-        has_dimension_fields = self.width_field or self.height_field\n-        if not has_dimension_fields or self.attname not in instance.__dict__:\n+        # Nothing to update if the field is deferred.\n+        if self.attname not in instance.__dict__:\n             return\n \n         # getattr will call the ImageFileDescriptor's __get__ method, which",
+  "rank_score": 2.0801,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b62ad060"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "05462f72"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6bfe24af"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "614958eb"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c8f21a85"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780985456.088645,
+          1780985456.138645
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.5442
+}

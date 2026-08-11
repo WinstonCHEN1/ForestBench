@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_zh_002_run1",
+  "task_id": "widesearch_ws_zh_002",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3952,
+  "final_answer": "```markdown\n| 学校名称 | 专业 | 学费（万港元） | 入学要求 |\n| :--- | :--- | :--- | :--- |\n| 香港大学 | 会计学硕士 | 36.0 | 本科学位；雅思6.0（单项5.5）或托福80；GMAT/GRE优先；两封推荐信；有面试 |\n| 香港大学 | 金融学硕士 | 46.2 | 本科学位；雅思6.0（单项5.5）或托福80；GMAT/GRE优先；两封推荐信；有面试 |\n| 香港大学 | 经济学硕士 | 36.0 | 本科学位；雅思6.0（单项5.5）或托福80；GMAT/GRE优先；两封推荐信；有面试 |\n| 香港大学 | 商业分析硕士 | 39.0 | 本科学位；雅思6.0（单项5.5）或托福80；GMAT/GRE优先；两封推荐信；有面试 |\n| 香港大学 | 市场营销硕士 | 36.0 | 本科学位；雅思6.0（单项5.5）或托福80；两封推荐信；有面试 |\n| 香港中文大学 | 会计学硕士 | 39.0 | 本科学位；雅思6.5或托福79；GMAT/GRE要求；有面试 |\n| 香港中文大学 | 金融学硕士 | 43.0 | 本科学位；雅思6.5或托福79；GMAT/GRE要求；有面试 |\n| 香港中文大学 | 商业分析硕士 | 33.5 | 本科学位；雅思6.5或托福79；GMAT/GRE建议；有面试 |\n| 香港中文大学 | 市场营销硕士 | 32.0 | 本科学位；雅思6.5或托福79；GMAT/GRE建议；有面试 |\n| 香港中文大学 | 信息与技术管理硕士 | 28.0 | 本科学位；雅思6.5或托福79；GMAT/GRE建议；有面试 |\n| 香港中文大学 | 管理学硕士 | 39.5 | 本科学位；雅思6.5或托福79；GMAT/GRE要求；有面试 |\n| 香港中文大学 | 房地产及旅游资产硕士 | 26.0 | 本科学位；雅思6.5或托福79；GMAT/GRE建议；有面试 |\n| 香港科技大学 | 会计学硕士 | 38.0 | 本科学位；雅思6.5（单项5.5）或托福80；强烈建议GMAT/GRE；有面试 |\n| 香港科技大学 | 金融学硕士 | 44.8 | 本科学位；雅思6.5（单项5.5）或托福80；强烈建议GMAT/GRE；有面试 |\n| 香港科技大学 | 经济学硕士 | 33.5 | 本科学位；雅思6.5（单项5.5）或托福80；强烈建议GMAT/GRE；有面试 |\n| 香港科技大学 | 商业分析硕士 | 36.0 | 本科学位；雅思6.5（单项5.5）或托福80；强烈建议GMAT/GRE；有面试 |\n| 香港科技大学 | 全球运营硕士 | 33.5 | 本科学位；雅思6.5（单项5.5）或托福80；强烈建议GMAT/GRE；有面试 |\n| 香港科技大学 | 信息系统管理硕士 | 33.5 | 本科学位；雅思6.5（单项5.5）或托福80；强烈建议GMAT/GRE；有面试 |\n| 香港科技大学 | 市场营销硕士 | 36.0 | 本科学位；雅思6.5（单项5.5）或托福80；强烈建议GMAT/GRE；有面试 |\n```",
+  "rank_score": 2.1731,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "44070258"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "289b6917"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "efe9a24b"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781023441.504351,
+          1781023441.5643508
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8817
+}

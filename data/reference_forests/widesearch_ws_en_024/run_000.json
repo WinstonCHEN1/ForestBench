@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_024_run0",
+  "task_id": "widesearch_ws_en_024",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2319,
+  "final_answer": "```markdown\n| Year | Champion | Host Stadium | Host City | Nielsen HHLD Rating | Viewership (million) | Half-time Show Sponsors |\n|------|----------|--------------|-----------|---------------------|----------------------|--------------------------|\n| 2001 | Ravens | Raymond James Stadium | Tampa | 40.4 | 84.3 | None |\n| 2002 | Patriots | Louisiana Superdome | New Orleans | 40.4 | 86.8 | Pepsi |\n| 2003 | Buccaneers | Qualcomm Stadium | San Diego | 40.7 | 88.6 | Pepsi |\n| 2004 | Patriots | Reliant Stadium | Houston | 41.6 | 89.8 | Pepsi |\n| 2005 | Patriots | Alltel Stadium | Jacksonville | 41.1 | 86.1 | Pepsi |\n| 2006 | Steelers | Ford Field | Detroit | 41.6 | 90.7 | Pepsi |\n| 2007 | Colts | Dolphin Stadium | Miami Gardens | 42.6 | 93.2 | Pepsi |\n| 2008 | Giants | University of Phoenix Stadium | Glendale | 43.3 | 97.4 | Pepsi |\n| 2009 | Steelers | Raymond James Stadium | Tampa | 42.0 | 98.7 | Pepsi |\n| 2010 | Saints | Sun Life Stadium | Miami Gardens | 45.0 | 106.5 | Pepsi |\n| 2011 | Packers | Cowboys Stadium | Arlington | 46.0 | 111.0 | Pepsi |\n| 2012 | Giants | Lucas Oil Stadium | Indianapolis | 47.0 | 111.3 | Pepsi |\n| 2013 | Ravens | Mercedes-Benz Superdome | New Orleans | 46.3 | 108.4 | Pepsi |\n| 2014 | Seahawks | MetLife Stadium | East Rutherford | 46.7 | 111.5 | Pepsi |\n| 2015 | Patriots | University of Phoenix Stadium | Glendale | 47.5 | 114.4 | Pepsi |\n| 2016 | Broncos | Levi's Stadium | Santa Clara | 46.6 | 111.9 | Pepsi |\n| 2017 | Patriots | NRG Stadium | Houston | 45.3 | 111.3 | Pepsi |\n| 2018 | Eagles | U.S. Bank Stadium | Minneapolis | 43.1 | 103.4 | Pepsi |\n| 2019 | Patriots | Mercedes-Benz Stadium | Atlanta | 41.1 | 98.2 | Pepsi |\n| 2020 | Chiefs | Hard Rock Stadium | Miami Gardens | 41.6 | 99.9 | Pepsi |\n| 2021 | Buccaneers | Raymond James Stadium | Tampa | 38.2 | 91.6 | Pepsi |\n| 2022 | Rams | SoFi Stadium | Inglewood | 37.4 | 99.2 | Pepsi |\n| 2023 | Chiefs | State Farm Stadium | Glendale | 39.4 | 115.1 | Apple Music |\n| 2024 | Chiefs | Allegiant Stadium | Las Vegas | 38.6 | 123.4 | Apple Music |\n| 2025 | Eagles | Caesars Superdome | New Orleans | - | - | Apple Music |\n```",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781003829.5796652,
+          1781003829.5796652
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

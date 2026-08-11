@@ -1,0 +1,225 @@
+{
+  "graph_id": "widesearch_ws_zh_019_run3",
+  "task_id": "widesearch_ws_zh_019",
+  "run_idx": 3,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3955,
+  "final_answer": "```markdown\n| 排名 | 车型 | 厂商 | 版本 | 官方指导价(万)(人民币) | 纯电续航里程(km)工信部 | （电动机）最大功率(kW) | （电动机）最大扭矩(N·m) | 百公里耗电量(kWh/100km) |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| 1 | 特斯拉Model Y | 特斯拉 | 特斯拉 Model Y 2025款 后轮驱动版 | 24.99 | 554 | 220 | 440 | 12.5 |\n| 1 | 特斯拉Model Y | 特斯拉 | 特斯拉 Model Y 2025款 长续航全轮驱动版 | 29.09 | 688 | 331 | 559 | 13.4 |\n| 1 | 特斯拉Model Y | 特斯拉 | 特斯拉 Model Y 2025款 Performance高性能全轮驱动版 | 35.49 | 615 | 357 | 659 | 14.4 |\n| 2 | 比亚迪海鸥 | 比亚迪 | 比亚迪 海鸥 2025款 305km 活力版 | 6.98 | 305 | 55 | 135 | 11.5 |\n| 2 | 比亚迪海鸥 | 比亚迪 | 比亚迪 海鸥 2025款 305km 自由版 | 7.58 | 305 | 55 | 135 | 11.5 |\n| 2 | 比亚迪海鸥 | 比亚迪 | 比亚迪 海鸥 2025款 405km 飞翔版 | 8.58 | 405 | 55 | 135 | 11.5 |\n| 3 | 比亚迪宋PLUS DM-i | 比亚迪 | 比亚迪 宋PLUS DM-i 2025款 110km 旗舰型 | 12.98 | 110 | 145 | 325 | 14.5 |\n| 3 | 比亚迪宋PLUS DM-i | 比亚迪 | 比亚迪 宋PLUS DM-i 2025款 150km 旗舰PLUS | 15.98 | 150 | 145 | 325 | 15.0 |\n| 4 | 比亚迪秦PLUS DM-i | 比亚迪 | 比亚迪 秦PLUS DM-i 2025款 55km 领先型 | 7.98 | 55 | 132 | 316 | 10.5 |\n| 4 | 比亚迪秦PLUS DM-i | 比亚迪 | 比亚迪 秦PLUS DM-i 2025款 120km 领先型 | 9.58 | 120 | 132 | 316 | 11.0 |\n| 4 | 比亚迪秦PLUS DM-i | 比亚迪 | 比亚迪 秦PLUS DM-i 2025款 120km 超越型 | 10.58 | 120 | 132 | 316 | 11.0 |\n| 5 | 比亚迪元PLUS | 比亚迪 | 比亚迪 元PLUS 2025款 430km 领先型 | 11.98 | 430 | 150 | 310 | 12.2 |\n| 5 | 比亚迪元PLUS | 比亚迪 | 比亚迪 元PLUS 2025款 430km 超越型 | 12.68 | 430 | 150 | 310 | 12.2 |\n| 5 | 比亚迪元PLUS | 比亚迪 | 比亚迪 元PLUS 2025款 510km 领先型 | 13.98 | 510 | 150 | 310 | 12.5 |\n| 5 | 比亚迪元PLUS | 比亚迪 | 比亚迪 元PLUS 2025款 510km 超越型 | 14.78 | 510 | 150 | 310 | 12.5 |\n| 5 | 比亚迪元PLUS | 比亚迪 | 比亚迪 元PLUS 2025款 510km 卓越型 | 15.58 | 510 | 150 | 310 | 12.5 |\n| 6 | 五菱宏光MINI EV | 上汽通用五菱 | 五菱 宏光MINIEV 2025款 120km 轻松款 | 3.28 | 120 | 20 | 85 | 8.8 |\n| 6 | 五菱宏光MINI EV | 上汽通用五菱 | 五菱 宏光MINIEV 2025款 170km 悦享款 | 4.48 | 170 | 20 | 85 | 9.0 |\n| 7 | 比亚迪汉DM-i | 比亚迪 | 比亚迪 汉DM-i 2025款 121km 尊贵型 | 18.98 | 121 | 145 | 316 | 14.5 |\n| 7 | 比亚迪汉DM-i | 比亚迪 | 比亚迪 汉DM-i 2025款 121km 尊荣型 | 20.98 | 121 | 145 | 316 | 14.5 |\n| 7 | 比亚迪汉DM-i | 比亚迪 | 比亚迪 汉DM-i 2025款 242km 旗舰型 | 28.98 | 242 | 145 | 316 | 15.0 |\n| 8 | 理想L6 | 理想汽车 | 理想 L6 2025款 Pro | 24.98 | 212 | 300 | 529 | 21.0 |\n| 8 | 理想L6 | 理想汽车 | 理想 L6 2025款 Max | 27.98 | 212 | 300 | 529 | 21.0 |\n| 9 | 比亚迪海豚 | 比亚迪 | 比亚迪 海豚 2025款 420km 自由版 | 9.98 | 420 | 70 | 180 | 11.3 |\n| 9 | 比亚迪海豚 | 比亚迪 | 比亚迪 海豚 2025款 420km 时尚版 | 10.68 | 420 | 70 | 180 | 11.3 |\n| 9 | 比亚迪海豚 | 比亚迪 | 比亚迪 海豚 2025款 401km 骑士版 | 11.98 | 401 | 130 | 290 | 11.8 |\n| 10 | 问界M7 | 赛力斯汽车 | 问界 M7 2025款 Plus 五座后驱版 | 24.98 | 240 | 200 | 360 | 20.0 |\n| 10 | 问界M7 | 赛力斯汽车 | 问界 M7 2025款 Plus 六座后驱版 | 26.98 | 240 | 200 | 360 | 20.5 |\n```",
+  "rank_score": 2.2296,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_A",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Workers",
+      "role": "unknown",
+      "msg_count": 0,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_B",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a2762922"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "70ccd880"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "71c32199"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "70ccd880"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "db7f6cb8"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Worker_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "70ccd880"
+    },
+    {
+      "src": "Worker_B",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fd818e66"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f30a8ceb"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cbc8ceec"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9dac0089"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Worker_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "aace3809"
+    },
+    {
+      "src": "Worker_C",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2f4395e8"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Worker_D",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b4f0ac7c"
+    },
+    {
+      "src": "Worker_D",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5ef1ef6b"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "443468c1"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d3b5460f"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781030672.7273283,
+          1781030672.8373282
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_A",
+          "TeamLead_B",
+          "User",
+          "Worker_A",
+          "Worker_B"
+        ],
+        "events": 6
+      },
+      {
+        "time_window": [
+          1781030672.8373282,
+          1781030672.8873284
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_B",
+          "Worker_C",
+          "Worker_D"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 9.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.7777777777777777,
+    "fan_in": 1.7777777777777777,
+    "fan_out": 1.7777777777777777,
+    "redundancy": 0.14452708398535363,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8821
+}

@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_032_run1",
+  "task_id": "widesearch_ws_en_032",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 7062,
+  "final_answer": "```markdown\n| Line Number | Line Name | Total Stations | Termini |\n|-------------|-----------|----------------|---------|\n| T1 | North Shore & Western Line | 37 | Berowra / Hornsby – Emu Plains / Richmond |\n| T2 | Inner West & Leppington Line | 27 | City Circle – Leppington / Parramatta |\n| T3 | Bankstown Line | 16 | City Circle – Liverpool |\n| T4 | Eastern Suburbs & Illawarra Line | 28 | Bondi Junction – Waterfall / Cronulla |\n| T5 | Cumberland Line | 12 | Schofields – Leppington |\n| T6 | Lidcombe & Bankstown Line | 11 | Lidcombe – Bankstown |\n| T7 | Olympic Park Line | 3 | Lidcombe – Olympic Park |\n| T8 | Airport & South Line | 19 | City Circle – Macarthur / Revesby |\n| T9 | Northern Line | 18 | Gordon – Hornsby |\n```",
+  "rank_score": 0.1441,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "34a346bc"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b7499f01"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "34e4d9ab"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2d603252"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781005775.3494656,
+          1781005775.4294655
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.695
+}

@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_en_039_run5",
+  "task_id": "widesearch_ws_en_039",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 13993,
+  "final_answer": "```markdown\n| rank | university name | founding year | country | specific address |\n|------|----------------|---------------|---------|------------------|\n| 1 | Massachusetts Institute of Technology (MIT) | 1861 | United States | 77 Massachusetts Ave, Cambridge, MA 02139, USA |\n| 2 | University of Cambridge | 1209 | United Kingdom | The Old Schools, Trinity Lane, Cambridge CB2 1TN, UK |\n| 3 | University of Oxford | 1096 | United Kingdom | University Offices, Wellington Square, Oxford OX1 2JD, UK |\n| 4 | Harvard University | 1636 | United States | Massachusetts Hall, 1 Harvard Yard, Cambridge, MA 02138, USA |\n| 5 | Stanford University | 1885 | United States | 450 Serra Mall, Stanford, CA 94305, USA |\n| 6 | Imperial College London | 1907 | United Kingdom | South Kensington Campus, London SW7 2AZ, UK |\n| 7 | ETH Zurich | 1855 | Switzerland | Rämistrasse 101, 8092 Zurich, Switzerland |\n| 8 | National University of Singapore (NUS) | 1905 | Singapore | 21 Lower Kent Ridge Rd, Singapore 119077 |\n| 9 | University College London (UCL) | 1826 | United Kingdom | Gower St, London WC1E 6BT, UK |\n| 10 | California Institute of Technology (Caltech) | 1891 | United States | 1200 E California Blvd, Pasadena, CA 91125, USA |\n| 11 | University of Chicago | 1890 | United States | 5801 S Ellis Ave, Chicago, IL 60637, USA |\n| 12 | University of Pennsylvania | 1740 | United States | 3451 Walnut St, Philadelphia, PA 19104, USA |\n| 13 | Yale University | 1701 | United States | 105 Wall St, New Haven, CT 06511, USA |\n| 14 | Princeton University | 1746 | United States | 1 Nassau Hall, Princeton, NJ 08544, USA |\n| 15 | Cornell University | 1865 | United States | 300 Day Hall, Ithaca, NY 14853, USA |\n| 16 | University of Toronto | 1827 | Canada | 27 King's College Cir, Toronto, ON M5S 1A1, Canada |\n| 17 | University of Michigan-Ann Arbor | 1817 | United States | 500 S State St, Ann Arbor, MI 48109, USA |\n| 18 | Johns Hopkins University | 1876 | United States | 3400 N Charles St, Baltimore, MD 21218, USA |\n| 19 | University of California, Berkeley (UCB) | 1868 | United States | 200 California Hall, Berkeley, CA 94720, USA |\n| 20 | University of Edinburgh | 1582 | United Kingdom | Old College, South Bridge, Edinburgh EH8 9YL, UK |\n| 21 | University of Hong Kong (HKU) | 1911 | Hong Kong | Pokfulam Rd, Hong Kong Island, Hong Kong |\n| 22 | Peking University | 1898 | China | 5 Yiheyuan Rd, Haidian District, Beijing 100871, China |\n| 23 | Tsinghua University | 1911 | China | 30 Shuangqing Rd, Haidian District, Beijing 100084, China |\n| 24 | University of California, Los Angeles (UCLA) | 1919 | United States | 405 Hilgard Ave, Los Angeles, CA 90095, USA |\n| 25 | University of Melbourne | 1853 | Australia | Grattan St, Parkville VIC 3010, Australia |\n| 26 | University of Sydney | 1850 | Australia | Camperdown NSW 2006, Australia |\n| 27 | University of New South Wales (UNSW Sydney) | 1949 | Australia | High St, Kensington NSW 2052, Australia |\n| 28 | University of British Columbia | 1908 | Canada | 2329 West Mall, Vancouver, BC V6T 1Z4, Canada |\n| 29 | Columbia University | 1754 | United States | 116th St & Broadway, New York, NY 10027, USA |\n| 30 | University of California, San Diego (UCSD) | 1960 | United States | 9500 Gilman Dr, La Jolla, CA 92093, USA |\n| 31 | University of Texas at Austin | 1883 | United States | 110 Inner Campus Dr, Austin, TX 78712, USA |\n| 32 | University of Washington | 1861 | United States | 1400 NE Campus Pkwy, Seattle, WA 98195, USA |\n| 33 | University of Illinois Urbana-Champaign | 1867 | United States | 601 E John St, Champaign, IL 61820, USA |\n| 34 | University of Wisconsin-Madison | 1848 | United States | 500 Lincoln Dr, Madison, WI 53706, USA |\n| 35 | University of Tokyo | 1877 | Japan | 7-3-1 Hongo, Bunkyo City, Tokyo 113-8654, Japan |\n| 36 | Kyoto University | 1897 | Japan | Yoshidahonmachi, Sakyo Ward, Kyoto 606-8501, Japan |\n| 37 | Seoul National University | 1946 | South Korea | 1 Gwanak-ro, Gwanak-gu, Seoul 08826, South Korea |\n| 38 | KAIST | 1971 | South Korea | 291 Daehak-ro, Yuseong-gu, Daejeon 34141, South Korea |\n| 39 | University of Copenhagen | 1479 | Denmark | Nørregade 10, 1165 Copenhagen, Denmark |\n| 40 | University of Zurich | 1833 | Switzerland | Rämistrasse 71, 8006 Zurich, Switzerland |\n| 41 | University of Manchester | 1824 | United Kingdom | Oxford Rd, Manchester M13 9PL, UK |\n| 42 | University of Bristol | 1876 | United Kingdom | Beacon House, Queens Rd, Bristol BS8 1QU, UK |\n| 43 | University of Amsterdam | 1632 | Netherlands | Spui 21, 1012 WX Amsterdam, Netherlands |\n| 44 | University of Munich (LMU) | 1472 | Germany | Geschwister-Scholl-Platz 1, 80539 Munich, Germany |\n| 45 | Heidelberg University | 1386 | Germany | Grabengasse 1, 69117 Heidelberg, Germany |\n| 46 | Sorbonne University | 1257 | France | 21 Rue de l'École de Médecine, 75006 Paris, France |\n| 47 | University of Paris-Saclay | 2014 | France | 3 Rue Joliot Curie, 91190 Gif-sur-Yvette, France |\n| 48 | University of São Paulo | 1934 | Brazil | Av. Prof. Luciano Gualberto, 380 - Butantã, São Paulo - SP, 05508-010, Brazil |\n| 49 | University of Buenos Aires | 1821 | Argentina | Viamonte 430, C1053ABJ Buenos Aires, Argentina |\n| 50 | University of Cape Town | 1829 | South Africa | Private Bag X3, Rondebosch 7701, South Africa |\n```",
+  "rank_score": 0.1607,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "61824dd2"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a5136347"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6cf34963"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9c69e1e2"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3cafcc4b"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781008512.23973,
+          1781008512.2897298
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7264
+}

@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_en_074_run8",
+  "task_id": "widesearch_ws_en_074",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 3811,
+  "final_answer": "```markdown\n| Year | Country | Party | Party President | Popular Vote | Vote Share(%) | Winning Party/ Bloc |\n|------|---------|-------|----------------|--------------|---------------|---------------------|\n| 2012 | France | National Front (FN) | Marine Le Pen | 6,421,426 | 17.9 | Socialist Party (François Hollande) |\n| 2017 | France | National Front (FN) | Marine Le Pen | 7,678,491 | 21.3 | En Marche! (Emmanuel Macron) |\n| 2022 | France | National Rally (RN) | Marine Le Pen | 8,133,828 | 23.2 | La République En Marche! (Emmanuel Macron) |\n| 2010 | Germany | N/A | N/A | N/A | N/A | N/A |\n| 2012 | Germany | N/A | N/A | N/A | N/A | N/A |\n| 2017 | Germany | N/A | N/A | N/A | N/A | N/A |\n| 2022 | Germany | N/A | N/A | N/A | N/A | N/A |\n| 2010 | United Kingdom | N/A | N/A | N/A | N/A | N/A |\n| 2015 | United Kingdom | N/A | N/A | N/A | N/A | N/A |\n| 2017 | United Kingdom | N/A | N/A | N/A | N/A | N/A |\n| 2019 | United Kingdom | N/A | N/A | N/A | N/A | N/A |\n| 2024 | United Kingdom | N/A | N/A | N/A | N/A | N/A |\n```",
+  "rank_score": 0.3545,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 5,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8e9ba077"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e95dbaba"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "793e4606"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "adc6fad8"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6fc8fa35"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f825f3d8"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cc2fe377"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b790812c"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781015914.9315238,
+          1781015915.0115237
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6,
+    "fan_in": 1.6,
+    "fan_out": 1.6,
+    "redundancy": 0.006192010000093506,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7546
+}

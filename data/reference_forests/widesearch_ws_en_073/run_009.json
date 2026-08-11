@@ -1,0 +1,96 @@
+{
+  "graph_id": "widesearch_ws_en_073_run9",
+  "task_id": "widesearch_ws_en_073",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 4277,
+  "final_answer": " | GDDR5X | 352-bit | 1480 MHz | 11010 MHz |\n| GeForce 16 | GeForce GTX 1650 | TU117 | April 23rd, 2019 | PCIe 3.0 x16 | 4 GB | GDDR5 | 128-bit | 1485 MHz | 8000 MHz |\n| GeForce 16 | GeForce GTX 1660 Ti | TU116 | February 22nd, 2019 | PCIe 3.0 x16 | 6 GB | GDDR6 | 192-bit | 1500 MHz | 12000 MHz |\n| GeForce 16 | GeForce GTX 1660 Super | TU116 | October 29th, 2019 | PCIe 3.0 x16 | 6 GB | GDDR6 | 192-bit | 1530 MHz | 14000 MHz |\n| GeForce 20 | GeForce RTX 2060 | TU106 | January 15th, 2019 | PCIe 3.",
+  "rank_score": 0.4181,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e42726c3"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5b19c192"
+    },
+    {
+      "src": "Programmer",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fd6d1350"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3136bc3c"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781015479.301951,
+          1781015479.331951
+        ],
+        "agents": [
+          "Custom",
+          "Programmer",
+          "Reviewer",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8211
+}

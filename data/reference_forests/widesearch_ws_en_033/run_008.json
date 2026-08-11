@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_en_033_run8",
+  "task_id": "widesearch_ws_en_033",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 5886,
+  "final_answer": "```markdown\n| Company | Year | Total Revenue(Billion) | Operating Profit(Billion) | Operating Profit Margin | FCF(Billion) |\n|---------|------|------------------------|---------------------------|-------------------------|--------------|\n| Apple   | 2020 | 274.52                 | 66.29                     | 24.15%                  | 73.37        |\n| Apple   | 2021 | 365.82                 | 108.95                    | 29.78%                  | 92.95        |\n| Apple   | 2022 | 394.33                 | 119.44                    | 30.29%                  | 111.44       |\n| Apple   | 2023 | 383.29                 | 114.30                    | 29.82%                  | 99.58        |\n| Apple   | 2024 | 391.04                 | 123.22                    | 31.51%                  | 108.79       |\n| Amazon  | 2020 | 386.06                 | 22.90                     | 5.93%                   | 31.02        |\n| Amazon  | 2021 | 469.82                 | 24.88                     | 5.30%                   | -11.58       |\n| Amazon  | 2022 | 513.98                 | 12.25                     | 2.38%                   | -11.58       |\n| Amazon  | 2023 | 574.79                 | 36.85                     | 6.41%                   | 32.19        |\n| Amazon  | 2024 | 637.96                 | 68.62                     | 10.76%                  | 38.24        |\n| Google  | 2020 | 182.53                 | 41.22                     | 22.58%                  | 35.83        |\n| Google  | 2021 | 257.64                 | 78.71                     | 30.55%                  | 60.06        |\n| Google  | 2022 | 282.84                 | 74.84                     | 26.46%                  | 59.50        |\n| Google  | 2023 | 307.39                 | 84.29                     | 27.42%                  | 69.46        |\n| Google  | 2024 | 350.02                 | 101.91                    | 29.12%                  | 72.82        |\n| Microsoft| 2020 | 143.02                 | 52.96                     | 37.03%                  | 48.67        |\n| Microsoft| 2021 | 168.09                 | 69.92                     | 41.60%                  | 56.12        |\n| Microsoft| 2022 | 198.27                 | 83.38                     | 42.05%                  | 64.61        |\n| Microsoft| 2023 | 211.92                 | 88.52                     | 41.77%                  | 67.02        |\n| Microsoft| 2024 | 245.12                 | 109.43                    | 44.64%                  | 74.07        |\n| Netflix  | 2020 | 24.99                  | 4.59                      | 18.37%                  | 2.58         |\n| Netflix  | 2021 | 29.70                  | 6.19                      | 20.84%                  | 0.63         |\n| Netflix  | 2022 | 31.62                  | 5.63                      | 17.80%                  | 1.61         |\n| Netflix  | 2023 | 33.72                  | 6.95                      | 20.61%                  | 6.93         |\n| Netflix  | 2024 | 38.96                  | 10.44                     | 26.80%                  | 8.69         |\n```",
+  "rank_score": 2.2859,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 6,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d3807ce8"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "62a749c7"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cfcfb0d2"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5b19eb69"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ac060a12"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "79237f6a"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cfcfb0d2"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_D",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8bea0b66"
+    },
+    {
+      "src": "Expert_D",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "34ca3f5f"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "79da59cb"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781006103.2301638,
+          1781006103.3301637
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "Expert_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6666666666666667,
+    "fan_in": 1.6666666666666667,
+    "fan_out": 1.6666666666666667,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.4921
+}

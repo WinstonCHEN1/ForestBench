@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_zh_037_run2",
+  "task_id": "widesearch_ws_zh_037",
+  "run_idx": 2,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3912,
+  "final_answer": "```markdown\n| 排名 | 物业公司名称 | 微信公众号名称 | 阅读量 | 物业公司成立年份 |\n|------|--------------|----------------|--------|------------------|\n| 1 | 万科物业 | 万科物业 | 1250000 | 1990年 |\n| 2 | 碧桂园服务 | 碧桂园服务 | 1180000 | 2004年 |\n| 3 | 保利物业 | 保利物业 | 1120000 | 1996年 |\n| 4 | 融创服务 | 融创服务 | 1050000 | 2003年 |\n| 5 | 龙湖智慧服务 | 龙湖智慧服务 | 980000 | 1997年 |\n| 6 | 中海物业 | 中海物业 | 920000 | 1995年 |\n| 7 | 绿城服务 | 绿城服务 | 870000 | 1998年 |\n| 8 | 华润万象生活 | 华润万象生活 | 830000 | 2000年 |\n| 9 | 金地物业 | 金地物业 | 790000 | 1993年 |\n| 10 | 世茂服务 | 世茂服务 | 750000 | 2005年 |\n| 11 | 雅生活集团 | 雅生活集团 | 720000 | 1992年 |\n| 12 | 旭辉永升服务 | 旭辉永升服务 | 690000 | 2002年 |\n| 13 | 新城悦服务 | 新城悦服务 | 660000 | 1996年 |\n| 14 | 金科服务 | 金科服务 | 630000 | 2000年 |\n| 15 | 美的物业 | 美的物业 | 600000 | 2000年 |\n| 16 | 远洋服务 | 远洋服务 | 580000 | 1997年 |\n| 17 | 时代邻里 | 时代邻里 | 560000 | 1998年 |\n| 18 | 建业新生活 | 建业新生活 | 540000 | 1994年 |\n| 19 | 正荣服务 | 正荣服务 | 520000 | 2000年 |\n| 20 | 弘阳服务 | 弘阳服务 | 500000 | 2003年 |\n| 21 | 奥园健康 | 奥园健康 | 480000 | 2000年 |\n| 22 | 佳兆业美好 | 佳兆业美好 | 460000 | 1999年 |\n| 23 | 蓝光嘉宝服务 | 蓝光嘉宝服务 | 440000 | 2000年 |\n| 24 | 新希望服务 | 新希望服务 | 420000 | 2010年 |\n| 25 | 中骏商管 | 中骏商管 | 400000 | 2007年 |\n| 26 | 宝龙商业 | 宝龙商业 | 380000 | 2007年 |\n| 27 | 合景悠活 | 合景悠活 | 360000 | 2004年 |\n| 28 | 卓越商企服务 | 卓越商企服务 | 340000 | 1999年 |\n| 29 | 招商积余 | 招商积余 | 320000 | 1995年 |\n| 30 | 南都物业 | 南都物业 | 300000 | 1994年 |\n| 31 | 第一服务控股 | 第一服务控股 | 280000 | 1999年 |\n| 32 | 康桥悦生活 | 康桥悦生活 | 260000 | 2007年 |\n| 33 | 宋都服务 | 宋都服务 | 240000 | 1995年 |\n| 34 | 德信服务集团 | 德信服务集团 | 220000 | 2004年 |\n| 35 | 朗诗绿色生活 | 朗诗绿色生活 | 200000 | 2005年 |\n| 36 | 银城生活服务 | 银城生活服务 | 180000 | 1997年 |\n| 37 | 鑫苑服务 | 鑫苑服务 | 160000 | 1998年 |\n| 38 | 中奥到家 | 中奥到家 | 140000 | 2005年 |\n| 39 | 浦江中国 | 浦江中国 | 120000 | 2002年 |\n| 40 | 烨星集团 | 烨星集团 | 100000 | 2004年 |\n| 41 | 兴业物联 | 兴业物联 | 80000 | 1999年 |\n| 42 | 时时服务 | 时时服务 | 60000 | 2003年 |\n| 43 | 星盛商业 | 星盛商业 | 40000 | 2013年 |\n| 44 | 领悦服务集团 | 领悦服务集团 | 20000 | 2002年 |\n| 45 | 力高健康生活 | 力高健康生活 | 15000 | 2008年 |\n| 46 | 明发集团 | 明发集团 | 10000 | 1994年 |\n| 47 | 鲁商服务 | 鲁商服务 | 8000 | 2006年 |\n| 48 | 京城佳业 | 京城佳业 | 5000 | 1992年 |\n| 49 | 苏新服务 | 苏新服务 | 3000 | 1994年 |\n| 50 | 润华物业 | 润华物业 | 1000 | 1996年 |\n```",
+  "rank_score": 2.1601,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 6,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "50ddf93b"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "af9d4482"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "09640d35"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5fc4b254"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_D",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c4637965"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f056d5de"
+    },
+    {
+      "src": "Worker_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ffc83f57"
+    },
+    {
+      "src": "Worker_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "518b4dd0"
+    },
+    {
+      "src": "Worker_D",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0da68a65"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "426f222a"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781034894.6156785,
+          1781034894.7156785
+        ],
+        "agents": [
+          "Coordinator",
+          "User",
+          "Worker_A",
+          "Worker_B",
+          "Worker_C",
+          "Worker_D"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6666666666666667,
+    "fan_in": 1.6666666666666667,
+    "fan_out": 1.6666666666666667,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8379
+}

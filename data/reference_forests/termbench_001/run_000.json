@@ -1,0 +1,45 @@
+{
+  "graph_id": "termbench_001_run0",
+  "task_id": "termbench_001",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1155,
+  "final_answer": "uggests the final answer should be something like 'bn-fit-modify' - this looks like it might be a password or key derived from the DAG structure. Let me start by examining the data.\",\n  \"plan\": \"First, I'll look at the CSV file to understand its structure and variables.\",\n  \"commands\": [\n    {\n      \"keystrokes\": \"head -20 /app/bn_sample_10k.csv\\n\",\n      \"duration\": 0.1\n    },\n    {\n      \"keystrokes\": \"wc -l /app/bn_sample_10k.csv\\n\",\n      \"duration\": 0.1\n    }\n  ],\n  \"task_complete\": false\n}",
+  "rank_score": 2.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780993135.385239,
+          1780993135.385239
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

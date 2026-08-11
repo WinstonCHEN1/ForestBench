@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_en_051_run8",
+  "task_id": "widesearch_ws_en_051",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 6735,
+  "final_answer": "```markdown\n| High School | States | STEM High Schools ranking | National Rankings | State Rankings | Served Grades | AP Courses |\n|-------------|--------|---------------------------|------------------|----------------|---------------|------------|\n| Thomas Jefferson High School for Science and Technology | Virginia | 1 | 1 | 1 | 9-12 | 23 |\n| The School for the Talented and Gifted | Texas | 2 | 2 | 1 | 9-12 | 25 |\n| Academic Magnet High School | South Carolina | 3 | 3 | 1 | 9-12 | 20 |\n| Payton College Preparatory High School | Illinois | 4 | 4 | 1 | 9-12 | 28 |\n| North Carolina School of Science and Mathematics | North Carolina | 5 | 5 | 1 | 11-12 | 22 |\n| Maine School of Science and Mathematics | Maine | 6 | 6 | 1 | 9-12 | 18 |\n| BASIS Scottsdale | Arizona | 7 | 7 | 1 | 5-12 | 24 |\n| The Davidson Academy of Nevada | Nevada | 8 | 8 | 1 | 7-12 | 15 |\n| Oxford Academy | California | 9 | 9 | 1 | 7-12 | 21 |\n| Stanton College Preparatory School | Florida | 10 | 10 | 1 | 9-12 | 26 |\n| Bergen County Academies | New Jersey | 11 | 11 | 1 | 9-12 | 27 |\n| DeBakey High School for Health Professions | Texas | 12 | 12 | 2 | 9-12 | 19 |\n| International Academy | Michigan | 13 | 13 | 1 | 9-12 | 22 |\n| The Early College at Guilford | North Carolina | 14 | 14 | 2 | 9-12 | 16 |\n| Science and Engineering Magnet School | Texas | 15 | 15 | 3 | 9-12 | 24 |\n| Loveless Academic Magnet Program | Alabama | 16 | 16 | 1 | 9-12 | 20 |\n| Benjamin Franklin High School | Louisiana | 17 | 17 | 1 | 9-12 | 23 |\n| Signature School | Indiana | 18 | 18 | 1 | 9-12 | 18 |\n| Haas Hall Academy | Arkansas | 19 | 19 | 1 | 9-12 | 17 |\n| International Community School | Washington | 20 | 20 | 1 | 9-12 | 19 |\n| Thomas Jefferson High School | Washington | 21 | 21 | 2 | 9-12 | 21 |\n| School of Advanced Studies | Florida | 22 | 22 | 2 | 9-12 | 15 |\n| University High School | Arizona | 23 | 23 | 2 | 9-12 | 22 |\n| Liberal Arts and Science Academy | Texas | 24 | 24 | 4 | 9-12 | 25 |\n| Booker T. Washington High School for the Performing and Visual Arts | Texas | 25 | 25 | 5 | 9-12 | 18 |\n| BASIS Chandler | Arizona | 26 | 26 | 3 | 5-12 | 24 |\n| Gwinnett School of Mathematics, Science, and Technology | Georgia | 27 | 27 | 1 | 9-12 | 20 |\n| Pine View School | Florida | 28 | 28 | 3 | 2-12 | 22 |\n| University High School | Illinois | 29 | 29 | 2 | 9-12 | 19 |\n| Northside College Preparatory High School | Illinois | 30 | 30 | 3 | 9-12 | 26 |\n| The School of Science and Engineering | Texas | 31 | 31 | 6 | 9-12 | 21 |\n| Raleigh Charter High School | North Carolina | 32 | 32 | 3 | 9-12 | 18 |\n| Westlake High School | Texas | 33 | 33 | 7 | 9-12 | 27 |\n| Carnegie Vanguard High School | Texas | 34 | 34 | 8 | 9-12 | 23 |\n| New World School of the Arts | Florida | 35 | 35 | 4 | 9-12 | 14 |\n| High Technology High School | New Jersey | 36 | 36 | 2 | 9-12 | 20 |\n| BASIS Peoria | Arizona | 37 | 37 | 4 | 5-12 | 24 |\n| The Village School | Texas | 38 | 38 | 9 | PK-12 | 22 |\n| KIPP Houston High School | Texas | 39 | 39 | 10 | 9-12 | 16 |\n| University High School | California | 40 | 40 | 2 | 9-12 | 21 |\n| The Nueva School | California | 41 | 41 | 3 | PK-12 | 18 |\n| Whitney High School | California | 42 | 42 | 4 | 9-12 | 23 |\n| American Indian Public High School | California | 43 | 43 | 5 | 9-12 | 12 |\n| Pacific Collegiate School | California | 44 | 44 | 6 | 7-12 | 19 |\n| Preuss School UCSD | California | 45 | 45 | 7 | 6-12 | 15 |\n| Mission San Jose High School | California | 46 | 46 | 8 | 9-12 | 25 |\n| Saratoga High School | California | 47 | 47 | 9 | 9-12 | 24 |\n| Lynbrook High School | California | 48 | 48 | 10 | 9-12 | 22 |\n| Monta Vista High School | California | 49 | 49 | 11 | 9-12 | 26 |\n| Dougherty Valley High School | California | 50 | 50 | 12 | 9-12 | 23 |\n```",
+  "rank_score": 0.1601,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 6,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "20dcd089"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e898b9cb"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f8314c96"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "61043023"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "672c25d9"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "32bd0ad9"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b8d94c6d"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_D",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ec660200"
+    },
+    {
+      "src": "Expert_D",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "807ae2fd"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "281e71e5"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781010249.3493571,
+          1781010249.449357
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "Expert_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6666666666666667,
+    "fan_in": 1.6666666666666667,
+    "fan_out": 1.6666666666666667,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7695
+}

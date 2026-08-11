@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_en_009_run9",
+  "task_id": "widesearch_ws_en_009",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 4085,
+  "final_answer": "```markdown\n| Program Name | Length | Annual International Tuition Fees | IELTS Score Requirement | Compulsory Module Titles | Credits |\n|--------------|--------|----------------------------------|------------------------|--------------------------|---------|\n| MA Media & Communications | 1 year | £20,000 | IELTS 6.5 with 6.0 in writing | Key Debates in Media and Communications, Research Methods in Media and Communications | 180 |\n| MA Cultural Studies | 1 year | £20,000 | IELTS 6.5 with 6.0 in writing | Key Concepts in Cultural Studies, Research Methods in Cultural Studies | 180 |\n| MA Film & Screen Studies | 1 year | £20,000 | IELTS 6.5 with 6.0 in writing | Film and Screen Studies: Theories and Methods, Research Project | 180 |\n| MA Journalism | 1 year | £20,000 | IELTS 7.0 with 6.5 in writing | Journalism Practice, Media Law and Ethics | 180 |\n| MA Promotional Media | 1 year | £20,000 | IELTS 6.5 with 6.0 in writing | Promotional Culture, Research Methods in Promotional Media | 180 |\n| MA Race, Media and Social Justice | 1 year | £20,000 | IELTS 6.5 with 6.0 in writing | Race, Media and Social Justice: Key Debates, Research Methods | 180 |\n| MA Digital Media | 1 year | £20,000 | IELTS 6.5 with 6.0 in writing | Digital Media: Theories and Practices, Research Methods in Digital Media | 180 |\n```",
+  "rank_score": 0.2303,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "ScEnsemble",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "59573ac1"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c88e0995"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c88e0995"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_2",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c88e0995"
+    },
+    {
+      "src": "Programmer_0",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "dfc785ae"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "ScEnsemble",
+      "edge_type": "message",
+      "weight": 3.0,
+      "content_hash": "8c10dcdd"
+    },
+    {
+      "src": "Programmer_1",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0128682a"
+    },
+    {
+      "src": "Programmer_2",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0128682a"
+    },
+    {
+      "src": "ScEnsemble",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fe020fa6"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781000710.8494632,
+          1781000710.9494631
+        ],
+        "agents": [
+          "Custom",
+          "Programmer_0",
+          "Programmer_1",
+          "Programmer_2",
+          "Reviewer",
+          "ScEnsemble",
+          "User"
+        ],
+        "events": 7
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.2857142857142858,
+    "fan_in": 1.2857142857142858,
+    "fan_out": 1.2857142857142858,
+    "redundancy": 0.3789726808509334,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7066
+}

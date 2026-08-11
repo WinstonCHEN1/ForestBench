@@ -1,0 +1,65 @@
+{
+  "graph_id": "widesearch_ws_zh_025_run0",
+  "task_id": "widesearch_ws_zh_025",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2697,
+  "final_answer": "素: 48MP\n- 售价: 1999元\n\n**Redmi K30 5G** (2019-12-10) - base 5G version\n- 系统: MIUI 11\n- 品牌: Qualcomm\n- CPU: Snapdragon 765G\n- 工艺: 7nm\n- 核心: 8核\n- 屏幕: 6.67英寸 2400x1080\n- 电池: 4500mAh\n- 内存: 6GB\n- 存储: 64GB\n- 像素: 64MP\n- 售价: 1999元\n\n**Redmi K40** (2021-02-25)\n- 系统: MIUI 12\n- 品牌: Qualcomm\n- CPU: Snapdragon 870\n- 工艺: 7nm\n- 核心: 8核\n- 屏幕: 6.67英寸 2400x1080\n- 电池: 4520mAh\n- 内存: 6GB\n- 存储: 128GB\n- 像素: 48MP\n- 售价: 1999元\n\n**Redmi K50** (2022-03-17)\n- 系统: MIUI 13\n- 品牌: MediaTek\n- CPU: Dimensity 8100\n- 工艺: 5nm\n- 核心: 8核\n-",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 28,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781032514.328199,
+          1781032514.4381988
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781032514.4381988,
+          1781032514.538199
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781032514.538199,
+          1781032514.598199
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 3,
+    "parallelism_factor": 0.3333333333333333
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 0.3333333333333333,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

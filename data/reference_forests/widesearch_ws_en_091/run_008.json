@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_en_091_run8",
+  "task_id": "widesearch_ws_en_091",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 5512,
+  "final_answer": "```markdown\n| Time | Product Series | Processor Model | Core Architecture | Manufacturing Process (nm) | Cores | Threads | Core Frequency (GHz) | L2 Cache (MB) | L3 Cache (MB) | Graphics Model | Number of Graphics Cores |\n|------|----------------|-----------------|-------------------|----------------------------|-------|---------|----------------------|---------------|---------------|----------------|---------------------------|\n| 2017-03-02 | Ryzen 7 1000 Series | Ryzen 7 1800X | Zen | 14 | 8 | 16 | 3.6 | 4 | 16 | NA | NA |\n| 2017-03-02 | Ryzen 7 1000 Series | Ryzen 7 1700X | Zen | 14 | 8 | 16 | 3.4 | 4 | 16 | NA | NA |\n| 2017-03-02 | Ryzen 7 1000 Series | Ryzen 7 1700 | Zen | 14 | 8 | 16 | 3.0 | 4 | 16 | NA | NA |\n| 2017-04-11 | Ryzen 5 1000 Series | Ryzen 5 1600X | Zen | 14 | 6 | 12 | 3.6 | 3 | 16 | NA | NA |\n| 2017-04-11 | Ryzen 5 1000 Series | Ryzen 5 1600 | Zen | 14 | 6 | 12 | 3.2 | 3 | 16 | NA | NA |\n| 2017-04-11 | Ryzen 5 1000 Series | Ryzen 5 1500X | Zen | 14 | 4 | 8 | 3.5 | 2 | 16 | NA | NA |\n| 2017-04-11 | Ryzen 5 1000 Series | Ryzen 5 1400 | Zen | 14 | 4 | 8 | 3.2 | 2 | 8 | NA | NA |\n| 2017-07-27 | Ryzen 3 1000 Series | Ryzen 3 1300X | Zen | 14 | 4 | 4 | 3.5 | 2 | 8 | NA | NA |\n| 2017-07-27 | Ryzen 3 1000 Series | Ryzen 3 1200 | Zen | 14 | 4 | 4 | 3.1 | 2 | 8 | NA | NA |\n| 2018-04-19 | Ryzen 2000 Series | Ryzen 7 2700X | Zen+ | 12 | 8 | 16 | 3.7 | 4 | 16 | NA | NA |\n| 2018-04-19 | Ryzen 2000 Series | Ryzen 7 2700 | Zen+ | 12 | 8 | 16 | 3.2 | 4 | 16 | NA | NA |\n| 2018-04-19 | Ryzen 5 2000 Series | Ryzen 5 2600X | Zen+ | 12 | 6 | 12 | 3.6 | 3 | 16 | NA | NA |\n| 2018-04-19 | Ryzen 5 2000 Series | Ryzen 5 2600 | Zen+ | 12 | 6 | 12 | 3.4 | 3 | 16 | NA | NA |\n| 2018-04-19 | Ryzen 3 2000 Series | Ryzen 3 2200G | Zen+ | 14 | 4 | 4 | 3.5 | 2 | 4 | Radeon Vega 8 | 8 |\n| 2018-04-19 | Ryzen 5 2000 Series | Ryzen 5 2400G | Zen+ | 14 | 4 | 8 | 3.6 | 2 | 4 | Radeon Vega 11 | 11 |\n| 2019-07-07 | Ryzen 3000 Series | Ryzen 9 3900X | Zen 2 | 7 | 12 | 24 | 3.8 | 6 | 64 | NA | NA |\n| 2019-07-07 | Ryzen 3000 Series | Ryzen 7 3800X | Zen 2 | 7 | 8 | 16 | 3.9 | 4 | 32 | NA | NA |\n| 2019-07-07 | Ryzen 3000 Series | Ryzen 7 3700X | Zen 2 | 7 | 8 | 16 | 3.6 | 4 | 32 | NA | NA |\n| 2019-07-07 | Ryzen 3000 Series | Ryzen 5 3600X | Zen 2 | 7 | 6 | 12 | 3.8 | 3 | 32 | NA | NA |\n| 2019-07-07 | Ryzen 3000 Series | Ryzen 5 3600 | Zen 2 | 7 | 6 | 12 | 3.6 | 3 | 32 | NA | NA |\n| 2019-07-07 | Ryzen 3000 Series | Ryzen 3 3300X | Zen 2 | 7 | 4 | 8 | 3.8 | 2 | 16 | NA | NA |\n| 2019-07-07 | Ryzen 3000 Series | Ryzen 3 3100 | Zen 2 | 7 | 4 | 8 | 3.6 | 2 | 16 | NA | NA |\n| 2020-11-05 | Ryzen 5000 Series | Ryzen 9 5950X | Zen 3 | 7 | 16 | 32 | 3.4 | 8 | 64 | NA | NA |\n| 2020-11-05 | Ryzen 5000 Series | Ryzen 9 5900X | Zen 3 | 7 | 12 | 24 | 3.7 | 6 | 64 | NA | NA |\n| 2020-11-05 | Ryzen 5000 Series | Ryzen 7 5800X | Zen 3 | 7 | 8 | 16 | 3.8 | 4 | 32 | NA | NA |\n| 2020-11-05 | Ryzen 5000 Series | Ryzen 5 5600X | Zen 3 | 7 | 6 | 12 | 3.7 | 3 | 32 | NA | NA |\n| 2022-09-27 | Ryzen 7000 Series | Ryzen 9 7950X | Zen 4 | 5 | 16 | 32 | 4.5 | 16 | 64 | Radeon Graphics (2 CU) | 2 |\n| 2022-09-27 | Ryzen 7000 Series | Ryzen 9 7900X | Zen 4 | 5 | 12 | 24 | 4.7 | 12 | 64 | Radeon Graphics (2 CU) | 2 |\n| 2022-09-27 | Ryzen 7000 Series | Ryzen 7 7700X | Zen 4 | 5 | 8 | 16 | 4.5 | 8 | 32 | Radeon Graphics (2 CU) | 2 |\n| 2022-09-27 | Ryzen 7000 Series | Ryzen 5 7600X | Zen 4 | 5 | 6 | 12 | 4.7 | 6 | 32 | Radeon Graphics (2 CU) | 2 |\n| 2023-01-10 | Ryzen 7000 Series (3D V-Cache) | Ryzen 7 7800X3D | Zen 4 | 5 | 8 | 16 | 4.2 | 8 | 96 | Radeon Graphics (2 CU) | 2 |\n| 2023-01-10 | Ryzen 7000 Series (3D V-Cache) | Ryzen 9 7950X3D | Zen 4 | 5 | 16 | 32 | 4.2 | 16 | 128 | Radeon Graphics (2 CU) | 2 |\n| 2023-01-10 | Ryzen 7000 Series (3D V-Cache) | Ryzen 9 7900X3D | Zen 4 | 5 | 12 | 24 | 4.4 | 12 | 128 | Radeon Graphics (2 CU) | 2 |\n| 2023-04-06 | Ryzen 7000 Series (Non-X) | Ryzen 9 7900 | Zen 4 | 5 | 12 | 24 | 3.7 | 12 | 64 | Radeon Graphics (2 CU) | 2 |\n| 2023-04-06 | Ryzen 7000 Series (Non-X) | Ryzen 7 7700 | Zen 4 | 5 | 8 | 16 | 3.8 | 8 | 32 | Radeon Graphics (2 CU) | 2 |\n| 2023-04-06 | Ryzen 7000 Series (Non-X) | Ryzen 5 7600 | Zen 4 | 5 | 6 | 12 | 3.8 | 6 | 32 | Radeon Graphics (2 CU) | 2 |\n| 2023-07-27 | Ryzen Threadripper 7000 Series | Ryzen Threadripper 7980X | Zen 4 | 5 | 64 | 128 | 3.2 | 64 | 256 | NA | NA |\n| 2023-07-27 | Ryzen Threadripper 7000 Series | Ryzen Threadripper 7970X | Zen 4 | 5 | 32 | 64 | 4.0 | 32 | 128 | NA | NA |\n| 2023-07-27 | Ryzen Threadripper 7000 Series | Ryzen Threadripper 7960X | Zen 4 | 5 | 24 | 48 | 4.2 | 24 | 128 | NA | NA |\n```",
+  "rank_score": 0.3702,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "015986e1"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c91b9e7f"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "dc77f674"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b2bb78a9"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a9a7d65e"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1d4b3b16"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781020308.0866208,
+          1781020308.1466208
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.5,
+    "fan_in": 1.5,
+    "fan_out": 1.5,
+    "redundancy": 0.1428571428571429,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6654
+}

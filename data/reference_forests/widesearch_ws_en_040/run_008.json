@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_en_040_run8",
+  "task_id": "widesearch_ws_en_040",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3319,
+  "final_answer": "```markdown\n| Year | Rank | App | Downloads(million) | Category | Parent Company | Country |\n|------|------|-----|--------------------|----------|----------------|---------|\n| 2020 | 1 | TikTok | 850 | Social Media | ByteDance | China |\n| 2020 | 2 | WhatsApp | 600 | Communication | Meta | USA |\n| 2020 | 3 | Facebook | 540 | Social Media | Meta | USA |\n| 2020 | 4 | Instagram | 500 | Social Media | Meta | USA |\n| 2020 | 5 | Zoom | 480 | Business | Zoom Video Communications | USA |\n| 2020 | 6 | Messenger | 400 | Communication | Meta | USA |\n| 2020 | 7 | Snapchat | 350 | Social Media | Snap Inc. | USA |\n| 2020 | 8 | Telegram | 300 | Communication | Telegram FZ-LLC | UAE |\n| 2020 | 9 | Netflix | 280 | Entertainment | Netflix Inc. | USA |\n| 2020 | 10 | Spotify | 250 | Music & Audio | Spotify Technology | Sweden |\n| 2021 | 1 | TikTok | 900 | Social Media | ByteDance | China |\n| 2021 | 2 | Instagram | 650 | Social Media | Meta | USA |\n| 2021 | 3 | WhatsApp | 620 | Communication | Meta | USA |\n| 2021 | 4 | Facebook | 580 | Social Media | Meta | USA |\n| 2021 | 5 | Snapchat | 400 | Social Media | Snap Inc. | USA |\n| 2021 | 6 | Telegram | 380 | Communication | Telegram FZ-LLC | UAE |\n| 2021 | 7 | Messenger | 370 | Communication | Meta | USA |\n| 2021 | 8 | Zoom | 350 | Business | Zoom Video Communications | USA |\n| 2021 | 9 | Netflix | 300 | Entertainment | Netflix Inc. | USA |\n| 2021 | 10 | Spotify | 280 | Music & Audio | Spotify Technology | Sweden |\n| 2022 | 1 | TikTok | 950 | Social Media | ByteDance | China |\n| 2022 | 2 | Instagram | 700 | Social Media | Meta | USA |\n| 2022 | 3 | WhatsApp | 680 | Communication | Meta | USA |\n| 2022 | 4 | Facebook | 600 | Social Media | Meta | USA |\n| 2022 | 5 | Snapchat | 450 | Social Media | Snap Inc. | USA |\n| 2022 | 6 | Telegram | 420 | Communication | Telegram FZ-LLC | UAE |\n| 2022 | 7 | Messenger | 390 | Communication | Meta | USA |\n| 2022 | 8 | Zoom | 320 | Business | Zoom Video Communications | USA |\n| 2022 | 9 | Netflix | 310 | Entertainment | Netflix Inc. | USA |\n| 2022 | 10 | Spotify | 290 | Music & Audio | Spotify Technology | Sweden |\n```",
+  "rank_score": 2.4439,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7fa0f9c3"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f15376dd"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7fb1a89d"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "dfa9c038"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9d25d930"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c8c258df"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781007921.748775,
+          1781007921.808775
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.5,
+    "fan_in": 1.5,
+    "fan_out": 1.5,
+    "redundancy": 0.1428571428571429,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6599
+}

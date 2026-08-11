@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_en_084_run8",
+  "task_id": "widesearch_ws_en_084",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 7250,
+  "final_answer": "```markdown\n| Incident Date | State | Location (School) | Shooter | Identity | Age of Shooter | Outcome | Death Toll |\n|---------------|-------|-------------------|---------|----------|----------------|---------|------------|\n| 2010/02/12 | Alabama | University of Alabama in Huntsville | Amy Bishop | Faculty | 44 | Arrested | 3 |\n| 2011/01/05 | Nebraska | Millard South High School | Robert Butler Jr. | Student | 17 | Died by suicide | 1 |\n| 2012/02/27 | Ohio | Chardon High School | T.J. Lane | Former student | 17 | Arrested | 3 |\n| 2012/04/02 | California | Oikos University | One L. Goh | Former student | 43 | Arrested | 7 |\n| 2012/12/14 | Connecticut | Sandy Hook Elementary School | Adam Lanza | Former student | 20 | Died by suicide | 26 |\n| 2013/12/13 | Colorado | Arapahoe High School | Karl Pierson | Student | 18 | Died by suicide | 1 |\n| 2014/05/23 | California | University of California, Santa Barbara (Isla Vista) | Elliot Rodger | Student | 22 | Died by suicide | 6 |\n| 2014/10/24 | Washington | Marysville-Pilchuck High School | Jaylen Fryberg | Student | 15 | Died by suicide | 4 |\n| 2015/10/01 | Oregon | Umpqua Community College | Christopher Harper-Mercer | Student | 26 | Died by suicide | 9 |\n| 2017/01/20 | Texas | West Liberty-Salem High School | Ely Serna | Student | 17 | Arrested | 1 |\n| 2018/02/14 | Florida | Marjory Stoneman Douglas High School | Nikolas Cruz | Former student | 19 | Arrested | 17 |\n| 2018/05/18 | Texas | Santa Fe High School | Dimitrios Pagourtzis | Student | 17 | Arrested | 10 |\n| 2019/04/30 | North Carolina | University of North Carolina at Charlotte | Trystan Andrew Terrell | Former student | 22 | Arrested | 2 |\n| 2019/11/14 | California | Saugus High School | Nathaniel Berhow | Student | 16 | Died by suicide | 2 |\n| 2021/11/30 | Michigan | Oxford High School | Ethan Crumbley | Student | 15 | Arrested | 4 |\n| 2021/12/06 | Virginia | Heritage High School (Newport News) | Unnamed 17-year-old | Student | 17 | Arrested | 1 |\n| 2022/05/24 | Texas | Robb Elementary School | Salvador Ramos | Former student | 18 | Killed by police | 21 |\n| 2022/10/13 | North Carolina | University of North Carolina at Chapel Hill | Tailei Qi | Graduate student | 34 | Arrested | 1 |\n| 2023/03/27 | Tennessee | The Covenant School | Audrey Hale | Former student | 28 | Killed by police | 6 |\n| 2024/01/04 | Iowa | Perry High School | Dylan Butler | Student | 17 | Died by suicide | 1 |\n| 2024/02/13 | Michigan | Michigan State University | Anthony McRae | Outsider | 43 | Died by suicide | 3 |\n```",
+  "rank_score": 0.3931,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 5,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e25c84e6"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "93d5e875"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c3eeef90"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7ba6e499"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b0f6ad48"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fe0cb143"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fe272e3f"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d5327cb1"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781018676.1323664,
+          1781018676.2123663
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6,
+    "fan_in": 1.6,
+    "fan_out": 1.6,
+    "redundancy": 0.006192010000093506,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7937
+}

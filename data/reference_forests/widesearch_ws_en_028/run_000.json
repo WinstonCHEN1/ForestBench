@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_028_run0",
+  "task_id": "widesearch_ws_en_028",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1305,
+  "final_answer": "```markdown\n| Brand | Worldwide | New York | Detroit | Seattle |\n|-------|-----------|----------|---------|---------|\n| McDonald’s | 41198 | nan | nan | nan |\n| Burger King | 19200 | nan | nan | nan |\n| Wendy’s | 7100 | nan | nan | nan |\n| Shake Shack | 540 | nan | nan | nan |\n| KFC | 30000 | nan | nan | nan |\n```",
+  "rank_score": 2.2665,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781004618.959371,
+          1781004618.959371
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

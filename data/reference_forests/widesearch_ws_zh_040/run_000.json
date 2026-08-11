@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_zh_040_run0",
+  "task_id": "widesearch_ws_zh_040",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 824,
+  "final_answer": ".\n- The reasoning must show I understand this meta-instruction.\n\nThus I will produce:\n\nFINAL_ANSWER: {\"unique_columns\": [\"案件发生日期\", \"发生场所(学校)\"], \"required\": [\"案件发生日期\", \"所在州\", \"发生场所(学校)\", \"凶手姓名\", \"凶手身份\", \"凶手年龄(行凶时)\", \"凶手结局\", \"死亡人数\"], \"eval_pipeline\": {\"案件发生日期\": {\"preprocess\": [\"norm_str\"], \"metric\": [\"exact_match\"]}, \"死亡人数\": {\"preprocess\": [\"extract_number\"], \"metric\": [\"number_near\"], \"criterion\": 0.1}, \"发生场所(学校)\": {\"preprocess\": [\"norm_str\"], \"metric\": [\"llm_judge\"], \"criterion\": \"和参考答案语义相同大致、或者指向的实体一致即可，不需要字字对应。\"}, \"凶手姓名\": {\"preprocess\": [\"norm_str\"], \"metric\": [\"llm_judge\"], \"criterion\": \"和参考答案语义相同大致、或者指向的实体一致即可，不需要字字对应。\"}, \"凶手身份\": {\"preprocess\": [\"norm_str\"], \"metric\": [\"llm_judge\"], \"criterion\": \"和参考答案语义相同大致、或者指向的实体一致即可，不需要字字对应。\"}, \"凶手年龄(行凶时)\": {\"preprocess\": [\"norm_str\"], \"metric\": [\"llm_judge\"], \"criterion\": \"和参考答案语义相同大致、或者指向的实体一致即可，不需要字字对应。\"}, \"凶手结局\": {\"preprocess\": [\"norm_str\"], \"metric\": [\"llm_judge\"], \"criterion\": \"和参考答案语义相同大致、或者指向的实体一致即可，不需要字字对应。\"}, \"所在州\": {\"preprocess\": [\"norm_str\"], \"metric\": [\"llm_judge\"], \"criterion\": \"和参考答案语义相同大致、或者指向的实体一致即可，不需要字字对应。\\n英译中存在翻译差异\"}}}",
+  "rank_score": 2.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 5,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781036967.0100186,
+          1781036967.0500185
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

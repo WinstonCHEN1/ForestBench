@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_zh_047_run6",
+  "task_id": "widesearch_ws_zh_047",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2168,
+  "final_answer": "```markdown\n| 国家 | 首都 | 面积（平方公里） | 人口密度（人/平方公里） | 总人口（万） | 商品贸易（GDP的百分比） |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| 阿尔及利亚 | 阿尔及尔 | 2381741 | 18 | 4560 | 47.2 |\n| 安哥拉 | 罗安达 | 1246700 | 27 | 3660 | 47.5 |\n| 贝宁 | 波多诺伏 | 112760 | 117 | 1370 | 50.3 |\n| 博茨瓦纳 | 哈博罗内 | 566730 | 4 | 270 | 65.1 |\n| 布基纳法索 | 瓦加杜古 | 273600 | 82 | 2330 | 48.9 |\n| 布隆迪 | 基特加 | 25680 | 473 | 1320 | 44.7 |\n| 喀麦隆 | 雅温得 | 472710 | 58 | 2860 | 37.8 |\n| 佛得角 | 普拉亚 | 4030 | 146 | 60 | 65.3 |\n| 中非共和国 | 班吉 | 622980 | 9 | 580 | 33.4 |\n| 乍得 | 恩贾梅纳 | 1259200 | 13 | 1830 | 39.6 |\n| 科摩罗 | 莫罗尼 | 1861 | 467 | 90 | 44.2 |\n| 刚果（布） | 布拉柴维尔 | 341500 | 17 | 620 | 80.1 |\n| 刚果（金） | 金沙萨 | 2267050 | 47 | 11230 | 51.2 |\n| 科特迪瓦 | 亚穆苏克罗 | 318000 | 91 | 2920 | 47.8 |\n| 吉布提 | 吉布提市 | 23180 | 49 | 120 | 97.3 |\n| 埃及 | 开罗 | 995450 | 113 | 11270 | 34.5 |\n| 赤道几内亚 | 马拉博 | 28050 | 54 | 170 | 64.2 |\n| 厄立特里亚 | 阿斯马拉 | 101000 | 37 | 380 | 无数据 |\n| 埃塞俄比亚 | 亚的斯亚贝巴 | 1096570 | 115 | 12970 | 33.2 |\n| 加蓬 | 利伯维尔 | 257670 | 9 | 250 | 54.1 |\n| 冈比亚 | 班珠尔 | 10120 | 261 | 280 | 42.3 |\n| 加纳 | 阿克拉 | 227540 | 145 | 3430 | 48.7 |\n| 几内亚 | 科纳克里 | 245720 | 57 | 1450 | 62.4 |\n| 几内亚比绍 | 比绍 | 28120 | 77 | 220 | 39.1 |\n| 肯尼亚 | 内罗毕 | 569140 | 94 | 5510 | 33.5 |\n| 莱索托 | 马塞卢 | 30360 | 74 | 230 | 87.2 |\n| 利比里亚 | 蒙罗维亚 | 96320 | 56 | 550 | 41.8 |\n| 利比亚 | 的黎波里 | 1759540 | 4 | 690 | 55.3 |\n| 马达加斯加 | 塔那那利佛 | 581795 | 51 | 3030 | 52.1 |\n| 马拉维 | 利隆圭 | 94080 | 214 | 2130 | 39.4 |\n| 马里 | 巴马科 | 1220190 | 18 | 2370 | 47.6 |\n| 毛里塔尼亚 | 努瓦克肖特 | 1030700 | 5 | 490 | 67.8 |\n| 毛里求斯 | 路易港 | 2030 | 626 | 130 | 82.1 |\n| 摩洛哥 | 拉巴特 | 446300 | 85 | 3780 | 49.3 |\n| 莫桑比克 | 马普托 | 786380 | 42 | 3450 | 57.2 |\n| 纳米比亚 | 温得和克 | 823290 | 3 | 260 | 69.4 |\n| 尼日尔 | 尼亚美 | 1266700 | 20 | 2720 | 30.1 |\n| 尼日利亚 | 阿布贾 | 910770 | 246 | 22950 | 24.5 |\n| 卢旺达 | 基加利 | 24670 | 589 | 1420 | 46.8 |\n| 圣多美和普林西比 | 圣多美 | 960 | 241 | 20 | 47.3 |\n| 塞内加尔 | 达喀尔 | 192530 | 92 | 1810 | 48.9 |\n| 塞舌尔 | 维多利亚 | 460 | 214 | 10 | 98.7 |\n| 塞拉利昂 | 弗里敦 | 72180 | 115 | 880 | 42.1 |\n| 索马里 | 摩加迪沙 | 627340 | 29 | 1870 | 53.4 |\n| 南非 | 比勒陀利亚 | 1213090 | 50 | 6070 | 59.8 |\n| 南苏丹 | 朱巴 | 644329 | 18 | 1150 | 无数据 |\n| 苏丹 | 喀土穆 | 1861484 | 26 | 5040 | 28.9 |\n| 坦桑尼亚 | 多多马 | 885800 | 73 | 6740 | 35.2 |\n| 多哥 | 洛美 | 54390 | 163 | 920 | 50.6 |\n| 突尼斯 | 突尼斯市 | 155360 | 78 | 1250 | 49.1 |\n| 乌干达 | 坎帕拉 | 199810 | 243 | 5050 | 34.8 |\n| 赞比亚 | 卢萨卡 | 743390 | 26 | 2100 | 48.2 |\n| 津巴布韦 | 哈拉雷 | 386850 | 43 | 1710 | 41.5 |\n```",
+  "rank_score": 0.3931,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cf1a7d9c"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cd942fb6"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1c1a700e"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a1eaea6c"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a1b05883"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781038117.4563124,
+          1781038117.5063124
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.9351
+}

@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_082_run0",
+  "task_id": "widesearch_ws_en_082",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2655,
+  "final_answer": "```markdown\n| Name | Nationality | Year of Birth | Year Turned Pro | Tournament | Year of Participation | Result |\n|------|-------------|---------------|----------------|------------|----------------------|--------|\n| Choi Jeong | South Korea | 1996 | 2010 | Wu Qingyuan Cup (1st) | 2021 | Champion |\n| Choi Jeong | South Korea | 1996 | 2010 | Huang Longshi Cup (3rd) | 2023 | Runner-up |\n| Choi Jeong | South Korea | 1996 | 2010 | Go Seigen Cup (1st) | 2024 | Champion |\n| Choi Jeong | South Korea | 1996 | 2010 | Asian Games (2022) | 2023 | Women's Team Gold |\n| Choi Jeong | South Korea | 1996 | 2010 | Senzhi Cup (3rd) | 2023 | Champion |\n| Yu Zhiying | China | 1997 | 2013 | Samsung Fire Cup (25th) | 2020 | Semifinalist |\n| Yu Zhiying | China | 1997 | 2013 | Wu Qingyuan Cup (2nd) | 2020 | Champion |\n| Yu Zhiying | China | 1997 | 2013 | Huang Longshi Cup (2nd) | 2022 | Champion |\n| Yu Zhiying | China | 1997 | 2013 | Asian Games (2022) | 2023 | Women's Team Silver |\n| Yu Zhiying | China | 1997 | 2013 | Wu Qingyuan Cup (5th) | 2024 | Champion |\n| Rina Fujisawa | Japan | 1998 | 2013 | Senzhi Cup (2nd) | 2021 | Champion |\n| Rina Fujisawa | Japan | 1998 | 2013 | Huang Longshi Cup (2nd) | 2022 | Semifinalist |\n| Rina Fujisawa | Japan | 1998 | 2013 | Asian Games (2022) | 2023 | Women's Team Bronze |\n| Rina Fujisawa | Japan | 1998 | 2013 | Go Seigen Cup (1st) | 2024 | Semifinalist |\n| Kim Eunji | South Korea | 2000 | 2015 | Wu Qingyuan Cup (3rd) | 2022 | Runner-up |\n| Kim Eunji | South Korea | 2000 | 2015 | Huang Longshi Cup (3rd) | 2023 | Champion |\n| Kim Eunji | South Korea | 2000 | 2015 | Asian Games (2022) | 2023 | Women's Team Gold |\n| Kim Eunji | South Korea | 2000 | 2015 | Go Seigen Cup (1st) | 2024 | Runner-up |\n| Wu Yiming | China | 2006 | 2019 | Wu Qingyuan Cup (4th) | 2023 | Champion |\n| Wu Yiming | China | 2006 | 2019 | Asian Games (2022) | 2023 | Women's Team Silver |\n| Wu Yiming | China | 2006 | 2019 | Huang Longshi Cup (4th) | 2024 | Champion |\n```",
+  "rank_score": 0.2757,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781018108.203963,
+          1781018108.203963
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

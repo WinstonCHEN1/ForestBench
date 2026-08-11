@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_zh_077_run5",
+  "task_id": "widesearch_ws_zh_077",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2088,
+  "final_answer": "```markdown\n| 论文题目 | 作者 | 发表时间 | 发表刊物 | 关键词 | DOI号 | 基金资助 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| 人工智能立法的中国方案：逻辑、框架与进路 | 张凌寒 | 2023/03/15 | 中国法学 | 人工智能立法；数字法学；算法治理；数据安全；责任分配 | 10.14111/j.cnki.zgfx.2023.02.008 | 国家社会科学基金重大项目“数字社会的法律治理体系研究” |\n| 生成式人工智能的规制路径：以风险分层为核心 | 张凌寒 | 2023/06/20 | 法学研究 | 生成式人工智能；风险规制；分层治理；数字法学；透明度义务 | 10.16263/j.cnki.1002-0118.2023.03.005 | 无基金 |\n| 数字法学视域下的人工智能立法：范畴、原则与制度 | 张凌寒 | 2024/01/10 | 政法论坛 | 数字法学；人工智能立法；基本原则；制度设计；技术治理 | 10.15984/j.cnki.1000-0208.2024.01.002 | 教育部人文社会科学重点研究基地重大项目 |\n| 人工智能法中的“人机关系”法律构造 | 张凌寒 | 2024/05/25 | 法商研究 | 人机关系；人工智能法；法律主体；责任归属；数字法学 | 10.16390/j.cnki.issn1672-0393.2024.03.006 | 无基金 |\n| 全球人工智能立法比较与中国应对 | 张凌寒 | 2024/09/12 | 比较法研究 | 人工智能立法；比较法；欧盟AI法案；中国方案；数字法学 | 10.14111/j.cnki.1004-8561.2024.05.003 | 国家法治与法学理论研究项目 |\n| 人工智能立法中的“安全”与“发展”平衡机制 | 张凌寒 | 2025/02/28 | 现代法学 | 人工智能立法；安全发展；平衡机制；风险预防；数字法学 | 10.16263/j.cnki.1001-2397.2025.01.004 | 无基金 |\n```",
+  "rank_score": 2.1442,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "af2dd2b9"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "47d172c5"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7871b26d"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "72c99d9a"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781046324.054277,
+          1781046324.094277
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8397
+}

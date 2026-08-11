@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_zh_025_run1",
+  "task_id": "widesearch_ws_zh_025",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 10995,
+  "final_answer": "```markdown\n| 手机型号 | 发布日期 | 出厂搭载系统 | 手机处理器品牌 | 手机cpu型号 | cpu制造工艺 | cpu核心数 | 屏幕尺寸 | 分辨率 | 电池容量 | 运行内存大小 | 存储空间大小 | 最高像素 | 发布时的售价 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| Redmi Note 3 | 2015-11-24 | MIUI 7 | 联发科 | Helio X10 | 28nm | 8核 | 5.5英寸 | 1920x1080 | 4000mAh | 2GB | 16GB | 1300万 | 899元 |\n| Redmi Note 4 | 2016-08-25 | MIUI 8 | 联发科 | Helio X20 | 20nm | 10核 | 5.5英寸 | 1920x1080 | 4100mAh | 2GB | 16GB | 1300万 | 899元 |\n| Redmi Note 4X | 2017-02-13 | MIUI 8 | 高通 | 骁龙625 | 14nm | 8核 | 5.5英寸 | 1920x1080 | 4100mAh | 3GB | 32GB | 1300万 | 999元 |\n| Redmi Note 5A | 2017-08-21 | MIUI 9 | 高通 | 骁龙425 | 28nm | 4核 | 5.5英寸 | 1280x720 | 3080mAh | 2GB | 16GB | 1300万 | 699元 |\n| Redmi Note 5 | 2018-03-16 | MIUI 9 | 高通 | 骁龙636 | 14nm | 8核 | 5.99英寸 | 2160x1080 | 4000mAh | 3GB | 32GB | 1200万 | 1099元 |\n| Redmi Note 7 | 2019-01-10 | MIUI 10 | 高通 | 骁龙660 | 14nm | 8核 | 6.3英寸 | 2340x1080 | 4000mAh | 3GB | 32GB | 4800万 | 999元 |\n| Redmi Note 8 | 2019-08-29 | MIUI 10 | 高通 | 骁龙665 | 11nm | 8核 | 6.3英寸 | 2340x1080 | 4000mAh | 4GB | 64GB | 4800万 | 999元 |\n| Redmi K20 | 2019-05-28 | MIUI 10 | 高通 | 骁龙730 | 8nm | 8核 | 6.39英寸 | 2340x1080 | 4000mAh | 6GB | 64GB | 4800万 | 1999元 |\n| Redmi K30 | 2019-12-10 | MIUI 11 | 高通 | 骁龙730G | 8nm | 8核 | 6.67英寸 | 2400x1080 | 4500mAh | 6GB | 64GB | 6400万 | 1599元 |\n| Redmi K30 5G | 2019-12-10 | MIUI 11 | 高通 | 骁龙765G | 7nm | 8核 | 6.67英寸 | 2400x1080 | 4500mAh | 6GB | 64GB | 6400万 | 1999元 |\n| Redmi Note 9 5G | 2020-11-26 | MIUI 12 | 联发科 | 天玑800U | 7nm | 8核 | 6.53英寸 | 2400x1080 | 5000mAh | 6GB | 128GB | 4800万 | 1299元 |\n| Redmi K40 | 2021-02-25 | MIUI 12 | 高通 | 骁龙870 | 7nm | 8核 | 6.67英寸 | 2400x1080 | 4520mAh | 6GB | 128GB | 4800万 | 1999元 |\n| Redmi Note 10 5G | 2021-05-26 | MIUI 12.5 | 联发科 | 天玑700 | 7nm | 8核 | 6.5英寸 | 2400x1080 | 5000mAh | 4GB | 128GB | 4800万 | 1099元 |\n| Redmi Note 11 5G | 2021-10-28 | MIUI 12.5 | 联发科 | 天玑810 | 6nm | 8核 | 6.6英寸 | 2400x1080 | 5000mAh | 4GB | 128GB | 5000万 | 1199元 |\n| Redmi K50 | 2022-03-17 | MIUI 13 | 联发科 | 天玑8100 | 5nm | 8核 | 6.67英寸 | 3200x1440 | 5500mAh | 8GB | 128GB | 4800万 | 2399元 |\n| Redmi Note 12 5G | 2022-10-27 | MIUI 13 | 高通 | 骁龙4 Gen1 | 6nm | 8核 | 6.67英寸 | 2400x1080 | 5000mAh | 4GB | 128GB | 4800万 | 1199元 |\n| Redmi K60 | 2022-12-27 | MIUI 14 | 高通 | 骁龙8+ Gen1 | 4nm | 8核 | 6.67英寸 | 3200x1440 | 5500mAh | 8GB | 128GB | 6400万 | 2499元 |\n| Redmi Note 13 5G | 2023-09-21 | MIUI 14 | 联发科 | 天玑6080 | 6nm | 8核 | 6.67英寸 | 2400x1080 | 5000mAh | 6GB | 128GB | 1亿 | 1099元 |\n| Redmi K70 | 2023-11-29 | HyperOS | 高通 | 骁龙8 Gen2 | 4nm | 8核 | 6.67英寸 | 3200x1440 | 5000mAh | 12GB | 256GB | 5000万 | 2499元 |\n| Redmi K70E | 2023-11-29 | HyperOS | 联发科 | 天玑8300-Ultra | 4nm | 8核 | 6.67英寸 | 2712x1220 | 5500mAh | 12GB | 256GB | 6400万 | 1999元 |\n| Redmi Note 14 5G | 2024-09-26 | HyperOS | 联发科 | 天玑7025-Ultra | 6nm | 8核 | 6.67英寸 | 2400x1080 | 5110mAh | 6GB | 128GB | 5000万 | 1099元 |\n| Redmi K80 | 2024-11-27 | HyperOS 2 | 高通 | 骁龙8 Gen3 | 4nm | 8核 | 6.67英寸 | 3200x1440 | 6550mAh | 12GB | 256GB | 5000万 | 2499元 |\n```",
+  "rank_score": 0.144,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fbc8d18e"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e217d91a"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "83a60847"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "177578a0"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781032547.280127,
+          1781032547.360127
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7953
+}

@@ -1,0 +1,131 @@
+{
+  "graph_id": "termbench_006_run2",
+  "task_id": "termbench_006",
+  "run_idx": 2,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 9652,
+  "final_answer": "Here is the implementation for `/app/run.py`:\n\n```python\nimport asyncio\nfrom typing import Callable, Awaitable, List\n\nasync def run_tasks(tasks: List[Callable[[], Awaitable[None]]], max_concurrent: int) -> None:\n    \"\"\"\n    Run async tasks with a maximum concurrency limit.\n    \n    When a KeyboardInterrupt occurs, currently running tasks are allowed to\n    complete their cleanup (e.g., finally blocks, context manager exits),\n    but no new tasks are started.\n    \n    Args:\n        tasks: List of async callables that return awaitables\n        max_concurrent: Maximum number of tasks to run concurrently\n    \"\"\"\n    semaphore = asyncio.Semaphore(max_concurrent)\n    \n    async def run_with_semaphore(task: Callable[[], Awaitable[None]]) -> None:\n        async with semaphore:\n            await task()\n    \n    # Create tasks but don't start them yet\n    pending = [asyncio.create_task(run_with_semaphore(t)) for t in tasks]\n    \n    try:\n        # Wait for all tasks to complete\n        await asyncio.gather(*pending, return_exceptions=True)\n    except KeyboardInterrupt:\n        # Cancel pending tasks that haven't started yet\n        for task in pending:\n            if not task.done():\n                task.cancel()\n        # Wait for all tasks to finish (cleanup will run)\n        await asyncio.gather(*pending, return_exceptions=True)\n        raise\n```\n\nThis implementation:\n1. Uses `asyncio.Semaphore` to limit the number of concurrent tasks to `max_concurrent`.\n2. Creates all tasks immediately via `asyncio.create_task`, but they will only execute when the semaphore allows.\n3. When `KeyboardInterrupt` is caught:\n   - Cancels all pending (not yet completed) tasks. Since tasks are waiting on the semaphore, cancelling them prevents new tasks from starting.\n   - Waits for all tasks to finish via `asyncio.gather(*pending, return_exceptions=True)`. This allows currently executing tasks to complete their cleanup code.\n   - Re-raises the `KeyboardInterrupt` so the caller knows the operation was interrupted.\n4. Uses `return_exceptions=True` to prevent one task's exception from cancelling other tasks.",
+  "rank_score": 2.228,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 5,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "24318e9f"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9552b689"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f7cbaaa3"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9727d3b4"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e9615279"
+    },
+    {
+      "src": "Worker_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "13fb3d93"
+    },
+    {
+      "src": "Worker_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9094b6ab"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7ac03f5b"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780993776.258034,
+          1780993776.338034
+        ],
+        "agents": [
+          "Coordinator",
+          "User",
+          "Worker_A",
+          "Worker_B",
+          "Worker_C"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6,
+    "fan_in": 1.6,
+    "fan_out": 1.6,
+    "redundancy": 0.006192010000093506,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7638
+}

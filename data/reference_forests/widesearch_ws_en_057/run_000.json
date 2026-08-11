@@ -1,0 +1,65 @@
+{
+  "graph_id": "widesearch_ws_en_057_run0",
+  "task_id": "widesearch_ws_en_057",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2170,
+  "final_answer": "```markdown\n| Film Title | Release Date | Nominations | Awards |\n|------------|--------------|-------------|--------|\n| Dinosaur | May 19, 2000 | NA | NA |\n| The Emperor's New Groove | December 15, 2000 | NA | NA |\n| Atlantis: The Lost Empire | June 15, 2001 | NA | NA |\n| Lilo & Stitch | June 21, 2002 | 1 | 0 |\n| Treasure Planet | November 27, 2002 | 1 | 0 |\n| Brother Bear | November 1, 2003 | 1 | 0 |\n| Home on the Range | April 2, 2004 | NA | NA |\n| Chicken Little | November 4, 2005 | NA | NA |\n| Meet the Robinsons | March 30, 2007 | NA | NA |\n| Bolt | November 21, 2008 | 2 | 0 |\n| The Princess and the Frog | December 11, 2009 | 3 | 0 |\n| Tangled | November 24, 2010 | 2 | 0 |\n| Winnie the Pooh | July 15, 2011 | NA | NA |\n| Wreck-It Ralph | November 2, 2012 | 4 | 0 |\n| Frozen | November 27, 2013 | 4 | 4 |\n| Big Hero 6 | November 7, 2014 | 4 | 1 |\n| Zootopia | March 4, 2016 | 4 | 4 |\n| Moana | November 23, 2016 | 4 | 0 |\n| Ralph Breaks the Internet | November 21, 2018 | 4 | 0 |\n| Frozen II | November 22, 2019 | 1 | 0 |\n| Raya and the Last Dragon | March 5, 2021 | 4 | 0 |\n| Encanto | November 24, 2021 | 4 | 3 |\n| Strange World | November 23, 2022 | NA | NA |\n| Wish | November 22, 2023 | 1 | 0 |\n| Moana 2 | November 27, 2024 | NA | NA |\n```",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 26,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781012153.7477877,
+          1781012153.8577876
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781012153.8577876,
+          1781012153.9577878
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781012153.9577878,
+          1781012153.9977877
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 3,
+    "parallelism_factor": 0.3333333333333333
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 0.3333333333333333,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_zh_006_run8",
+  "task_id": "widesearch_ws_zh_006",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2332,
+  "final_answer": "```markdown\n| 品牌 | 产品系列 | 产品名称 | 香型 | 规格(/瓶) | 酒精度 |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| 贵州茅台 | 飞天系列 | 飞天茅台（经典） | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 飞天系列 | 飞天茅台（小瓶装） | 酱香型 | 50ml | 53%vol |\n| 贵州茅台 | 生肖系列 | 茅台生肖酒（乙巳蛇年） | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 生肖系列 | 茅台生肖酒（甲辰龙年） | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 系列酒 | 茅台王子酒（酱香经典） | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 系列酒 | 茅台迎宾酒（紫迎宾） | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 系列酒 | 赖茅（传承蓝） | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 系列酒 | 汉酱（铂金蓝） | 酱香型 | 500ml | 51%vol |\n| 贵州茅台 | 年份酒 | 茅台15年 | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 年份酒 | 茅台30年 | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 纪念酒 | 茅台走进系列（智利） | 酱香型 | 500ml | 53%vol |\n| 五粮液 | 核心产品 | 第八代五粮液（普五） | 浓香型 | 500ml | 52%vol |\n| 五粮液 | 核心产品 | 五粮液1618 | 浓香型 | 500ml | 52%vol |\n| 五粮液 | 核心产品 | 经典五粮液（经典10） | 浓香型 | 500ml | 52%vol |\n| 五粮液 | 低度系列 | 五粮液（39度） | 浓香型 | 500ml | 39%vol |\n| 五粮液 | 低度系列 | 五粮液（45度） | 浓香型 | 500ml | 45%vol |\n| 五粮液 | 系列酒 | 五粮春（二代） | 浓香型 | 500ml | 50%vol |\n| 五粮液 | 系列酒 | 五粮特曲（精品） | 浓香型 | 500ml | 52%vol |\n| 五粮液 | 系列酒 | 五粮醇（红淡雅） | 浓香型 | 500ml | 50%vol |\n| 五粮液 | 系列酒 | 尖庄（高光） | 浓香型 | 500ml | 50%vol |\n| 五粮液 | 生肖/纪念 | 五粮液生肖酒（乙巳蛇年） | 浓香型 | 500ml | 52%vol |\n| 五粮液 | 高端系列 | 五粮液·九龙坛 | 浓香型 | 1.5L | 52%vol |\n| 泸州老窖 | 国窖1573系列 | 国窖1573（经典装） | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 国窖1573系列 | 国窖1573（中国品味） | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 国窖1573系列 | 国窖1573（38度） | 浓香型 | 500ml | 38%vol |\n| 泸州老窖 | 泸州老窖1952 | 泸州老窖1952 | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 特曲系列 | 泸州老窖特曲（第十代） | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 特曲系列 | 泸州老窖特曲（60版） | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 头曲系列 | 泸州老窖头曲（六年陈） | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 头曲系列 | 泸州老窖头曲（八年陈） | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 窖龄系列 | 泸州老窖窖龄30年 | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 窖龄系列 | 泸州老窖窖龄60年 | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 窖龄系列 | 泸州老窖窖龄90年 | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 高端/定制 | 泸州老窖·国窖1573（春酿） | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 其他系列 | 泸州老窖黑盖（光瓶酒） | 浓香型 | 500ml | 42%vol |\n```",
+  "rank_score": 2.431,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8b3c1a8e"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e4f9b261"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0b5a1089"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "061231de"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ecf3c3db"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1a5c1053"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781025072.896239,
+          1781025072.956239
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.5,
+    "fan_in": 1.5,
+    "fan_out": 1.5,
+    "redundancy": 0.1428571428571429,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.83
+}

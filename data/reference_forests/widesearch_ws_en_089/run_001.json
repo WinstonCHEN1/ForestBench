@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_089_run1",
+  "task_id": "widesearch_ws_en_089",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 12758,
+  "final_answer": "```markdown\n| Product | Launch Year | Capacity | Launch Price (USD) | Core New Technologies/Features |\n|---------|-------------|----------|-------------------|--------------------------------|\n| iPhone | 2007 | 4GB/8GB | $499/$599 | Multi-touch interface |\n| iPhone 3G | 2008 | 8GB/16GB | $199/$299 | 3G network support |\n| iPhone 3GS | 2009 | 8GB/16GB/32GB | $199/$299/$299 | Faster processor & video recording |\n| iPhone 4 | 2010 | 8GB/16GB/32GB | $199/$299/$299 | Retina display |\n| iPhone 4S | 2011 | 8GB/16GB/32GB/64GB | $199/$299/$399/$499 | Siri voice assistant |\n| iPhone 5 | 2012 | 16GB/32GB/64GB | $199/$299/$399 | Larger 4-inch display & Lightning connector |\n| iPhone 5S | 2013 | 16GB/32GB/64GB | $199/$299/$399 | Touch ID fingerprint sensor |\n| iPhone 6 | 2014 | 16GB/64GB/128GB | $199/$299/$399 | Larger 4.7-inch display |\n| iPhone 6 Plus | 2014 | 16GB/64GB/128GB | $299/$399/$499 | 5.5-inch display & optical image stabilization |\n| iPhone 6S | 2015 | 16GB/32GB/64GB/128GB | $199/$299/$399/$499 | 3D Touch |\n| iPhone 6S Plus | 2015 | 16GB/32GB/64GB/128GB | $299/$399/$499/$599 | 3D Touch on larger screen |\n| iPhone 7 | 2016 | 32GB/128GB/256GB | $199/$299/$399 | Water resistance & no headphone jack |\n| iPhone 7 Plus | 2016 | 32GB/128GB/256GB | $299/$399/$499 | Dual-lens camera with Portrait mode |\n| iPhone 8 | 2017 | 64GB/256GB | $199/$299 | Wireless charging & glass back |\n| iPhone 8 Plus | 2017 | 64GB/256GB | $299/$399 | Wireless charging & Portrait Lighting |\n| iPhone X | 2017 | 64GB/256GB | $999/$1,149 | Face ID & OLED Super Retina display |\n| iPhone XS | 2018 | 64GB/256GB/512GB | $999/$1,149/$1,349 | Super Retina OLED display & Dual SIM |\n| iPhone XS Max | 2018 | 64GB/256GB/512GB | $1,099/$1,249/$1,449 | Largest iPhone display (6.5-inch) |\n| iPhone 11 | 2019 | 64GB/128GB/256GB | $699/$749/$849 | Ultra Wide camera & Night mode |\n| iPhone 11 Pro | 2019 | 64GB/256GB/512GB | $999/$1,099/$1,299 | Triple-lens camera system |\n| iPhone 11 Pro Max | 2019 | 64GB/256GB/512GB | $1,099/$1,199/$1,399 | Largest battery & Pro camera system |\n| iPhone 12 | 2020 | 64GB/128GB/256GB | $799/$849/$949 | 5G connectivity & Ceramic Shield |\n| iPhone 12 Pro | 2020 | 128GB/256GB/512GB | $999/$1,099/$1,299 | LiDAR Scanner & ProRAW |\n| iPhone 12 Pro Max | 2020 | 128GB/256GB/512GB | $1,099/$1,199/$1,399 | Sensor-shift OIS & largest sensor |\n| iPhone 13 | 2021 | 128GB/256GB/512GB | $799/$899/$1,099 | Cinematic mode video |\n| iPhone 13 Pro | 2021 | 128GB/256GB/512GB/1TB | $999/$1,099/$1,299/$1,499 | ProMotion 120Hz display |\n| iPhone 13 Pro Max | 2021 | 128GB/256GB/512GB/1TB | $1,099/$1,199/$1,399/$1,599 | ProMotion & best battery life |\n| iPhone 14 | 2022 | 128GB/256GB/512GB | $799/$899/$1,099 | Emergency SOS via satellite |\n| iPhone 14 Plus | 2022 | 128GB/256GB/512GB | $899/$999/$1,199 | Larger 6.7-inch display in standard model |\n| iPhone 14 Pro | 2022 | 128GB/256GB/512GB/1TB | $999/$1,099/$1,299/$1,499 | Dynamic Island & Always-On display |\n| iPhone 14 Pro Max | 2022 | 128GB/256GB/512GB/1TB | $1,099/$1,199/$1,399/$1,599 | Dynamic Island & 48MP camera |\n| iPhone 15 | 2023 | 128GB/256GB/512GB | $799/$899/$1,099 | USB-C charging |\n| iPhone 15 Plus | 2023 | 128GB/256GB/512GB | $899/$999/$1,199 | USB-C & larger battery |\n| iPhone 15 Pro | 2023 | 128GB/256GB/512GB/1TB | $999/$1,099/$1,299/$1,499 | Titanium design & A17 Pro chip |\n| iPhone 15 Pro Max | 2023 | 256GB/512GB/1TB | $1,199/$1,399/$1,599 | Tetraprism 5x optical zoom |\n| iPhone 16 | 2024 | 128GB/256GB/512GB | $799/$899/$1,099 | A18 chip & Camera Control button |\n| iPhone 16 Plus | 2024 | 128GB/256GB/512GB | $899/$999/$1,199 | Camera Control & larger display |\n| iPhone 16 Pro | 2024 | 128GB/256GB/512GB/1TB | $999/$1,099/$1,299/$1,499 | A18 Pro chip & 5x telephoto |\n| iPhone 16 Pro Max | 2024 | 256GB/512GB/1TB | $1,199/$1,399/$1,599 | Largest screen (6.9-inch) & improved battery |\n```",
+  "rank_score": 0.144,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8568ad20"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3a098c59"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "06a181a1"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6ab87a03"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781023663.941555,
+          1781023664.021555
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6863
+}

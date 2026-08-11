@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/masbench/task.schema.json",
+  "title": "MASbench task",
+  "type": "object",
+  "required": ["task_id", "query", "gold_answer", "eval_fn", "dataset", "metadata", "Depth", "Width", "Decomposability", "MAS_appropriate"],
+  "properties": {
+    "task_id": {"type": "string", "minLength": 1},
+    "query": {"type": "string", "minLength": 1},
+    "gold_answer": {"type": "string"},
+    "eval_fn": {"enum": ["mmlu_match", "gsm8k_numeric", "math_boxed_match", "open_text_match"]},
+    "dataset": {"type": "string", "minLength": 1},
+    "metadata": {"type": "object"},
+    "Depth": {"type": "number"},
+    "Width": {"type": "number"},
+    "Decomposability": {"type": "number"},
+    "MAS_appropriate": {"type": "boolean"}
+  },
+  "additionalProperties": true
+}

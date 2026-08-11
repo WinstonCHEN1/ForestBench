@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_021_run0",
+  "task_id": "widesearch_ws_en_021",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1329,
+  "final_answer": "```markdown\n| Restaurant | Main Cuisine Style | Address |\n|------------|-------------------|---------|\n| L'Ambroisie | Classic French | 9 Place des Vosges, 75004 Paris |\n| Arpège | Vegetable-focused French | 84 Rue de Varenne, 75007 Paris |\n| Le Cinq | French | 31 Avenue George V, 75008 Paris |\n| L'Epicure | French | 112 Rue du Faubourg Saint-Honoré, 75008 Paris |\n| Alléno Paris au Pavillon Ledoyen | French | 8 Avenue Dutuit, 75008 Paris |\n| Pierre Gagnaire | French | 6 Rue Balzac, 75008 Paris |\n| Guy Savoy | French | 11 Rue Troyon, 75017 Paris |\n| Kei | Creative French-Japanese | 5 Rue Coq-Héron, 75001 Paris |\n| Plénitude | French | 8 Quai du Louvre, 75001 Paris |\n```",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 5,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781002812.3589864,
+          1781002812.3989863
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

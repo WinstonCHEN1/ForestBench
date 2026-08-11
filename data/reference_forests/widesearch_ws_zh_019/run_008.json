@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_zh_019_run8",
+  "task_id": "widesearch_ws_zh_019",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 4220,
+  "final_answer": "```markdown\n| 排名 | 车型 | 厂商 | 版本 | 官方指导价(万)(人民币) | 纯电续航里程(km)工信部 | （电动机）最大功率(kW) | （电动机）最大扭矩(N·m) | 百公里耗电量(kWh/100km) |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| 1 | Model Y | 特斯拉中国 | 2025款 后轮驱动版 | 24.99 | 554 | 220 | 440 | 12.5 |\n| 1 | Model Y | 特斯拉中国 | 2025款 长续航全轮驱动版 | 29.99 | 688 | 331 | 559 | 13.4 |\n| 1 | Model Y | 特斯拉中国 | 2025款 Performance高性能全轮驱动版 | 35.49 | 615 | 357 | 659 | 14.4 |\n| 2 | 海鸥 | 比亚迪 | 2025款 305km 活力版 | 6.98 | 305 | 55 | 135 | 9.9 |\n| 2 | 海鸥 | 比亚迪 | 2025款 305km 自由版 | 7.58 | 305 | 55 | 135 | 9.9 |\n| 2 | 海鸥 | 比亚迪 | 2025款 405km 飞翔版 | 8.58 | 405 | 55 | 135 | 10.1 |\n| 3 | 秦PLUS DM-i | 比亚迪 | 2025款 DM-i 55km 领先型 | 7.98 | 55 | 132 | 316 | 11.2 |\n| 3 | 秦PLUS DM-i | 比亚迪 | 2025款 DM-i 120km 领先型 | 9.58 | 120 | 132 | 316 | 11.5 |\n| 3 | 秦PLUS DM-i | 比亚迪 | 2025款 DM-i 120km 超越型 | 10.58 | 120 | 132 | 316 | 11.5 |\n| 4 | 宋PLUS DM-i | 比亚迪 | 2025款 DM-i 110km 旗舰型 | 13.58 | 110 | 145 | 325 | 12.8 |\n| 4 | 宋PLUS DM-i | 比亚迪 | 2025款 DM-i 150km 旗舰PLUS | 15.98 | 150 | 145 | 325 | 13.1 |\n| 5 | 元PLUS | 比亚迪 | 2025款 430km 领先型 | 11.98 | 430 | 150 | 310 | 12.2 |\n| 5 | 元PLUS | 比亚迪 | 2025款 510km 超越型 | 13.98 | 510 | 150 | 310 | 12.5 |\n| 5 | 元PLUS | 比亚迪 | 2025款 510km 卓越型 | 14.98 | 510 | 150 | 310 | 12.5 |\n| 6 | 汉EV | 比亚迪 | 2025款 506km 尊贵型 | 17.98 | 506 | 150 | 310 | 13.2 |\n| 6 | 汉EV | 比亚迪 | 2025款 605km 尊贵型 | 19.98 | 605 | 168 | 350 | 13.5 |\n| 6 | 汉EV | 比亚迪 | 2025款 715km 旗舰型 | 23.98 | 715 | 180 | 350 | 13.8 |\n| 7 | 海豚 | 比亚迪 | 2025款 302km 活力版 | 9.98 | 302 | 70 | 180 | 10.5 |\n| 7 | 海豚 | 比亚迪 | 2025款 401km 自由版 | 11.28 | 401 | 70 | 180 | 10.8 |\n| 7 | 海豚 | 比亚迪 | 2025款 401km 骑士版 | 12.98 | 401 | 130 | 290 | 11.2 |\n| 8 | AION Y | 广汽埃安 | 2025款 Younger 430km | 11.98 | 430 | 100 | 176 | 12.6 |\n| 8 | AION Y | 广汽埃安 | 2025款 Plus 510km 智领版 | 13.98 | 510 | 150 | 225 | 12.9 |\n| 8 | AION Y | 广汽埃安 | 2025款 Plus 610km 智驾版 | 15.98 | 610 | 150 | 225 | 13.2 |\n| 9 | 深蓝SL03 | 深蓝汽车 | 2025款 纯电版 515km | 14.99 | 515 | 160 | 320 | 12.8 |\n| 9 | 深蓝SL03 | 深蓝汽车 | 2025款 纯电版 705km | 17.19 | 705 | 160 | 320 | 13.1 |\n| 9 | 深蓝SL03 | 深蓝汽车 | 2025款 增程版 200km | 11.99 | 200 | 160 | 320 | 11.5 |\n| 10 | 零跑C11 | 零跑汽车 | 2025款 纯电 500km 舒享版 | 14.98 | 500 | 200 | 360 | 13.5 |\n| 10 | 零跑C11 | 零跑汽车 | 2025款 纯电 650km 智享版 | 17.98 | 650 | 200 | 360 | 13.8 |\n| 10 | 零跑C11 | 零跑汽车 | 2025款 增程 285km 舒享版 | 14.98 | 285 | 200 | 360 | 12.1 |\n```",
+  "rank_score": 2.3697,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a2762922"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2e46f339"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6c2f7edb"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2e627337"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a19cdf95"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "97e7c677"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781030797.9621844,
+          1781030798.0221844
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.5,
+    "fan_in": 1.5,
+    "fan_out": 1.5,
+    "redundancy": 0.1428571428571429,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8102
+}

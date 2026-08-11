@@ -1,0 +1,55 @@
+{
+  "graph_id": "widesearch_ws_en_080_run0",
+  "task_id": "widesearch_ws_en_080",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 3372,
+  "final_answer": "```markdown\n| Olympic Games | Country | Number of Gold Medals | Events Won |\n| --- | --- | --- | --- |\n| 2016 Rio Olympics | Argentina | 3 | Hockey, Sailing, Judo |\n| 2016 Rio Olympics | Brazil | 7 | Beach Volleyball (2), Boxing, Canoe Sprint, Football, Gymnastics, Volleyball |\n| 2016 Rio Olympics | Colombia | 3 | Cycling (2), Weightlifting |\n| 2020 Tokyo Olympics | Brazil | 7 | Surfing, Skateboarding, Gymnastics, Football, Volleyball, Boxing, Canoe Sprint |\n| 2020 Tokyo Olympics | Ecuador | 1 | Cycling |\n| 2020 Tokyo Olympics | Venezuela | 1 | Athletics |\n| 2024 Paris Olympics | Brazil | 3 | Judo, Gymnastics, Beach Volleyball |\n| 2024 Paris Olympics | Ecuador | 1 | Athletics |\n| 2024 Paris Olympics | Guatemala | 1 | Shooting |\n| 2024 Paris Olympics | Peru | 1 | Athletics |\n```",
+  "rank_score": 0.2563,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 16,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781017207.7234282,
+          1781017207.8334281
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781017207.8334281,
+          1781017207.8734283
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 2,
+    "parallelism_factor": 0.5
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 0.5,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

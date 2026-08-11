@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_090_run1",
+  "task_id": "widesearch_ws_en_090",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 5435,
+  "final_answer": "```markdown\n| model name | company | context window | AIME 2025 | SWE-bench Verified | TAU-bench-Airline | Tau-bench-Retail |\n|---|---|---|---|---|---|---|\n| Claude 3.7 Sonnet | Anthropic | 200K | 32.0% | 49.3% | NA | NA |\n| Claude 4 Opus | Anthropic | 200K | NA | NA | NA | NA |\n| DeepSeek V3 | DeepSeek | 128K | 39.2% | 42.0% | NA | NA |\n| DeepSeek R2 | DeepSeek | 128K | NA | NA | NA | NA |\n| Doubao-1.5-Thinking | ByteDance | 128K | NA | NA | NA | NA |\n| Doubao-1.6-Thinking | ByteDance | 128K | NA | NA | NA | NA |\n| Gemini 2.5 Flash (non-thinking) | Google | 1M | NA | NA | NA | NA |\n| Gemini 2.5 Flash-Lite | Google | 1M | NA | NA | NA | NA |\n| Gemini 2.5 Pro (thinking) | Google | 1M | 84.0% | 63.8% | NA | NA |\n| Gemini 2.5 Pro (non-thinking) | Google | 1M | NA | NA | NA | NA |\n| O3 | OpenAI | 200K | 87.7% | 71.7% | NA | NA |\n| O3 Mini | OpenAI | 200K | 79.6% | 49.0% | NA | NA |\n| O4 Mini | OpenAI | 200K | NA | NA | NA | NA |\n```",
+  "rank_score": 2.1501,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3d3c44c8"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "871d0a5c"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "910e7c35"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781020380.4053252,
+          1781020380.465325
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6648
+}

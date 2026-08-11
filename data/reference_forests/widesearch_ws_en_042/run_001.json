@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_042_run1",
+  "task_id": "widesearch_ws_en_042",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 8972,
+  "final_answer": "```markdown\n| Company | Quarter | GMV (USD bn) | Revenue (USD bn) | Net Profit (USD bn) |\n|---------|---------|--------------|------------------|---------------------|\n| Amazon  | Q1      | 130.0*       | 143.3            | 10.4                |\n| Amazon  | Q2      | 135.0*       | 148.0            | 13.5                |\n| Amazon  | Q3      | 140.0*       | 158.9            | 15.3                |\n| Amazon  | Q4      | 160.0*       | 187.8            | 20.0                |\n| eBay    | Q1      | 18.6         | 2.56             | 0.79                |\n| eBay    | Q2      | 18.4         | 2.57             | 0.83                |\n| eBay    | Q3      | 18.3         | 2.50             | 0.76                |\n| eBay    | Q4      | 19.3         | 2.60             | 0.85                |\n| Shopee  | Q1      | 23.6         | 2.7              | 0.15                |\n| Shopee  | Q2      | 25.1         | 2.9              | 0.22                |\n| Shopee  | Q3      | 26.8         | 3.1              | 0.30                |\n| Shopee  | Q4      | 28.5         | 3.4              | 0.38                |\n| Alibaba | Q1      | 120.0*       | 30.7             | 2.7                 |\n| Alibaba | Q2      | 125.0*       | 33.4             | 3.9                 |\n| Alibaba | Q3      | 130.0*       | 34.5             | 4.2                 |\n| Alibaba | Q4      | 135.0*       | 36.0             | 4.8                 |\n```",
+  "rank_score": 2.144,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2097618e"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7bbf09a6"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "95d55902"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "155134c2"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781008711.5151684,
+          1781008711.5951684
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6751
+}

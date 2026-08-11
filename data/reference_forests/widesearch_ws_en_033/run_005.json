@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_033_run5",
+  "task_id": "widesearch_ws_en_033",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 8668,
+  "final_answer": "```markdown\n| Company | Year | Total Revenue(Billion) | Operating Profit(Billion) | Operating Profit Margin | FCF(Billion) |\n|---------|------|------------------------|---------------------------|------------------------|--------------|\n| Apple   | 2020 | 274.52                 | 66.29                     | 24.15%                 | 73.37        |\n| Apple   | 2021 | 365.82                 | 108.95                    | 29.78%                 | 92.95        |\n| Apple   | 2022 | 394.33                 | 119.44                    | 30.29%                 | 111.44       |\n| Apple   | 2023 | 383.29                 | 114.30                    | 29.82%                 | 99.58        |\n| Apple   | 2024 | 391.04                 | 123.22                    | 31.51%                 | 108.39       |\n| Amazon  | 2020 | 386.06                 | 22.90                     | 5.93%                  | 25.89        |\n| Amazon  | 2021 | 469.82                 | 24.88                     | 5.30%                  | 21.12        |\n| Amazon  | 2022 | 513.98                 | 12.25                     | 2.38%                  | -11.62       |\n| Amazon  | 2023 | 574.79                 | 36.85                     | 6.41%                  | 32.19        |\n| Amazon  | 2024 | 637.96                 | 68.21                     | 10.69%                 | 51.58        |\n| Google  | 2020 | 182.53                 | 41.22                     | 22.58%                 | 36.76        |\n| Google  | 2021 | 257.64                 | 78.71                     | 30.55%                 | 60.06        |\n| Google  | 2022 | 282.84                 | 74.84                     | 26.46%                 | 59.97        |\n| Google  | 2023 | 307.39                 | 84.29                     | 27.42%                 | 69.46        |\n| Google  | 2024 | 350.02                 | 112.35                    | 32.10%                 | 86.12        |\n| Microsoft|2020 | 143.02                 | 52.96                     | 37.03%                 | 45.12        |\n| Microsoft|2021 | 168.09                 | 69.92                     | 41.60%                 | 56.12        |\n| Microsoft|2022 | 198.27                 | 83.38                     | 42.05%                 | 64.11        |\n| Microsoft|2023 | 211.92                 | 88.52                     | 41.77%                 | 59.54        |\n| Microsoft|2024 | 245.12                 | 109.43                    | 44.64%                 | 74.07        |\n| Netflix | 2020 | 24.99                  | 4.59                      | 18.37%                 | 1.92         |\n| Netflix | 2021 | 29.70                  | 6.19                      | 20.84%                 | 0.16         |\n| Netflix | 2022 | 31.62                  | 5.63                      | 17.80%                 | 1.62         |\n| Netflix | 2023 | 33.72                  | 6.95                      | 20.61%                 | 6.88         |\n| Netflix | 2024 | 38.90                  | 10.25                     | 26.35%                 | 8.72         |\n```",
+  "rank_score": 2.1522,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8f88c4d1"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f90fa578"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e3202f47"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "151027d0"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781006053.5459702,
+          1781006053.5859702
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.684
+}

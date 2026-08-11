@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_zh_063_run9",
+  "task_id": "widesearch_ws_zh_063",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2751,
+  "final_answer": "```markdown\n| 公司名称 | 出道年份 | 团体英文名 | 初一位时间 | 初一位歌曲名称 |\n| --- | --- | --- | --- | --- |\n| SM | 2003 | TVXQ | 2004 | Hug |\n| SM | 2005 | Super Junior | 2006 | U |\n| SM | 2007 | Girls' Generation | 2007 | Into the New World |\n| SM | 2008 | SHINee | 2008 | Replay |\n| SM | 2009 | f(x) | 2010 | Nu ABO |\n| SM | 2012 | EXO | 2013 | Wolf |\n| SM | 2014 | Red Velvet | 2015 | Ice Cream Cake |\n| SM | 2020 | aespa | 2021 | Next Level |\n| SM | 2023 | RIIZE | 2023 | Get A Guitar |\n| JYP | 2007 | Wonder Girls | 2007 | Irony |\n| JYP | 2008 | 2PM | 2009 | Again & Again |\n| JYP | 2008 | 2AM | 2010 | Can't Let You Go Even If I Die |\n| JYP | 2010 | miss A | 2010 | Bad Girl Good Girl |\n| JYP | 2015 | TWICE | 2015 | Like Ooh-Ahh |\n| JYP | 2018 | Stray Kids | 2018 | My Pace |\n| JYP | 2019 | ITZY | 2019 | DALLA DALLA |\n| JYP | 2022 | NMIXX | 2022 | O.O |\n| JYP | 2024 | VCHA | 2024 | Girls of the Year |\n```",
+  "rank_score": 2.3142,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "ScEnsemble",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4c6a1652"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9caae746"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9caae746"
+    },
+    {
+      "src": "Programmer_0",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d302a4df"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "ScEnsemble",
+      "edge_type": "message",
+      "weight": 2.0,
+      "content_hash": "156c1ef9"
+    },
+    {
+      "src": "Programmer_1",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "84b630b5"
+    },
+    {
+      "src": "ScEnsemble",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f6b8953d"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781042494.0323,
+          1781042494.1023
+        ],
+        "agents": [
+          "Custom",
+          "Programmer_0",
+          "Programmer_1",
+          "Reviewer",
+          "ScEnsemble",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.1666666666666667,
+    "fan_in": 1.1666666666666667,
+    "fan_out": 1.1666666666666667,
+    "redundancy": 0.6127016653792583,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7944
+}

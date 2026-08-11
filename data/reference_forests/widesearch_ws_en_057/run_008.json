@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_en_057_run8",
+  "task_id": "widesearch_ws_en_057",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 5358,
+  "final_answer": "```markdown\n| Film Title | Release Date | Nominations | Awards |\n|------------|--------------|-------------|--------|\n| Dinosaur | May 19, 2000 | NA | NA |\n| Fantasia 2000 | January 1, 2000 | NA | NA |\n| The Emperor's New Groove | December 15, 2000 | 1 Academy Award nomination (Best Original Song) | NA |\n| Atlantis: The Lost Empire | June 15, 2001 | 1 Academy Award nomination (Best Sound) | NA |\n| Lilo & Stitch | June 21, 2002 | 1 Academy Award nomination (Best Animated Feature) | NA |\n| Treasure Planet | November 27, 2002 | 1 Academy Award nomination (Best Animated Feature) | NA |\n| Brother Bear | November 7, 2003 | 1 Academy Award nomination (Best Animated Feature) | NA |\n| Home on the Range | April 2, 2004 | NA | NA |\n| Chicken Little | November 4, 2005 | NA | NA |\n| Meet the Robinsons | March 30, 2007 | NA | NA |\n| Bolt | November 21, 2008 | 1 Academy Award nomination (Best Animated Feature) | NA |\n| The Princess and the Frog | December 11, 2009 | 3 Academy Award nominations (Best Animated Feature, Best Original Song x2) | NA |\n| Tangled | November 24, 2010 | 1 Academy Award nomination (Best Original Song) | NA |\n| Winnie the Pooh | July 15, 2011 | NA | NA |\n| Wreck-It Ralph | November 2, 2012 | 1 Academy Award nomination (Best Animated Feature) | NA |\n| Frozen | November 27, 2013 | 2 Academy Award nominations (Best Animated Feature, Best Original Song) | 2 Academy Awards (Best Animated Feature, Best Original Song) |\n| Big Hero 6 | November 7, 2014 | 1 Academy Award nomination (Best Animated Feature) | 1 Academy Award (Best Animated Feature) |\n| Zootopia | March 4, 2016 | 1 Academy Award nomination (Best Animated Feature) | 1 Academy Award (Best Animated Feature) |\n| Moana | November 23, 2016 | 2 Academy Award nominations (Best Animated Feature, Best Original Song) | NA |\n| Ralph Breaks the Internet | November 21, 2018 | 1 Academy Award nomination (Best Animated Feature) | NA |\n| Frozen II | November 22, 2019 | 1 Academy Award nomination (Best Original Song) | NA |\n| Raya and the Last Dragon | March 5, 2021 | 1 Academy Award nomination (Best Animated Feature) | NA |\n| Encanto | November 24, 2021 | 3 Academy Award nominations (Best Animated Feature, Best Original Song x2) | 1 Academy Award (Best Animated Feature) |\n| Strange World | November 23, 2022 | NA | NA |\n| Wish | November 22, 2023 | NA | NA |\n| Moana 2 | November 27, 2024 | NA | NA |\n```",
+  "rank_score": 0.3736,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 6,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b0064bd8"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9f55c588"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5cdfa995"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "17cd1b86"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "35159b1e"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e5259659"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "534259f8"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_D",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3fe9d5b6"
+    },
+    {
+      "src": "Expert_D",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b88cde05"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cdf34ccb"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781012316.9690595,
+          1781012317.0690594
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "Expert_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6666666666666667,
+    "fan_in": 1.6666666666666667,
+    "fan_out": 1.6666666666666667,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.5414
+}

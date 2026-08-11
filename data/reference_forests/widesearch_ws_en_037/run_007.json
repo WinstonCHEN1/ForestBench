@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_en_037_run7",
+  "task_id": "widesearch_ws_en_037",
+  "run_idx": 7,
+  "system": "metagpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2242,
+  "final_answer": "```markdown\n| Season | Couple married at the show | Status |\n|--------|----------------------------|--------|\n| 1 | Lauren & Cameron | Still Married |\n| 1 | Amber & Barnett | Still Married |\n| 2 | Iyanna & Jarrette | Divorced |\n| 2 | Danielle & Nick | Divorced |\n| 3 | Alexa & Brennon | Still Married |\n| 3 | Colleen & Matt | Still Married |\n| 4 | Tiffany & Brett | Still Married |\n| 4 | Chelsea & Kwame | Still Married |\n| 5 | Lydia & Milton | Still Married |\n| 6 | Amy & Johnny | Still Married |\n| 7 | Taylor & Garrett | Still Married |\n| 7 | Ashley & Tyler | Still Married |\n```",
+  "rank_score": 0.3254,
+  "nodes": [
+    {
+      "agent_id": "Human",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Analyst",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Planner",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Human",
+      "dst": "Analyst",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fc305031"
+    },
+    {
+      "src": "Analyst",
+      "dst": "Planner",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9bdcca22"
+    },
+    {
+      "src": "Planner",
+      "dst": "Solver",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e58d854b"
+    },
+    {
+      "src": "Solver",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9bdcca22"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "Human",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1a97c578"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781006814.479041,
+          1781006814.559041
+        ],
+        "agents": [
+          "Analyst",
+          "Human",
+          "Planner",
+          "Reviewer",
+          "Solver"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6467
+}

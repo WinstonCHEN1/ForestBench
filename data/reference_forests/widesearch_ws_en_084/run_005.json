@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_en_084_run5",
+  "task_id": "widesearch_ws_en_084",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 11369,
+  "final_answer": "```markdown\n| Incident Date | State | Location (School) | Shooter | Identity | Age of Shooter | Outcome | Death Toll |\n|---|---|---|---|---|---|---|---|\n| 2010/02/12 | Alabama | University of Alabama in Huntsville | Amy Bishop | Professor | 44 | Life sentence | 3 |\n| 2011/01/05 | Nebraska | Millard South High School | Robert Butler Jr. | Student | 17 | Suicide | 1 |\n| 2012/02/27 | Ohio | Chardon High School | T.J. Lane | Former student | 17 | Life sentence | 3 |\n| 2012/04/02 | California | Oikos University | One Goh | Former student | 43 | Life sentence | 7 |\n| 2012/12/14 | Connecticut | Sandy Hook Elementary School | Adam Lanza | Former student | 20 | Suicide | 26 |\n| 2013/06/07 | California | Santa Monica College | John Zawahri | Former student | 23 | Killed by police | 4 |\n| 2013/10/21 | Nevada | Sparks Middle School | Jose Reyes | Student | 12 | Suicide | 1 |\n| 2014/06/10 | Oregon | Reynolds High School | Jared Padgett | Student | 15 | Suicide | 1 |\n| 2014/10/24 | Washington | Marysville Pilchuck High School | Jaylen Fryberg | Student | 15 | Suicide | 4 |\n| 2015/10/01 | Oregon | Umpqua Community College | Chris Harper-Mercer | Student | 26 | Suicide | 9 |\n| 2017/09/13 | Washington | Freeman High School | Caleb Sharpe | Student | 15 | Arrested | 1 |\n| 2018/01/22 | Kentucky | Marshall County High School | Gabriel Parker | Student | 15 | Life sentence | 2 |\n| 2018/02/14 | Florida | Marjory Stoneman Douglas High School | Nikolas Cruz | Former student | 19 | Life sentence | 17 |\n| 2018/05/18 | Texas | Santa Fe High School | Dimitrios Pagourtzis | Student | 17 | Arrested | 10 |\n| 2019/05/07 | Colorado | STEM School Highlands Ranch | Devon Erickson | Student | 18 | Life sentence | 1 |\n| 2021/11/30 | Michigan | Oxford High School | Ethan Crumbley | Student | 15 | Life sentence | 4 |\n| 2022/05/24 | Texas | Robb Elementary School | Salvador Ramos | Former student | 18 | Killed by police | 21 |\n| 2022/10/24 | Missouri | Central Visual and Performing Arts High School | Orlando Harris | Former student | 19 | Killed by police | 2 |\n| 2022/11/13 | Virginia | University of Virginia | Christopher Darnell Jones | Former student | 22 | Arrested | 3 |\n| 2023/03/27 | Tennessee | The Covenant School | Audrey Hale | Former student | 28 | Killed by police | 6 |\n| 2024/01/04 | Iowa | Perry High School | Dylan Butler | Student | 17 | Suicide | 1 |\n| 2024/08/28 | North Carolina | University of North Carolina at Chapel Hill | Tailei Qi | Graduate student | 34 | Arrested | 1 |\n| 2024/09/04 | Georgia | Apalachee High School | Colt Gray | Student | 14 | Arrested | 4 |\n```",
+  "rank_score": 0.14,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "65f958e4"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ba17cadd"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "56c344c1"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d6a303c3"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "493c2031"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781018563.4393713,
+          1781018563.4893713
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6978
+}

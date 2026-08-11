@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_zh_016_run5",
+  "task_id": "widesearch_ws_zh_016",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3125,
+  "final_answer": "```markdown\n| 景区名称 | 所属地区 | 评定年份 | 门票价格 |\n| :--- | :--- | :--- | :--- |\n| 黄河壶口瀑布旅游区 | 陕西省/山西省 | 2022年 | 100元 |\n| 宜昌市三峡大瀑布景区 | 湖北省 | 2022年 | 100元 |\n| 贺州市黄姚古镇景区 | 广西壮族自治区 | 2022年 | 88元 |\n| 奉节县白帝城·瞿塘峡景区 | 重庆市 | 2022年 | 100元 |\n| 成都市安仁古镇景区 | 四川省 | 2022年 | 免费 |\n| 毕节市织金洞景区 | 贵州省 | 2022年 | 80元 |\n| 陇南市官鹅沟景区 | 甘肃省 | 2022年 | 80元 |\n| 博尔塔拉蒙古自治州赛里木湖景区 | 新疆维吾尔自治区 | 2022年 | 70元 |\n| 塔克拉玛干·三五九旅文化旅游区 | 新疆生产建设兵团 | 2022年 | 50元 |\n| 唐山市南湖·开滦旅游景区 | 河北省 | 2024年 | 免费 |\n| 太原市晋祠天龙山景区 | 山西省 | 2024年 | 80元 |\n| 呼和浩特市老牛湾黄河大峡谷旅游区 | 内蒙古自治区 | 2024年 | 40元 |\n| 白城市大安嫩江湾旅游区 | 吉林省 | 2024年 | 免费 |\n| 齐齐哈尔市扎龙生态旅游区 | 黑龙江省 | 2024年 | 65元 |\n| 金华市双龙风景旅游区 | 浙江省 | 2024年 | 80元 |\n| 泉州市清源山景区 | 福建省 | 2024年 | 70元 |\n| 南昌市滕王阁旅游区 | 江西省 | 2024年 | 50元 |\n| 东营市黄河口生态旅游区 | 山东省 | 2024年 | 60元 |\n| 周口市太昊伏羲陵文化旅游区 | 河南省 | 2024年 | 60元 |\n| 荆门市明显陵文化旅游景区 | 湖北省 | 2024年 | 65元 |\n| 湘西土家族苗族自治州凤凰古城旅游区 | 湖南省 | 2024年 | 免费 |\n| 云浮市新兴县六祖故里旅游度假区 | 广东省 | 2024年 | 免费 |\n| 柳州市程阳八寨景区 | 广西壮族自治区 | 2024年 | 80元 |\n| 三亚市天涯海角游览区 | 海南省 | 2024年 | 免费 |\n| 涪陵区武陵山大裂谷景区 | 重庆市 | 2024年 | 70元 |\n| 黔东南州镇远古城旅游景区 | 贵州省 | 2024年 | 免费 |\n| 红河州元阳哈尼梯田景区 | 云南省 | 2024年 | 70元 |\n| 日喀则市扎什伦布寺景区 | 西藏自治区 | 2024年 | 80元 |\n| 延安市宝塔山景区 | 陕西省 | 2024年 | 60元 |\n| 临夏州炳灵寺世界文化遗产旅游区 | 甘肃省 | 2024年 | 50元 |\n| 固原市六盘山红军长征旅游区 | 宁夏回族自治区 | 2024年 | 免费 |\n| 阿克苏地区天山托木尔景区 | 新疆维吾尔自治区 | 2024年 | 60元 |\n| 喀什地区高台民居旅游景区 | 新疆维吾尔自治区 | 2024年 | 30元 |\n```",
+  "rank_score": 2.2696,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "32b197b7"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e667b860"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "59b7b574"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fee37144"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781029025.4787767,
+          1781029025.5187767
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.9103
+}

@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_012_run5",
+  "task_id": "widesearch_ws_en_012",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 10150,
+  "final_answer": "```markdown\n| Year of Award | Full Name | Gender | Date of Birth | Country of Birth | University | Devoted Country | Background/Occupation | Major Contributions |\n|---|---|---|---|---|---|---|---|---|\n| 2007 | Dr. Tom Catena | Male | -, 1964 | United States | Duke University | South Sudan | Surgeon | Providing life-saving medical care in war-torn Nuba Mountains |\n| 2008 | Liz McCartney | Female | -, 1972 | United States | University of Delaware | United States | Nonprofit director | Rebuilding homes for Hurricane Katrina victims |\n| 2009 | Dr. Efren Peñaflorida Jr. | Male | -, 1978 | Philippines | Far Eastern University | Philippines | Teacher | Creating \"pushcart classrooms\" for street children |\n| 2010 | Anuradha Koirala | Female | Apr 14, 1949 | Nepal | NA | Nepal | Social activist | Rescuing and rehabilitating victims of sex trafficking |\n| 2011 | Dr. Robin Lim | Female | -, 1956 | United States | University of Hawaii | Indonesia | Midwife | Providing maternal and infant health care in remote areas |\n| 2012 | Pushpa Basnet | Female | -, 1984 | Nepal | NA | Nepal | Social entrepreneur | Caring for children of imprisoned parents |\n| 2013 | Chad Pregracke | Male | -, 1974 | United States | NA | United States | Environmentalist | Cleaning up the Mississippi River and other waterways |\n| 2014 | Dr. Irwin \"Ernie\" Allen | Male | -, 1945 | United States | University of Louisville | United States | Pediatrician | Founding the National Center for Missing & Exploited Children |\n| 2015 | Maggie Doyne | Female | -, 1986 | United States | NA | Nepal | Social entrepreneur | Building a children's home and school in war-torn Nepal |\n| 2016 | Jeison Aristizábal | Male | -, 1982 | Colombia | NA | Colombia | Social activist | Providing education and support for disabled children |\n| 2017 | Amy Wright | Female | -, 1972 | United States | NA | United States | Disability advocate | Employing people with disabilities at her coffee shop |\n| 2018 | Dr. Ricardo Pun-Chong | Male | -, 1970 | Peru | NA | Peru | Pediatrician | Providing free housing and care for sick children and their families |\n| 2019 | Freweini Mebrahtu | Female | -, 1972 | Ethiopia | NA | Ethiopia | Chemical engineer | Manufacturing reusable sanitary pads to keep girls in school |\n| 2020 | (No single Hero of the Year) | NA | NA | NA | NA | NA | NA | NA |\n| 2021 | Dr. Shalon Irving | Female | -, 1976 | United States | Emory University | United States | Epidemiologist | Advocating for maternal health equity and reducing disparities |\n| 2022 | Nelly Cheboi | Female | -, 1991 | Kenya | Augustana College | Kenya | Social entrepreneur | Providing computer labs and tech education to rural schools |\n| 2023 | Dr. Kwane Stewart | Male | -, 1970 | United States | NA | United States | Veterinarian | Providing free veterinary care to pets of homeless people |\n| 2024 | Dr. Mona Hanna-Attisha | Female | -, 1976 | United Kingdom | Michigan State University | United States | Pediatrician | Exposing the Flint water crisis and advocating for children's health |\n```",
+  "rank_score": 0.2033,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fc6e9b47"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "49a034e0"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "88bca6b8"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5c9d9d8c"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781001528.112359,
+          1781001528.152359
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7419
+}

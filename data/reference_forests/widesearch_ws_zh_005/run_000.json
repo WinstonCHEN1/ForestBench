@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_zh_005_run0",
+  "task_id": "widesearch_ws_zh_005",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1741,
+  "final_answer": ",903,230 | 489 |\n| 1984 | 罗纳德·里根 | 共和党 | 54,455,472 | 525 |\n| 1988 | 乔治·H·W·布什 | 共和党 | 48,886,597 | 426 |\n| 1992 | 比尔·克林顿 | 民主党 | 44,909,806 | 370 |\n| 1996 | 比尔·克林顿 | 民主党 | 47,401,185 | 379 |\n| 2000 | 乔治·W·布什 | 共和党 | 50,456,002 | 271 |\n| 2004 | 乔治·W·布什 | 共和党 | 62,040,610 | 286 |\n| 2008 | 巴拉克·奥巴马 | 民主党 | 69,498,516 | 365 |\n| 2012 | 巴拉克·奥巴马 | 民主党 | 65,915,795 | 332 |\n| 2016 | 唐纳德·特朗普 | 共和党 | 62,984,828 | 304 |\n| 2020 | 乔·拜登 | 民主党 | 81,268,924 | 306 |\n| 2024 | 唐纳德·特朗普 | 共和党 | 77,302,580 | 312 |\n```",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781024462.1690025,
+          1781024462.1690025
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

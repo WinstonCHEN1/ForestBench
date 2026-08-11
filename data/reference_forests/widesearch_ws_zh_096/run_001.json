@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_zh_096_run1",
+  "task_id": "widesearch_ws_zh_096",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3830,
+  "final_answer": "```markdown\n| 电影名称 | 导演 | 上映年份 | 梁朝伟通过该电影所获奖项 |\n| :--- | :--- | :--- | :--- |\n| 花样年华 | 王家卫 | 2000 | 戛纳电影节最佳男演员、香港电影金像奖最佳男主角 |\n| 东京攻略 | 马楚成 | 2000 | - |\n| 侠骨仁心 | 邓特希 | 2000 | - |\n| 同居蜜友 | 马伟豪 | 2001 | - |\n| 有情饮水饱 | 王晶 | 2001 | - |\n| 天下无双 | 刘镇伟 | 2002 | - |\n| 无间道 | 刘伟强、麦兆辉 | 2002 | 香港电影金像奖最佳男主角、金马奖最佳男主角 |\n| 英雄 | 张艺谋 | 2002 | - |\n| 行运超人 | 谷德昭 | 2003 | - |\n| 无间道III：终极无间 | 刘伟强、麦兆辉 | 2003 | 香港电影金像奖最佳男主角 |\n| 2046 | 王家卫 | 2004 | 香港电影金像奖最佳男主角 |\n| 韩城攻略 | 马楚成 | 2005 | - |\n| 伤城 | 刘伟强、麦兆辉 | 2006 | - |\n| 色，戒 | 李安 | 2007 | 金马奖最佳男主角 |\n| 赤壁（上） | 吴宇森 | 2008 | - |\n| 赤壁（下） | 吴宇森 | 2009 | - |\n| 一代宗师 | 王家卫 | 2013 | 香港电影金像奖最佳男主角、金马奖最佳男主角 |\n| 听风者 | 麦兆辉、庄文强 | 2012 | - |\n| 大魔术师 | 尔冬升 | 2012 | - |\n| 摆渡人 | 张嘉佳 | 2016 | - |\n| 捉妖记2 | 许诚毅 | 2018 | - |\n| 欧洲攻略 | 马楚成 | 2018 | - |\n| 风再起时 | 翁子光 | 2023 | - |\n| 无名 | 程耳 | 2023 | - |\n| 金手指 | 庄文强 | 2023 | - |\n```",
+  "rank_score": 2.1501,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4e362df4"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "473738ae"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "842b7322"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781050824.4933662,
+          1781050824.5533662
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8485
+}

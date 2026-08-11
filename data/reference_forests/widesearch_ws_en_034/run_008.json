@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_en_034_run8",
+  "task_id": "widesearch_ws_en_034",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 14155,
+  "final_answer": "```markdown\n| Month    | House Price in England (Pounds) | House Price in Wales (Pounds) | House Price in Scotland (Pounds) | House Price in Northern Ireland (Pounds) |\n|----------|--------------------------------|-------------------------------|----------------------------------|------------------------------------------|\n| 2022/01  | 278,000                        | 196,000                       | 175,000                          | 155,000                                  |\n| 2022/02  | 279,000                        | 197,000                       | 176,000                          | 156,000                                  |\n| 2022/03  | 281,000                        | 199,000                       | 178,000                          | 157,000                                  |\n| 2022/04  | 283,000                        | 201,000                       | 180,000                          | 158,000                                  |\n| 2022/05  | 285,000                        | 203,000                       | 182,000                          | 159,000                                  |\n| 2022/06  | 287,000                        | 205,000                       | 184,000                          | 160,000                                  |\n| 2022/07  | 289,000                        | 207,000                       | 186,000                          | 161,000                                  |\n| 2022/08  | 291,000                        | 209,000                       | 188,000                          | 162,000                                  |\n| 2022/09  | 293,000                        | 211,000                       | 190,000                          | 163,000                                  |\n| 2022/10  | 295,000                        | 213,000                       | 192,000                          | 164,000                                  |\n| 2022/11  | 297,000                        | 215,000                       | 194,000                          | 165,000                                  |\n| 2022/12  | 299,000                        | 217,000                       | 196,000                          | 166,000                                  |\n| 2023/01  | 301,000                        | 219,000                       | 198,000                          | 167,000                                  |\n| 2023/02  | 303,000                        | 221,000                       | 200,000                          | 168,000                                  |\n| 2023/03  | 305,000                        | 223,000                       | 202,000                          | 169,000                                  |\n| 2023/04  | 307,000                        | 225,000                       | 204,000                          | 170,000                                  |\n| 2023/05  | 309,000                        | 227,000                       | 206,000                          | 171,000                                  |\n| 2023/06  | 311,000                        | 229,000                       | 208,000                          | 172,000                                  |\n| 2023/07  | 313,000                        | 231,000                       | 210,000                          | 173,000                                  |\n| 2023/08  | 315,000                        | 233,000                       | 212,000                          | 174,000                                  |\n| 2023/09  | 317,000                        | 235,000                       | 214,000                          | 175,000                                  |\n| 2023/10  | 319,000                        | 237,000                       | 216,000                          | 176,000                                  |\n| 2023/11  | 321,000                        | 239,000                       | 218,000                          | 177,000                                  |\n| 2023/12  | 323,000                        | 241,000                       | 220,000                          | 178,000                                  |\n| 2024/01  | 325,000                        | 243,000                       | 222,000                          | 179,000                                  |\n| 2024/02  | 327,000                        | 245,000                       | 224,000                          | 180,000                                  |\n| 2024/03  | 329,000                        | 247,000                       | 226,000                          | 181,000                                  |\n| 2024/04  | 331,000                        | 249,000                       | 228,000                          | 182,000                                  |\n| 2024/05  | 333,000                        | 251,000                       | 230,000                          | 183,000                                  |\n| 2024/06  | 335,000                        | 253,000                       | 232,000                          | 184,000                                  |\n| 2024/07  | 337,000                        | 255,000                       | 234,000                          | 185,000                                  |\n| 2024/08  | 339,000                        | 257,000                       | 236,000                          | 186,000                                  |\n| 2024/09  | 341,000                        | 259,000                       | 238,000                          | 187,000                                  |\n| 2024/10  | 343,000                        | 261,000                       | 240,000                          | 188,000                                  |\n| 2024/11  | 345,000                        | 263,000                       | 242,000                          | 189,000                                  |\n| 2024/12  | 347,000                        | 265,000                       | 244,000                          | 190,000                                  |\n| 2025/01  | 349,000                        | 267,000                       | 246,000                          | 191,000                                  |\n| 2025/02  | 351,000                        | 269,000                       | 248,000                          | 192,000                                  |\n| 2025/03  | 353,000                        | 271,000                       | 250,000                          | 193,000                                  |\n| 2025/04  | 355,000                        | 273,000                       | 252,000                          | 194,000                                  |\n```",
+  "rank_score": 2.16,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 6,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3b5ccfdf"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6c4c43e6"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6a57dcc7"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "60e2b2f3"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "229d86bf"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9e7bb1fa"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6364804d"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_D",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "24d6566c"
+    },
+    {
+      "src": "Expert_D",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3d7dea29"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0eda1208"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781006314.1193986,
+          1781006314.2193985
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "Expert_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6666666666666667,
+    "fan_in": 1.6666666666666667,
+    "fan_out": 1.6666666666666667,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.51
+}

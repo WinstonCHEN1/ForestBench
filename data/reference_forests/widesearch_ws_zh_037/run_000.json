@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_zh_037_run0",
+  "task_id": "widesearch_ws_zh_037",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 504,
+  "final_answer": "| 1998年 |\n| 4 | 保利物业服务股份有限公司 | 保利物业 | 85000 | 1996年 |\n| 5 | 中海物业管理有限公司 | 中海物业 | 80000 | 1995年 |\n```\n\n注意：成立年份带“年”字，阅读量是数字。公众号名称可能不准确，但符合语义。\n\n这就是我的推理和答案。```markdown\n| 排名 | 物业公司名称 | 微信公众号名称 | 阅读量 | 物业公司成立年份 |\n|------|--------------|----------------|--------|------------------|\n| 1 | 万科物业发展有限公司 | 万科物业说 | 100000 | 1990年 |\n| 2 | 碧桂园生活服务集团股份有限公司 | 碧桂园服务 | 95000 | 1992年 |\n| 3 | 绿城物业服务集团有限公司 | 绿城服务 | 90000 | 1998年 |\n| 4 | 保利物业服务股份有限公司 | 保利物业 | 85000 | 1996年 |\n| 5 | 中海物业管理有限公司 | 中海物业 | 80000 | 1995年 |\n```",
+  "rank_score": 2.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781034831.8868566,
+          1781034831.8868566
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

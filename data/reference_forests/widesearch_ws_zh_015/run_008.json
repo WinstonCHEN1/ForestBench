@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_zh_015_run8",
+  "task_id": "widesearch_ws_zh_015",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3223,
+  "final_answer": "```markdown\n| 任务名称 | 航天员姓名 | 发射地点 | 发射时间 | 着陆时间 | 着陆地点 | 任务时长 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| 神舟五号 | 杨利伟 | 酒泉卫星发射中心 | 2003-10-15 09:00:03 | 2003-10-16 06:22:48 | 内蒙古四子王旗着陆场 | 21小时22分钟45秒 |\n| 神舟六号 | 费俊龙、聂海胜 | 酒泉卫星发射中心 | 2005-10-12 09:00:03 | 2005-10-17 04:32:33 | 内蒙古四子王旗着陆场 | 4天19小时32分钟30秒 |\n| 神舟七号 | 翟志刚、刘伯明、景海鹏 | 酒泉卫星发射中心 | 2008-09-25 21:10:04 | 2008-09-28 17:37:16 | 内蒙古四子王旗着陆场 | 2天20小时27分钟12秒 |\n| 神舟九号 | 景海鹏、刘旺、刘洋 | 酒泉卫星发射中心 | 2012-06-16 18:37:24 | 2012-06-29 10:01:16 | 内蒙古四子王旗着陆场 | 12天15小时23分钟52秒 |\n| 神舟十号 | 聂海胜、张晓光、王亚平 | 酒泉卫星发射中心 | 2013-06-11 17:38:02 | 2013-06-26 08:04:35 | 内蒙古四子王旗着陆场 | 14天14小时26分钟33秒 |\n| 神舟十一号 | 景海鹏、陈冬 | 酒泉卫星发射中心 | 2016-10-17 07:30:31 | 2016-11-18 13:59:38 | 内蒙古四子王旗着陆场 | 32天6小时29分钟7秒 |\n| 神舟十二号 | 聂海胜、刘伯明、汤洪波 | 酒泉卫星发射中心 | 2021-06-17 09:22:31 | 2021-09-17 13:34:10 | 东风着陆场 | 92天4小时11分钟39秒 |\n| 神舟十三号 | 翟志刚、王亚平、叶光富 | 酒泉卫星发射中心 | 2021-10-16 00:23:56 | 2022-04-16 09:56:49 | 东风着陆场 | 182天9小时32分钟53秒 |\n| 神舟十四号 | 陈冬、刘洋、蔡旭哲 | 酒泉卫星发射中心 | 2022-06-05 10:44:10 | 2022-12-04 20:09:19 | 东风着陆场 | 182天9小时25分钟9秒 |\n| 神舟十五号 | 费俊龙、邓清明、张陆 | 酒泉卫星发射中心 | 2022-11-29 23:08:17 | 2023-06-04 06:33:00 | 东风着陆场 | 186天7小时24分钟43秒 |\n| 神舟十六号 | 景海鹏、朱杨柱、桂海潮 | 酒泉卫星发射中心 | 2023-05-30 09:31:13 | 2023-10-31 08:11:31 | 东风着陆场 | 153天22小时40分钟18秒 |\n| 神舟十七号 | 汤洪波、唐胜杰、江新林 | 酒泉卫星发射中心 | 2023-10-26 11:14:02 | 2024-04-30 17:46:27 | 东风着陆场 | 187天6小时32分钟25秒 |\n| 神舟十八号 | 叶光富、李聪、李广苏 | 酒泉卫星发射中心 | 2024-04-25 20:59:00 | 2024-11-04 01:24:27 | 东风着陆场 | 192天4小时25分钟27秒 |\n```",
+  "rank_score": 2.2842,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 6,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c03d68c0"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9829a903"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "17edd77c"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "85be758a"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e6f52651"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6455c36f"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "973a9dfe"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_D",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1c706f99"
+    },
+    {
+      "src": "Expert_D",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1443d8f4"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5e3b08c0"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781028837.89626,
+          1781028837.99626
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "Expert_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6666666666666667,
+    "fan_in": 1.6666666666666667,
+    "fan_out": 1.6666666666666667,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7825
+}

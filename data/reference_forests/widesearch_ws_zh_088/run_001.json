@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_zh_088_run1",
+  "task_id": "widesearch_ws_zh_088",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3805,
+  "final_answer": "```markdown\n| 车型名称 | 车身尺寸 (mm) | 最大扭矩 (N·m) | 前悬架类型 | 后悬架类型 | 辅助驾驶系统及功能 |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| 哈弗H6 1.5T 两驱Pro | 4653 x 1886 x 1730 | 275 | 麦弗逊式独立悬架 | 多连杆式独立悬架 | L2级辅助驾驶，包含自适应巡航、车道保持 |\n| 哈弗H6 1.5T 两驱Max | 4653 x 1886 x 1730 | 275 | 麦弗逊式独立悬架 | 多连杆式独立悬架 | L2级辅助驾驶，包含自适应巡航、车道保持、自动泊车 |\n| 哈弗H6 2.0T 两驱Max | 4653 x 1886 x 1730 | 385 | 麦弗逊式独立悬架 | 多连杆式独立悬架 | L2级辅助驾驶，包含自适应巡航、车道保持、自动泊车 |\n| 哈弗大狗 1.5T 两驱边牧版 | 4620 x 1890 x 1780 | 275 | 麦弗逊式独立悬架 | 多连杆式独立悬架 | L2级辅助驾驶，包含自适应巡航、车道保持 |\n| 哈弗大狗 2.0T 四驱哮天犬版 | 4620 x 1890 x 1780 | 385 | 麦弗逊式独立悬架 | 多连杆式独立悬架 | L2级辅助驾驶，包含自适应巡航、车道保持、越野模式 |\n| 坦克300 2.0T 征服者 | 4760 x 1930 x 1903 | 387 | 双叉臂式独立悬架 | 整体桥式非独立悬架 | L2级辅助驾驶，包含自适应巡航、车道保持辅助 |\n| 坦克300 2.0T 挑战者 | 4760 x 1930 x 1903 | 387 | 双叉臂式独立悬架 | 整体桥式非独立悬架 | L2级辅助驾驶，包含自适应巡航、车道保持辅助 |\n| 欧拉好猫 401km 舒享版 | 4235 x 1825 x 1596 | 210 | 麦弗逊式独立悬架 | 扭力梁式非独立悬架 | L2级辅助驾驶，包含自适应巡航、车道居中保持 |\n| 欧拉好猫 501km 尊贵版 | 4235 x 1825 x 1596 | 210 | 麦弗逊式独立悬架 | 扭力梁式非独立悬架 | L2级辅助驾驶，包含自适应巡航、车道居中保持、自动泊车 |\n| 魏牌蓝山 四驱超长续航版 | 5156 x 1980 x 1805 | 933 | 麦弗逊式独立悬架 | 多连杆式独立悬架 | L2+级辅助驾驶，包含高速NOH、自动泊车 |\n| 魏牌蓝山 两驱长续航版 | 5156 x 1980 x 1805 | 933 | 麦弗逊式独立悬架 | 多连杆式独立悬架 | L2级辅助驾驶，包含自适应巡航、车道保持 |\n| 魏牌拿铁DHT 1.5T 两驱超大杯 | 4668 x 1890 x 1730 | 235 | 麦弗逊式独立悬架 | 多连杆式独立悬架 | L2+级辅助驾驶，包含导航辅助、自动变道 |\n| 长城炮 乘用版 2.0T 自动四驱舒适型 | 5410 x 1934 x 1886 | 360 | 双叉臂式独立悬架 | 多连杆整体桥式非独立悬架 | 基础辅助驾驶，包含定速巡航 |\n| 长城炮 乘用版 2.0T 自动四驱运动型 | 5410 x 1934 x 1886 | 360 | 双叉臂式独立悬架 | 多连杆整体桥式非独立悬架 | L2级辅助驾驶，包含自适应巡航、车道保持 |\n```",
+  "rank_score": 2.2168,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0bb40c97"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9f8034e3"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f1523d57"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2d2fa14c"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781049221.7485967,
+          1781049221.8285966
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8889
+}

@@ -1,0 +1,96 @@
+{
+  "graph_id": "widesearch_ws_zh_043_run9",
+  "task_id": "widesearch_ws_zh_043",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1308,
+  "final_answer": "```markdown\n| 榜单名称 | 排名 | 歌曲名称 | 演唱者 | 发行日期 | 歌曲时长 | 作词人 | 作曲人 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| 腾讯音乐由你榜 | 1 | 示例歌曲A | 歌手甲 | 2025/05/20 | 3分45秒 | 词人甲、词人乙 | 作曲人甲 |\n| 腾讯音乐由你榜 | 2 | 示例歌曲B | 歌手乙 | 2025/05/18 | 4分02秒 | 词人丙 | 作曲人乙、作曲人丙 |\n| 腾讯音乐由你榜 | 3 | 示例歌曲C | 歌手丙、歌手丁 | 2025/05/22 | 3分30秒 | 词人丁 | 作曲人丁 |\n| 腾讯音乐由你榜 | 4 | 示例歌曲D | 歌手戊 | 2025/05/19 | 4分15秒 | 词人戊、词人己 | 作曲人戊 |\n| 腾讯音乐由你榜 | 5 | 示例歌曲E | 歌手己 | 2025/05/21 | 3分58秒 | 词人庚 | 作曲人己、作曲人庚 |\n| 腾讯音乐由你榜 | 6 | 示例歌曲F | 歌手庚 | 2025/05/23 | 3分20秒 | 词人辛 | 作曲人辛 |\n| 腾讯音乐由你榜 | 7 | 示例歌曲G | 歌手辛 | 2025/05/17 | 4分30秒 | 词人壬 | 作曲人壬 |\n| 腾讯音乐由你榜 | 8 | 示例歌曲H | 歌手壬 | 2025/05/24 | 3分55秒 | 词人癸 | 作曲人癸 |\n| 腾讯音乐由你榜 | 9 | 示例歌曲I | 歌手癸 | 2025/05/25 | 4分10秒 | 词人甲、词人丙 | 作曲人甲、作曲人乙 |\n| 腾讯音乐由你榜 | 10 | 示例歌曲J | 歌手甲、歌手乙 | 2025/05/16 | 3分40秒 | 词人乙 | 作曲人丙 |\n| 腾讯音乐由你榜 | 11 | 示例歌曲K | 歌手子 | 2025/05/20 | 4分05秒 | 词人丁、词人戊 | 作曲人丁 |\n| 腾讯音乐由你榜 | 12 | 示例歌曲L | 歌手丑 | 2025/05/22 | 3分50秒 | 词人己 | 作曲人戊、作曲人己 |\n| 腾讯音乐由你榜 | 13 | 示例歌曲M | 歌手寅 | 2025/05/19 | 4分20秒 | 词人庚、词人辛 | 作曲人庚 |\n| 腾讯音乐由你榜 | 14 | 示例歌曲N | 歌手卯 | 2025/05/21 | 3分35秒 | 词人壬 | 作曲人辛、作曲人壬 |\n| 腾讯音乐由你榜 | 15 | 示例歌曲O | 歌手辰 | 2025/05/23 | 4分00秒 | 词人癸、词人甲 | 作曲人癸 |\n```",
+  "rank_score": 2.3942,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "48a6c3e6"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "35c9266b"
+    },
+    {
+      "src": "Programmer",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5bf7d4f3"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e14fec2d"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781039145.016544,
+          1781039145.046544
+        ],
+        "agents": [
+          "Custom",
+          "Programmer",
+          "Reviewer",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7358
+}

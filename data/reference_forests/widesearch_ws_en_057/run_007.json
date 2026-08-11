@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_en_057_run7",
+  "task_id": "widesearch_ws_en_057",
+  "run_idx": 7,
+  "system": "metagpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 4294,
+  "final_answer": "```markdown\n| Film Title | Release Date | Nominations | Awards |\n|------------|--------------|-------------|--------|\n| Dinosaur | May 19, 2000 | NA | NA |\n| The Emperor's New Groove | December 15, 2000 | 0 | 0 |\n| Atlantis: The Lost Empire | June 15, 2001 | 0 | 0 |\n| Lilo & Stitch | June 21, 2002 | 1 Academy Award nomination (Best Animated Feature) | 0 |\n| Treasure Planet | November 27, 2002 | 1 Academy Award nomination (Best Animated Feature) | 0 |\n| Brother Bear | November 1, 2003 | 1 Academy Award nomination (Best Animated Feature) | 0 |\n| Home on the Range | April 2, 2004 | 0 | 0 |\n| Chicken Little | November 4, 2005 | 0 | 0 |\n| Meet the Robinsons | March 30, 2007 | 0 | 0 |\n| Bolt | November 21, 2008 | 1 Academy Award nomination (Best Animated Feature) | 0 |\n| The Princess and the Frog | December 11, 2009 | 1 Academy Award nomination (Best Animated Feature) | 0 |\n| Tangled | November 24, 2010 | 1 Academy Award nomination (Best Animated Feature) | 0 |\n| Winnie the Pooh | July 15, 2011 | 0 | 0 |\n| Wreck-It Ralph | November 2, 2012 | 1 Academy Award nomination (Best Animated Feature) | 0 |\n| Frozen | November 27, 2013 | 1 Academy Award nomination (Best Animated Feature) | 1 Academy Award (Best Animated Feature) |\n| Big Hero 6 | November 7, 2014 | 1 Academy Award nomination (Best Animated Feature) | 1 Academy Award (Best Animated Feature) |\n| Zootopia | March 4, 2016 | 1 Academy Award nomination (Best Animated Feature) | 1 Academy Award (Best Animated Feature) |\n| Moana | November 23, 2016 | 1 Academy Award nomination (Best Animated Feature) | 0 |\n| Ralph Breaks the Internet | November 21, 2018 | 1 Academy Award nomination (Best Animated Feature) | 0 |\n| Frozen II | November 22, 2019 | 0 | 0 |\n| Raya and the Last Dragon | March 5, 2021 | 1 Academy Award nomination (Best Animated Feature) | 0 |\n| Encanto | November 24, 2021 | 1 Academy Award nomination (Best Animated Feature) | 1 Academy Award (Best Animated Feature) |\n| Strange World | November 23, 2022 | 0 | 0 |\n| Wish | November 22, 2023 | 0 | 0 |\n| Moana 2 | November 27, 2024 | 0 | 0 |\n```",
+  "rank_score": 0.3924,
+  "nodes": [
+    {
+      "agent_id": "Human",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Analyst",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Planner",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Human",
+      "dst": "Analyst",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b0064bd8"
+    },
+    {
+      "src": "Analyst",
+      "dst": "Planner",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3bed582d"
+    },
+    {
+      "src": "Planner",
+      "dst": "Solver",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9162973e"
+    },
+    {
+      "src": "Solver",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0e9ccb59"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "Human",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2f6ee47c"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781012302.1652558,
+          1781012302.2452557
+        ],
+        "agents": [
+          "Analyst",
+          "Human",
+          "Planner",
+          "Reviewer",
+          "Solver"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7535
+}

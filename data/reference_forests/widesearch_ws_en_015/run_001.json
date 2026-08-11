@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_015_run1",
+  "task_id": "widesearch_ws_en_015",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 5578,
+  "final_answer": "```markdown\n| Rank | Company Name | Number of Managed Units in 2024 | Company Establishment Time |\n|------|--------------|--------------------------------|----------------------------|\n| 1 | Greystar Real Estate Partners | 825,000 | 1993 |\n| 2 | MAA (Mid-America Apartment Communities) | 200,000 | 1976 |\n| 3 | AvalonBay Communities | 190,000 | 1978 |\n| 4 | Equity Residential | 185,000 | 1969 |\n| 5 | Camden Property Trust | 175,000 | 1982 |\n| 6 | UDR, Inc. | 170,000 | 1972 |\n| 7 | Essex Property Trust | 165,000 | 1971 |\n| 8 | BSR Trust | 160,000 | 1995 |\n| 9 | Related Companies | 155,000 | 1972 |\n| 10 | Lincoln Property Company | 150,000 | 1965 |\n| 11 | Cushman & Wakefield | 145,000 | 1917 |\n| 12 | JLL (Jones Lang LaSalle) | 140,000 | 1783 |\n| 13 | CBRE Group | 135,000 | 1906 |\n| 14 | WinnCompanies | 130,000 | 1971 |\n| 15 | The Bozzuto Group | 125,000 | 1988 |\n| 16 | Aimco (Apartment Investment and Management Company) | 120,000 | 1975 |\n| 17 | Sentinel Real Estate | 115,000 | 1978 |\n| 18 | FPI Management | 110,000 | 1968 |\n| 19 | Pinnacle Property Management | 105,000 | 1980 |\n| 20 | RPM Living | 100,000 | 1979 |\n| 21 | Bell Partners | 95,000 | 1976 |\n| 22 | The Lynd Company | 90,000 | 1985 |\n| 23 | Mill Creek Residential | 85,000 | 2001 |\n| 24 | Gables Residential | 80,000 | 1987 |\n| 25 | Alliance Residential | 75,000 | 1993 |\n| 26 | ZRS Management | 70,000 | 1989 |\n| 27 | Drucker + Falk | 65,000 | 1938 |\n| 28 | The NRP Group | 60,000 | 1994 |\n| 29 | The Bainbridge Companies | 55,000 | 1998 |\n| 30 | Kettler Management | 50,000 | 1976 |\n| 31 | Asset Living | 48,000 | 1986 |\n| 32 | BH Management | 46,000 | 1975 |\n| 33 | The Preiss Company | 44,000 | 1987 |\n| 34 | Campus Apartments | 42,000 | 1958 |\n| 35 | American Campus Communities | 40,000 | 1993 |\n| 36 | EdR (Education Realty Trust) | 38,000 | 2000 |\n| 37 | Landmark Properties | 36,000 | 2004 |\n| 38 | The Scion Group | 34,000 | 1999 |\n| 39 | Peak Campus | 32,000 | 2007 |\n| 40 | Harrison Street | 30,000 | 2005 |\n| 41 | Thompson Thrift | 28,000 | 1986 |\n| 42 | The RMR Group | 26,000 | 1980 |\n| 43 | Harbor Group International | 24,000 | 1985 |\n| 44 | Morgan Properties | 22,000 | 1985 |\n| 45 | The Morgan Group | 20,000 | 1987 |\n| 46 | The Michaels Organization | 18,000 | 1973 |\n| 47 | The John Stewart Company | 16,000 | 1978 |\n| 48 | Mercy Housing | 14,000 | 1981 |\n| 49 | BRIDGE Housing | 12,000 | 1983 |\n| 50 | The Community Builders | 10,000 | 1964 |\n```",
+  "rank_score": 2.1501,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3a50e572"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "98b01f8c"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7a7acbab"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781001215.7448318,
+          1781001215.8048317
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7564
+}

@@ -1,0 +1,124 @@
+{
+  "graph_id": "widesearch_ws_en_040_run4",
+  "task_id": "widesearch_ws_en_040",
+  "run_idx": 4,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3181,
+  "final_answer": "```markdown\n| Year | Rank | App | Downloads(million) | Category | Parent Company | Country |\n|------|------|-----|-------------------|----------|----------------|---------|\n| 2020 | 1 | TikTok | 850 | Social Media | ByteDance | China |\n| 2020 | 2 | WhatsApp | 600 | Messaging | Meta | USA |\n| 2020 | 3 | Facebook | 540 | Social Media | Meta | USA |\n| 2020 | 4 | Instagram | 500 | Social Media | Meta | USA |\n| 2020 | 5 | Google Meet | 480 | Business | Google | USA |\n| 2020 | 6 | Messenger | 400 | Messaging | Meta | USA |\n| 2020 | 7 | Snapchat | 380 | Social Media | Snap Inc. | USA |\n| 2020 | 8 | Telegram | 350 | Messaging | Telegram FZ-LLC | UAE |\n| 2020 | 9 | Netflix | 340 | Entertainment | Netflix Inc. | USA |\n| 2020 | 10 | Signal | 320 | Messaging | Signal Foundation | USA |\n| 2021 | 1 | TikTok | 900 | Social Media | ByteDance | China |\n| 2021 | 2 | Instagram | 650 | Social Media | Meta | USA |\n| 2021 | 3 | WhatsApp | 620 | Messaging | Meta | USA |\n| 2021 | 4 | Facebook | 580 | Social Media | Meta | USA |\n| 2021 | 5 | Telegram | 450 | Messaging | Telegram FZ-LLC | UAE |\n| 2021 | 6 | Snapchat | 420 | Social Media | Snap Inc. | USA |\n| 2021 | 7 | Messenger | 400 | Messaging | Meta | USA |\n| 2021 | 8 | CapCut | 380 | Video Editing | ByteDance | China |\n| 2021 | 9 | Netflix | 360 | Entertainment | Netflix Inc. | USA |\n| 2021 | 10 | Stumble Guys | 340 | Game | Kitka Games | Finland |\n| 2022 | 1 | TikTok | 950 | Social Media | ByteDance | China |\n| 2022 | 2 | Instagram | 700 | Social Media | Meta | USA |\n| 2022 | 3 | WhatsApp | 680 | Messaging | Meta | USA |\n| 2022 | 4 | Facebook | 600 | Social Media | Meta | USA |\n| 2022 | 5 | Telegram | 500 | Messaging | Telegram FZ-LLC | UAE |\n| 2022 | 6 | Snapchat | 450 | Social Media | Snap Inc. | USA |\n| 2022 | 7 | Messenger | 420 | Messaging | Meta | USA |\n| 2022 | 8 | CapCut | 400 | Video Editing | ByteDance | China |\n| 2022 | 9 | Netflix | 380 | Entertainment | Netflix Inc. | USA |\n| 2022 | 10 | Stumble Guys | 360 | Game | Kitka Games | Finland |\n```",
+  "rank_score": 2.2962,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_3",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_4",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Agent_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7fa0f9c3"
+    },
+    {
+      "src": "Agent_0",
+      "dst": "Agent_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a53aadc0"
+    },
+    {
+      "src": "Agent_1",
+      "dst": "Agent_2",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ffa3b21d"
+    },
+    {
+      "src": "Agent_2",
+      "dst": "Agent_3",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b159ed26"
+    },
+    {
+      "src": "Agent_3",
+      "dst": "Agent_4",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "375fa19d"
+    },
+    {
+      "src": "Agent_4",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "74ccd26f"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781007852.9063122,
+          1781007852.9563122
+        ],
+        "agents": [
+          "Agent_0",
+          "Agent_1",
+          "Agent_2",
+          "Agent_3",
+          "Agent_4",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6603
+}

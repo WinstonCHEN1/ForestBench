@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_032_run0",
+  "task_id": "widesearch_ws_en_032",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1923,
+  "final_answer": "```markdown\n| Line Number | Line Name | Total Stations | Termini |\n|-------------|-----------|----------------|---------|\n| T1 | North Shore & Western Line | 42 | Berowra, Emu Plains, Richmond |\n| T2 | Inner West & Leppington Line | 28 | Central, Leppington, Parramatta |\n| T3 | Bankstown Line | 20 | Central, Liverpool |\n| T4 | Eastern Suburbs & Illawarra Line | 34 | Bondi Junction, Waterfall, Cronulla |\n| T5 | Cumberland Line | 15 | Schofields, Leppington |\n| T6 | Lidcombe & Bankstown Line | 8 | Lidcombe, Bankstown |\n| T7 | Olympic Park Line | 4 | Central, Olympic Park |\n| T8 | Airport & South Line | 20 | Central, Macarthur |\n| T9 | Northern Line | 14 | Hornsby, Central |\n```",
+  "rank_score": 0.271,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781005757.0441947,
+          1781005757.0741947
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

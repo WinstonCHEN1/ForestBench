@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_zh_044_run7",
+  "task_id": "widesearch_ws_zh_044",
+  "run_idx": 7,
+  "system": "metagpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1411,
+  "final_answer": "```markdown\n| 举办时期 | 展会全称 | 展馆名称 | 展馆详细地址 | 主办单位 | 承办单位 |\n|----------|----------|----------|--------------|----------|----------|\n| 2025年05月01日-05月04日 | 2025北京国际汽车展览会 | 中国国际展览中心（顺义馆） | 北京市顺义区裕翔路88号 | 中国汽车工业协会、中国国际贸易促进委员会汽车行业分会 | 中国国际展览中心集团公司 |\n| 2025年05月07日-05月09日 | 2025中国国际医疗器械博览会 | 国家会议中心 | 北京市朝阳区天辰东路7号 | 中国医疗器械行业协会 | 国药励展展览有限责任公司 |\n| 2025年05月10日-05月12日 | 2025北京国际家居产业博览会 | 北京展览馆 | 北京市西城区西直门外大街135号 | 中国家具协会 | 北京中展居然国际展览有限公司 |\n| 2025年05月15日-05月18日 | 2025中国国际体育用品博览会 | 中国国际展览中心（朝阳馆） | 北京市朝阳区北三环东路6号 | 中国体育用品业联合会 | 中体联（北京）体育产业发展有限公司 |\n| 2025年05月20日-05月22日 | 2025北京国际消费电子博览会 | 国家会议中心 | 北京市朝阳区天辰东路7号 | 中国电子商会 | 北京振威展览有限公司 |\n| 2025年05月25日-05月28日 | 2025中国国际农业博览会 | 全国农业展览馆 | 北京市朝阳区东三环北路16号 | 中国农业展览协会 | 北京农展国际会展有限公司 |\n```",
+  "rank_score": 2.3043,
+  "nodes": [
+    {
+      "agent_id": "Human",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Analyst",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Planner",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Human",
+      "dst": "Analyst",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2b0e36bd"
+    },
+    {
+      "src": "Analyst",
+      "dst": "Planner",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "330c209c"
+    },
+    {
+      "src": "Planner",
+      "dst": "Solver",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "452fe9c1"
+    },
+    {
+      "src": "Solver",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5427e3b8"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "Human",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d94e2a1d"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781036686.4698324,
+          1781036686.5498323
+        ],
+        "agents": [
+          "Analyst",
+          "Human",
+          "Planner",
+          "Reviewer",
+          "Solver"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8609
+}

@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_007_run5",
+  "task_id": "widesearch_ws_en_007",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 11942,
+  "final_answer": "```markdown\n| Mission Name | Mission Type | Crew Names | Backup Crew Names | Launch Date | Launch Pad | Landing Date | Landing Location | Vehicle | Orbit Duration | Mission Status |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Mercury-Atlas 6 (Friendship 7) | Orbital | John Glenn | M. Scott Carpenter | 1962-02-20 | LC-14 | 1962-02-20 | Atlantic Ocean | Mercury-Atlas | 4h55m | Success |\n| Mercury-Atlas 7 (Aurora 7) | Orbital | M. Scott Carpenter | Walter Schirra | 1962-05-24 | LC-14 | 1962-05-24 | Atlantic Ocean | Mercury-Atlas | 4h56m | Success |\n| Mercury-Atlas 8 (Sigma 7) | Orbital | Walter Schirra | Gordon Cooper | 1962-10-03 | LC-14 | 1962-10-03 | Pacific Ocean | Mercury-Atlas | 9h13m | Success |\n| Mercury-Atlas 9 (Faith 7) | Orbital | Gordon Cooper | Alan Shepard | 1963-05-15 | LC-14 | 1963-05-16 | Pacific Ocean | Mercury-Atlas | 34h20m | Success |\n| Gemini 3 | Test | Gus Grissom, John Young | Walter Schirra, Thomas Stafford | 1965-03-23 | LC-19 | 1965-03-23 | Atlantic Ocean | Gemini-Titan II | 4h53m | Success |\n| Gemini 4 | Extravehicular | James McDivitt, Edward White | Frank Borman, James Lovell | 1965-06-03 | LC-19 | 1965-06-07 | Atlantic Ocean | Gemini-Titan II | 4d1h56m | Success |\n| Gemini 5 | Long duration | Gordon Cooper, Charles Conrad | Neil Armstrong, Elliot See | 1965-08-21 | LC-19 | 1965-08-29 | Atlantic Ocean | Gemini-Titan II | 7d22h56m | Success |\n| Gemini 7 | Long duration | Frank Borman, James Lovell | Edward White, James McDivitt | 1965-12-04 | LC-19 | 1965-12-18 | Atlantic Ocean | Gemini-Titan II | 13d18h35m | Success |\n| Gemini 6A | Rendezvous | Walter Schirra, Thomas Stafford | Gus Grissom, John Young | 1965-12-15 | LC-19 | 1965-12-16 | Atlantic Ocean | Gemini-Titan II | 1d1h51m | Success |\n| Gemini 8 | Docking | Neil Armstrong, David Scott | Charles Conrad, Richard Gordon | 1966-03-16 | LC-19 | 1966-03-16 | Pacific Ocean | Gemini-Titan II | 10h41m | Success |\n| Gemini 9A | Docking | Thomas Stafford, Eugene Cernan | James Lovell, Buzz Aldrin | 1966-06-03 | LC-19 | 1966-06-06 | Atlantic Ocean | Gemini-Titan II | 3d0h21m | Success |\n| Gemini 10 | Docking | John Young, Michael Collins | Gordon Cooper, Donn Eisele | 1966-07-18 | LC-19 | 1966-07-21 | Atlantic Ocean | Gemini-Titan II | 2d22h47m | Success |\n| Gemini 11 | Docking | Charles Conrad, Richard Gordon | Neil Armstrong, Elliot See | 1966-09-12 | LC-19 | 1966-09-15 | Atlantic Ocean | Gemini-Titan II | 2d23h17m | Success |\n| Gemini 12 | Extravehicular | James Lovell, Buzz Aldrin | Gordon Cooper, Eugene Cernan | 1966-11-11 | LC-19 | 1966-11-15 | Atlantic Ocean | Gemini-Titan II | 3d22h34m | Success |\n| Apollo 7 | Earth orbit test | Walter Schirra, Donn Eisele, Walter Cunningham | Frank Borman, Thomas Stafford, Michael Collins | 1968-10-11 | LC-34 | 1968-10-22 | Atlantic Ocean | Apollo CSM | 10d20h9m | Success |\n| Apollo 8 | Lunar orbit | Frank Borman, James Lovell, William Anders | Neil Armstrong, Fred Haise, Buzz Aldrin | 1968-12-21 | LC-39A | 1968-12-27 | Pacific Ocean | Apollo CSM | 6d3h | Success |\n| Apollo 9 | Earth orbit (LM test) | James McDivitt, David Scott, Rusty Schweickart | Charles Conrad, Richard Gordon, Clifton Williams | 1969-03-03 | LC-39A | 1969-03-13 | Atlantic Ocean | Apollo CSM+LM | 10d1h | Success |\n| Apollo 10 | Lunar orbit (dress rehearsal) | Thomas Stafford, John Young, Eugene Cernan | Gordon Cooper, Donn Eisele, Edgar Mitchell | 1969-05-18 | LC-39B | 1969-05-26 | Pacific Ocean | Apollo CSM+LM | 8d0h3m | Success |\n| Apollo 11 | Lunar landing | Neil Armstrong, Buzz Aldrin, Michael Collins | James Lovell, William Anders, Fred Haise | 1969-07-16 | LC-39A | 1969-07-24 | Pacific Ocean | Apollo CSM+LM | 8d3h18m | Success |\n| Apollo 12 | Lunar landing | Charles Conrad, Richard Gordon, Alan Bean | Gordon Cooper, Donn Eisele, Edgar Mitchell | 1969-11-14 | LC-39A | 1969-11-24 | Pacific Ocean | Apollo CSM+LM | 10d4h36m | Success |\n| Apollo 13 | Lunar landing (aborted) | James Lovell, John Swigert, Fred Haise | John Young, Charles Duke, Jack Lousma | 1970-04-11 | LC-39A | 1970-04-17 | Pacific Ocean | Apollo CSM+LM | 5d22h54m | Failure |\n| Apollo 14 | Lunar landing | Alan Shepard, Stuart Roosa, Edgar Mitchell | Eugene Cernan, Ronald Evans, Joe Engle | 1971-01-31 | LC-39A | 1971-02-09 | Pacific Ocean | Apollo CSM+LM | 9d0h5m | Success |\n| Apollo 15 | Lunar landing (J-mission) | David Scott, Alfred Worden, James Irwin | Eugene Cernan, Ronald Evans, Harrison Schmitt | 1971-07-26 | LC-39A | 1971-08-07 | Pacific Ocean | Apollo CSM+LM | 12d7h12m | Success |\n| Apollo 16 | Lunar landing (J-mission) | John Young, Thomas Mattingly, Charles Duke | Fred Haise, Stuart Roosa, Edgar Mitchell | 1972-04-16 | LC-39A | 1972-04-27 | Pacific Ocean | Apollo CSM+LM | 11d1h51m | Success |\n| Apollo 17 | Lunar landing (J-mission) | Eugene Cernan, Ronald Evans, Harrison Schmitt | John Young, Stuart Roosa, Charles Duke | 1972-12-07 | LC-39A | 1972-12-19 | Pacific Ocean | Apollo CSM+LM | 12d13h52m | Success |\n| Skylab 2 (SL-2) | Crewed station visit | Charles Conrad, Joseph Kerwin, Paul Weitz | Russell Schweickart, Bruce McCandless, William Thornton | 1973-05-25 | LC-39B | 1973-06-22 | Pacific Ocean | Apollo CSM | 28d0h50m | Success |\n| Skylab 3 (SL-3) | Crewed station visit | Alan Bean, Jack Lousma, Owen Garriott | Vance Brand, Don Lind, William Lenoir | 1973-07-28 | LC-39B | 1973-09-25 | Pacific Ocean | Apollo CSM | 59d11h9m | Success |\n| Skylab 4 (SL-4) | Crewed station visit | Gerald Carr, William Pogue, Edward Gibson | Vance Brand, Don Lind, William Thornton | 1973-11-16 | LC-39B | 1974-02-08 | Pacific Ocean | Apollo CSM | 84d1h16m | Success |\n```",
+  "rank_score": 0.238,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "41b7ff40"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4b0267db"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "53594190"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "bb6c2bee"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780999546.7932837,
+          1780999546.8332837
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6647
+}

@@ -1,0 +1,96 @@
+{
+  "graph_id": "widesearch_ws_zh_020_run4",
+  "task_id": "widesearch_ws_zh_020",
+  "run_idx": 4,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 4969,
+  "final_answer": "年 | 黄舸 | 我们需要静下心来体会这个场面，一个四肢无力的孩子，每天都在和死神赛跑，跋山涉水、万里迢迢。他就像一小截被命运丢弃的蜡烛，善良的人点亮他，他就欢快地燃烧起来。藏起眼泪，还给人们光明和希望。 |\n| 2006年 | 微尘 | 他来自人群，像一粒尘土，微薄、微细、微乎其微，寻找不到，又随处可见。他自认渺小，却塑造了伟大，这不是一个人的名字，这是一座城市的良心。 |\n| 2007年 | 钱学森 | 在他心里，国为重，家为轻，科学最重，名利最轻。5年归国路，10年两弹成。开创祖国航天，他是先行人，劈荆斩棘，把智慧锻造成阶梯，留给后来的攀登者。他是知识的宝藏，是科学的旗帜，是中华民族知识分子的典范。 |\n| 2007年 | 闵恩泽 | 在国家需要的时候，他站出来！燃烧自己，照亮能源产业。把创新当成快乐，让混沌变得清澈，他为中国制造了催化剂，也点醒了我们：在这个国家，有许许多多像闵恩泽这样的人，他们是中国科技的基石。 |\n| 2007年 | 方永刚 | 一个真正的战士，在和平年代也能找到自己的方向；一个忠诚的战士，在垂危的时候，不会忘记自己的使命。他是一位满怀激情的理论家，更是敢于",
+  "rank_score": 0.3205,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Agent_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "14aa3250"
+    },
+    {
+      "src": "Agent_0",
+      "dst": "Agent_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3caa96ca"
+    },
+    {
+      "src": "Agent_1",
+      "dst": "Agent_2",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "450e067b"
+    },
+    {
+      "src": "Agent_2",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "450e067b"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781030072.0526838,
+          1781030072.0826838
+        ],
+        "agents": [
+          "Agent_0",
+          "Agent_1",
+          "Agent_2",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.5767
+}

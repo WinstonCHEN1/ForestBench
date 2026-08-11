@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_en_041_run5",
+  "task_id": "widesearch_ws_en_041",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 13375,
+  "final_answer": "```markdown\n| Award | Award Year | Genre | Book Title | Author | Nationality |\n|-------|------------|-------|------------|--------|-------------|\n| Annual Goodreads Choice Awards | 2022 | Fiction | Tomorrow, and Tomorrow, and Tomorrow | Gabrielle Zevin | American |\n| Annual Goodreads Choice Awards | 2022 | Fiction | The Maid | Nita Prose | Canadian |\n| Annual Goodreads Choice Awards | 2022 | Fiction | Book Lovers | Emily Henry | American |\n| Annual Goodreads Choice Awards | 2022 | Non-fiction | I'm Glad My Mom Died | Jennette McCurdy | American |\n| Annual Goodreads Choice Awards | 2022 | Fiction | The Paris Apartment | Lucy Foley | British |\n| Annual Goodreads Choice Awards | 2022 | Fiction | House of Sky and Breath | Sarah J. Maas | American |\n| Annual Goodreads Choice Awards | 2022 | Fiction | The Love Hypothesis | Ali Hazelwood | Italian-American |\n| Annual Goodreads Choice Awards | 2022 | Non-fiction | The Body Keeps the Score | Bessel van der Kolk | Dutch-American |\n| Annual Goodreads Choice Awards | 2022 | Fiction | The Last Thing He Told Me | Laura Dave | American |\n| Annual Goodreads Choice Awards | 2022 | Fiction | The Seven Husbands of Evelyn Hugo | Taylor Jenkins Reid | American |\n| Annual Goodreads Choice Awards | 2022 | Fiction | The Song of Achilles | Madeline Miller | American |\n| Annual Goodreads Choice Awards | 2022 | Fiction | The Invisible Life of Addie LaRue | V.E. Schwab | American |\n| Annual Goodreads Choice Awards | 2022 | Fiction | The Midnight Library | Matt Haig | British |\n| Annual Goodreads Choice Awards | 2022 | Non-fiction | Braiding Sweetgrass | Robin Wall Kimmerer | American |\n| Annual Goodreads Choice Awards | 2022 | Non-fiction | Crying in H Mart | Michelle Zauner | American |\n| Annual Goodreads Choice Awards | 2022 | Fiction | The Vanishing Half | Brit Bennett | American |\n| Annual Goodreads Choice Awards | 2022 | Fiction | The Guest List | Lucy Foley | British |\n| Annual Goodreads Choice Awards | 2022 | Fiction | The Silent Patient | Alex Michaelides | Cypriot-British |\n| Annual Goodreads Choice Awards | 2022 | Fiction | The Night Circus | Erin Morgenstern | American |\n| Annual Goodreads Choice Awards | 2022 | Fiction | The Starless Sea | Erin Morgenstern | American |\n| Annual Goodreads Choice Awards | 2023 | Fiction | Yellowface | R.F. Kuang | American |\n| Annual Goodreads Choice Awards | 2023 | Fiction | Fourth Wing | Rebecca Yarros | American |\n| Annual Goodreads Choice Awards | 2023 | Fiction | Happy Place | Emily Henry | American |\n| Annual Goodreads Choice Awards | 2023 | Fiction | The Only One Left | Riley Sager | American |\n| Annual Goodreads Choice Awards | 2023 | Fiction | The Wishing Game | Meg Shaffer | American |\n| Annual Goodreads Choice Awards | 2023 | Non-fiction | The Woman in Me | Britney Spears | American |\n| Annual Goodreads Choice Awards | 2023 | Non-fiction | Spare | Prince Harry | British |\n| Annual Goodreads Choice Awards | 2023 | Fiction | The Covenant of Water | Abraham Verghese | Indian-American |\n| Annual Goodreads Choice Awards | 2023 | Fiction | The Heaven & Earth Grocery Store | James McBride | American |\n| Annual Goodreads Choice Awards | 2023 | Fiction | Tom Lake | Ann Patchett | American |\n| Annual Goodreads Choice Awards | 2023 | Fiction | The Fraud | Zadie Smith | British |\n| Annual Goodreads Choice Awards | 2023 | Fiction | The Vaster Wilds | Lauren Groff | American |\n| Annual Goodreads Choice Awards | 2023 | Fiction | The Berry Pickers | Amanda Peters | Canadian |\n| Annual Goodreads Choice Awards | 2023 | Non-fiction | The Creative Act | Rick Rubin | American |\n| Annual Goodreads Choice Awards | 2023 | Non-fiction | Outlive | Peter Attia | Canadian-American |\n| Annual Goodreads Choice Awards | 2023 | Fiction | The Adventures of Amina al-Sirafi | Shannon Chakraborty | American |\n| Annual Goodreads Choice Awards | 2023 | Fiction | The Sun and the Star | Rick Riordan, Mark Oshiro | American |\n| Annual Goodreads Choice Awards | 2023 | Fiction | The House in the Cerulean Sea | T.J. Klune | American |\n| Annual Goodreads Choice Awards | 2023 | Fiction | The Very Secret Society of Irregular Witches | Sangu Mandanna | Indian-British |\n| Annual Goodreads Choice Awards | 2023 | Fiction | The Witch's Heart | Genevieve Gornichec | American |\n| Annual Goodreads Choice Awards | 2024 | Fiction | The Women | Kristin Hannah | American |\n| Annual Goodreads Choice Awards | 2024 | Fiction | The Housemaid | Freida McFadden | American |\n| Annual Goodreads Choice Awards | 2024 | Fiction | Funny Story | Emily Henry | American |\n| Annual Goodreads Choice Awards | 2024 | Fiction | The God of the Woods | Liz Moore | American |\n| Annual Goodreads Choice Awards | 2024 | Fiction | The Wedding People | Alison Espach | American |\n| Annual Goodreads Choice Awards | 2024 | Non-fiction | The Anxious Generation | Jonathan Haidt | American |\n| Annual Goodreads Choice Awards | 2024 | Non-fiction | The Wide Wide Sea | Hampton Sides | American |\n| Annual Goodreads Choice Awards | 2024 | Fiction | James | Percival Everett | American |\n| Annual Goodreads Choice Awards | 2024 | Fiction | The Ministry of Time | Kaliane Bradley | British |\n| Annual Goodreads Choice Awards | 2024 | Fiction | The Husbands | Holly Gramazio | Australian |\n| Annual Goodreads Choice Awards | 2024 | Fiction | The Book of Doors | Gareth Brown | British |\n| Annual Goodreads Choice Awards | 2024 | Fiction | The Familiar | Leigh Bardugo | American |\n| Annual Goodreads Choice Awards | 2024 | Fiction | The Tainted Cup | Robert Jackson Bennett | American |\n| Annual Goodreads Choice Awards | 2024 | Fiction | The Warm Hands of Ghosts | Katherine Arden | American |\n| Annual Goodreads Choice Awards | 2024 | Fiction | The Briar Club | Kate Quinn | American |\n| Annual Goodreads Choice Awards | 2024 | Non-fiction | The Demon of Unrest | Erik Larson | American |\n| Annual Goodreads Choice Awards | 2024 | Non-fiction | The Wager | David Grann | American |\n| Annual Goodreads Choice Awards | 2024 | Non-fiction | The Art of Power | Nancy Pelosi | American |\n| Annual Goodreads Choice Awards | 2024 | Non-fiction | The Situation Room | George Stephanopoulos | American |\n| Annual Goodreads Choice Awards | 2024 | Fiction | The Lost Story | Meg Shaffer | American |\n| Amazon Best Sellers in Books | 2022 | Fiction | Where the Crawdads Sing | Delia Owens | American |\n| Amazon Best Sellers in Books | 2022 | Non-fiction | Atomic Habits | James Clear | American |\n| Amazon Best Sellers in Books | 2022 | Fiction | The Maid | Nita Prose | Canadian |\n| Amazon Best Sellers in Books | 2022 | Fiction | The Last Thing He Told Me | Laura Dave | American |\n| Amazon Best Sellers in Books | 2022 | Fiction | The Paris Apartment | Lucy Foley | British |\n| Amazon Best Sellers in Books | 2022 | Fiction | The It Girl | Ruth Ware | British |\n| Amazon Best Sellers in Books | 2022 | Non-fiction | I'm Glad My Mom Died | Jennette McCurdy | American |\n| Amazon Best Sellers in Books | 2022 | Fiction | The Night Shift | Alex",
+  "rank_score": 0.141,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f684a3cc"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8e6cbe87"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "24ec90b4"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "853e3b64"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "328cc004"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781007579.2501888,
+          1781007579.3001888
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7415
+}

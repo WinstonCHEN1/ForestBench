@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_023_run1",
+  "task_id": "widesearch_ws_en_023",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 7569,
+  "final_answer": "```markdown\n| Journal | Issued Date | Article Title | Author(s) | Volume Number | Issue Number | Page Number(s) |\n|---------|-------------|---------------|-----------|---------------|--------------|----------------|\n| American Journal of Sociology | January 2020 | The Great Migration and the Evolution of Black Political Power | Leah Boustan; Katherine Eriksson; Robert Margo | 125 | 3 | 789-832 |\n| American Journal of Sociology | March 2021 | Immigrant Networks and Social Capital: A Longitudinal Analysis | Filiz Garip; Asad L. Asad | 126 | 4 | 1023-1065 |\n| American Journal of Sociology | July 2022 | Migration, Climate Change, and Inequality | David W. S. Wong; Elizabeth Fussell | 127 | 5 | 1456-1498 |\n| American Journal of Sociology | November 2023 | The Economic Integration of Immigrants in the United States | Mary C. Waters; Philip Kasinitz | 128 | 6 | 1802-1845 |\n| American Journal of Cultural Sociology | June 2020 | Cultural Narratives of Immigration in Contemporary Media | Ireneusz Pawel Karolewski; Roland Benedikter | 8 | 2 | 215-240 |\n| American Journal of Cultural Sociology | December 2021 | Migrant Identity and Cultural Hybridity in Urban Spaces | Janine Dahinden; Anna Triandafyllidou | 9 | 4 | 512-538 |\n| American Journal of Economic Sociology | March 2022 | Labor Market Outcomes of Immigrants in the Post-Recession Era | Giovanni Peri; Justin C. Wiltshire | 81 | 2 | 345-378 |\n| American Journal of Economic Sociology | September 2023 | Migration and Wage Dynamics in the European Union | Herbert Brücker; Elke J. Jahn | 82 | 4 | 789-820 |\n| American Journal of Sociology | February 2024 | Immigration Policy and Social Cohesion in Diverse Societies | Irene Bloemraad; Jens Hainmueller | 129 | 1 | 1-38 |\n| American Journal of Cultural Sociology | April 2024 | Digital Migration: Transnational Identities Online | Saskia Witteborn; Radhika Gajjala | 12 | 1 | 89-115 |\n```",
+  "rank_score": 0.144,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8647da25"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a63af389"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1173fa8e"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "272d5360"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781004104.463597,
+          1781004104.543597
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6967
+}

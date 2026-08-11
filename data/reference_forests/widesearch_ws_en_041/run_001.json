@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_041_run1",
+  "task_id": "widesearch_ws_en_041",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 11578,
+  "final_answer": "```markdown\n| Award | Award Year | Genre | Book Title | Author | Nationality |\n|-------|------------|-------|------------|--------|-------------|\n| Annual Goodreads Choice Awards | 2022 | Fiction | Tomorrow, and Tomorrow, and Tomorrow | Gabrielle Zevin | American |\n| Annual Goodreads Choice Awards | 2022 | Fiction | Lessons in Chemistry | Bonnie Garmus | American |\n| Annual Goodreads Choice Awards | 2022 | Non-fiction | The Light We Carry | Michelle Obama | American |\n| Annual Goodreads Choice Awards | 2022 | Fiction | The Maid | Nita Prose | Canadian |\n| Annual Goodreads Choice Awards | 2022 | Fiction | Book Lovers | Emily Henry | American |\n| Annual Goodreads Choice Awards | 2022 | Fiction | The Paris Apartment | Lucy Foley | British |\n| Annual Goodreads Choice Awards | 2022 | Fiction | The Last Thing He Told Me | Laura Dave | American |\n| Annual Goodreads Choice Awards | 2022 | Fiction | The It Girl | Ruth Ware | British |\n| Annual Goodreads Choice Awards | 2022 | Fiction | Remarkably Bright Creatures | Shelby Van Pelt | American |\n| Annual Goodreads Choice Awards | 2022 | Non-fiction | I'm Glad My Mom Died | Jennette McCurdy | American |\n| Annual Goodreads Choice Awards | 2023 | Fiction | The Heaven & Earth Grocery Store | James McBride | American |\n| Annual Goodreads Choice Awards | 2023 | Fiction | Happy Place | Emily Henry | American |\n| Annual Goodreads Choice Awards | 2023 | Fiction | Fourth Wing | Rebecca Yarros | American |\n| Annual Goodreads Choice Awards | 2023 | Non-fiction | The Woman in Me | Britney Spears | American |\n| Annual Goodreads Choice Awards | 2023 | Fiction | The True Love Experiment | Christina Lauren | American |\n| Annual Goodreads Choice Awards | 2023 | Fiction | The Only One Left | Riley Sager | American |\n| Annual Goodreads Choice Awards | 2023 | Fiction | The Wishing Game | Meg Shaffer | American |\n| Annual Goodreads Choice Awards | 2023 | Fiction | Things We Left Behind | Lucy Score | American |\n| Annual Goodreads Choice Awards | 2023 | Fiction | The Fraud | Zadie Smith | British |\n| Annual Goodreads Choice Awards | 2023 | Non-fiction | The Creative Act | Rick Rubin | American |\n| Annual Goodreads Choice Awards | 2024 | Fiction | The Women | Kristin Hannah | American |\n| Annual Goodreads Choice Awards | 2024 | Fiction | Intermezzo | Sally Rooney | Irish |\n| Annual Goodreads Choice Awards | 2024 | Fiction | The Ministry of Time | Kaliane Bradley | British |\n| Annual Goodreads Choice Awards | 2024 | Non-fiction | The Anxious Generation | Jonathan Haidt | American |\n| Annual Goodreads Choice Awards | 2024 | Fiction | The Wedding People | Alison Espach | American |\n| Annual Goodreads Choice Awards | 2024 | Fiction | Funny Story | Emily Henry | American |\n| Annual Goodreads Choice Awards | 2024 | Fiction | The God of the Woods | Liz Moore | American |\n| Annual Goodreads Choice Awards | 2024 | Fiction | The Pairing | Casey McQuiston | American |\n| Annual Goodreads Choice Awards | 2024 | Fiction | The Love of My Afterlife | Kirsty Greenwood | British |\n| Annual Goodreads Choice Awards | 2024 | Non-fiction | The Art of Power | Nancy Pelosi | American |\n| Amazon Best Sellers in Books | 2022 | Fiction | Where the Crawdads Sing | Delia Owens | American |\n| Amazon Best Sellers in Books | 2022 | Fiction | It Ends with Us | Colleen Hoover | American |\n| Amazon Best Sellers in Books | 2022 | Non-fiction | Atomic Habits | James Clear | American |\n| Amazon Best Sellers in Books | 2022 | Fiction | The Last Thing He Told Me | Laura Dave | American |\n| Amazon Best Sellers in Books | 2022 | Fiction | Verity | Colleen Hoover | American |\n| Amazon Best Sellers in Books | 2022 | Fiction | The Seven Husbands of Evelyn Hugo | Taylor Jenkins Reid | American |\n| Amazon Best Sellers in Books | 2022 | Non-fiction | The Body Keeps the Score | Bessel van der Kolk | Dutch-American |\n| Amazon Best Sellers in Books | 2022 | Fiction | The Maid | Nita Prose | Canadian |\n| Amazon Best Sellers in Books | 2022 | Fiction | The Paris Apartment | Lucy Foley | British |\n| Amazon Best Sellers in Books | 2022 | Non-fiction | Think Again | Adam Grant | American |\n| Amazon Best Sellers in Books | 2023 | Fiction | It Starts with Us | Colleen Hoover | American |\n| Amazon Best Sellers in Books | 2023 | Fiction | Fourth Wing | Rebecca Yarros | American |\n| Amazon Best Sellers in Books | 2023 | Non-fiction | The Woman in Me | Britney Spears | American |\n| Amazon Best Sellers in Books | 2023 | Fiction | Happy Place | Emily Henry | American |\n| Amazon Best Sellers in Books | 2023 | Fiction | The Heaven & Earth Grocery Store | James McBride | American |\n| Amazon Best Sellers in Books | 2023 | Fiction | Demon Copperhead | Barbara Kingsolver | American |\n| Amazon Best Sellers in Books | 2023 | Non-fiction | Atomic Habits | James Clear | American |\n| Amazon Best Sellers in Books | 2023 | Fiction | Lessons in Chemistry | Bonnie Garmus | American |\n| Amazon Best Sellers in Books | 2023 | Fiction | The True Love Experiment | Christina Lauren | American |\n| Amazon Best Sellers in Books | 2023 | Non-fiction | I'm Glad My Mom Died | Jennette McCurdy | American |\n| Amazon Best Sellers in Books | 2024 | Fiction | The Women | Kristin Hannah | American |\n| Amazon Best Sellers in Books | 2024 | Fiction | It Ends with Us | Colleen Hoover | American |\n| Amazon Best Sellers in Books | 2024 | Fiction | Fourth Wing | Rebecca Yarros | American |\n| Amazon Best Sellers in Books | 2024 | Non-fiction | The Anxious Generation | Jonathan Haidt | American |\n| Amazon Best Sellers in Books | 2024 | Fiction | The Heaven & Earth Grocery Store | James McBride | American |\n| Amazon Best Sellers in Books | 2024 | Fiction | The Ministry of Time | Kaliane Bradley | British |\n| Amazon Best Sellers in Books | 2024 | Non-fiction | The Creative Act | Rick Rubin | American |\n| Amazon Best Sellers in Books | 2024 | Fiction | Funny Story | Emily Henry | American |\n| Amazon Best Sellers in Books | 2024 | Fiction | Intermezzo | Sally Rooney | Irish |\n| Amazon Best Sellers in Books | 2024 | Non-fiction | The Art of Power | Nancy Pelosi | American |\n```",
+  "rank_score": 0.2499,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7474e051"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "07457389"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "28c4c8d2"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781007494.553778,
+          1781007494.6137779
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6689
+}

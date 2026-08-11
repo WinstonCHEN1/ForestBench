@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_zh_076_run7",
+  "task_id": "widesearch_ws_zh_076",
+  "run_idx": 7,
+  "system": "metagpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1653,
+  "final_answer": "```markdown\n| 企业名称 | 财年 | 营业收入（元） | 归属于上市公司股东的净利润（元） | 基本每股收益（元/股） | 加权平均净资产收益率（%） |\n| --- | --- | --- | --- | --- | --- |\n| 比亚迪 | 2011 | 48,800,000,000 | 1,385,000,000 | 0.60 | 5.50 |\n| 比亚迪 | 2012 | 46,900,000,000 | 813,000,000 | 0.35 | 3.20 |\n| 比亚迪 | 2013 | 52,900,000,000 | 2,128,000,000 | 0.90 | 7.80 |\n| 比亚迪 | 2014 | 58,200,000,000 | 4,335,000,000 | 1.85 | 14.80 |\n| 上汽集团 | 2011 | 434,804,000,000 | 20,228,000,000 | 1.83 | 23.60 |\n| 上汽集团 | 2012 | 480,980,000,000 | 20,752,000,000 | 1.88 | 21.80 |\n| 上汽集团 | 2013 | 565,807,000,000 | 24,836,000,000 | 2.25 | 23.10 |\n| 上汽集团 | 2014 | 630,001,000,000 | 27,973,000,000 | 2.54 | 22.30 |\n| 长城汽车 | 2011 | 30,089,000,000 | 3,426,000,000 | 1.13 | 20.40 |\n| 长城汽车 | 2012 | 43,160,000,000 | 5,684,000,000 | 1.87 | 27.80 |\n| 长城汽车 | 2013 | 56,784,000,000 | 8,224,000,000 | 2.70 | 32.50 |\n| 长城汽车 | 2014 | 62,599,000,000 | 8,041,000,000 | 2.64 | 26.80 |\n```",
+  "rank_score": 2.4233,
+  "nodes": [
+    {
+      "agent_id": "Human",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Analyst",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Planner",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Human",
+      "dst": "Analyst",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c2e55b2a"
+    },
+    {
+      "src": "Analyst",
+      "dst": "Planner",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "113b00b6"
+    },
+    {
+      "src": "Planner",
+      "dst": "Solver",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "113b00b6"
+    },
+    {
+      "src": "Solver",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "113b00b6"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "Human",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7b137475"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781046222.32155,
+          1781046222.4015498
+        ],
+        "agents": [
+          "Analyst",
+          "Human",
+          "Planner",
+          "Reviewer",
+          "Solver"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6604
+}

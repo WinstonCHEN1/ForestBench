@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_zh_086_run6",
+  "task_id": "widesearch_ws_zh_086",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 7184,
+  "final_answer": "是歌手》第二季 | 第八期 | 满文军 | 《不愿一个人》 |\n| 《我是歌手》第二季 | 第八期 | 茜拉 | 《最长的电影》 |\n| 《我是歌手》第二季 | 第八期 | 张杰 | 《勿忘心安》 |\n| 《我是歌手》第二季 | 第九期 | 韩磊 | 《花房姑娘》 |\n| 《我是歌手》第二季 | 第九期 | 张宇 | 《浪人情歌》 |\n| 《我是歌手》第二季 | 第九期 | 邓紫棋 | 《Lady Marmalade》 |\n| 《我是歌手》第二季 | 第九期 | 周笔畅 | 《趁早》 |\n| 《我是歌手》第二季 | 第九期 | 茜拉 | 《听海》 |\n| 《我是歌手》第二季 | 第九期 | 动力火车 | 《当》 |\n| 《我是歌手》第二季 | 第九期 | 张杰 | 《Black or White》 |\n| 《我是歌手》第二季 | 第十期 | 韩磊 | 《北京北京》 |\n| 《我是歌手》第二季 | 第十期 | 张宇 | 《假行僧》 |\n| 《我是歌手》第二季 | 第十期 | 邓紫棋 | 《Falling》 |\n| 《我是歌手》第二季 | 第十期 | 周笔畅 | 《光之翼》 |\n| 《我是",
+  "rank_score": 0.1785,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_3",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "722f96a1"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f64505f8"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "14b0cf56"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "29564e65"
+    },
+    {
+      "src": "AssistantAgent_3",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5739a1cc"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "38e2649c"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781048887.8201096,
+          1781048887.8801095
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "AssistantAgent_3",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 7
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8571428571428571,
+    "fan_in": 0.8571428571428571,
+    "fan_out": 0.8571428571428571,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7861
+}

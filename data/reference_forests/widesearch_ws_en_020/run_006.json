@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_020_run6",
+  "task_id": "widesearch_ws_en_020",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 7168,
+  "final_answer": "```markdown\n| Country | Name of the Heritage Site | Type of Heritage | Location | Area | Year of Recognition |\n|---------|---------------------------|------------------|----------|------|---------------------|\n| United States | Mesa Verde National Park | Cultural | Montezuma County, Colorado | 212.4 | 1978 |\n| United States | Yellowstone National Park | Natural | Wyoming, Montana, Idaho | 898,349 | 1978 |\n| United States | Grand Canyon National Park | Natural | Coconino County, Arizona | 493,077 | 1979 |\n| United States | Everglades National Park | Natural | Miami-Dade, Monroe, Collier counties, Florida | 610,747 | 1979 |\n| United States | Independence Hall | Cultural | Philadelphia, Pennsylvania | 2.0 | 1979 |\n| United States | Redwood National and State Parks | Natural | Del Norte and Humboldt counties, California | 56,883 | 1980 |\n| United States | Mammoth Cave National Park | Natural | Edmonson County, Kentucky | 21,380 | 1981 |\n| United States | Olympic National Park | Natural | Jefferson, Clallam, Mason counties, Washington | 373,383 | 1981 |\n| United States | Cahokia Mounds State Historic Site | Cultural | Collinsville, Illinois | 890 | 1982 |\n| United States | Great Smoky Mountains National Park | Natural | Swain County, North Carolina; Sevier County, Tennessee | 211,415 | 1983 |\n| United States | La Fortaleza and San Juan National Historic Site | Cultural | San Juan, Puerto Rico | 33.3 | 1983 |\n| United States | Statue of Liberty | Cultural | New York City, New York | 4.9 | 1984 |\n| United States | Yosemite National Park | Natural | Mariposa, Tuolumne, Madera counties, California | 308,283 | 1984 |\n| United States | Chaco Culture National Historical Park | Cultural | San Juan County, New Mexico | 13,752 | 1987 |\n| United States | Hawaii Volcanoes National Park | Natural | Hawaii County, Hawaii | 130,880 | 1987 |\n| United States | Monticello and the University of Virginia in Charlottesville | Cultural | Charlottesville, Virginia | 6.7 | 1987 |\n| United States | Pueblo de Taos | Cultural | Taos, New Mexico | 0.2 | 1992 |\n| United States | Carlsbad Caverns National Park | Natural | Eddy County, New Mexico | 18,926 | 1995 |\n| United States | Waterton Glacier International Peace Park | Natural | Glacier County, Montana | 457,614 | 1995 |\n| United States | Papahānaumokuākea Marine National Monument | Mixed | Northwestern Hawaiian Islands | 36,207,000 | 2010 |\n| United States | Monumental Earthworks of Poverty Point | Cultural | West Carroll Parish, Louisiana | 163 | 2014 |\n| United States | San Antonio Missions | Cultural | San Antonio, Texas | 82.6 | 2015 |\n| United States | Frank Lloyd Wright’s 20th-Century Architecture | Cultural | Various (Chicago, IL; Mill Run, PA; etc.) | 26.0 | 2019 |\n| United States | Hopewell Ceremonial Earthworks | Cultural | Ross County, Ohio | 320 | 2023 |\n| Canada | L’Anse aux Meadows National Historic Site | Cultural | St. Anthony, Newfoundland and Labrador | 7,995 | 1978 |\n| Canada | Nahanni National Park | Natural | Fort Simpson, Northwest Territories | 476,560 | 1978 |\n| Canada | Dinosaur Provincial Park | Natural | Brooks, Alberta | 7,493 | 1979 |\n| Canada | Kluane / Wrangell-St. Elias / Glacier Bay / Tatshenshini-Alsek | Natural | Haines Junction, Yukon | 9,839,121 | 1979 |\n| Canada | SGang Gwaay | Cultural | Queen Charlotte Islands, British Columbia | 710 | 1981 |\n| Canada | Head-Smashed-In Buffalo Jump | Cultural | Fort Macleod, Alberta | 37.3 | 1981 |\n| Canada | Wood Buffalo National Park | Natural | Fort Chipewyan, Alberta | 4,480,000 | 1983 |\n| Canada | Canadian Rocky Mountain Parks | Natural | Banff, Jasper, Yoho, Kootenay (Alberta/British Columbia) | 2,306,884 | 1984 |\n| Canada | Historic District of Old Québec | Cultural | Quebec City, Quebec | 135 | 1985 |\n| Canada | Gros Morne National Park | Natural | Rocky Harbour, Newfoundland and Labrador | 180,500 | 1987 |\n| Canada | Old Town Lunenburg | Cultural | Lunenburg, Nova Scotia | 40 | 1995 |\n| Canada | Waterton Glacier International Peace Park | Natural | Waterton Park, Alberta | 457,614 | 1995 |\n| Canada | Miguasha National Park | Natural | Nouvelle, Quebec | 87.3 | 1999 |\n| Canada | Rideau Canal | Cultural | Ottawa to Kingston, Ontario | 21,455 | 2007 |\n| Canada | Joggins Fossil Cliffs | Natural | Joggins, Nova Scotia | 689 | 2008 |\n| Canada | Landscape of Grand Pré | Cultural | Grand Pré, Nova Scotia | 1,323 | 2012 |\n| Canada | Red Bay Basque Whaling Station | Cultural | Red Bay, Newfoundland and Labrador | 3.5 | 2013 |\n| Canada | Mistaken Point | Natural | Portugal Cove South, Newfoundland and Labrador | 146 | 2016 |\n| Canada | Pimachiowin Aki | Mixed | Manitoba",
+  "rank_score": 0.4376,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e17a69ba"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "33cbdc95"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e71971fd"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a6124928"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781003631.4630291,
+          1781003631.503029
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8039
+}

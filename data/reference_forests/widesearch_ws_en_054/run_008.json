@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_en_054_run8",
+  "task_id": "widesearch_ws_en_054",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2783,
+  "final_answer": "```markdown\n| Project | State | Start Year | Completion Year | Final Total Cost |\n|---------|-------|------------|-----------------|------------------|\n| Salt Lake City International Airport Redevelopment | Utah | 2014 | 2024 | 4.5 |\n| LaGuardia Airport Central Terminal B Redevelopment | New York | 2016 | 2022 | 8.0 |\n| John F. Kennedy International Airport New Terminal One | New York | 2022 | NA | 19.0* |\n| St. Louis Lambert International Airport Terminal 1 Renovation | Missouri | 2020 | NA | 1.8* |\n| Philadelphia International Airport Terminal D/E Modernization | Pennsylvania | 2018 | 2022 | 1.2 |\n| Denver International Airport Great Hall Project | Colorado | 2018 | 2021 | 1.3 |\n| Austin-Bergstrom International Airport Expansion | Texas | 2019 | NA | 4.0* |\n| Nashville International Airport (BNA) Vision 2030 | Tennessee | 2020 | NA | 1.5* |\n| Newark Liberty International Airport Terminal A Replacement | New Jersey | 2018 | 2023 | 2.7 |\n| Portland International Airport (PDX) Main Terminal Redevelopment | Oregon | 2021 | NA | 2.0* |\n| Louis Armstrong New Orleans International Airport New Terminal | Louisiana | 2016 | 2019 | 1.0 |\n```",
+  "rank_score": 2.5103,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "40ab1535"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "af8d7648"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ce75ac7d"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "65dc03ec"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9be24475"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7056d2cf"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781011591.738142,
+          1781011591.798142
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.5,
+    "fan_in": 1.5,
+    "fan_out": 1.5,
+    "redundancy": 0.1428571428571429,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6104
+}

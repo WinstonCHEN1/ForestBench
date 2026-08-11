@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_zh_042_run9",
+  "task_id": "widesearch_ws_zh_042",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2988,
+  "final_answer": "```markdown\n| 作品名称 | 导演 | 类型 | 制片国家/地区 | 片长 |\n| :--- | :--- | :--- | :--- | :--- |\n| 《小丑》 | 托德·菲利普斯 | 剧情、犯罪、惊悚 | 美国、加拿大 | 122分钟 |\n| 《婚姻故事》 | 诺亚·鲍姆巴赫 | 剧情、爱情 | 美国、英国 | 136分钟 |\n| 《我控诉》 | 罗曼·波兰斯基 | 剧情、历史 | 法国、意大利 | 132分钟 |\n| 《兰心大剧院》 | 娄烨 | 剧情、悬疑 | 中国 | 126分钟 |\n| 《继园台七号》 | 杨凡 | 动画、剧情 | 中国香港、中国大陆、台湾 | 125分钟 |\n| 《等待野蛮人》 | 西罗·格拉 | 剧情、冒险 | 意大利、美国 | 112分钟 |\n| 《马丁·伊登》 | 皮耶特罗·马切罗 | 剧情、爱情 | 意大利、法国、德国 | 129分钟 |\n| 《关于无尽》 | 罗伊·安德森 | 剧情、喜剧 | 瑞典、德国、挪威、法国 | 76分钟 |\n| 《世界的胜利》 | 罗贝尔·盖迪吉昂 | 剧情 | 法国、意大利 | 107分钟 |\n| 《被涂污的鸟》 | 瓦茨拉夫·马尔豪尔 | 剧情、战争 | 捷克、乌克兰、斯洛伐克 | 169分钟 |\n| 《遗产》 | 蒂亚戈·盖吉思 | 剧情 | 葡萄牙、法国 | 116分钟 |\n| 《完美候选人》 | 海法·曼苏尔 | 剧情、喜剧 | 沙特阿拉伯、德国 | 104分钟 |\n| 《自助洗衣店》 | 史蒂文·索德伯格 | 剧情、喜剧、犯罪 | 美国、巴拿马 | 96分钟 |\n| 《星际探索》 | 詹姆斯·格雷 | 科幻、剧情、冒险 | 美国、巴西 | 124分钟 |\n| 《黄蜂网络》 | 奥利维耶·阿萨亚斯 | 剧情、惊悚 | 法国、西班牙、德国、比利时 | 123分钟 |\n| 《荣誉之客》 | 阿托姆·伊戈扬 | 剧情 | 加拿大、英国 | 105分钟 |\n| 《厄玛》 | 帕布罗·拉雷恩 | 剧情、音乐 | 智利、美国 | 102分钟 |\n| 《阿德里尤尼萨尼塔》 | 马里奥·马尔托内 | 剧情 | 意大利 | 94分钟 |\n| 《真相》 | 是枝裕和 | 剧情 | 法国、日本 | 106分钟 |\n| 《乳牙》 | 香农·墨菲 | 剧情、喜剧 | 澳大利亚 | 120分钟 |\n| 《莫比尔》 | 亚历山德罗·阿万纳西尼 | 剧情 | 意大利 | 98分钟 |\n```",
+  "rank_score": 2.1662,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "ScEnsemble",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2d3a6281"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fe7166a4"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fe7166a4"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_2",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fe7166a4"
+    },
+    {
+      "src": "Programmer_0",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6c6541ab"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "ScEnsemble",
+      "edge_type": "message",
+      "weight": 3.0,
+      "content_hash": "b1dd7955"
+    },
+    {
+      "src": "Programmer_1",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5740e4fc"
+    },
+    {
+      "src": "Programmer_2",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2e0e3cb6"
+    },
+    {
+      "src": "ScEnsemble",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c282452c"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781036527.4243283,
+          1781036527.5243282
+        ],
+        "agents": [
+          "Custom",
+          "Programmer_0",
+          "Programmer_1",
+          "Programmer_2",
+          "Reviewer",
+          "ScEnsemble",
+          "User"
+        ],
+        "events": 7
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.2857142857142858,
+    "fan_in": 1.2857142857142858,
+    "fan_out": 1.2857142857142858,
+    "redundancy": 0.3789726808509334,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7099
+}

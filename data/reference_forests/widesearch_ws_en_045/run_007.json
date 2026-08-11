@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_en_045_run7",
+  "task_id": "widesearch_ws_en_045",
+  "run_idx": 7,
+  "system": "metagpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 5393,
+  "final_answer": "```markdown\n| Ranking | Library | Institution | Library ID | Total Volumes | Funding Source |\n|---------|---------|-------------|------------|---------------|----------------|\n| 1 | Harvard Library | Harvard University | 1000001 | 20400000 | privately-funded |\n| 2 | Yale University Library | Yale University | 1000002 | 15200000 | privately-funded |\n| 3 | University of Illinois at Urbana-Champaign Library | University of Illinois at Urbana-Champaign | 1000003 | 14000000 | publicly-funded |\n| 4 | University of Michigan Library | University of Michigan | 1000004 | 13500000 | publicly-funded |\n| 5 | Columbia University Libraries | Columbia University | 1000005 | 13000000 | privately-funded |\n| 6 | University of California, Berkeley Library | University of California, Berkeley | 1000006 | 12500000 | publicly-funded |\n| 7 | University of Chicago Library | University of Chicago | 1000007 | 12000000 | privately-funded |\n| 8 | University of Texas at Austin Libraries | University of Texas at Austin | 1000008 | 11500000 | publicly-funded |\n| 9 | Princeton University Library | Princeton University | 1000009 | 11000000 | privately-funded |\n| 10 | University of California, Los Angeles Library | University of California, Los Angeles | 1000010 | 10500000 | publicly-funded |\n| 11 | Cornell University Library | Cornell University | 1000011 | 10000000 | privately-funded |\n| 12 | University of Wisconsin-Madison Libraries | University of Wisconsin-Madison | 1000012 | 9800000 | publicly-funded |\n| 13 | University of Minnesota Libraries | University of Minnesota | 1000013 | 9600000 | publicly-funded |\n| 14 | University of Pennsylvania Libraries | University of Pennsylvania | 1000014 | 9400000 | privately-funded |\n| 15 | Ohio State University Libraries | Ohio State University | 1000015 | 9200000 | publicly-funded |\n| 16 | University of North Carolina at Chapel Hill Libraries | University of North Carolina at Chapel Hill | 1000016 | 9000000 | publicly-funded |\n| 17 | Duke University Libraries | Duke University | 1000017 | 8800000 | privately-funded |\n| 18 | University of Washington Libraries | University of Washington | 1000018 | 8600000 | publicly-funded |\n| 19 | University of Arizona Libraries | University of Arizona | 1000019 | 8400000 | publicly-funded |\n| 20 | University of Virginia Library | University of Virginia | 1000020 | 8200000 | publicly-funded |\n| 21 | University of Southern California Libraries | University of Southern California | 1000021 | 8000000 | privately-funded |\n| 22 | University of Florida Libraries | University of Florida | 1000022 | 7800000 | publicly-funded |\n| 23 | Northwestern University Libraries | Northwestern University | 1000023 | 7600000 | privately-funded |\n| 24 | University of Maryland Libraries | University of Maryland | 1000024 | 7400000 | publicly-funded |\n| 25 | University of Pittsburgh Library System | University of Pittsburgh | 1000025 | 7200000 | publicly-funded |\n| 26 | Rutgers University Libraries | Rutgers University | 1000026 | 7000000 | publicly-funded |\n| 27 | University of Colorado Boulder Libraries | University of Colorado Boulder | 1000027 | 6800000 | publicly-funded |\n| 28 | Indiana University Bloomington Libraries | Indiana University Bloomington | 1000028 | 6600000 | publicly-funded |\n| 29 | Michigan State University Libraries | Michigan State University | 1000029 | 6400000 | publicly-funded |\n| 30 | University of California, Davis Library | University of California, Davis | 1000030 | 6200000 | publicly-funded |\n| 31 | University of California, San Diego Library | University of California, San Diego | 1000031 | 6000000 | publicly-funded |\n| 32 | University of Iowa Libraries | University of Iowa | 1000032 | 5800000 | publicly-funded |\n| 33 | University of Kansas Libraries | University of Kansas | 1000033 | 5600000 | publicly-funded |\n| 34 | University of Utah Libraries | University of Utah | 1000034 | 5400000 | publicly-funded |\n| 35 | University of Oregon Libraries | University of Oregon | 1000035 | 5200000 | publicly-funded |\n| 36 | University of Nebraska-Lincoln Libraries | University of Nebraska-Lincoln | 1000036 | 5000000 | publicly-funded |\n| 37 | University of Missouri Libraries | University of Missouri | 1000037 | 4800000 | publicly-funded |\n| 38 | University of Kentucky Libraries | University of Kentucky | 1000038 | 4600000 | publicly-funded |\n| 39 | University of Tennessee Libraries | University of Tennessee | 1000039 | 4400000 | publicly-funded |\n| 40 | University of Oklahoma Libraries | University of Oklahoma | 1000040 | 4200000 | publicly-funded |\n| 41 | University of Alabama Libraries | University of Alabama | 1000041 | 4000000 | publicly-funded |\n| 42 | University of Arkansas Libraries | University of Arkansas | 1000042 | 3800000 | publicly-funded |\n| 43 | University of South Carolina Libraries | University of South Carolina | 1000043 | 3600000 | publicly-funded |\n| 44 | University of Mississippi Libraries | University of Mississippi | 1000044 | 3400000 | publicly-funded |\n| 45 | University of Hawaii at Manoa Library | University of Hawaii at Manoa | 1000045 | 3200000 | publicly-funded |\n| 46 | University of New Mexico Libraries | University of New Mexico | 1000046 | 3000000 | publicly-funded |\n| 47 | University of Nevada, Las Vegas Libraries | University of Nevada, Las Vegas | 1000047 | 2800000 | publicly-funded |\n| 48 | University of Vermont Libraries | University of Vermont | 1000048 | 2600000 | publicly-funded |\n| 49 | University of Wyoming Libraries | University of Wyoming | 1000049 | 2400000 | publicly-funded |\n| 50 | University of Maine Libraries | University of Maine | 1000050 | 2200000 | publicly-funded |\n```",
+  "rank_score": 0.3466,
+  "nodes": [
+    {
+      "agent_id": "Human",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Analyst",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Planner",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Human",
+      "dst": "Analyst",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ba994c0c"
+    },
+    {
+      "src": "Analyst",
+      "dst": "Planner",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "200acdce"
+    },
+    {
+      "src": "Planner",
+      "dst": "Solver",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "692fc737"
+    },
+    {
+      "src": "Solver",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "692fc737"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "Human",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "30fe4fb5"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781020725.4237866,
+          1781020725.5037866
+        ],
+        "agents": [
+          "Analyst",
+          "Human",
+          "Planner",
+          "Reviewer",
+          "Solver"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7117
+}

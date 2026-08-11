@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_052_run0",
+  "task_id": "widesearch_ws_en_052",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2946,
+  "final_answer": "9 MW, 2024? Actually HKW Beta is also 759 MW, commissioned 2024, owned by Shell/Eneco? Wait there are two sites: HKW Alpha (Vattenfall) and HKW Beta (Shell/Eneco). Both 759 MW each? Actually Hollandse Kust West is 1.5 GW total, split into Alpha and Beta. Alpha (Vattenfall) was commissioned 2024? Let me check: HKW Alpha is 759 MW, fully commissioned in 2024? I'm not 100% sure. I think it was commissioned by end of 2024.\n\nAlso **Södra Midsjöbanken**? No, not built.\n\nAlso **Vesterhav Syd & Nord** (",
+  "rank_score": 0.2845,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781010300.0557528,
+          1781010300.0557528
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

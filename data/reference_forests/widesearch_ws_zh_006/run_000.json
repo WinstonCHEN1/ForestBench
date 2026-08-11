@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_zh_006_run0",
+  "task_id": "widesearch_ws_zh_006",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 670,
+  "final_answer": "```markdown\n| 品牌 | 产品系列 | 产品名称 | 香型 | 规格(/瓶) | 酒精度 |\n| --- | --- | --- | --- | --- | --- |\n| 贵州茅台 | 飞天茅台 | 飞天茅台酒 | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 茅台王子酒 | 茅台王子酒（酱香经典） | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 茅台迎宾酒 | 茅台迎宾酒 | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 赖茅 | 赖茅传承蓝 | 酱香型 | 500ml | 53%vol |\n| 五粮液 | 普五 | 第八代五粮液 | 浓香型 | 500ml | 52%vol |\n| 五粮液 | 五粮液1618 | 五粮液1618 | 浓香型 | 500ml | 52%vol |\n| 五粮液 | 交杯牌五粮液 | 交杯牌五粮液 | 浓香型 | 500ml | 52%vol |\n| 五粮液 | 五粮春 | 五粮春（第二代） | 浓香型 | 500ml | 50%vol |\n| 泸州老窖 | 国窖1573 | 国窖1573经典装 | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 泸州老窖特曲 | 泸州老窖特曲（第十代） | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 泸州老窖头曲 | 泸州老窖头曲 | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 泸州老窖窖龄酒 | 泸州老窖窖龄30年 | 浓香型 | 500ml | 52%vol |\n```",
+  "rank_score": 2.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781024898.0401626,
+          1781024898.0701625
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

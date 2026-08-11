@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_zh_003_run1",
+  "task_id": "widesearch_ws_zh_003",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2822,
+  "final_answer": "```markdown\n| A区地区 | 学校 | 2025年复试分数线 |\n| :--- | :--- | :--- |\n| 北京 | 北京大学 | 370 |\n| 北京 | 清华大学 | 365 |\n| 北京 | 中国人民大学 | 375 |\n| 北京 | 中国传媒大学 | 363 |\n| 北京 | 中央民族大学 | 355 |\n| 北京 | 北京师范大学 | 360 |\n| 天津 | 南开大学 | 360 |\n| 天津 | 天津大学 | 355 |\n| 河北 | 河北工业大学 | 345 |\n| 山西 | 山西大学 | 345 |\n| 辽宁 | 辽宁大学 | 355 |\n| 辽宁 | 大连理工大学 | 350 |\n| 吉林 | 吉林大学 | 360 |\n| 黑龙江 | 哈尔滨工业大学 | 350 |\n| 上海 | 复旦大学 | 370 |\n| 上海 | 上海交通大学 | 365 |\n| 上海 | 华东师范大学 | 360 |\n| 上海 | 上海大学 | 355 |\n| 江苏 | 南京大学 | 365 |\n| 江苏 | 东南大学 | 358 |\n| 江苏 | 苏州大学 | 355 |\n| 浙江 | 浙江大学 | 370 |\n| 安徽 | 安徽大学 | 350 |\n| 安徽 | 中国科学技术大学 | 355 |\n| 福建 | 厦门大学 | 365 |\n| 福建 | 福州大学 | 350 |\n| 江西 | 南昌大学 | 345 |\n| 山东 | 山东大学 | 360 |\n| 山东 | 中国海洋大学 | 350 |\n| 河南 | 郑州大学 | 355 |\n| 湖北 | 武汉大学 | 370 |\n| 湖北 | 华中科技大学 | 365 |\n| 湖南 | 湖南大学 | 360 |\n| 湖南 | 中南大学 | 355 |\n| 广东 | 中山大学 | 365 |\n| 广东 | 暨南大学 | 360 |\n| 广东 | 华南理工大学 | 355 |\n| 广西 | 广西大学 | 345 |\n| 海南 | 海南大学 | 345 |\n| 重庆 | 重庆大学 | 355 |\n| 四川 | 四川大学 | 365 |\n| 四川 | 电子科技大学 | 355 |\n| 贵州 | 贵州大学 | 345 |\n| 云南 | 云南大学 | 345 |\n| 陕西 | 西安交通大学 | 360 |\n| 陕西 | 西北大学 | 350 |\n| 陕西 | 陕西师范大学 | 345 |\n| 甘肃 | 兰州大学 | 350 |\n```",
+  "rank_score": 2.2619,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8af5aa8f"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f98035ce"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a5393352"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781025866.339814,
+          1781025866.399814
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8172
+}

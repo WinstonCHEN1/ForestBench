@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_zh_032_run6",
+  "task_id": "widesearch_ws_zh_032",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2330,
+  "final_answer": "| 丽江三义 | 7 | 1,300,000 |\n| 2024年4月 | 西南 | 西双版纳嘎洒 | 8 | 1,100,000 |\n| 2024年4月 | 西南 | 绵阳南郊 | 9 | 900,000 |\n| 2024年4月 | 西南 | 泸州云龙 | 10 | 800,000 |\n| 2024年4月 | 西南 | 宜宾五粮液 | 11 | 700,000 |\n| 2024年4月 | 西南 | 大理 | 12 | 600,000 |\n| 2024年4月 | 西南 | 德宏芒市 | 13 | 500,000 |\n| 2024年4月 | 西南 | 遵义新舟 | 14 | 450,000 |\n| 2024年4月 | 西南 | 毕节飞雄 | 15 | 400,000 |\n| 2024年4月 | 西南 | 万州五桥 | 16 | 350,000 |\n| 2024年4月 | 西南 | 黔江武陵山 | 17 | 300,000 |\n| 2024年4月 | 西南 | 六盘水月照 | 18 | 250,000 |\n| 2024年4月 | 西南 | 昭通 | 19 | 200,000 |\n| 2024",
+  "rank_score": 0.4515,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "66a7da0e"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9eefa65e"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d52d0de5"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fbfd6f95"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781042710.6976016,
+          1781042710.7376015
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8536
+}

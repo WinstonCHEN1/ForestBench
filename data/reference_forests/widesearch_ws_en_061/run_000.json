@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_061_run0",
+  "task_id": "widesearch_ws_en_061",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3589,
+  "final_answer": "```markdown\n| Name | State/Territory | Office / Position | Party | Start Date | End Date | Accession Mode | Leaving Reason |\n|------|----------------|-------------------|-------|------------|----------|----------------|---------------|\n| Mike Baird | New South Wales | Premier | Lib | 2015-01-01 | 2017-01-23 | Already in office at start | Resignation |\n| Gladys Berejiklian | New South Wales | Premier | Lib | 2017-01-23 | 2021-10-05 | Party leadership change | Resignation |\n| Dominic Perrottet | New South Wales | Premier | Lib | 2021-10-05 | 2023-03-28 | Party leadership change | Election defeat |\n| Chris Minns | New South Wales | Premier | Labor | 2023-03-28 | incumbent | General election | - |\n| Daniel Andrews | Victoria | Premier | Labor | 2015-01-01 | 2023-09-27 | Already in office at start | Resignation |\n| Jacinta Allan | Victoria | Premier | Labor | 2023-09-27 | incumbent | Party leadership change | - |\n| Campbell Newman | Queensland | Premier | LNP | 2015-01-01 | 2015-02-14 | Already in office at start | Election defeat |\n| Annastacia Palaszczuk | Queensland | Premier | Labor | 2015-02-14 | 2023-12-15 | General election | Resignation |\n| Steven Miles | Queensland | Premier | Labor | 2023-12-15 | incumbent | Party leadership change | - |\n| Colin Barnett | Western Australia | Premier | Lib | 2015-01-01 | 2017-03-17 | Already in office at start | Election defeat |\n| Mark McGowan | Western Australia | Premier | Labor | 2017-03-17 | 2023-06-08 | General election | Resignation |\n| Roger Cook | Western Australia | Premier | Labor | 2023-06-08 | incumbent | Party leadership change | - |\n| Jay Weatherill | South Australia | Premier | Labor | 2015-01-01 | 2018-03-19 | Already in office at start | Election defeat |\n| Steven Marshall | South Australia | Premier | Lib | 2018-03-19 | 2022-03-21 | General election | Election defeat |\n| Peter Malinauskas | South Australia | Premier | Labor | 2022-03-21 | incumbent | General election | - |\n| Will Hodgman | Tasmania | Premier | Lib | 2015-01-01 | 2020-01-20 | Already in office at start | Resignation |\n| Peter Gutwein | Tasmania | Premier | Lib | 2020-01-20 | 2022-04-08 | Party leadership change | Resignation |\n| Jeremy Rockliff | Tasmania | Premier | Lib | 2022-04-08 | incumbent | Party leadership change | - |\n| Andrew Barr | Australian Capital Territory | Chief Minister | Labor | 2015-01-01 | incumbent | Already in office at start | - |\n| Adam Giles | Northern Territory | Chief Minister | CLP | 2015-01-01 | 2016-08-31 | Already in office at start | Election defeat |\n| Michael Gunner | Northern Territory | Chief Minister | Labor | 2016-08-31 | 2022-05-13 | General election | Resignation |\n| Natasha Fyles | Northern Territory | Chief Minister | Labor | 2022-05-13 | 2023-12-21 | Party leadership change | Resignation |\n| Eva Lawler | Northern Territory | Chief Minister | Labor | 2023-12-21 | 2024-08-28 | Party leadership change | Election defeat |\n| Lia Finocchiaro | Northern Territory | Chief Minister | CLP | 2024-08-28 | incumbent | General election | - |\n```",
+  "rank_score": 2.2805,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781012785.0393152,
+          1781012785.0393152
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

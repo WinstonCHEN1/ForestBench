@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_003_run1",
+  "task_id": "widesearch_ws_en_003",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 15305,
+  "final_answer": "```markdown\n| Date | Event Name | Level | Discipline | Result | Top 3 Players |\n|------|------------|-------|------------|--------|---------------|\n| 2019-12 | FIS Freestyle Ski World Cup (Secret Garden) | World Cup | Women's Halfpipe | Gold | Eileen Gu, Rachael Karker, Brita Sigourney |\n| 2020-01 | X Games Aspen 2020 | Invitational | Women's SuperPipe | Bronze | Kelly Sildaru, Cassie Sharpe, Eileen Gu |\n| 2020-03 | FIS Freestyle Ski World Cup (Calgary) | World Cup | Women's Halfpipe | Gold | Eileen Gu, Rachael Karker, Brita Sigourney |\n| 2021-01 | X Games Aspen 2021 | Invitational | Women's SuperPipe | Gold | Eileen Gu, Rachael Karker, Brita Sigourney |\n| 2021-01 | X Games Aspen 2021 | Invitational | Women's Slopestyle | Bronze | Kelly Sildaru, Maggie Voisin, Eileen Gu |\n| 2021-03 | FIS Freestyle Ski World Championships (Aspen) | World Championship | Women's Halfpipe | Gold | Eileen Gu, Rachael Karker, Zoe Atkin |\n| 2021-03 | FIS Freestyle Ski World Championships (Aspen) | World Championship | Women's Slopestyle | Gold | Eileen Gu, Mathilde Gremaud, Megan Oldham |\n| 2021-12 | FIS Freestyle Ski World Cup (Steamboat) | World Cup | Women's Halfpipe | Gold | Eileen Gu, Rachael Karker, Brita Sigourney |\n| 2022-01 | X Games Aspen 2022 | Invitational | Women's SuperPipe | Gold | Eileen Gu, Kelly Sildaru, Rachael Karker |\n| 2022-01 | X Games Aspen 2022 | Invitational | Women's Slopestyle | Gold | Eileen Gu, Kelly Sildaru, Maggie Voisin |\n| 2022-02 | Winter Olympic Games (Beijing) | Olympic | Women's Big Air | Gold | Eileen Gu, Tess Ledeux, Mathilde Gremaud |\n| 2022-02 | Winter Olympic Games (Beijing) | Olympic | Women's Halfpipe | Gold | Eileen Gu, Cassie Sharpe, Rachael Karker |\n| 2022-02 | Winter Olympic Games (Beijing) | Olympic | Women's Slopestyle | Silver | Mathilde Gremaud, Eileen Gu, Kelly Sildaru |\n| 2022-12 | FIS Freestyle Ski World Cup (Copper Mountain) | World Cup | Women's Halfpipe | Gold | Eileen Gu, Rachael Karker, Zoe Atkin |\n| 2023-01 | X Games Aspen 2023 | Invitational | Women's SuperPipe | Gold | Eileen Gu, Rachael Karker, Zoe Atkin |\n| 2023-01 | X Games Aspen 2023 | Invitational | Women's Slopestyle | Gold | Eileen Gu, Megan Oldham, Maggie Voisin |\n| 2023-12 | FIS Freestyle Ski World Cup (Secret Garden) | World Cup | Women's Halfpipe | Gold | Eileen Gu, Li Fanghui, Amy Fraser |\n| 2024-01 | X Games Aspen 2024 | Invitational | Women's SuperPipe | Gold | Eileen Gu, Zoe Atkin, Rachael Karker |\n| 2024-01 | X Games Aspen 2024 | Invitational | Women's Slopestyle | Gold | Eileen Gu, Tess Ledeux, Olivia Asselin |\n| 2024-12 | FIS Freestyle Ski World Cup (Secret Garden) | World Cup | Women's Halfpipe | Gold | Eileen Gu, Li Fanghui, Zoe Atkin |\n| 2025-01 | X Games Aspen 2025 | Invitational | Women's SuperPipe | Gold | Eileen Gu, Zoe Atkin, Rachael Karker |\n| 2025-01 | X Games Aspen 2025 | Invitational | Women's Slopestyle | Gold | Eileen Gu, Tess Ledeux, Olivia Asselin |\n```",
+  "rank_score": 0.144,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "63508be5"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "64f2492b"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "21f30709"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0d708100"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780998626.50951,
+          1780998626.58951
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6376
+}

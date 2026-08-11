@@ -1,0 +1,117 @@
+{
+  "graph_id": "termbench_026_run6",
+  "task_id": "termbench_026",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2393,
+  "final_answer": "1. `ls -la /app/documents/` - List all documents to see file names and types\n2. `mkdir -p /app/invoices /app/other` - Create output directories\n3. `which python3 tesseract pdftotext 2>/dev/null` - Check available tools for text extraction\n4. For each PDF file: `pdftotext /app/documents/<file.pdf> /tmp/<file>.txt` - Extract text from PDFs\n5. For each JPG file: `tesseract /app/documents/<file.jpg> /tmp/<file> 2>/dev/null` - OCR text from images\n6. For each extracted text file, grep for invoice keywords (e.g., \"Invoice\", \"Total\", \"Amount Due\", \"VAT\", \"Tax\", \"GST\"):\n   - If keywords found: `mv /app/documents/<file> /app/invoices/`\n   - Else: `mv /app/documents/<file> /app/other/`\n7. For invoices, extract total_amount and vat_amount using grep/sed/awk on the text files:\n   - `grep -i -E \"(Total|Amount Due|Grand Total)\" /tmp/<file>.txt | head -1 | grep -oP '[\\d.]+'`\n   - `grep -i -E \"(VAT|Tax|GST)\" /tmp/<file>.txt | head -1 | grep -oP '[\\d.]+'` (if not found, set to 0 or empty)\n8. Clean up temporary text files: `rm /tmp/*.txt`\n9. Output the extracted data in a structured format (e.g., JSON or CSV)",
+  "rank_score": 0.3194,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "24318e9f"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0e14367c"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "625117c8"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9a7148ee"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5c374667"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780995135.089653,
+          1780995135.139653
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7459
+}

@@ -1,0 +1,131 @@
+{
+  "graph_id": "termbench_066_run6",
+  "task_id": "termbench_066",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 3190,
+  "final_answer": "h][1-8]))\\\", \\\"P\\\\\\\\1\\\"],\\n  [\\\"P([a-h])1\\\", \\\"Q\\\\\\\\1\\\"],\\n  [\\\"P([a-h])2\\\", \\\"P\\\\\\\\1\\\"],\\n  [\\\"P([a-h])3\\\", \\\"P\\\\\\\\1\\\"],\\n  [\\\"P([a-h])4\\\", \\\"P\\\\\\\\1\\\"],\\n  [\\\"P([a-h])5\\\", \\\"P\\\\\\\\1\\\"],\\n  [\\\"P([a-h])6\\\", \\\"P\\\\\\\\1\\\"],\\n  [\\\"P([a-h])7\\\", \\\"P\\\\\\\\1\\\"],\\n  [\\\"N([a-h][1-8])\\\", \\\"N\\\\\\\\1\\\"],\\n  [\\\"B([a-h][1-8])\\\", \\\"B\\\\\\\\1\\\"],\\n  [\\\"R([a-h][1-8])\\\", \\\"R\\\\\\\\1\\\"],\\n  [\\\"Q([a-h][1-8])\\\", \\\"Q\\\\\\\\1\\\"],\\n  [\\\"K([a-h][1-8])\\\", \\\"K\\\\\\\\1\\\"]\\n]\\nEOF\\n\",\n      \"duration\": 0.1\n    }\n  ],\n  \"task_complete\": false\n}",
+  "rank_score": 0.263,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_3",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "24318e9f"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "90fa2cba"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "dd6988fc"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "430c1e5b"
+    },
+    {
+      "src": "AssistantAgent_3",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fc90c23d"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "dd1d1cac"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780996931.935755,
+          1780996931.995755
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "AssistantAgent_3",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 7
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8571428571428571,
+    "fan_in": 0.8571428571428571,
+    "fan_out": 0.8571428571428571,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7189
+}

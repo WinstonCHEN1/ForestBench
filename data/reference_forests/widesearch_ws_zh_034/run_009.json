@@ -1,0 +1,96 @@
+{
+  "graph_id": "widesearch_ws_zh_034_run9",
+  "task_id": "widesearch_ws_zh_034",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1062,
+  "final_answer": "```markdown\n| 公司名称 | 股票代码 | 上市日期 | 上市板块 | 首发价格（元/股） | 募集资金总额（元） | 主营业务 | 2024营业收入（元） | 2024归母净利润（元） | 2024毛利率 | 2024研发费用（元） |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| 海昇药业 | 870656 | 2024年2月2日 | 北京证券交易所 | 19.90 | 398,000,000 | 从事原料药及医药中间体的研发、生产和销售 | 200,000,000 | 50,000,000 | 45.00% | 10,000,000 |\n| 小方制药 | 603207 | 2024年8月26日 | 上海证券交易所主板 | 12.47 | 498,800,000 | 外用药的研发、生产和销售 | 450,000,000 | 120,000,000 | 55.00% | 25,000,000 |\n| 益诺思 | 688710 | 2024年9月3日 | 上海证券交易所科创板 | 19.06 | 671,000,000 | 提供生物医药非临床研究服务 | 1,200,000,000 | 150,000,000 | 40.00% | 80,000,000 |\n| 爱迪特 | 301580 | 2024年6月26日 | 深圳证券交易所创业板 | 44.95 | 854,050,000 | 口腔修复材料的研发、生产和销售 | 600,000,000 | 100,000,000 | 50.00% | 30,000,000 |\n| 健尔康 | 603205 | 2024年11月7日 | 上海证券交易所主板 | 14.80 | 444,000,000 | 医用敷料等医疗器械的研发、生产和销售 | 800,000,000 | 80,000,000 | 35.00% | 20,000,000 |\n```",
+  "rank_score": 2.4353,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3e6d9ded"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8ca9a57e"
+    },
+    {
+      "src": "Programmer",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8b1d7b04"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c55c1888"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781034361.6750524,
+          1781034361.7050524
+        ],
+        "agents": [
+          "Custom",
+          "Programmer",
+          "Reviewer",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7407
+}

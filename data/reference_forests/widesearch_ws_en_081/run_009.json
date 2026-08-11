@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_en_081_run9",
+  "task_id": "widesearch_ws_en_081",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 3111,
+  "final_answer": "```markdown\n| 2024 Steam Best-Selling Games | Publisher | Award-Winning Games |\n| :--- | :--- | :--- |\n| Palworld | Pocketpair | None |\n| Helldivers 2 | Sony Interactive Entertainment | God of War (Best Action/Adventure Game 2018), The Last of Us Part II (Best Action/Adventure Game 2020) |\n| Black Myth: Wukong | Game Science | None |\n| Elden Ring | Bandai Namco Entertainment | Elden Ring (Best Action/Adventure Game 2022) |\n| Baldur's Gate 3 | Larian Studios | None |\n| Call of Duty: Modern Warfare III | Activision | Sekiro: Shadows Die Twice (Best Action/Adventure Game 2019) |\n| Destiny 2 | Bungie | None |\n| Apex Legends | Electronic Arts | It Takes Two (Best Action/Adventure Game 2021) |\n| Counter-Strike 2 | Valve | None |\n| Dota 2 | Valve | None |\n| PUBG: Battlegrounds | Krafton | None |\n| Lost Ark | Amazon Games | None |\n```",
+  "rank_score": 0.313,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "ScEnsemble",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fd4fbc5a"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "03fe738c"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "03fe738c"
+    },
+    {
+      "src": "Programmer_0",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "28fa9930"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "ScEnsemble",
+      "edge_type": "message",
+      "weight": 2.0,
+      "content_hash": "8aec52a4"
+    },
+    {
+      "src": "Programmer_1",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2fbc854d"
+    },
+    {
+      "src": "ScEnsemble",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "155f3aa3"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781017614.2277513,
+          1781017614.2977512
+        ],
+        "agents": [
+          "Custom",
+          "Programmer_0",
+          "Programmer_1",
+          "Reviewer",
+          "ScEnsemble",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.1666666666666667,
+    "fan_in": 1.1666666666666667,
+    "fan_out": 1.1666666666666667,
+    "redundancy": 0.6127016653792583,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6946
+}

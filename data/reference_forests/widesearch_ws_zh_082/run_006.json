@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_zh_082_run6",
+  "task_id": "widesearch_ws_zh_082",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2425,
+  "final_answer": "```markdown\n| 相机名称 | 有效像素 | 重量 | 最高每秒拍摄幅数 | 快门速度范围 | 最高对焦点数目 | 数码影像处理器 | ISO范围 | 相机内减震技术 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Z30 | 约2088万 | 约405g | 约11幅/秒 | 1/4000至30秒 | 209个 | EXPEED 6 | 100-51200 | 无 |\n| Z50 | 约2088万 | 约450g | 约11幅/秒 | 1/4000至30秒 | 209个 | EXPEED 6 | 100-51200 | 无 |\n| Z5 | 约2432万 | 约675g | 约4.5幅/秒 | 1/8000至30秒 | 273个 | EXPEED 6 | 100-51200 | 5轴VR减震 |\n| Z6 | 约2450万 | 约675g | 约12幅/秒 | 1/8000至30秒 | 273个 | EXPEED 6 | 100-51200 | 5轴VR减震 |\n| Z6Ⅱ | 约2450万 | 约705g | 约14幅/秒 | 1/8000至30秒 | 273个 | 双EXPEED 6 | 100-51200 | 5轴VR减震 |\n| Z6Ⅲ | 约2450万 | 约760g | 约14幅/秒 | 1/8000至30秒 | 273个 | EXPEED 7 | 100-64000 | 5轴VR减震 |\n| Z7 | 约4571万 | 约675g | 约9幅/秒 | 1/8000至30秒 | 493个 | EXPEED 6 | 64-25600 | 5轴VR减震 |\n| Z7Ⅱ | 约4571万 | 约705g | 约10幅/秒 | 1/8000至30秒 | 493个 | 双EXPEED 6 | 64-25600 | 5轴VR减震 |\n| Z8 | 约4571万 | 约910g | 约30幅/秒 | 1/32000至30秒 | 493个 | EXPEED 7 | 64-25600 | 5轴VR减震 |\n| Z9 | 约4571万 | 约1340g | 约30幅/秒 | 1/32000至30秒 | 493个 | EXPEED 7 | 64-25600 | 5轴VR减震 |\n| Zf | 约2450万 | 约710g | 约14幅/秒 | 1/8000至30秒 | 273个 | EXPEED 7 | 100-64000 | 5轴VR减震 |\n```",
+  "rank_score": 2.3281,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_3",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "77753c7e"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "dfcb4d0a"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4ea5dbf1"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4c353451"
+    },
+    {
+      "src": "AssistantAgent_3",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8e015913"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "29b5777c"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781047776.1451821,
+          1781047776.205182
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "AssistantAgent_3",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 7
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8571428571428571,
+    "fan_in": 0.8571428571428571,
+    "fan_out": 0.8571428571428571,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7328
+}

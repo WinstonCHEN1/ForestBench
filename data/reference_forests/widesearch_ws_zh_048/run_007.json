@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_zh_048_run7",
+  "task_id": "widesearch_ws_zh_048",
+  "run_idx": 7,
+  "system": "metagpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2866,
+  "final_answer": "```markdown\n| 演员名称 | 播出年份 | 影视名称 | 角色名 | 搭档演员 | 播放平台 |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| 杨颖 | 2004年 | 无 | 无 | 无 | / |\n| 杨颖 | 2014年 | 黄飞鸿之英雄有梦 | 心兰 | 彭于晏 | / |\n| 杨颖 | 2014年 | 微爱之渐入佳境 | 陈西 | 陈赫 | / |\n| 杨颖 | 2014年 | 临时同居 | 阿黑 | 张家辉 | / |\n| 杨颖 | 2024年 | 相思令 | 君绮罗 | 宋威龙 | 腾讯视频 |\n| 景甜 | 2004年 | 狂蟒惊魂 | 田娟 | 刘家辉 | / |\n| 景甜 | 2014年 | 班淑传奇 | 班淑 | 张哲瀚 | 中央电视台电视剧频道 |\n| 景甜 | 2014年 | 大玉儿传奇 | 大玉儿 | 耿乐 | 四川卫视 |\n| 景甜 | 2014年 | 澳门风云 | 洛欣 | 谢霆锋 | / |\n| 景甜 | 2024年 | 四海重明 | 南颜 | 张凌赫 | 爱奇艺 |\n| 刘诗诗 | 2004年 | 月影风荷 | 叶风荷 | 何赛飞 | 无 |\n| 刘诗诗 | 2014年 | 步步惊情 | 张晓/蓝兰 | 吴奇隆 | 浙江卫视 |\n| 刘诗诗 | 2014年 | 犀利仁师 | 路云霏 | 吴奇隆 | 东方卫视 |\n| 刘诗诗 | 2014年 | 绣春刀 | 周妙彤 | 张震 | / |\n| 刘诗诗 | 2024年 | 狐妖小红娘·竹业篇 | 东方淮竹 | 张云龙 | 爱奇艺 |\n| 唐嫣 | 2004年 | 没有 | 无 | 无 | / |\n| 唐嫣 | 2014年 | 金玉良缘 | 玉麒麟 | 霍建华 | 深圳卫视 |\n| 唐嫣 | 2014年 | 美人制造 | 苏莲衣 | 金世佳 | 湖南卫视 |\n| 唐嫣 | 2014年 | 何以笙箫默 | 赵默笙 | 钟汉良 | 江苏卫视 |\n| 唐嫣 | 2014年 | 露水红颜 | 邢露 | Rain | / |\n| 唐嫣 | 2024年 | 念无双 | 无双 | 刘学义 | 爱奇艺 |\n| 杨幂 | 2004年 | 红粉世家 | 李小桃 | 佟大为 | 中央电视台 |\n| 杨幂 | 2004年 | 双响炮 | 小媳妇 | 胡兵 | 湖南卫视 |\n| 杨幂 | 2014年 | 古剑奇谭 | 风晴雪 | 李易峰 | 湖南卫视 |\n| 杨幂 | 2014年 | 分手大师 | 叶小春 | 邓超 | / |\n| 杨幂 | 2014年 | 小时代3：刺金时代 | 林萧 | 柯震东 | / |\n| 杨幂 | 2024年 | 哈尔滨一九四四 | 关雪 | 秦昊 | 东方卫视 |\n| 杨幂 | 2024年 | 狐妖小红娘·月红篇 | 涂山红红 | 龚俊 | 爱奇艺 |\n| 刘亦菲 | 2004年 | 仙剑奇侠传 | 赵灵儿 | 胡歌 | 重庆卫视 |\n| 刘亦菲 | 2004年 | 五月之恋 | 赵瑄 | 陈柏霖 | / |\n| 刘亦菲 | 2014年 | 露水红颜 | 邢露 | 郑智薰 | / |\n| 刘亦菲 | 2014年 | 四大名捕大结局 | 无情 | 邓超 | / |\n| 刘亦菲 | 2024年 | 玫瑰的故事 | 黄亦玫 | 佟大为 | 中央电视台 |\n| 赵丽颖 | 2004年 | 没有 | 无 | 无 | / |\n| 赵丽颖 | 2014年 | 杉杉来了 | 薛杉杉 | 张翰 | 江苏卫视 |\n| 赵丽颖 | 2014年 | 妻子的秘密 | 江百合 | 刘恺威 | 湖南卫视 |\n| 赵丽颖 | 2014年 | 宫锁沉香 | 沉香 | 陈晓 | / |\n| 赵丽颖 | 2024年 | 与凤行 | 沈璃 | 林更新 | 湖南卫视 |\n| 赵丽颖 | 2024年 | 第二十条 | 郝秀萍 | 雷佳音 | / |\n```",
+  "rank_score": 2.3217,
+  "nodes": [
+    {
+      "agent_id": "Human",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Analyst",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Planner",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Human",
+      "dst": "Analyst",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3b49bdff"
+    },
+    {
+      "src": "Analyst",
+      "dst": "Planner",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1d99f3e9"
+    },
+    {
+      "src": "Planner",
+      "dst": "Solver",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0994bd85"
+    },
+    {
+      "src": "Solver",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "69a70aa5"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "Human",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0347ae01"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781038443.4330707,
+          1781038443.5130706
+        ],
+        "agents": [
+          "Analyst",
+          "Human",
+          "Planner",
+          "Reviewer",
+          "Solver"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6482
+}

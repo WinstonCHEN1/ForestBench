@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_zh_070_run5",
+  "task_id": "widesearch_ws_zh_070",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2585,
+  "final_answer": "```markdown\n| 年份 | 电视端收视率 | 导演 | 冠名商 |\n| :--- | :--- | :--- | :--- |\n| 2001 | - | 王冼平、王宪生、金越 | - |\n| 2002 | - | 陈雨露 | - |\n| 2003 | - | 金越 | - |\n| 2004 | - | 袁德旺 | - |\n| 2005 | 37.6% | 郎昆 | - |\n| 2006 | 34.2% | 郎昆 | - |\n| 2007 | 29.8% | 金越 | - |\n| 2008 | 32.5% | 张晓海、陈临春 | - |\n| 2009 | 34.8% | 郎昆 | - |\n| 2010 | 38.1% | 金越 | - |\n| 2011 | 31.0% | 陈临春、马东、柳钢 | - |\n| 2012 | 32.7% | 哈文 | - |\n| 2013 | 31.3% | 哈文 | - |\n| 2014 | 30.9% | 冯小刚 | 美的 |\n| 2015 | 28.4% | 哈文 | 美的 |\n| 2016 | 30.9% | 吕逸涛 | 美的 |\n| 2017 | 30.9% | 杨东升 | 美的 |\n| 2018 | 32.5% | 杨东升 | 美的 |\n| 2019 | 30.1% | 刘真 | 美的 |\n| 2020 | 30.4% | 杨东升 | 美的 |\n| 2021 | 31.0% | 陈临春 | 美的 |\n| 2022 | 31.0% | 刘真 | 美的 |\n| 2023 | 30.0% | 于蕾 | 美的 |\n| 2024 | 31.0% | 于蕾 | 美的 |\n| 2025 | - | 于蕾 | - |\n```",
+  "rank_score": 2.2151,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "31dd0187"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "70838f7b"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ab4790c0"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "76126d9b"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "97d9c59a"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781047941.5829046,
+          1781047941.6329045
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8349
+}

@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_en_020_run8",
+  "task_id": "widesearch_ws_en_020",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 12427,
+  "final_answer": "```markdown\n| Country | Name of the Heritage Site | Type of Heritage | Location | Area (ha) | Year of Recognition |\n|---------|---------------------------|------------------|----------|-----------|---------------------|\n| Canada | L’Anse aux Meadows National Historic Site | Cultural | Newfoundland and Labrador (near St. Anthony) | 7,991 | 1978 |\n| Canada | Nahanni National Park | Natural | Northwest Territories (Fort Simpson region) | 476,560 | 1978 |\n| Canada | Dinosaur Provincial Park | Natural | Alberta (near Brooks) | 7,493 | 1979 |\n| Canada | Kluane / Wrangell-St. Elias / Glacier Bay / Tatshenshini-Alsek | Natural | Yukon, British Columbia (Canada) and Alaska (USA) | 9,839,121 | 1979 (extended 1992, 1994) |\n| Canada | SGang Gwaay (Anthony Island) | Cultural | British Columbia (Haida Gwaii) | 710 | 1981 |\n| Canada | Head-Smashed-In Buffalo Jump | Cultural | Alberta (near Fort Macleod) | 737 | 1981 |\n| Canada | Wood Buffalo National Park | Natural | Alberta, Northwest Territories (Fort Smith region) | 4,480,000 | 1983 |\n| Canada | Canadian Rocky Mountain Parks | Natural | Alberta, British Columbia (Banff, Jasper, Yoho, Kootenay) | 2,306,884 | 1984 (extended 1990) |\n| Canada | Historic District of Old Québec | Cultural | Quebec City, Quebec | 135 | 1985 |\n| Canada | Gros Morne National Park | Natural | Newfoundland and Labrador (Rocky Harbour) | 180,500 | 1987 |\n| Canada | Old Town Lunenburg | Cultural | Nova Scotia (Lunenburg) | 40 | 1995 |\n| Canada | Waterton Glacier International Peace Park | Natural | Alberta (Waterton Lakes) and Montana (USA) | 457,614 | 1995 |\n| Canada | Miguasha National Park | Natural | Quebec (Gaspé Peninsula) | 87 | 1999 |\n| Canada | Rideau Canal | Cultural | Ontario (Ottawa to Kingston) | 21,427 | 2007 |\n| Canada | Joggins Fossil Cliffs | Natural | Nova Scotia (Joggins) | 689 | 2008 |\n| Canada | Landscape of Grand Pré | Cultural | Nova Scotia (Grand Pré) | 1,323 | 2012 |\n| Canada | Red Bay Basque Whaling Station | Cultural | Newfoundland and Labrador (Red Bay) | 313 | 2013 |\n| Canada | Mistaken Point | Natural | Newfoundland and Labrador (Portugal Cove South) | 5,710 | 2016 |\n| Canada | Pimachiowin Aki | Mixed | Manitoba, Ontario (Poplar River, Little Grand Rapids, Pauingassi, Bloodvein) | 2,904,000 | 2018 |\n| Canada | Writing-on-Stone / Áísínai’pi | Cultural | Alberta (near Milk River) | 1,106 | 2019 |\n| Canada | Anticosti | Natural | Quebec (Anticosti Island) | 18,240 | 2023 |\n| Canada | Tr’ondëk-Klondike | Cultural | Yukon (Dawson City) | 334 | 2023 |\n| Mexico | Sian Ka’an | Natural | Quintana Roo (Tulum area) | 528,000 | 1987 |\n| Mexico | Pre-Hispanic City and National Park of Palenque | Cultural | Chiapas (Palenque) | 1,772 | 1987 |\n| Mexico | Historic Centre of Mexico City and Xochimilco | Cultural | Mexico City (Centro Histórico, Xochimilco) | 3,010 | 1987 |\n| Mexico | Historic Centre of Oaxaca and Archaeological Site of Monte Albán | Cultural | Oaxaca (Oaxaca City) | 375 | 1987 |\n| Mexico | Historic Centre of Puebla | Cultural | Puebla (Puebla City) | 690 | 1987 |\n| Mexico | Pre-Hispanic City of Teotihuacán | Cultural | State of Mexico (Teotihuacán) | 3,381 | 1987 |\n| Mexico | Pre-Hispanic City of Chichén Itzá | Cultural | Yucatán (Tinum) | 1,200 | 1988 |\n| Mexico | El Tajín, Pre-Hispanic City | Cultural | Veracruz (Papantla) | 1,221 | 1992 (extended 1997) |\n| Mexico | Whale Sanctuary of El Vizcaíno | Natural | Baja California Sur (Mulegé) | 369,631 | 1993 |\n| Mexico | Rock Paintings of the Sierra de San Francisco | Cultural | Baja California Sur (Mulegé) | 182,600 | 1993 |\n| Mexico | Earliest 16th-Century Monasteries on the Slopes of Popocatépetl | Cultural | Morelos, Puebla (various) | 24 | 1994 (extended 2021) |\n| Mexico | Historic Monuments Zone of Querétaro | Cultural | Qu",
+  "rank_score": 0.3606,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 5,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e17a69ba"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6a35f7f0"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "776d8178"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "11b25ca9"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b7408a47"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ce311a59"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0ae9dbf3"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c3fb0637"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781003704.9367323,
+          1781003705.0167322
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6,
+    "fan_in": 1.6,
+    "fan_out": 1.6,
+    "redundancy": 0.006192010000093506,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6023
+}

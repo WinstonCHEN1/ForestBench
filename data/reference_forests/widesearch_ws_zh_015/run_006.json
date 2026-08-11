@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_zh_015_run6",
+  "task_id": "widesearch_ws_zh_015",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2348,
+  "final_answer": "```markdown\n| 任务名称 | 航天员姓名 | 发射地点 | 发射时间 | 着陆时间 | 着陆地点 | 任务时长 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| 神舟五号 | 杨利伟 | 酒泉卫星发射中心 | 2003年10月15日 09时00分00秒 | 2003年10月16日 06时23分00秒 | 内蒙古四子王旗着陆场 | 21小时23分钟 |\n| 神舟六号 | 费俊龙、聂海胜 | 酒泉卫星发射中心 | 2005年10月12日 09时00分00秒 | 2005年10月17日 04时33分00秒 | 内蒙古四子王旗着陆场 | 4天19小时33分钟 |\n| 神舟七号 | 翟志刚、刘伯明、景海鹏 | 酒泉卫星发射中心 | 2008年9月25日 21时10分04秒 | 2008年9月28日 17时37分00秒 | 内蒙古四子王旗着陆场 | 2天20小时27分钟 |\n| 神舟九号 | 景海鹏、刘旺、刘洋 | 酒泉卫星发射中心 | 2012年6月16日 18时37分24秒 | 2012年6月29日 10时03分00秒 | 内蒙古四子王旗着陆场 | 12天15小时25分钟 |\n| 神舟十号 | 聂海胜、张晓光、王亚平 | 酒泉卫星发射中心 | 2013年6月11日 17时38分02秒 | 2013年6月26日 08时07分00秒 | 内蒙古四子王旗着陆场 | 14天14小时29分钟 |\n| 神舟十一号 | 景海鹏、陈冬 | 酒泉卫星发射中心 | 2016年10月17日 07时30分31秒 | 2016年11月18日 13时59分00秒 | 内蒙古四子王旗着陆场 | 32天6小时29分钟 |\n| 神舟十二号 | 聂海胜、刘伯明、汤洪波 | 酒泉卫星发射中心 | 2021年6月17日 09时22分31秒 | 2021年9月17日 13时34分00秒 | 东风着陆场 | 92天4小时11分钟 |\n| 神舟十三号 | 翟志刚、王亚平、叶光富 | 酒泉卫星发射中心 | 2021年10月16日 00时23分56秒 | 2022年4月16日 09时56分00秒 | 东风着陆场 | 182天9小时32分钟 |\n| 神舟十四号 | 陈冬、刘洋、蔡旭哲 | 酒泉卫星发射中心 | 2022年6月5日 10时44分07秒 | 2022年12月4日 20时09分00秒 | 东风着陆场 | 182天9小时25分钟 |\n| 神舟十五号 | 费俊龙、邓清明、张陆 | 酒泉卫星发射中心 | 2022年11月29日 23时08分17秒 | 2023年6月4日 06时33分00秒 | 东风着陆场 | 186天7小时25分钟 |\n| 神舟十六号 | 景海鹏、朱杨柱、桂海潮 | 酒泉卫星发射中心 | 2023年5月30日 09时31分13秒 | 2023年10月31日 08时11分00秒 | 东风着陆场 | 153天22小时40分钟 |\n| 神舟十七号 | 汤洪波、唐胜杰、江新林 | 酒泉卫星发射中心 | 2023年10月26日 11时14分02秒 | 2024年4月30日 17时46分00秒 | 东风着陆场 | 187天6小时32分钟 |\n| 神舟十八号 | 叶光富、李聪、李广苏 | 酒泉卫星发射中心 | 2024年4月25日 20时58分57秒 | 2024年11月4日 01时24分00秒 | 东风着陆场 | 192天4小时25分钟 |\n| 神舟十九号 | 蔡旭哲、宋令东、王浩泽 | 酒泉卫星发射中心 | 2024年10月30日 04时27分34秒 | 2025年5月1日 01时10分00秒 | 东风着陆场 | 183天20小时42分钟 |\n```",
+  "rank_score": 2.3379,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c047d54b"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "24ebf33b"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4489fc04"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "27512581"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6a3d7866"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781028789.2474198,
+          1781028789.2974198
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8043
+}

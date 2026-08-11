@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_zh_072_run1",
+  "task_id": "widesearch_ws_zh_072",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3744,
+  "final_answer": "```markdown\n| 平台名 | 恋综名称 | 节目牵手嘉宾 | 仍未分手cp |\n|--------|----------|--------------|------------|\n| 爱奇艺 | 喜欢你我也是（第三季） | 李俊良&王蓓、陈孝良&冯雨、蒋林伶&陈奇 | 李俊良&王蓓、陈孝良&冯雨、蒋林伶&陈奇 |\n| 爱奇艺 | 喜欢你我也是（第四季） | 张洋溢&于雯、任如冰&朱怡欣 | 张洋溢&于雯、任如冰&朱怡欣 |\n| 爱奇艺 | 机智的恋爱 | 无 | 无 |\n| 爱奇艺 | 我们恋爱吧（第三季） | 俞舜&丹妮、阿兴&阿霜 | 俞舜&丹妮 |\n| 爱奇艺 | 我们恋爱吧（第四季） | 无 | 无 |\n| 爱奇艺 | 一起探恋爱 | 无 | 无 |\n| 腾讯视频 | 心动的信号（第四季） | 马子佳&孔汝淳、陈思铭&方彬涵、邓凯慰&罗悦嘉 | 无 |\n| 腾讯视频 | 心动的信号（第五季） | 薛喆阳&李宛倩、张根源&李聂霜玉、郭浩然&李宛恩 | 张根源&李聂霜玉 |\n| 腾讯视频 | 心动的信号（第六季） | 侯卓成&杨汝晴、孙靖钧&刘祖君、侯斯译&王垲智 | 侯卓成&杨汝晴、侯斯译&王垲智 |\n| 腾讯视频 | 半熟恋人（第一季） | 王能能&罗拉、黄瑞恩&罗颖、俞悦&周楠 | 王能能&罗拉、黄瑞恩&罗颖 |\n| 腾讯视频 | 半熟恋人（第二季） | 余天超&郑语安、孟昭博&张宝儿、王震&严淼 | 余天超&郑语安 |\n| 腾讯视频 | 半熟恋人（第三季） | 江俊霖&李梦蝶、马晋隆&苏锐 | 江俊霖&李梦蝶 |\n| 芒果TV | 女儿们的恋爱（第四季） | 张雨绮&李柄熹、周扬青&罗昊、李莎旻子&樊凯杰 | 无 |\n| 芒果TV | 女儿们的恋爱（第五季） | 无 | 无 |\n| 芒果TV | 恋梦空间（第三季） | 无 | 无 |\n| 芒果TV | 遇见你真好（第二季） | 无 | 无 |\n| 芒果TV | 春日迟迟再出发 | 无 | 无 |\n| 优酷 | 我们恋爱吧（第二季） | 夏侯政一&赵嘉祺、林宇轩&高文君 | 无 |\n| 优酷 | 我们恋爱吧（第五季） | 无 | 无 |\n| 优酷 | 怦然心动20岁（第一季） | 董晚辉&张浩昕、王正卓&朱菲儿 | 无 |\n| 优酷 | 怦然心动20岁（第二季） | 无 | 无 |\n| 优酷 | 怦然心动20岁（第三季） | 无 | 无 |\n| 优酷 | 怦然心动20岁（第四季） | 无 | 无 |\n```",
+  "rank_score": 2.1501,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "54167dfe"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "28691258"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fb08faf9"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781044762.9392884,
+          1781044762.9992883
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8479
+}

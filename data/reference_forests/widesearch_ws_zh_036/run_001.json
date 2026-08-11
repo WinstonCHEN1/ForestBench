@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_zh_036_run1",
+  "task_id": "widesearch_ws_zh_036",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 4618,
+  "final_answer": "```markdown\n| 赛季 | 所属联赛 | 冠军俱乐部名称 | MVP球员 | 所属俱乐部 | 评分 |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| 2020-21 | 英超 | 曼彻斯特城 | 凯文·德布劳内 | 曼彻斯特城 | 7.61 |\n| 2020-21 | 西甲 | 马德里竞技 | 莱昂内尔·梅西 | 巴塞罗那 | 8.52 |\n| 2020-21 | 意甲 | 国际米兰 | 罗梅卢·卢卡库 | 国际米兰 | 7.68 |\n| 2020-21 | 德甲 | 拜仁慕尼黑 | 罗伯特·莱万多夫斯基 | 拜仁慕尼黑 | 7.75 |\n| 2020-21 | 法甲 | 里尔 | 基利安·姆巴佩 | 巴黎圣日耳曼 | 7.79 |\n| 2021-22 | 英超 | 曼彻斯特城 | 凯文·德布劳内 | 曼彻斯特城 | 7.63 |\n| 2021-22 | 西甲 | 皇家马德里 | 卡里姆·本泽马 | 皇家马德里 | 7.69 |\n| 2021-22 | 意甲 | AC米兰 | 拉斐尔·莱奥 | AC米兰 | 7.40 |\n| 2021-22 | 德甲 | 拜仁慕尼黑 | 克里斯托弗·恩昆库 | RB莱比锡 | 7.62 |\n| 2021-22 | 法甲 | 巴黎圣日耳曼 | 基利安·姆巴佩 | 巴黎圣日耳曼 | 7.93 |\n| 2022-23 | 英超 | 曼彻斯特城 | 埃尔林·哈兰德 | 曼彻斯特城 | 7.89 |\n| 2022-23 | 西甲 | 巴塞罗那 | 罗伯特·莱万多夫斯基 | 巴塞罗那 | 7.49 |\n| 2022-23 | 意甲 | 那不勒斯 | 赫维恰·克瓦拉茨赫利亚 | 那不勒斯 | 7.55 |\n| 2022-23 | 德甲 | 拜仁慕尼黑 | 贾马尔·穆夏拉 | 拜仁慕尼黑 | 7.46 |\n| 2022-23 | 法甲 | 巴黎圣日耳曼 | 基利安·姆巴佩 | 巴黎圣日耳曼 | 7.72 |\n| 2023-24 | 英超 | 曼彻斯特城 | 埃尔林·哈兰德 | 曼彻斯特城 | 7.68 |\n| 2023-24 | 西甲 | 皇家马德里 | 裘德·贝林厄姆 | 皇家马德里 | 7.63 |\n| 2023-24 | 意甲 | 国际米兰 | 劳塔罗·马丁内斯 | 国际米兰 | 7.49 |\n| 2023-24 | 德甲 | 拜仁慕尼黑 | 弗洛里安·维尔茨 | 勒沃库森 | 7.72 |\n| 2023-24 | 法甲 | 巴黎圣日耳曼 | 基利安·姆巴佩 | 巴黎圣日耳曼 | 7.66 |\n| 2024-25 | 英超 | 利物浦 | 穆罕默德·萨拉赫 | 利物浦 | 7.82 |\n| 2024-25 | 西甲 | 巴塞罗那 | 罗伯特·莱万多夫斯基 | 巴塞罗那 | 7.74 |\n| 2024-25 | 意甲 | 国际米兰 | 劳塔罗·马丁内斯 | 国际米兰 | 7.57 |\n| 2024-25 | 德甲 | 拜仁慕尼黑 | 哈里·凯恩 | 拜仁慕尼黑 | 7.66 |\n| 2024-25 | 法甲 | 巴黎圣日耳曼 | 奥斯曼·登贝莱 | 巴黎圣日耳曼 | 7.74 |\n```",
+  "rank_score": 2.1501,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "18ae9a29"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6dddb64f"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a425a227"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781035229.314422,
+          1781035229.3744218
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8935
+}

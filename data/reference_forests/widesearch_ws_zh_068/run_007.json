@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_zh_068_run7",
+  "task_id": "widesearch_ws_zh_068",
+  "run_idx": 7,
+  "system": "metagpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2453,
+  "final_answer": "```markdown\n| 调整年份 | 调整生效日期 | 调整前的一年期LPR | 调整后的一年期LPR | 调整前的五年期LPR | 调整后的五年期LPR | 调整前的7天逆回购操作利率 | 调整后的7天逆回购操作利率 | 调整前的金融机构存款准备金率 | 调整后的金融机构存款准备金率 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| 2020 | 2020-02-20 | 4.15% | 4.05% | 4.80% | 4.75% | NA | NA | NA | NA |\n| 2020 | 2020-03-30 | NA | NA | NA | NA | 2.40% | 2.20% | NA | NA |\n| 2020 | 2020-04-15 | NA | NA | NA | NA | NA | NA | 12.5% | 12.0% |\n| 2020 | 2020-04-20 | 4.05% | 3.85% | 4.75% | 4.65% | NA | NA | NA | NA |\n| 2021 | 2021-07-15 | NA | NA | NA | NA | NA | NA | 12.0% | 11.5% |\n| 2021 | 2021-12-15 | NA | NA | NA | NA | NA | NA | 11.5% | 11.0% |\n| 2022 | 2022-01-17 | NA | NA | NA | NA | 2.20% | 2.10% | NA | NA |\n| 2022 | 2022-01-20 | 3.80% | 3.70% | 4.65% | 4.60% | NA | NA | NA | NA |\n| 2022 | 2022-04-25 | NA | NA | NA | NA | NA | NA | 11.0% | 10.5% |\n| 2022 | 2022-05-20 | 3.70% | 3.70% | 4.60% | 4.45% | NA | NA | NA | NA |\n| 2022 | 2022-08-15 | NA | NA | NA | NA | 2.10% | 2.00% | NA | NA |\n| 2022 | 2022-08-22 | 3.70% | 3.65% | 4.45% | 4.30% | NA | NA | NA | NA |\n| 2022 | 2022-12-05 | NA | NA | NA | NA | NA | NA | 10.5% | 10.0% |\n| 2023 | 2023-03-27 | NA | NA | NA | NA | NA | NA | 10.0% | 9.5% |\n| 2023 | 2023-06-13 | NA | NA | NA | NA | 2.00% | 1.90% | NA | NA |\n| 2023 | 2023-06-20 | 3.65% | 3.55% | 4.30% | 4.20% | NA | NA | NA | NA |\n| 2023 | 2023-08-15 | NA | NA | NA | NA | 1.90% | 1.80% | NA | NA |\n| 2023 | 2023-08-21 | 3.55% | 3.45% | 4.20% | 4.20% | NA | NA | NA | NA |\n| 2023 | 2023-09-15 | NA | NA | NA | NA | NA | NA | 9.5% | 9.0% |\n| 2024 | 2024-01-25 | NA | NA | NA | NA | NA | NA | 9.0% | 8.5% |\n| 2024 | 2024-02-05 | NA | NA | NA | NA | NA | NA | 8.5% | 8.0% |\n| 2024 | 2024-02-20 | 3.45% | 3.45% | 4.20% | 3.95% | NA | NA | NA | NA |\n| 2024 | 2024-07-22 | 3.45% | 3.35% | 3.95% | 3.85% | 1.80% | 1.70% | NA | NA |\n| 2024 | 2024-09-27 | NA | NA | NA | NA | 1.70% | 1.50% | 8.0% | 7.5% |\n| 2024 | 2024-10-21 | 3.35% | 3.10% | 3.85% | 3.60% | NA | NA | NA | NA |\n| 2025 | 2025-01-24 | NA | NA | NA | NA | NA | NA | 7.5% | 7.0% |\n| 2025 | 2025-02-20 | 3.10% | 3.10% | 3.60% | 3.60% | NA | NA | NA | NA |\n| 2025 | 2025-03-14 | NA | NA | NA | NA | 1.50% | 1.50% | NA | NA |\n```",
+  "rank_score": 2.419,
+  "nodes": [
+    {
+      "agent_id": "Human",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Analyst",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Planner",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Human",
+      "dst": "Analyst",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ac92bf3f"
+    },
+    {
+      "src": "Analyst",
+      "dst": "Planner",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fd9c9a66"
+    },
+    {
+      "src": "Planner",
+      "dst": "Solver",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fd9c9a66"
+    },
+    {
+      "src": "Solver",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fd9c9a66"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "Human",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9cb0dcf6"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781044101.7708569,
+          1781044101.8508568
+        ],
+        "agents": [
+          "Analyst",
+          "Human",
+          "Planner",
+          "Reviewer",
+          "Solver"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.5443
+}

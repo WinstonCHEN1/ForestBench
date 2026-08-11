@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_en_095_run8",
+  "task_id": "widesearch_ws_en_095",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 5654,
+  "final_answer": "```markdown\n| Drama Title | Premiere Date | Director | Number of Episodes | Awards |\n|-------------|---------------|----------|--------------------|--------|\n| The Atypical Family | 2024-05-04 | Jo Hyun-tak | 12 | / |\n| The 8 Show | 2024-05-17 | Han Jae-rim | 8 | / |\n| Hierarchy | 2024-06-07 | Bae Hyeon-jin | 7 | / |\n| Miss Night and Day | 2024-06-15 | Lee Hyeong-min | 16 | / |\n| My Sweet Mobster | 2024-06-12 | Kim Young-hwan | 16 | / |\n| Red Swan | 2024-07-03 | Park Hong-kyung | 10 | / |\n| Serendipity's Embrace | 2024-07-22 | Song Hyun-wook | 8 | / |\n| The Frog | 2024-08-23 | Mo Wan-il | 8 | / |\n| Love Next Door | 2024-08-17 | Yoo Je-won | 16 | / |\n| What Comes After Love | 2024-09-27 | Moon Hyun-sung | 6 | / |\n| Jeongnyeon: The Star Is Born | 2024-10-12 | Jung Ji-in | 12 | / |\n| Hellbound Season 2 | 2024-10-25 | Yeon Sang-ho | 6 | / |\n| A Virtuous Business | 2024-10-12 | Jo Woong | 12 | / |\n| Mr. Plankton | 2024-11-08 | Hong Jong-chan | 10 | / |\n| When the Phone Rings | 2024-11-22 | Park Sang-woo | 12 | / |\n| The Trunk | 2024-11-29 | Kim Kyu-tae | 8 | / |\n| The Trauma Code: Heroes on Call | 2024-12-13 | Lee Do-hyun | 8 | / |\n| Squid Game Season 2 | 2024-12-26 | Hwang Dong-hyuk | 7 | / |\n| Queen of Tears | 2024-03-09 | Jang Young-woo, Kim Hee-won | 16 | Baeksang Arts Award – Best Drama (2024) |\n| The Bequeathed | 2024-01-19 | Min Hong-nam | 6 | / |\n| A Killer Paradox | 2024-02-09 | Lee Chang-hee | 8 | / |\n| Chicken Nugget | 2024-03-15 | Lee Byeong-heon | 10 | / |\n| Blood Free | 2024-04-10 | Lee Soo-yeon | 10 | / |\n| The Midnight Romance in Hagwon | 2024-05-11 | Ahn Pan-seok | 16 | / |\n| The Whirlwind | 2024-06-28 | Kim Yong-wan | 12 | / |\n| The Player 2: Master of Swindlers | 2024-06-03 | So Jae-hyun | 12 | / |\n| Dreaming of a Freaking Fairy Tale | 2024-05-31 | Kim Min-kyung | 10 | / |\n| No Way Out: The Roulette | 2024-07-31 | Choi Kook-hee | 8 | / |\n| The Tyrant | 2024-08-14 | Park Hoon-jung | 4 | / |\n| The Judge from Hell | 2024-09-21 | Park Jin-pyo | 14 | / |\n| Gangnam B-Side | 2024-11-06 | Park Noo-ri | 8 | / |\n| Parole Examiner Lee | 2024-11-18 | Yoon Sang-ho | 12 | / |\n| Marry You | 2024-11-16 | Kim Tae-gyun | 10 | / |\n| The Story of Park's Marriage Contract | 2024-11-24 | Park Sang-hoon | 12 | / |\n| Welcome to Samdal-ri | 2024-01-02 | Cha Young-hoon | 16 | / |\n| A Shop for Killers | 2024-01-17 | Lee Kwon | 8 | / |\n| Doctor Slump | 2024-01-27 | Oh Hyun-jong | 16 | / |\n| Wedding Impossible | 2024-02-26 | Kwon Young-il | 12 | / |\n| Queen of Divorce | 2024-01-31 | Park Seon-woo | 12 | / |\n| Flex X Cop | 2024-01-26 | Kim Jae-hong | 16 | / |\n| Captivating the King | 2024-01-21 | Jo Nam-guk | 16 | / |\n| The Escape of the Seven: Resurrection | 2024-03-29 | Oh Joon-hyuk | 16 | / |\n| Wonderful World | 2024-03-01 | Lee Seung-young | 14 | / |\n| The Impossible Heir | 2024-02-28 | Min Yeon-hong | 12 | / |\n| Beauty and Mr. Romantic | 2024-03-23 | Hong Seok-gu | 50 | / |\n| The Midnight Studio | 2024-03-11 | Jung Woo | 16 | / |\n| Hide | 2024-03-23 | Kim Dong-hwi | 12 | / |\n| Chief Detective 1958 | 2024-05-01 | Kim Seong-hoon | 10 | / |\n| Crash | 2024-05-13 | Park Joon-woo | 12 | / |\n| Frankly Speaking | 2024-05-01 | Kim Sang-ho | 12 | / |\n| The Brave Yong Soo-jung | 2024-05-06 | Kim Yong-min | 120 | / |\n| Dare to Love Me | 2024-05-13 | Kim Jin-min | 16 | / |\n| Uncle Samsik | 2024-05-15 | Shin Yeon-shick | 16 | / |\n| Bitter Sweet Hell | 2024-05-24 | Kim Hee-won | 12 | / |\n```",
+  "rank_score": 0.4054,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b28918ce"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "bae0b9d9"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "190ff1e2"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8c47fdb8"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "64216a5f"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2d29b103"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781022378.1337457,
+          1781022378.1937456
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.5,
+    "fan_in": 1.5,
+    "fan_out": 1.5,
+    "redundancy": 0.1428571428571429,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.756
+}

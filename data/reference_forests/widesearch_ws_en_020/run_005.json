@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_020_run5",
+  "task_id": "widesearch_ws_en_020",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 10626,
+  "final_answer": "```markdown\n| Country | Name of the Heritage Site | Type of Heritage | Location | Area | Year of Recognition |\n|---------|---------------------------|------------------|----------|------|---------------------|\n| Canada | L'Anse aux Meadows National Historic Site | Cultural | Newfoundland and Labrador | 8,000 ha | 1978 |\n| Canada | Nahanni National Park | Natural | Northwest Territories | 476,000 ha | 1978 |\n| Canada | Dinosaur Provincial Park | Natural | Alberta | 7,500 ha | 1979 |\n| Canada | Kluane / Wrangell-St. Elias / Glacier Bay / Tatshenshini-Alsek | Natural | Yukon, British Columbia | 9,800,000 ha | 1979 |\n| Canada | SGang Gwaay | Cultural | British Columbia | 700 ha | 1981 |\n| Canada | Wood Buffalo National Park | Natural | Alberta, Northwest Territories | 4,480,000 ha | 1983 |\n| Canada | Canadian Rocky Mountain Parks | Natural | Alberta, British Columbia | 2,300,000 ha | 1984 |\n| Canada | Historic District of Old Québec | Cultural | Quebec City | 135 ha | 1985 |\n| Canada | Gros Morne National Park | Natural | Newfoundland and Labrador | 180,500 ha | 1987 |\n| Canada | Old Town Lunenburg | Cultural | Nova Scotia | 40 ha | 1995 |\n| Canada | Waterton Glacier International Peace Park | Natural | Alberta | 458,000 ha | 1995 |\n| Canada | Miguasha National Park | Natural | Quebec | 87 ha | 1999 |\n| Canada | Rideau Canal | Cultural | Ontario | 21,000 ha | 2007 |\n| Canada | Joggins Fossil Cliffs | Natural | Nova Scotia | 689 ha | 2008 |\n| Canada | Landscape of Grand Pré | Cultural | Nova Scotia | 1,300 ha | 2012 |\n| Canada | Red Bay Basque Whaling Station | Cultural | Newfoundland and Labrador | 300 ha | 2013 |\n| Canada | Mistaken Point | Natural | Newfoundland and Labrador | 5,700 ha | 2016 |\n| Canada | Pimachiowin Aki | Mixed | Manitoba, Ontario | 2,900,000 ha | 2018 |\n| Canada | Writing-on-Stone / Áísínai'pi | Cultural | Alberta | 1,100 ha | 2019 |\n| Canada | Tr'ondëk-Klondike | Cultural | Yukon | 330 ha | 2023 |\n| Mexico | Sian Ka'an | Natural | Quintana Roo | 528,000 ha | 1987 |\n| Mexico | Pre-Hispanic City and National Park of Palenque | Cultural | Chiapas | 1,772 ha | 1987 |\n| Mexico | Historic Centre of Mexico City and Xochimilco | Cultural | Mexico City | 3,010 ha | 1987 |\n| Mexico | Pre-Hispanic City of Teotihuacan | Cultural | State of Mexico | 3,338 ha | 1987 |\n| Mexico | Historic Centre of Oaxaca and Archaeological Site of Monte Albán | Cultural | Oaxaca | 375 ha | 1987 |\n| Mexico | Historic Centre of Puebla | Cultural | Puebla | 690 ha | 1987 |\n| Mexico | Whale Sanctuary of El Vizcaino | Natural | Baja California Sur | 370,000 ha | 1993 |\n| Mexico | Earliest 16th-Century Monasteries on the Slopes of Popocatepetl | Cultural | Morelos, Puebla | 24 ha | 1994 |\n| Mexico | Historic Monuments Zone of Querétaro | Cultural | Querétaro | 40 ha | 1996 |\n| Mexico | Pre-Hispanic Town of Uxmal | Cultural | Yucatán | 375 ha | 1996 |\n| Mexico | Hospicio Cabañas, Guadalajara | Cultural | Jalisco | 2 ha | 1997 |\n| Mexico | Archaeological Zone of Paquimé, Casas Grandes | Cultural | Chihuahua | 147 ha | 1998 |\n| Mexico | Historic Monuments Zone of Tlacotalpan | Cultural | Veracruz | 75 ha | 1998 |\n| Mexico | Archaeological Monuments Zone of Xochicalco | Cultural | Morelos | 708 ha | 1999 |\n| Mexico | Historic Fortified Town of Campeche | Cultural | Campeche | 181 ha | 1999 |\n| Mexico | Ancient Maya City of Calakmul, Campeche | Mixed | Campeche | 331,000 ha | 2002 |\n| Mexico | Franciscan Missions in the Sierra Gorda of Querétaro | Cultural | Querétaro | 104 ha | 2003 |\n| Mexico | Luis Barragán House and Studio | Cultural | Mexico City | 1 ha | 2004 |\n| Mexico | Islands and Protected Areas of the Gulf of California | Natural | Baja California, Sonora | 688,000 ha | 2005 |\n| Mexico | Agave Landscape and Ancient Industrial Facilities of Tequila | Cultural | Jalisco | 35,000 ha | 2006 |\n| Mexico | Central University City Campus of the Universidad Nacional Autónoma de México (UNAM) | Cultural | Mexico City | 177 ha | 2007 |\n| Mexico | Monarch Butterfly Biosphere Reserve | Natural | Michoacán, State of Mexico | 56,259 ha | 2008 |\n| Mexico | Protective Town of San Miguel and the Sanctuary of Jesús Nazareno de Atotonilco | Cultural | Guanajuato | 47 ha | 2008 |\n| Mexico | Camino Real de Tierra Adentro | Cultural | Various states | 3,100 ha | 2010 |\n| Mexico | Prehistoric Caves of Yagul and Mitla in the Central Valley of Oaxaca | Cultural | Oaxaca | 1,516 ha | 2010 |\n| Mexico | El Pinacate and Gran Desierto de Altar Biosphere Reserve | Natural | Sonora | 714,000 ha | 2013 |\n| Mexico | Aqueduct of Padre Tembleque Hydraulic System | Cultural | Hidalgo, State of Mexico | 6,540 ha | 2015 |\n| Mexico | Archipiélago de Revillagigedo | Natural | Colima | 14,800,000 ha | 2016 |\n| Mexico | Tehuacán-Cuicatlán Valley: originary habitat of Mesoamerica | Mixed | Puebla, Oaxaca | 145,000 ha | 2018 |\n| United States | Mesa Verde National Park | Cultural | Colorado | 21,000 ha | 1978 |\n| United States | Yellowstone National Park | Natural | Wyoming, Montana, Idaho | 898,000 ha | 1978 |\n| United States | Grand Canyon National Park | Natural | Arizona | 493,000 ha | 1979 |\n| United States | Everglades National Park | Natural | Florida | 611,000 ha | 1979 |\n| United States | Independence Hall | Cultural | Philadelphia, Pennsylvania | 2 ha | 1979 |\n| United States | Redwood National and State Parks | Natural | California | 56,000 ha | 1980 |\n| United States | Mammoth Cave National Park | Natural | Kentucky | 21,000 ha | 1981 |\n| United States | Olympic National Park | Natural | Washington | 373,000 ha | 1981 |\n| United States | Cahokia Mounds State Historic Site | Cultural | Illinois | 890 ha | 1982 |\n| United States | Great Smoky Mountains National Park | Natural | Tennessee, North Carolina | 209,000 ha | 1983 |\n| United States | La Fortaleza and San Juan National Historic Site | Cultural | San Juan, Puerto Rico | 33 ha | 1983 |\n| United States | Statue of Liberty | Cultural | New York City, New York | 6 ha | 1984 |\n| United States | Yosemite National Park | Natural | California | 308,000 ha | 1984 |\n| United States | Chaco Culture National Historical Park | Cultural | New Mexico | 8,600 ha | 1987 |\n| United States | Hawaii Volcanoes National Park | Natural | Hawaii | 93,000 ha | 1987 |\n| United States | Monticello and the University of Virginia in Charlottesville | Cultural | Virginia | 30 ha | 1987 |\n| United States | Taos Pueblo | Cultural | New Mexico | 19 ha | 1992 |\n| United States | Carlsbad Caverns National Park | Natural | New Mexico | 19,000 ha | 1995 |\n| United States | Waterton Glacier International Peace Park | Natural | Montana | 458,000 ha | 1995 |\n| United States | Papahānaumokuākea Marine National Monument | Mixed | Hawaii | 36,000,000 ha | 2010 |\n| United States",
+  "rank_score": 0.3171,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d7a43a6f"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c12ba07b"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9d3663e3"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781003611.5095317,
+          1781003611.5395317
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7028
+}

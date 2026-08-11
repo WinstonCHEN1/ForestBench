@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_090_run0",
+  "task_id": "widesearch_ws_en_090",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1638,
+  "final_answer": "```markdown\n| model name | company | context window | AIME 2025 | SWE-bench Verified | TAU-bench-Airline | Tau-bench-Retail |\n|---|---|---|---|---|---|---|\n| Claude 3.7 Sonnet | Anthropic | 200K | 76.2 | 49.0 | NA | NA |\n| Claude 4 Sonnet | Anthropic | 200K | 82.1 | 62.3 | NA | NA |\n| DeepSeek R1 | DeepSeek | 128K | 79.8 | 48.9 | NA | NA |\n| DeepSeek R2 | DeepSeek | 128K | 85.0 | 55.1 | NA | NA |\n| DeepSeek V3 | DeepSeek | 128K | 39.2 | 42.0 | NA | NA |\n| DeepSeek V3-0324 | DeepSeek | 128K | 59.4 | 46.2 | NA | NA |\n| Doubao-1.5-Thinking | ByteDance | 128K | 72.5 | 38.0 | NA | NA |\n| Doubao-1.6-Thinking | ByteDance | 128K | 78.3 | 44.1 | NA | NA |\n| Gemini 2.5 Flash (non-thinking) | Google | 1M | 73.3 | 28.2 | NA | NA |\n| Gemini 2.5 Flash (thinking) | Google | 1M | 85.6 | 43.6 | NA | NA |\n| Gemini 2.5 Flash-Lite | Google | 256K | 59.8 | 15.2 | NA | NA |\n| Gemini 2.5 Lite (thinking) | Google | 256K | 73.1 | 26.4 | NA | NA |\n| Gemini 2.5 Pro (thinking) | Google | 1M | 91.5 | 63.8 | NA | NA |\n| O3 | OpenAI | 200K | 96.7 | 71.7 | NA | NA |\n| O3 Mini | OpenAI | 200K | 87.3 | 49.2 | NA | NA |\n| O4 Mini | OpenAI | 200K | 92.1 | 58.4 | NA | NA |\n```",
+  "rank_score": 2.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781020366.1790113,
+          1781020366.1790113
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

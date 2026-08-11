@@ -1,0 +1,45 @@
+{
+  "graph_id": "termbench_052_run0",
+  "task_id": "termbench_052",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1294,
+  "final_answer": " /app/ssl/server.key -out /app/ssl/server.crt -days 365 -subj \\\"/O=DevOps Team/CN=dev-internal.company.local\\\"\\n\",\n      \"duration\": 0.5\n    },\n    {\n      \"keystrokes\": \"cat /app/ssl/server.key /app/ssl/server.crt > /app/ssl/server.pem\\n\",\n      \"duration\": 0.1\n    },\n    {\n      \"keystrokes\": \"chmod 600 /app/ssl/server.pem\\n\",\n      \"duration\": 0.1\n    },\n    {\n      \"keystrokes\": \"openssl x509 -in /app/ssl/server.crt -text -noout\\n\",\n      \"duration\": 0.5\n    }\n  ],\n  \"task_complete\": false\n}",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780996641.3201468,
+          1780996641.3201468
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

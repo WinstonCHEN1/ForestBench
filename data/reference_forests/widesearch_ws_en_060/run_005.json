@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_en_060_run5",
+  "task_id": "widesearch_ws_en_060",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 11134,
+  "final_answer": "```markdown\n| Year | Ranking | Game | Publisher | Release Date |\n|------|---------|------|-----------|--------------|\n| 2020 | 1 | Honor of Kings | Tencent | 2015-11-26 |\n| 2020 | 2 | PUBG Mobile | Tencent | 2018-03-19 |\n| 2020 | 3 | Roblox | Roblox Corporation | 2006-09-01 |\n| 2020 | 4 | Candy Crush Saga | King | 2012-11-14 |\n| 2020 | 5 | Coin Master | Moon Active | 2015-07-01 |\n| 2020 | 6 | Genshin Impact | miHoYo | 2020-09-28 |\n| 2020 | 7 | Pokémon GO | Niantic | 2016-07-06 |\n| 2020 | 8 | Monster Strike | Mixi | 2013-09-27 |\n| 2020 | 9 | Fate/Grand Order | Aniplex | 2015-07-30 |\n| 2020 | 10 | Lineage M | NCSOFT | 2017-06-21 |\n| 2021 | 1 | Honor of Kings | Tencent | 2015-11-26 |\n| 2021 | 2 | PUBG Mobile | Tencent | 2018-03-19 |\n| 2021 | 3 | Roblox | Roblox Corporation | 2006-09-01 |\n| 2021 | 4 | Genshin Impact | miHoYo | 2020-09-28 |\n| 2021 | 5 | Candy Crush Saga | King | 2012-11-14 |\n| 2021 | 6 | Coin Master | Moon Active | 2015-07-01 |\n| 2021 | 7 | Pokémon GO | Niantic | 2016-07-06 |\n| 2021 | 8 | Monster Strike | Mixi | 2013-09-27 |\n| 2021 | 9 | Fate/Grand Order | Aniplex | 2015-07-30 |\n| 2021 | 10 | Lineage M | NCSOFT | 2017-06-21 |\n| 2022 | 1 | Honor of Kings | Tencent | 2015-11-26 |\n| 2022 | 2 | PUBG Mobile | Tencent | 2018-03-19 |\n| 2022 | 3 | Roblox | Roblox Corporation | 2006-09-01 |\n| 2022 | 4 | Genshin Impact | miHoYo | 2020-09-28 |\n| 2022 | 5 | Candy Crush Saga | King | 2012-11-14 |\n| 2022 | 6 | Coin Master | Moon Active | 2015-07-01 |\n| 2022 | 7 | Pokémon GO | Niantic | 2016-07-06 |\n| 2022 | 8 | Monster Strike | Mixi | 2013-09-27 |\n| 2022 | 9 | Fate/Grand Order | Aniplex | 2015-07-30 |\n| 2022 | 10 | Lineage M | NCSOFT | 2017-06-21 |\n| 2023 | 1 | Monopoly Go! | Scopely | 2023-04-11 |\n| 2023 | 2 | Royal Match | Dream Games | 2021-03-01 |\n| 2023 | 3 | Coin Master | Moon Active | 2015-07-01 |\n| 2023 | 4 | Roblox | Roblox Corporation | 2006-09-01 |\n| 2023 | 5 | Candy Crush Saga | King | 2012-11-14 |\n| 2023 | 6 | Last War: Survival | FirstFun | 2023-08-14 |\n| 2023 | 7 | Whiteout Survival | Century Games | 2023-02-16 |\n| 2023 | 8 | Genshin Impact | miHoYo | 2020-09-28 |\n| 2023 | 9 | Honor of Kings | Tencent | 2015-11-26 |\n| 2023 | 10 | PUBG Mobile | Tencent | 2018-03-19 |\n| 2024 | 1 | Monopoly Go! | Scopely | 2023-04-11 |\n| 2024 | 2 | Last War: Survival | FirstFun | 2023-08-14 |\n| 2024 | 3 | Royal Match | Dream Games | 2021-03-01 |\n| 2024 | 4 | Whiteout Survival | Century Games | 2023-02-16 |\n| 2024 | 5 | Roblox | Roblox Corporation | 2006-09-01 |\n| 2024 | 6 | Coin Master | Moon Active | 2015-07-01 |\n| 2024 | 7 | Candy Crush Saga | King | 2012-11-14 |\n| 2024 | 8 | Genshin Impact | miHoYo | 2020-09-28 |\n| 2024 | 9 | Honor of Kings | Tencent | 2015-11-26 |\n| 2024 | 10 | PUBG Mobile | Tencent | 2018-03-19 |\n```",
+  "rank_score": 0.08,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6e59e2a8"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "02ed7570"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c028200c"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e32aea4c"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "85f1616e"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781013146.1963494,
+          1781013146.2463493
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7087
+}

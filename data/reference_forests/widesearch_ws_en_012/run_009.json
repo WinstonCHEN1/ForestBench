@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_en_012_run9",
+  "task_id": "widesearch_ws_en_012",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 6173,
+  "final_answer": "```markdown\n| Year of Award | Full Name | Gender | Date of Birth | Country of Birth | University | Devoted Country | Background/Occupation | Major Contributions |\n|---------------|-----------|--------|---------------|-----------------|------------|-----------------|----------------------|---------------------|\n| 2007 | Dr. Tom Catena | Male | -, 1964 | United States | Duke University | Sudan | Physician | Providing life-saving medical care in war-torn Sudan |\n| 2008 | Liz McCartney | Female | -, 1970 | United States | University of Delaware | United States | Social entrepreneur | Rebuilding homes for Hurricane Katrina victims |\n| 2009 | Doc Hendley | Male | -, 1976 | United States | North Carolina State University | United States | Social entrepreneur | Providing clean water to communities in need |\n| 2010 | Anuradha Koirala | Female | Apr 14, 1949 | Nepal | NA | Nepal | Social activist | Rescuing and rehabilitating victims of human trafficking |\n| 2011 | Robin Lim | Female | -, 1956 | United States | NA | Indonesia | Midwife | Providing maternal and infant health care in Indonesia |\n| 2012 | Pushpa Basnet | Female | -, 1984 | Nepal | NA | Nepal | Social entrepreneur | Caring for children of incarcerated parents |\n| 2013 | Chad Pregracke | Male | -, 1974 | United States | NA | United States | Environmental activist | Cleaning up the Mississippi River |\n| 2014 | Dr. Tom Catena | Male | -, 1964 | United States | Duke University | Sudan | Physician | Providing life-saving medical care in war-torn Sudan |\n| 2015 | Maggie Doyne | Female | -, 1986 | United States | NA | Nepal | Social entrepreneur | Building a home and school for orphaned children in Nepal |\n| 2016 | Jeison Aristizábal | Male | -, 1983 | Colombia | NA | Colombia | Social entrepreneur | Providing education and support for disabled children |\n| 2017 | Amy Wright | Female | -, 1972 | United States | NA | United States | Social entrepreneur | Employing people with disabilities |\n| 2018 | Dr. Ricardo Pun-Chong | Male | -, 1970 | Peru | NA | Peru | Physician | Providing medical care and shelter for children with cancer |\n| 2019 | Freweini Mebrahtu | Female | -, 1972 | Ethiopia | NA | Ethiopia | Social entrepreneur | Providing reusable sanitary pads to girls |\n| 2020 | Dr. Ala Stanford | Female | -, 1969 | United States | University of Pennsylvania | United States | Physician | Providing COVID-19 testing and care to underserved communities |\n| 2021 | Shirley Raines | Female | -, 1962 | United States | NA | United States | Community activist | Providing services to the homeless in Los Angeles |\n| 2022 | Nelly Cheboi | Female | -, 1991 | Kenya | Augustana College | Kenya | Social entrepreneur | Providing computer labs and education to Kenyan schools |\n| 2023 | Dr. Kwane Stewart | Male | -, 1970 | United States | University of California, Davis | United States | Veterinarian | Providing free veterinary care to pets of the homeless |\n| 2024 | NA | NA | NA | NA | NA | NA | NA | NA |\n```",
+  "rank_score": 0.2939,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "ScEnsemble",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f8a6d9bd"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "aeff2c03"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "aeff2c03"
+    },
+    {
+      "src": "Programmer_0",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "bb220ef2"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "ScEnsemble",
+      "edge_type": "message",
+      "weight": 2.0,
+      "content_hash": "2aafdfe2"
+    },
+    {
+      "src": "Programmer_1",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f9694ac4"
+    },
+    {
+      "src": "ScEnsemble",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cce92989"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781001617.4344225,
+          1781001617.5044224
+        ],
+        "agents": [
+          "Custom",
+          "Programmer_0",
+          "Programmer_1",
+          "Reviewer",
+          "ScEnsemble",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.1666666666666667,
+    "fan_in": 1.1666666666666667,
+    "fan_out": 1.1666666666666667,
+    "redundancy": 0.6127016653792583,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7084
+}

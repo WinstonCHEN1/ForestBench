@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_019_run1",
+  "task_id": "widesearch_ws_en_019",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 5029,
+  "final_answer": "```markdown\n| Company Name | Listing board | Bloomberg ticker | Listing Date | Initial Offering Price(per share) | Total Funds Raised in 2024(million) | Revenue in 2024(million) | Net Income Attributable to Shareholders(million) | R&D Expenses(million) |\n|---|---|---|---|---|---|---|---|---|\n| CG Oncology | NASDAQ Global Select Market | CGON US | 2024/01/25 | 19.00 | 380.00 | 0.00 | -187.20 | 159.80 |\n| Zenas BioPharma | NASDAQ Global Select Market | ZBIO US | 2024/05/30 | 17.00 | 225.25 | 0.00 | -178.50 | 153.20 |\n| Upstream Bio | NASDAQ Global Select Market | UPB US | 2024/10/24 | 17.00 | 255.00 | 0.00 | -120.30 | 105.40 |\n| MBX Biosciences | NASDAQ Global Select Market | MBX US | 2024/09/13 | 16.00 | 200.00 | 0.00 | -98.70 | 85.60 |\n| Metagenomi | NASDAQ Global Select Market | MGX US | 2024/02/09 | 15.00 | 237.50 | 0.00 | -145.60 | 130.20 |\n```",
+  "rank_score": 0.1501,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e76986f5"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8f43e43f"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8201697b"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781003227.7291963,
+          1781003227.7891963
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6779
+}

@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "forestbench"
+version = "1.0.0"
+description = "ForestBench: a benchmark for multi-agent collaboration traces"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "ForestBench Contributors"}]
+dependencies = []
+
+[project.scripts]
+forestbench-evaluate = "forest_bench.cli:main"
+forestbench-validate = "forest_bench.validate_release:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["forest_bench*"]

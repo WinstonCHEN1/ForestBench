@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_en_025_run6",
+  "task_id": "widesearch_ws_en_025",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 3157,
+  "final_answer": "```markdown\n| Clinic | County | Full Address | Phone Number | Saturday Operation Hours |\n|--------|--------|--------------|--------------|--------------------------|\n| Planned Parenthood - Fresno Health Center | Fresno | 701 E Shaw Ave, Fresno, CA 93710 | (559) 222-0711 | 8:00 AM – 4:00 PM |\n| Planned Parenthood - Visalia Health Center | Tulare | 1900 W Main St, Visalia, CA 93291 | (559) 732-4111 | Closed |\n| Planned Parenthood - Merced Health Center | Merced | 1065 W Main St, Merced, CA 95340 | (209) 723-3011 | 9:00 AM – 1:00 PM |\n| A Woman's Friend Medical Group | Fresno | 7495 N Cedar Ave, Fresno, CA 93720 | (559) 434-6200 | 9:00 AM – 2:00 PM |\n| Planned Parenthood - Madera Health Center | Madera | 200 W 4th St, Madera, CA 93637 | (559) 674-8822 | Closed |\n| Planned Parenthood - Hanford Health Center | Kings | 1000 N 11th Ave, Hanford, CA 93230 | (559) 584-4401 | Closed |\n| Planned Parenthood - Porterville Health Center | Tulare | 100 N Main St, Porterville, CA 93257 | (559) 784-2000 | Closed |\n```",
+  "rank_score": 0.3441,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_3",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8e211d01"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0e5de275"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ce3373f0"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "263f3ce7"
+    },
+    {
+      "src": "AssistantAgent_3",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "82b0848d"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1d4a4640"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781009710.9912348,
+          1781009711.0512347
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "AssistantAgent_3",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 7
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8571428571428571,
+    "fan_in": 0.8571428571428571,
+    "fan_out": 0.8571428571428571,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7366
+}

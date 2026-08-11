@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_zh_099_run1",
+  "task_id": "widesearch_ws_zh_099",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 5758,
+  "final_answer": "```markdown\n| 景区名称 | 所在城市 | 旺季成人全价门票价格 | 是否属于世界文化和自然遗产 |\n| :--- | :--- | :--- | :--- |\n| 八达岭长城 | 北京市 | 40 | 是 |\n| 颐和园 | 北京市 | 30 | 是 |\n| 天坛公园 | 北京市 | 15 | 是 |\n| 故宫博物院 | 北京市 | 60 | 是 |\n| 明十三陵 | 北京市 | 45 | 是 |\n| 承德避暑山庄及周围寺庙 | 承德市 | 130 | 是 |\n| 清东陵 | 唐山市 | 108 | 是 |\n| 山海关老龙头景区 | 秦皇岛市 | 50 | 否 |\n| 秦皇岛市山海关景区 | 秦皇岛市 | 40 | 否 |\n| 北戴河风景名胜区 | 秦皇岛市 | 0 | 否 |\n| 野三坡风景区 | 保定市 | 100 | 否 |\n| 白洋淀景区 | 保定市 | 40 | 否 |\n| 白石山景区 | 保定市 | 135 | 否 |\n| 西柏坡景区 | 石家庄市 | 0 | 否 |\n| 正定古城（隆兴寺等） | 石家庄市 | 50 | 否 |\n| 五台山风景名胜区 | 忻州市 | 118 | 是 |\n| 云冈石窟 | 大同市 | 120 | 是 |\n| 悬空寺 | 大同市 | 115 | 否 |\n| 大同古城墙 | 大同市 | 0 | 否 |\n| 天津古文化街旅游区 | 天津市 | 0 | 否 |\n| 天津盘山风景名胜区 | 天津市 | 75 | 否 |\n| 黄崖关长城 | 天津市 | 65 | 否 |\n| 崂山风景名胜区 | 青岛市 | 120 | 否 |\n| 青岛海滨风景区 | 青岛市 | 0 | 否 |\n| 济南天下第一泉风景区 | 济南市 | 40 | 否 |\n| 泰山风景名胜区 | 泰安市 | 115 | 是 |\n| 曲阜三孔（孔庙、孔府、孔林） | 济宁市 | 140 | 是 |\n| 娲皇宫 | 邯郸市 | 70 | 否 |\n| 广府古城 | 邯郸市 | 0 | 否 |\n| 殷墟 | 安阳市 | 70 | 是 |\n| 红旗渠 | 安阳市 | 80 | 否 |\n| 太行大峡谷 | 安阳市 | 140 | 否 |\n| 云台山风景名胜区 | 焦作市 | 120 | 否 |\n| 龙门石窟 | 洛阳市 | 90 | 是 |\n| 白马寺 | 洛阳市 | 35 | 否 |\n| 洛阳老君山 | 洛阳市 | 100 | 否 |\n| 嵩山少林风景区 | 郑州市 | 100 | 是 |\n| 清明上河园 | 开封市 | 120 | 否 |\n| 开封府 | 开封市 | 65 | 否 |\n| 晋祠 | 太原市 | 80 | 否 |\n| 平遥古城 | 晋中市 | 125 | 是 |\n| 壶口瀑布 | 临汾市 | 100 | 否 |\n| 洪洞大槐树寻根祭祖园 | 临汾市 | 80 | 否 |\n```",
+  "rank_score": 2.1441,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "90aee0bc"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cb52cbbe"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7846784a"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "65c04c25"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781052212.169921,
+          1781052212.2499208
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.9232
+}

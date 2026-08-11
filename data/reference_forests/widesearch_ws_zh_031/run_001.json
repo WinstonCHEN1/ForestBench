@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_zh_031_run1",
+  "task_id": "widesearch_ws_zh_031",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 4737,
+  "final_answer": "```markdown\n| 奥运会名称 | 国家 | 金牌数量 | 夺冠项目 |\n| :--- | :--- | :--- | :--- |\n| 2024年巴黎奥运会 | 巴西 | 3 | 柔道、田径、冲浪 |\n| 2024年巴黎奥运会 | 阿根廷 | 1 | 帆船 |\n| 2024年巴黎奥运会 | 危地马拉 | 1 | 田径 |\n| 2024年巴黎奥运会 | 多米尼加共和国 | 1 | 田径 |\n| 2024年巴黎奥运会 | 古巴 | 2 | 摔跤、拳击 |\n| 2020年东京奥运会 | 巴西 | 7 | 冲浪、滑板、游泳（2）、田径、帆船、拳击 |\n| 2020年东京奥运会 | 古巴 | 7 | 摔跤（4）、拳击（2）、田径 |\n| 2020年东京奥运会 | 厄瓜多尔 | 2 | 田径、举重 |\n| 2020年东京奥运会 | 委内瑞拉 | 1 | 田径 |\n| 2016年里约奥运会 | 巴西 | 7 | 足球、田径、柔道（2）、游泳（2）、拳击 |\n| 2016年里约奥运会 | 阿根廷 | 3 | 柔道、曲棍球、帆船 |\n| 2016年里约奥运会 | 古巴 | 5 | 摔跤（3）、拳击（2） |\n| 2016年里约奥运会 | 哥伦比亚 | 3 | 柔道、自行车、田径 |\n```",
+  "rank_score": 2.1501,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8ad5ac2a"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4eb19987"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1e30c055"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781033833.3800578,
+          1781033833.4400578
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8966
+}

@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_zh_100_run5",
+  "task_id": "widesearch_ws_zh_100",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 7747,
+  "final_answer": "```markdown\n| 开售日期 | 手机品牌 | 手机型号 | 折叠后最小屏幕尺寸 | 打开后最大屏幕尺寸 | 电池大小 | 内存种类 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| 2019-11-15 | 华为 | Mate X | / | 8.0英寸 | 4500mAh | 512GB |\n| 2020-03-05 | 三星 | Galaxy Z Flip | 1.1英寸 | 6.7英寸 | 3300mAh | 256GB |\n| 2020-09-18 | 三星 | Galaxy Z Fold2 | 6.2英寸 | 7.6英寸 | 4500mAh | 256GB |\n| 2020-11-20 | 华为 | Mate Xs | / | 8.0英寸 | 4500mAh | 512GB |\n| 2021-03-26 | 华为 | Mate X2 | 6.45英寸 | 8.0英寸 | 4500mAh | 256GB/512GB |\n| 2021-08-20 | 三星 | Galaxy Z Fold3 | 6.2英寸 | 7.6英寸 | 4400mAh | 256GB/512GB |\n| 2021-08-27 | 三星 | Galaxy Z Flip3 | 1.9英寸 | 6.7英寸 | 3300mAh | 128GB/256GB |\n| 2021-12-23 | 华为 | P50 Pocket | 1.04英寸 | 6.9英寸 | 4000mAh | 256GB/512GB |\n| 2022-01-14 | 荣耀 | Magic V | 6.45英寸 | 7.9英寸 | 4750mAh | 256GB/512GB |\n| 2022-04-28 | 华为 | Mate Xs 2 | / | 7.8英寸 | 4600mAh | 256GB/512GB |\n| 2022-08-11 | 三星 | Galaxy Z Fold4 | 6.2英寸 | 7.6英寸 | 4400mAh | 256GB/512GB/1TB |\n| 2022-08-26 | 三星 | Galaxy Z Flip4 | 1.9英寸 | 6.7英寸 | 3700mAh | 128GB/256GB/512GB |\n| 2022-08-16 | 摩托罗拉 | razr 2022 | 2.7英寸 | 6.7英寸 | 3500mAh | 128GB/256GB/512GB |\n| 2022-09-29 | 小米 | MIX Fold 2 | 6.56英寸 | 8.02英寸 | 4500mAh | 256GB/512GB/1TB |\n| 2022-11-10 | OPPO | Find N | 5.49英寸 | 7.1英寸 | 4500mAh | 256GB/512GB |\n| 2022-12-30 | 华为 | P50 Pocket S | 1.04英寸 | 6.9英寸 | 4000mAh | 128GB/256GB/512GB |\n| 2023-03-03 | 荣耀 | Magic Vs | 6.39英寸 | 7.9英寸 | 5000mAh | 256GB/512GB |\n| 2023-04-20 | 华为 | Mate X3 | 6.4英寸 | 7.85英寸 | 4800mAh | 256GB/512GB/1TB |\n| 2023-06-13 | 三星 | Galaxy Z Flip5 | 3.4英寸 | 6.7英寸 | 3700mAh | 256GB/512GB |\n| 2023-07-28 | 三星 | Galaxy Z Fold5 | 6.2英寸 | 7.6英寸 | 4400mAh | 256GB/512GB/1TB |\n| 2023-08-16 | 小米 | MIX Fold 3 | 6.56英寸 | 8.03英寸 | 4800mAh | 256GB/512GB/1TB |\n| 2023-09-08 | OPPO | Find N3 Flip | 3.26英寸 | 6.8英寸 | 4300mAh | 256GB/512GB |\n| 2023-09-14 | 华为 | Mate X5 | 6.4英寸 | 7.85英寸 | 5060mAh | 256GB/512GB/1TB |\n| 2023-10-27 | OPPO | Find N3 | 6.31英寸 | 7.82英寸 | 4805mAh | 512GB/1TB |\n| 2023-11-03 | 荣耀 | Magic Vs2 | 6.43英寸 | 7.92英寸 | 5000mAh | 256GB/512GB |\n| 2023-11-23 | 荣耀 | V Purse | / | 7.71英寸 | 4500mAh | 256GB/512GB |\n| 2023-12-15 | 摩托罗拉 | razr 40 Ultra | 3.6英寸 | 6.9英寸 | 3800mAh | 256GB/512GB |\n| 2024-01-12 | 荣耀 | Magic V2 | 6.43英寸 | 7.92英寸 | 5000mAh | 256GB/512GB/1TB |\n| 2024-01-16 | 三星 | Galaxy Z Flip5 (奥运版) | 3.4英寸 | 6.7英寸 | 3700mAh | 512GB |\n| 2024-02-22 | 小米 | MIX Flip | 3.0英寸 | 6.86英寸 | 4780mAh | 256GB/512GB/1TB |\n| 2024-03-01 | 华为 | Pocket 2 | 1.15英寸 | 6.94英寸 | 4520mAh | 256GB/512GB/1TB |\n| 2024-04-18 | vivo | X Fold3 | 6.53英寸 | 8.03英寸 | 5500mAh | 256GB/512GB |\n| 2024-04-18 | vivo | X Fold3 Pro | 6.53英寸 | 8.03英寸 | 5700mAh | 512GB/1TB |\n| 2024-05-24 | 荣耀 | Magic V Flip | 3.0英寸 | 6.8英寸 | 4800mAh | 256GB/512GB/1TB |\n| 2024-07-19 | 三星 | Galaxy Z Fold6 | 6.3英寸 | 7.6英寸 | 4400mAh | 256GB/512GB/1TB |\n| 2024-07-19 | 三星 | Galaxy Z Flip6 | 3.4英寸 | 6.7英寸 | 4000mAh | 256GB/512GB |\n| 2024-07-26 | 小米 | MIX Fold 4 | 6.56英寸 | 7.98英寸 | 5100mAh | 256GB/512GB/1TB |\n| 2024-08-09 | 摩托罗拉 | razr 50 | 2.4英寸 | 6.9英寸 | 4200mAh | 256GB/512GB |\n| 2024-08-09 | 摩托罗拉 | razr 50 Ultra | 3.6英寸 | 6.9英寸 | 4000mAh | 256GB/512GB/1TB |\n| 2024-09-10 | 华为 | Mate XT 非凡大师 | / | 10.2英寸 | 5600mAh | 256GB/512GB/1TB |\n| 2024-10-22 | OPPO | Find N5 | 6.4英寸 | 8.0英寸 | 5600mAh | 256GB/512GB/1TB |\n| 2024-11-08 | 荣耀 | Magic V3 | 6.43英寸 | 7.92英寸 | 5150mAh | 256GB/512GB/1TB |\n| 2025-02-20 | 华为 | Pocket 3 | 1.15英寸 | 6.94英寸 | 4520mAh | 256GB/512GB/1TB |\n| 2025-03-05 | 三星 | Galaxy Z Fold7 | 6.4英寸 | 7.8英寸 | 4500mAh | 256GB/512GB/1TB |\n| 2025-03-05 | 三星 | Galaxy Z Flip7 | 3.4英寸 | 6.7英寸 | 4000mAh | 256GB/512GB |\n| 2025-04-16 | 小米 | MIX Flip 2 | 3.2英寸 | 6.86英寸 | 4800mAh | 256GB/512GB/1TB |\n| 2025-05-20 | vivo | X Fold5 | 6.53英寸 | 8.03英寸 | 5700mAh | 512GB/1TB |\n| 2025-06-06 | 荣耀 | Magic V4 | 6.45英寸 | 7.92英寸 | 5200mAh | 256GB/512GB/1TB |\n```",
+  "rank_score": 2.139,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "245296b5"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "133b0992"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f233d1b8"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ebaac2d5"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c3186c57"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781051993.032041,
+          1781051993.082041
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8285
+}

@@ -1,0 +1,135 @@
+{
+  "graph_id": "widesearch_ws_en_088_run0",
+  "task_id": "widesearch_ws_en_088",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 3688,
+  "final_answer": "```markdown\n| Year | Rank | Song                      | Artist                           |\n|------|------|---------------------------|----------------------------------|\n| 2015 | 1    | U",
+  "rank_score": 0.2952,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 104,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781019474.3623903,
+          1781019474.4723902
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781019474.4723902,
+          1781019474.5723903
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781019474.5723903,
+          1781019474.6823902
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781019474.6823902,
+          1781019474.7823904
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781019474.7823904,
+          1781019474.8923903
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781019474.8923903,
+          1781019474.9923904
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781019474.9923904,
+          1781019475.1023903
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781019475.1023903,
+          1781019475.2123902
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781019475.2123902,
+          1781019475.3123903
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781019475.3123903,
+          1781019475.3923903
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 10,
+    "parallelism_factor": 0.1
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 0.1,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

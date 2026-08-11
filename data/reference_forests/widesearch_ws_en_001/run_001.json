@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_001_run1",
+  "task_id": "widesearch_ws_en_001",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 9515,
+  "final_answer": "```markdown\n| Subject | University | QS World University Rankings by Subject 2025 | QS World University Rankings 2025 | Times Higher Education World University Rankings 2025 | Home Page | Application Deadline | Application Fee |\n|---------|------------|----------------------------------------------|-----------------------------------|------------------------------------------------------|-----------|---------------------|-----------------|\n| Arts & Humanities | University of Oxford | 1 | 3 | 1 | https://www.ox.ac.uk | January 6, 2025 | £75 |\n| Arts & Humanities | University of Cambridge | 2 | 5 | 3 | https://www.cam.ac.uk | January 6, 2025 | £75 |\n| Arts & Humanities | Harvard University | 3 | 4 | 2 | https://www.harvard.edu | December 1, 2024 | $105 |\n| Arts & Humanities | University of California, Berkeley | 4 | 10 | 8 | https://www.berkeley.edu | December 3, 2024 | $135 |\n| Arts & Humanities | Yale University | 5 | 16 | 10 | https://www.yale.edu | December 15, 2024 | $105 |\n| Engineering & Technology | Massachusetts Institute of Technology (MIT) | 1 | 1 | 2 | https://www.mit.edu | December 1, 2024 | $75 |\n| Engineering & Technology | Stanford University | 2 | 6 | 4 | https://www.stanford.edu | December 3, 2024 | $125 |\n| Engineering & Technology | University of Cambridge | 3 | 5 | 3 | https://www.cam.ac.uk | January 6, 2025 | £75 |\n| Engineering & Technology | University of Oxford | 4 | 3 | 1 | https://www.ox.ac.uk | January 6, 2025 | £75 |\n| Engineering & Technology | University of California, Berkeley | 5 | 10 | 8 | https://www.berkeley.edu | December 3, 2024 | $135 |\n| Life Sciences & Medicine | Harvard University | 1 | 4 | 2 | https://www.harvard.edu | December 1, 2024 | $105 |\n| Life Sciences & Medicine | University of Oxford | 2 | 3 | 1 | https://www.ox.ac.uk | January 6, 2025 | £75 |\n| Life Sciences & Medicine | University of Cambridge | 3 | 5 | 3 | https://www.cam.ac.uk | January 6, 2025 | £75 |\n| Life Sciences & Medicine | Johns Hopkins University | 4 | 28 | 15 | https://www.jhu.edu | December 1, 2024 | $85 |\n| Life Sciences & Medicine | Stanford University | 5 | 6 | 4 | https://www.stanford.edu | December 3, 2024 | $125 |\n| Natural Sciences | Massachusetts Institute of Technology (MIT) | 1 | 1 | 2 | https://www.mit.edu | December 1, 2024 | $75 |\n| Natural Sciences | University of Cambridge | 2 | 5 | 3 | https://www.cam.ac.uk | January 6, 2025 | £75 |\n| Natural Sciences | University of Oxford | 3 | 3 | 1 | https://www.ox.ac.uk | January 6, 2025 | £75 |\n| Natural Sciences | Harvard University | 4 | 4 | 2 | https://www.harvard.edu | December 1, 2024 | $105 |\n| Natural Sciences | Stanford University | 5 | 6 | 4 | https://www.stanford.edu | December 3, 2024 | $125 |\n| Social Sciences & Management | Harvard University | 1 | 4 | 2 | https://www.harvard.edu | December 1, 2024 | $105 |\n| Social Sciences & Management | University of Oxford | 2 | 3 | 1 | https://www.ox.ac.uk | January 6, 2025 | £75 |\n| Social Sciences & Management | Stanford University | 3 | 6 | 4 | https://www.stanford.edu | December 3, 2024 | $125 |\n| Social Sciences & Management | Massachusetts Institute of Technology (MIT) | 4 | 1 | 2 | https://www.mit.edu | December 1, 2024 | $75 |\n| Social Sciences & Management | University of Cambridge | 5 | 5 | 3 | https://www.cam.ac.uk | January 6, 2025 | £75 |\n```",
+  "rank_score": 0.2382,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "70223e9e"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c9e53b0a"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "99f0de1a"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780998224.9801962,
+          1780998225.0401962
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6717
+}

@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_002_run1",
+  "task_id": "widesearch_ws_en_002",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 7528,
+  "final_answer": "```markdown\n| Brand | Product | Category | Sub-category | Pack Size (Bottle) | ABV % |\n|-------|---------|----------|--------------|--------------------|-------|\n| Johnnie Walker | Red Label | Scotch Whisky | Blended Scotch Whisky | 700ml | 40% |\n| Johnnie Walker | Black Label | Scotch Whisky | Blended Scotch Whisky | 700ml | 40% |\n| Johnnie Walker | Double Black | Scotch Whisky | Blended Scotch Whisky | 700ml | 40% |\n| Johnnie Walker | Green Label | Scotch Whisky | Blended Malt Scotch Whisky | 700ml | 43% |\n| Johnnie Walker | Gold Label Reserve | Scotch Whisky | Blended Scotch Whisky | 700ml | 40% |\n| Johnnie Walker | Blue Label | Scotch Whisky | Blended Scotch Whisky | 700ml | 40% |\n| Chivas Regal | 12 Year | Scotch Whisky | Blended Scotch Whisky | 700ml | 40% |\n| Chivas Regal | 18 Year | Scotch Whisky | Blended Scotch Whisky | 700ml | 40% |\n| Chivas Regal | 25 Year | Scotch Whisky | Blended Scotch Whisky | 700ml | 40% |\n| Smirnoff | No. 21 | Vodka | Standard Vodka | 700ml | 40% |\n| Grey Goose | Original | Vodka | Premium Vodka | 700ml | 40% |\n| Absolut Vodka | Original | Vodka | Standard Vodka | 700ml | 40% |\n| Bacardi | Carta Blanca | Rum | White Rum | 700ml | 40% |\n| Bacardi | Carta Oro | Rum | Gold Rum | 700ml | 40% |\n| Bacardi | Carta Negra | Rum | Dark Rum | 700ml | 40% |\n```",
+  "rank_score": 0.144,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c3649e06"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2cc6a366"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5b1f854b"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8241bb89"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780998021.278856,
+          1780998021.358856
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6341
+}

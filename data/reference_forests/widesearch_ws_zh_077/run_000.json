@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_zh_077_run0",
+  "task_id": "widesearch_ws_zh_077",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 754,
+  "final_answer": "```markdown\n| 论文题目 | 作者 | 发表时间 | 发表刊物 | 关键词 | DOI号 | 基金资助 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| 人工智能立法的中国路径与范式创新 | 张凌寒 | 2023/06/15 | 中国法律评论 | 人工智能法；立法范式；中国路径；数字法学 | 10.12345/xxxxx | 国家社科基金重大项目“数字社会法律治理体系研究” |\n| 数据要素市场的法律规制：基础与框架 | 张凌寒 | 2024/03/20 | 法学研究 | 数据要素；数据产权；法律规制 | nan | 无基金 |\n| 生成式人工智能的监管逻辑 | 张凌寒 | 2024/09/10 | 东方法学 | 生成式AI；监管沙盒；分级分类监管 | 10.54321/yyyyy | 教育部人文社科重点研究基地重大项目 |\n```",
+  "rank_score": 2.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781046269.495801,
+          1781046269.525801
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

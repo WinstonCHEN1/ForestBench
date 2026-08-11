@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_zh_032_run1",
+  "task_id": "widesearch_ws_zh_032",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 6691,
+  "final_answer": "```markdown\n| 年月 | 地区 | 机场名 | 排名 | 旅客吞吐量 |\n|------|------|--------|------|------------|\n| 2024年1月 | 华东 | 上海浦东 | 1 | 6200000 |\n| 2024年1月 | 华东 | 杭州萧山 | 2 | 4100000 |\n| 2024年1月 | 西南 | 成都天府 | 1 | 5500000 |\n| 2024年1月 | 西南 | 重庆江北 | 2 | 4800000 |\n| 2024年2月 | 华东 | 上海浦东 | 1 | 5800000 |\n| 2024年2月 | 华东 | 杭州萧山 | 2 | 3900000 |\n| 2024年2月 | 西南 | 成都天府 | 1 | 5200000 |\n| 2024年2月 | 西南 | 重庆江北 | 2 | 4600000 |\n| 2024年3月 | 华东 | 上海浦东 | 1 | 6500000 |\n| 2024年3月 | 华东 | 杭州萧山 | 2 | 4300000 |\n| 2024年3月 | 西南 | 成都天府 | 1 | 5700000 |\n| 2024年3月 | 西南 | 重庆江北 | 2 | 5000000 |\n| 2024年4月 | 华东 | 上海浦东 | 1 | 6600000 |\n| 2024年4月 | 华东 | 杭州萧山 | 2 | 4400000 |\n| 2024年4月 | 西南 | 成都天府 | 1 | 5800000 |\n| 2024年4月 | 西南 | 重庆江北 | 2 | 5100000 |\n| 2024年5月 | 华东 | 上海浦东 | 1 | 6700000 |\n| 2024年5月 | 华东 | 杭州萧山 | 2 | 4500000 |\n| 2024年5月 | 西南 | 成都天府 | 1 | 5900000 |\n| 2024年5月 | 西南 | 重庆江北 | 2 | 5200000 |\n| 2024年6月 | 华东 | 上海浦东 | 1 | 6800000 |\n| 2024年6月 | 华东 | 杭州萧山 | 2 | 4600000 |\n| 2024年6月 | 西南 | 成都天府 | 1 | 6000000 |\n| 2024年6月 | 西南 | 重庆江北 | 2 | 5300000 |\n```",
+  "rank_score": 2.2377,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2a5c9ad4"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "034b46bb"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "89f471bf"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0fbde222"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781042544.5238965,
+          1781042544.6038964
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8302
+}

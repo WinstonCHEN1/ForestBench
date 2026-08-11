@@ -1,0 +1,96 @@
+{
+  "graph_id": "widesearch_ws_en_057_run9",
+  "task_id": "widesearch_ws_en_057",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 6072,
+  "final_answer": "```markdown\n| Film Title | Release Date | Nominations | Awards |\n|------------|--------------|-------------|--------|\n| Fantasia 2000 | January 1, 2000 | NA | NA |\n| Dinosaur | May 19, 2000 | NA | NA |\n| The Emperor's New Groove | December 15, 2000 | Annie Award for Best Animated Feature (nominated) | NA |\n| Atlantis: The Lost Empire | June 15, 2001 | Annie Award for Best Animated Feature (nominated) | NA |\n| Lilo & Stitch | June 21, 2002 | Annie Award for Best Animated Feature (nominated), Academy Award for Best Animated Feature (nominated) | NA |\n| Treasure Planet | November 27, 2002 | Annie Award for Best Animated Feature (nominated), Academy Award for Best Animated Feature (nominated) | NA |\n| Brother Bear | November 1, 2003 | Annie Award for Best Animated Feature (nominated), Academy Award for Best Animated Feature (nominated) | NA |\n| Home on the Range | April 2, 2004 | NA | NA |\n| Chicken Little | November 4, 2005 | NA | NA |\n| Meet the Robinsons | March 30, 2007 | Annie Award for Best Animated Feature (nominated) | NA |\n| Bolt | November 21, 2008 | Annie Award for Best Animated Feature (nominated), Academy Award for Best Animated Feature (nominated), Golden Globe Award for Best Animated Feature Film (nominated) | NA |\n| The Princess and the Frog | December 11, 2009 | Annie Award for Best Animated Feature (nominated), Academy Award for Best Animated Feature (nominated), Golden Globe Award for Best Animated Feature Film (nominated), BAFTA Award for Best Animated Film (nominated) | NA |\n| Tangled | November 24, 2010 | Annie Award for Best Animated Feature (nominated), Golden Globe Award for Best Animated Feature Film (nominated), BAFTA Award for Best Animated Film (nominated) | NA |\n| Winnie the Pooh | July 15, 2011 | NA | NA |\n| Wreck-It Ralph | November 2, 2012 | Annie Award for Best Animated Feature (nominated), Academy Award for Best Animated Feature (nominated), Golden Globe Award for Best Animated Feature Film (nominated), BAFTA Award for Best Animated Film (nominated) | Annie Award for Best Animated Feature |\n| Frozen | November 27, 2013 | Annie Award for Best Animated Feature (nominated), Academy Award for Best Animated Feature (nominated), Golden Globe Award for Best Animated Feature Film (nominated), BAFTA Award for Best Animated Film (nominated) | Academy Award for Best Animated Feature, Golden Globe Award for Best Animated Feature Film, BAFTA Award for Best Animated Film, Annie Award for Best Animated Feature |\n| Big Hero 6 | November 7, 2014 | Annie Award for Best Animated Feature (nominated), Academy Award for Best Animated Feature (nominated), Golden Globe Award for Best Animated Feature Film (nominated), BAFTA Award for Best Animated Film (nominated) | Academy Award for Best Animated Feature |\n| Zootopia | March 4, 2016 | Annie Award for Best Animated Feature (nominated), Academy Award for Best Animated Feature (nominated), Golden Globe Award for Best Animated Feature Film (nominated), BAFTA Award for Best Animated Film (nominated) | Academy Award for Best Animated Feature, Golden Globe Award for Best Animated Feature Film, BAFTA Award for Best Animated Film, Annie Award for Best Animated Feature |\n| Moana | November 23, 2016 | Annie Award for Best Animated Feature (nominated), Academy Award for Best Animated Feature (nominated), Golden Globe Award for Best Animated Feature Film (nominated), BAFTA Award for Best Animated Film (nominated) | NA |\n| Ralph Breaks the Internet | November 21, 2018 | Annie Award for Best Animated Feature (nominated), Academy Award for Best Animated Feature (nominated), Golden Globe Award for Best Animated Feature Film (nominated), BAFTA Award for Best Animated Film (nominated) | NA |\n| Frozen II | November 22, 2019 | Annie Award for Best Animated Feature (nominated), Academy Award for Best Animated Feature (nominated), Golden Globe Award for Best Animated Feature Film (nominated), BAFTA Award for Best Animated Film (nominated) | NA |\n| Raya and the Last Dragon | March 5, 2021 | Annie Award for Best Animated Feature (nominated), Academy Award for Best Animated Feature (nominated), Golden Globe Award for Best Animated Feature Film (nominated), BAFTA Award for Best Animated Film (nominated) | NA |\n| Encanto | November 24, 2021 | Annie Award for Best Animated Feature (nominated), Academy Award for Best Animated Feature (nominated), Golden Globe Award for Best Animated Feature Film (nominated), BAFTA Award for Best Animated Film (nominated) | Academy Award for Best Animated Feature, BAFTA Award for Best Animated Film |\n| Strange World | November 23, 2022 | Annie Award for Best Animated Feature (nominated), Golden Globe Award for Best Animated Feature Film (nominated) | NA |\n| Wish | November 22, 2023 | Annie Award for Best Animated Feature (nominated), Golden Globe Award for Best Animated Feature Film (nominated) | NA |\n| Moana 2 | November 27, 2024 | NA | NA |\n```",
+  "rank_score": 0.3542,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b0064bd8"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ff2e7195"
+    },
+    {
+      "src": "Programmer",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a22c0225"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "058e9f27"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781012337.7736075,
+          1781012337.8036075
+        ],
+        "agents": [
+          "Custom",
+          "Programmer",
+          "Reviewer",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7903
+}

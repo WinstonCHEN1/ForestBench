@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_en_039_run6",
+  "task_id": "widesearch_ws_en_039",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 4632,
+  "final_answer": "```markdown\n| rank | university name | founding year | country | specific address |\n|------|-----------------|---------------|---------|-----------------|\n| 1 | Massachusetts Institute of Technology (MIT) | 1861 | United States | 77 Massachusetts Avenue, Cambridge, MA 02139, United States |\n| 2 | University of Cambridge | 1209 | United Kingdom | The Old Schools, Trinity Lane, Cambridge CB2 1TN, United Kingdom |\n| 3 | University of Oxford | 1096 | United Kingdom | University Offices, Wellington Square, Oxford OX1 2JD, United Kingdom |\n| 4 | Harvard University | 1636 | United States | 1350 Massachusetts Avenue, Cambridge, MA 02138, United States |\n| 5 | Stanford University | 1885 | United States | 450 Serra Mall, Stanford, CA 94305, United States |\n| 6 | Imperial College London | 1907 | United Kingdom | Exhibition Road, South Kensington, London SW7 2AZ, United Kingdom |\n| 7 | ETH Zurich | 1855 | Switzerland | Rämistrasse 101, 8092 Zurich, Switzerland |\n| 8 | National University of Singapore (NUS) | 1905 | Singapore | 21 Lower Kent Ridge Road, Singapore 119077 |\n| 9 | UCL (University College London) | 1826 | United Kingdom | Gower Street, London WC1E 6BT, United Kingdom |\n| 10 | University of California, Berkeley | 1868 | United States | 200 California Hall, Berkeley, CA 94720, United States |\n| 11 | University of Chicago | 1890 | United States | 5801 S Ellis Avenue, Chicago, IL 60637, United States |\n| 12 | University of Pennsylvania | 1740 | United States | 3451 Walnut Street, Philadelphia, PA 19104, United States |\n| 13 | Cornell University | 1865 | United States | 616 Thurston Avenue, Ithaca, NY 14853, United States |\n| 14 | University of Melbourne | 1853 | Australia | Grattan Street, Parkville VIC 3010, Australia |\n| 15 | California Institute of Technology (Caltech) | 1891 | United States | 1200 E California Boulevard, Pasadena, CA 91125, United States |\n| 16 | Yale University | 1701 | United States | 105 Wall Street, New Haven, CT 06511, United States |\n| 17 | Peking University | 1898 | China | 5 Yiheyuan Road, Haidian District, Beijing 100871, China |\n| 18 | Princeton University | 1746 | United States | 1 Nassau Hall, Princeton, NJ 08544, United States |\n| 19 | University of New South Wales (UNSW Sydney) | 1949 | Australia | High Street, Kensington NSW 2052, Australia |\n| 20 | University of Sydney | 1850 | Australia | Parramatta Road, Camperdown NSW 2006, Australia |\n| 21 | University of Toronto | 1827 | Canada | 27 King's College Circle, Toronto, ON M5S 1A1, Canada |\n| 22 | University of Edinburgh | 1582 | United Kingdom | Old College, South Bridge, Edinburgh EH8 9YL, United Kingdom |\n| 23 | Columbia University | 1754 | United States | 116th Street & Broadway, New York, NY 10027, United States |\n| 24 | Université PSL (Paris Sciences et Lettres) | 2010 | France | 60 Rue Mazarine, 75006 Paris, France |\n| 25 | Tsinghua University | 1911 | China | 30 Shuangqing Road, Haidian District, Beijing 100084, China |\n| 26 | Nanyang Technological University (NTU) | 1991 | Singapore | 50 Nanyang Avenue, Singapore 639798 |\n| 27 | University of Hong Kong (HKU) | 1911 | Hong Kong | Pokfulam Road, Hong Kong |\n| 28 | University of California, Los Angeles (UCLA) | 1919 | United States | 405 Hilgard Avenue, Los Angeles, CA 90095, United States |\n| 29 | University of Michigan-Ann Arbor | 1817 | United States | 500 S State Street, Ann Arbor, MI 48109, United States |\n| 30 | Duke University | 1838 | United States | 103 Allen Building, Durham, NC 27708, United States |\n| 31 | University of British Columbia | 1908 | Canada | 2329 West Mall, Vancouver, BC V6T 1Z4, Canada |\n| 32 | University of Manchester | 1824 | United Kingdom | Oxford Road, Manchester M13 9PL, United Kingdom |\n| 33 | King's College London | 1829 | United Kingdom | Strand, London WC2R 2LS, United Kingdom |\n| 34 | London School of Economics and Political Science (LSE) | 1895 | United Kingdom | Houghton Street, London WC2A 2AE, United Kingdom |\n| 35 | University of Tokyo | 1877 | Japan | 7-3-1 Hongo, Bunkyo-ku, Tokyo 113-8654, Japan |\n| 36 | Australian National University (ANU) | 1946 | Australia | Acton ACT 2601, Australia |\n| 37 | University of Bristol | 1909 | United Kingdom | Beacon House, Queens Road, Bristol BS8 1QU, United Kingdom |\n| 38 | Northwestern University | 1851 | United States | 633 Clark Street, Evanston, IL 60208, United States |\n| 39 | University of Wisconsin-Madison | 1848 | United States | 500 Lincoln Drive, Madison, WI 53706, United States |\n| 40 | University of Washington | 1861 | United States | 1410 NE Campus Parkway, Seattle, WA 98195, United States |\n| 41 | University of Texas at Austin | 1883 | United States | 110 Inner Campus Drive, Austin, TX 78712, United States |\n| 42 | University of Illinois at Urbana-Champaign | 1867 | United States | 601 E John Street, Champaign, IL 61820, United States |\n| 43 | University of Copenhagen | 1479 | Denmark | Nørregade 10, 1165 Copenhagen, Denmark |\n| 44 | University of Zurich | 1833 | Switzerland | Rämistrasse 71, 8006 Zurich, Switzerland |\n| 45 | University of Auckland | 1883 | New Zealand | 22 Princes Street, Auckland 1010, New Zealand |\n| 46 | University of Birmingham | 1900 | United Kingdom | Edgbaston, Birmingham B15 2TT, United Kingdom |\n| 47 | University of Leeds | 1904 | United Kingdom | Woodhouse Lane, Leeds LS2 9JT, United Kingdom |\n| 48 | University of Sheffield | 1905 | United Kingdom | Western Bank, Sheffield S10 2TN, United Kingdom |\n| 49 | University of Glasgow | 1451 | United Kingdom | University Avenue, Glasgow G12 8QQ, United Kingdom |\n| 50 | University of Southampton | 1862 | United Kingdom | University Road, Southampton SO17 1BJ, United Kingdom |\n```",
+  "rank_score": 0.3527,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_3",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ff7e8be3"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "01981424"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "24e89ae5"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "17def849"
+    },
+    {
+      "src": "AssistantAgent_3",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7d984b9e"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "02086aa3"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781008554.457093,
+          1781008554.517093
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "AssistantAgent_3",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 7
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8571428571428571,
+    "fan_in": 0.8571428571428571,
+    "fan_out": 0.8571428571428571,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7822
+}

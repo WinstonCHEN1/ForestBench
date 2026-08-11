@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_zh_038_run6",
+  "task_id": "widesearch_ws_zh_038",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2017,
+  "final_answer": " |\n| 安徽省蚌埠龙子湖旅游度假区 | 安徽省 | 2022年 |\n| 福建省漳州东山岛旅游度假区 | 福建省 | 2022年 |\n| 江西省宜春靖安三爪仑旅游度假区 | 江西省 | 2022年 |\n| 山东省日照海滨旅游度假区 | 山东省 | 2022年 |\n| 河南省南阳恐龙蛋化石群旅游度假区 | 河南省 | 2022年 |\n| 湖北省咸宁九宫山旅游度假区 | 湖北省 | 2022年 |\n| 湖南省永州九嶷山旅游度假区 | 湖南省 | 2022年 |\n| 广东省肇庆七星岩旅游度假区 | 广东省 | 2022年 |\n| 广西壮族自治区河池巴马长寿村旅游度假区 | 广西壮族自治区 | 2022年 |\n| 海南省三亚亚龙湾玫瑰谷旅游度假区 | 海南省 | 2022年 |\n| 重庆市黔江濯水古镇旅游度假区 | 重庆市 | 2022年 |\n| 四川省雅安碧峰峡旅游度假区 | 四川省 | 2022年 |\n| 贵州省六盘水玉舍国家森林公园旅游度假区 | 贵州省 | 2022年 |\n| 云南省普洱太阳河国家森林公园旅游度假区 | 云南省 | 2022年 |\n| 西藏自治区那曲纳木错旅游度假区 |",
+  "rank_score": 0.4551,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8229be45"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1290b501"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "687b8d33"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a73c6349"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781035687.1162193,
+          1781035687.1562192
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.9556
+}

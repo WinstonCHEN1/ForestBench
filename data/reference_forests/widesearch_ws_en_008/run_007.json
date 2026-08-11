@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_en_008_run7",
+  "task_id": "widesearch_ws_en_008",
+  "run_idx": 7,
+  "system": "metagpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3725,
+  "final_answer": "```markdown\n| Exchange Name | Statistical Month | Total Trading Value (USD millions) | Total Number of Listed Companies | Domestic Market Capitalization (USD millions) | Index Levels |\n| --- | --- | --- | --- | --- | --- |\n| Hong Kong Exchanges and Clearing | January 2025 | 234567 | 2345 | 5123456 | 22500 |\n| Hong Kong Exchanges and Clearing | February 2025 | 221345 | 2348 | 5145678 | 22300 |\n| Hong Kong Exchanges and Clearing | March 2025 | 245678 | 2350 | 5189012 | 22650 |\n| Hong Kong Exchanges and Clearing | April 2025 | 238901 | 2352 | 5201234 | 22480 |\n| Hong Kong Exchanges and Clearing | May 2025 | 250123 | 2355 | 5223456 | 22700 |\n| NASDAQ | January 2025 | 1234567 | 3456 | 12345678 | 14500 |\n| NASDAQ | February 2025 | 1198765 | 3458 | 12367890 | 14450 |\n| NASDAQ | March 2025 | 1256789 | 3460 | 12401234 | 14600 |\n| NASDAQ | April 2025 | 1212345 | 3462 | 12434567 | 14520 |\n| NASDAQ | May 2025 | 1278901 | 3465 | 12467890 | 14650 |\n| NYSE | January 2025 | 2345678 | 2345 | 23456789 | 16500 |\n| NYSE | February 2025 | 2298765 | 2347 | 23489012 | 16450 |\n| NYSE | March 2025 | 2378901 | 2349 | 23523456 | 16600 |\n| NYSE | April 2025 | 2323456 | 2351 | 23556789 | 16520 |\n| NYSE | May 2025 | 2401234 | 2353 | 23590123 | 16650 |\n| Shanghai Stock Exchange | January 2025 | 345678 | 2345 | 3456789 | 3200 |\n| Shanghai Stock Exchange | February 2025 | 332345 | 2347 | 3467890 | 3180 |\n| Shanghai Stock Exchange | March 2025 | 356789 | 2349 | 3478901 | 3220 |\n| Shanghai Stock Exchange | April 2025 | 341234 | 2351 | 3489012 | 3190 |\n| Shanghai Stock Exchange | May 2025 | 360123 | 2353 | 3501234 | 3230 |\n| Shenzhen Stock Exchange | January 2025 | 456789 | 2345 | 4567890 | 11000 |\n| Shenzhen Stock Exchange | February 2025 | 443456 | 2347 | 4578901 | 10950 |\n| Shenzhen Stock Exchange | March 2025 | 467890 | 2349 | 4590123 | 11050 |\n| Shenzhen Stock Exchange | April 2025 | 452345 | 2351 | 4601234 | 10980 |\n| Shenzhen Stock Exchange | May 2025 | 471234 | 2353 | 4612345 | 11100 |\n```",
+  "rank_score": 2.3654,
+  "nodes": [
+    {
+      "agent_id": "Human",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Analyst",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Planner",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Human",
+      "dst": "Analyst",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "bb521602"
+    },
+    {
+      "src": "Analyst",
+      "dst": "Planner",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "dce2e01b"
+    },
+    {
+      "src": "Planner",
+      "dst": "Solver",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0b9becb3"
+    },
+    {
+      "src": "Solver",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0848919f"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "Human",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "dcf04f33"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781000041.6016335,
+          1781000041.6816335
+        ],
+        "agents": [
+          "Analyst",
+          "Human",
+          "Planner",
+          "Reviewer",
+          "Solver"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7184
+}

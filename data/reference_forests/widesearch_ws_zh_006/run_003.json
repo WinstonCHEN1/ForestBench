@@ -1,0 +1,225 @@
+{
+  "graph_id": "widesearch_ws_zh_006_run3",
+  "task_id": "widesearch_ws_zh_006",
+  "run_idx": 3,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2114,
+  "final_answer": "```markdown\n| 品牌 | 产品系列 | 产品名称 | 香型 | 规格(/瓶) | 酒精度 |\n|------|----------|----------|------|-----------|--------|\n| 贵州茅台 | 飞天系列 | 飞天茅台 | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 生肖系列 | 茅台生肖酒（乙巳蛇年） | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 精品系列 | 茅台精品 | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 年份系列 | 茅台15年 | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 年份系列 | 茅台30年 | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 年份系列 | 茅台50年 | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 系列酒 | 茅台王子酒 | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 系列酒 | 茅台迎宾酒 | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 系列酒 | 赖茅（传承） | 酱香型 | 500ml | 53%vol |\n| 五粮液 | 普五系列 | 第八代五粮液 | 浓香型 | 500ml | 52%vol |\n| 五粮液 | 普五系列 | 五粮液1618 | 浓香型 | 500ml | 52%vol |\n| 五粮液 | 交杯系列 | 交杯牌五粮液 | 浓香型 | 500ml | 52%vol |\n| 五粮液 | 年份系列 | 五粮液10年 | 浓香型 | 500ml | 52%vol |\n| 五粮液 | 年份系列 | 五粮液15年 | 浓香型 | 500ml | 52%vol |\n| 五粮液 | 年份系列 | 五粮液30年 | 浓香型 | 500ml | 52%vol |\n| 五粮液 | 系列酒 | 五粮春 | 浓香型 | 500ml | 50%vol |\n| 五粮液 | 系列酒 | 五粮醇 | 浓香型 | 500ml | 50%vol |\n| 五粮液 | 系列酒 | 尖庄（高光） | 浓香型 | 500ml | 50%vol |\n| 泸州老窖 | 国窖1573系列 | 国窖1573·经典装 | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 国窖1573系列 | 国窖1573·中国品味 | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 泸州老窖特曲系列 | 泸州老窖特曲（第十代） | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 泸州老窖特曲系列 | 泸州老窖特曲60版 | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 泸州老窖窖龄系列 | 窖龄30年 | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 泸州老窖窖龄系列 | 窖龄60年 | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 泸州老窖窖龄系列 | 窖龄90年 | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 头曲系列 | 泸州老窖头曲 | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 二曲系列 | 泸州老窖二曲 | 浓香型 | 500ml | 52%vol |\n```",
+  "rank_score": 2.2919,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_A",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Workers",
+      "role": "unknown",
+      "msg_count": 0,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_B",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8b3c1a8e"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f7d8bcf8"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d490324e"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f7d8bcf8"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b07fd1a3"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Worker_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f7d8bcf8"
+    },
+    {
+      "src": "Worker_B",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b07fd1a3"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b07fd1a3"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d88baebc"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5b376929"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Worker_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d88baebc"
+    },
+    {
+      "src": "Worker_C",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "dca10940"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Worker_D",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d88baebc"
+    },
+    {
+      "src": "Worker_D",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3408c108"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "92139c35"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "832ba603"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781024971.8421905,
+          1781024971.9521904
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_A",
+          "TeamLead_B",
+          "User",
+          "Worker_A",
+          "Worker_B"
+        ],
+        "events": 6
+      },
+      {
+        "time_window": [
+          1781024971.9521904,
+          1781024972.0021906
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_B",
+          "Worker_C",
+          "Worker_D"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 9.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.7777777777777777,
+    "fan_in": 1.7777777777777777,
+    "fan_out": 1.7777777777777777,
+    "redundancy": 0.14452708398535363,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.9141
+}

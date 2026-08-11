@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_en_053_run5",
+  "task_id": "widesearch_ws_en_053",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 13696,
+  "final_answer": "```markdown\n| Reactor Name | Country | Reactor Type | Net Capacity (MW) | Construction Start Year | First Grid Connection Date | Commercial Operation Date | Current Status |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Hongyanhe-1 | China | CPR-1000 | 1061 | 2007 | 2013-02-17 | 2013-06-06 | Operational |\n| Hongyanhe-2 | China | CPR-1000 | 1061 | 2008 | 2013-11-23 | 2014-05-13 | Operational |\n| Hongyanhe-3 | China | CPR-1000 | 1061 | 2009 | 2015-03-23 | 2015-08-16 | Operational |\n| Hongyanhe-4 | China | CPR-1000 | 1061 | 2009 | 2016-04-01 | 2016-09-20 | Operational |\n| Hongyanhe-5 | China | ACPR-1000 | 1061 | 2015 | 2021-06-25 | 2021-07-31 | Operational |\n| Hongyanhe-6 | China | ACPR-1000 | 1061 | 2016 | 2022-05-02 | 2022-06-23 | Operational |\n| Ningde-1 | China | CPR-1000 | 1018 | 2008 | 2012-12-28 | 2013-04-15 | Operational |\n| Ningde-2 | China | CPR-1000 | 1018 | 2008 | 2014-01-04 | 2014-05-04 | Operational |\n| Ningde-3 | China | CPR-1000 | 1018 | 2010 | 2015-03-21 | 2015-06-10 | Operational |\n| Ningde-4 | China | CPR-1000 | 1018 | 2010 | 2016-03-29 | 2016-07-21 | Operational |\n| Yangjiang-1 | China | CPR-1000 | 1000 | 2008 | 2013-12-31 | 2014-03-25 | Operational |\n| Yangjiang-2 | China | CPR-1000 | 1000 | 2009 | 2015-03-10 | 2015-06-05 | Operational |\n| Yangjiang-3 | China | CPR-1000 | 1000 | 2010 | 2015-10-18 | 2016-01-01 | Operational |\n| Yangjiang-4 | China | CPR-1000 | 1000 | 2012 | 2017-01-08 | 2017-03-15 | Operational |\n| Yangjiang-5 | China | ACPR-1000 | 1000 | 2013 | 2018-05-23 | 2018-07-12 | Operational |\n| Yangjiang-6 | China | ACPR-1000 | 1000 | 2013 | 2019-06-29 | 2019-07-24 | Operational |\n| Fuqing-1 | China | CPR-1000 | 1000 | 2008 | 2014-08-20 | 2014-11-22 | Operational |\n| Fuqing-2 | China | CPR-1000 | 1000 | 2009 | 2015-08-06 | 2015-10-16 | Operational |\n| Fuqing-3 | China | CPR-1000 | 1000 | 2010 | 2016-09-07 | 2016-10-24 | Operational |\n| Fuqing-4 | China | CPR-1000 | 1000 | 2012 | 2017-07-29 | 2017-09-17 | Operational |\n| Fuqing-5 | China | Hualong One | 1075 | 2015 | 2020-11-27 | 2021-01-30 | Operational |\n| Fuqing-6 | China | Hualong One | 1075 | 2015 | 2021-12-11 | 2022-03-25 | Operational |\n| Tianwan-3 | China | VVER-1000 | 1060 | 2012 | 2017-12-30 | 2018-02-15 | Operational |\n| Tianwan-4 | China | VVER-1000 | 1060 | 2013 | 2018-10-27 | 2018-12-22 | Operational |",
+  "rank_score": 0.1952,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9b7f46c8"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e0a3e471"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "df98fd79"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d7c39d0a"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7cf36225"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781010988.1389306,
+          1781010988.1889305
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6831
+}

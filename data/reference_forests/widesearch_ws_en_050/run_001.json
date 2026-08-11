@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_050_run1",
+  "task_id": "widesearch_ws_en_050",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 12992,
+  "final_answer": "```markdown\n| Country | Share of Women Seats 1995(%) | Total Seats 1995 | Share of Women Seats 2005(%) | Total Seats 2005 | Share of Women Seats 2015(%) | Total Seats 2015 | Share of Women Seats 2024(%) | Total Seats 2024 |\n|---------|------------------------------|------------------|------------------------------|------------------|------------------------------|------------------|------------------------------|------------------|\n| Australia | 13.5 | 147 | 24.7 | 150 | 26.7 | 150 | 38.4 | 151 |\n| Austria | 23.5 | 183 | 27.3 | 183 | 30.6 | 183 | 40.0 | 183 |\n| Belgium | 12.0 | 150 | 35.3 | 150 | 38.0 | 150 | 42.0 | 150 |\n| Canada | 18.0 | 295 | 21.3 | 308 | 26.0 | 338 | 30.5 | 338 |\n| Chile | NA | NA | NA | NA | 15.8 | 120 | 35.5 | 155 |\n| Colombia | NA | NA | NA | NA | 19.9 | 166 | 28.0 | 188 |\n| Costa Rica | NA | NA | NA | NA | 33.3 | 57 | 47.4 | 57 |\n| Czech Republic | 10.0 | 200 | 17.0 | 200 | 20.0 | 200 | 26.5 | 200 |\n| Denmark | 33.0 | 179 | 37.0 | 179 | 37.4 | 179 | 44.0 | 179 |\n| Estonia | NA | NA | NA | NA | 23.8 | 101 | 28.0 | 101 |\n| Finland | 33.5 | 200 | 37.5 | 200 | 41.5 | 200 | 46.0 | 200 |\n| France | 6.4 | 577 | 12.2 | 577 | 26.2 | 577 | 37.0 | 577 |\n| Germany | 26.3 | 672 | 31.6 | 614 | 36.3 | 631 | 35.0 | 735 |\n| Greece | 6.3 | 300 | 14.0 | 300 | 23.0 | 300 | 32.0 | 300 |\n| Hungary | 8.3 | 386 | 10.0 | 386 | 10.1 | 199 | 14.0 | 199 |\n| Iceland | 25.4 | 63 | 33.3 | 63 | 47.6 | 63 | 48.0 | 63 |\n| Ireland | 13.9 | 166 | 13.3 | 166 | 22.2 | 158 | 22.5 | 160 |\n| Israel | 7.5 | 120 | 15.0 | 120 | 22.5 | 120 | 24.0 | 120 |\n| Italy | 11.1 | 630 | 17.3 | 630 | 31.0 | 630 | 35.0 | 400 |\n| Japan | 2.7 | 500 | 9.4 | 480 | 9.5 | 475 | 10.0 | 465 |\n| Korea | 2.0 | 299 | 13.0 | 299 | 16.3 | 300 | 19.0 | 300 |\n| Latvia | NA | NA | NA | NA | 18.0 | 100 | 24.0 | 100 |\n| Lithuania | NA | NA | NA | NA | 21.3 | 141 | 28.0 | 141 |\n| Luxembourg | 13.3 | 60 | 20.0 | 60 | 28.3 | 60 | 33.0 | 60 |\n| Mexico | NA | NA | 22.6 | 500 | 42.4 | 500 | 50.0 | 500 |\n| Netherlands | 22.8 | 150 | 36.7 | 150 | 38.0 | 150 | 40.0 | 150 |\n| New Zealand | 21.2 | 120 | 32.2 | 120 | 31.4 | 121 | 49.0 | 123 |\n| Norway | 39.4 | 165 | 36.4 | 169 | 39.6 | 169 | 45.0 | 169 |\n| Poland | 13.0 | 460 | 20.2 | 460 | 27.4 | 460 | 29.0 | 460 |\n| Portugal | 12.0 | 230 | 21.3 | 230 | 28.0 | 230 | 36.0 | 230 |\n| Slovakia | 14.7 | 150 | 16.7 | 150 | 18.0 | 150 | 20.0 | 150 |\n| Slovenia | NA | NA | NA | NA | 35.6 | 90 | 30.0 | 90 |\n| Spain | 16.0 | 350 | 36.0 | 350 | 39.4 | 350 | 44.0 | 350 |\n| Sweden | 40.4 | 349 | 45.3 | 349 | 43.6 | 349 | 46.0 | 349 |\n| Switzerland | 17.5 | 200 | 25.0 | 200 | 32.0 | 200 | 38.0 | 200 |\n| Turkey | 2.4 | 550 | 4.4 | 550 | 14.7 | 550 | 20.0 | 600 |\n| United Kingdom | 9.5 | 651 | 19.7 | 646 | 29.4 | 650 | 35.0 | 650 |\n| United States | 10.9 | 435 | 15.2 | 435 | 19.4 | 435 | 29.0 | 435 |\n```",
+  "rank_score": 0.144,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ab7c1507"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "90efd904"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1dc9ad6e"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "17671836"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781009803.1680348,
+          1781009803.2480347
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6494
+}

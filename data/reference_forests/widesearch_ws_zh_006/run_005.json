@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_zh_006_run5",
+  "task_id": "widesearch_ws_zh_006",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2176,
+  "final_answer": "```markdown\n| 品牌 | 产品系列 | 产品名称 | 香型 | 规格(/瓶) | 酒精度 |\n| --- | --- | --- | --- | --- | --- |\n| 贵州茅台 | 飞天系列 | 飞天茅台 | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 生肖系列 | 茅台生肖酒（龙年） | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 年份系列 | 茅台15年 | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 系列酒 | 茅台1935 | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 系列酒 | 茅台王子酒 | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 系列酒 | 茅台迎宾酒 | 酱香型 | 500ml | 53%vol |\n| 五粮液 | 核心产品 | 第八代五粮液 | 浓香型 | 500ml | 52%vol |\n| 五粮液 | 高端系列 | 五粮液1618 | 浓香型 | 500ml | 52%vol |\n| 五粮液 | 高端系列 | 五粮液交杯 | 浓香型 | 500ml | 52%vol |\n| 五粮液 | 系列酒 | 五粮春 | 浓香型 | 500ml | 50%vol |\n| 五粮液 | 系列酒 | 五粮特曲 | 浓香型 | 500ml | 52%vol |\n| 五粮液 | 系列酒 | 尖庄 | 浓香型 | 500ml | 50%vol |\n| 泸州老窖 | 国窖系列 | 国窖1573 | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 特曲系列 | 泸州老窖特曲 | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 头曲系列 | 泸州老窖头曲 | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 窖龄系列 | 泸州老窖窖龄30年 | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 窖龄系列 | 泸州老窖窖龄60年 | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 高端系列 | 泸州老窖1952 | 浓香型 | 500ml | 52%vol |\n```",
+  "rank_score": 2.3452,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "99fd841c"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3db15e7b"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "567c5398"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7f5ea09d"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781025025.5810478,
+          1781025025.6210477
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8254
+}

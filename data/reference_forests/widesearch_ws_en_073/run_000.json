@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_073_run0",
+  "task_id": "widesearch_ws_en_073",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2154,
+  "final_answer": "```markdown\n| Product Series | Product Name | Chip Name | Release Date | Bus Interface | Memory Capacity | Memory Type | Memory Bit Width | Core Frequency | Memory Frequency |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| GeForce 256 | GeForce 256 | NV10 | Oct 11th, 1999 | AGP 4x | 32 MB | SDRAM | 128-bit | 120 MHz | 150 MHz |\n| GeForce 2 Series | GeForce 2 GTS | NV15 | Apr 26th, 2000 | AGP 4x | 32 MB | DDR | 128-bit | 200 MHz | 333 MHz |\n| GeForce 3 Series | GeForce 3 | NV20 | Feb 27th, 2001 | AGP 4x | 64 MB | DDR | 128-bit | 200 MHz | 460 MHz |\n| GeForce 4 Series | GeForce 4 Ti 4600 | NV25 | Feb 6th, 2002 | AGP 4x | 128 MB | DDR | 128-bit | 300 MHz | 650 MHz |\n| GeForce FX Series | GeForce FX 5800 Ultra | NV30 | Jan 27th, 2003 | AGP 8x | 128 MB | DDR II | 128-bit | 500 MHz | 1000 MHz |\n| GeForce 6 Series | GeForce 6800 Ultra | NV40 | Apr 14th, 2004 | AGP 8x | 256 MB | GDDR3 | 256-bit | 400 MHz | 1100 MHz |\n| GeForce 7 Series | GeForce 7800 GTX | G70 | Jun 22nd, 2005 | PCIe x16 | 256 MB | GDDR3 | 256-bit | 430 MHz | 1200 MHz |\n| GeForce 8 Series | GeForce 8800 GTX | G80 | Nov 8th, 2006 | PCIe x16 | 768 MB | GDDR3 | 384-bit | 575 MHz | 1800 MHz |\n| GeForce 9 Series | GeForce 9800 GTX | G92 | Apr 1st, 2008 | PCIe 2.0 x16 | 512 MB | GDDR3 | 256-bit | 675 MHz | 2200 MHz |\n| GeForce GTX 200 Series | GeForce GTX 280 | GT200 | Jun 17th, 2008 | PCIe 2.0 x16 | 1 GB | GDDR3 | 512-bit | 602 MHz | 2214 MHz |\n| GeForce 400 Series | GeForce GTX 480 | GF100 | Mar 26th, 2010 | PCIe 2.0 x16 | 1.5 GB | GDDR5 | 384-bit | 700 MHz | 3696 MHz |\n| GeForce 500 Series | GeForce GTX 580 | GF110 | Nov 9th, 2010 | PCIe 2.0 x16 | 1.5 GB | GDDR5 | 384-bit | 772 MHz | 4008 MHz |\n| GeForce 600 Series | GeForce GTX 680 | GK104 | Mar 22nd, 2012 | PCIe 3.0 x16 | 2 GB | GDDR5 | 256-bit | 1006 MHz | 6008 MHz |\n| GeForce 700 Series | GeForce GTX 780 Ti | GK110 | Nov 7th, 2013 | PCIe 3.0 x16 | 3 GB | GDDR5 | 384-bit | 875 MHz | 7000 MHz |\n| GeForce 900 Series | GeForce GTX 980 | GM204 | Sep 19th, 2014 | PCIe 3.0 x16 | 4 GB | GDDR5 | 256-bit | 1126 MHz | 7010 MHz |\n| GeForce 10 Series | GeForce GTX 1080 | GP104 | May 27th, 2016 | PCIe 3.0 x16 | 8 GB | GDDR5X | 256-bit | 1607 MHz | 10010 MHz |\n| GeForce 16 Series | GeForce GTX 1660 Ti | TU116 | Feb 22nd, 2019 | PCIe 3.0 x16 | 6 GB | GDDR6 | 192-bit | 1500 MHz | 12000 MHz |\n| GeForce RTX 20 Series | GeForce RTX 2080 Ti | TU102 | Sep 20th, 2018 | PCIe 3.0 x16 | 11 GB | GDDR6 | 352-bit | 1350 MHz | 14000 MHz |\n| GeForce RTX 30 Series | GeForce RTX 3080 | GA102 | Sep 17th, 2020 | PCIe 4.0 x16 | 10 GB | GDDR6X | 320-bit | 1440 MHz | 19000 MHz |\n| GeForce RTX 40 Series | GeForce RTX 4090 | AD102 | Oct 12th, 2022 | PCIe 4.0 x16 | 24 GB | GDDR6X | 384-bit | 2235 MHz | 21000 MHz |\n| GeForce RTX 40 Series | GeForce RTX 4070 | AD104 | Apr 13th, 2023 | PCIe 4.0 x16 | 12 GB | GDDR6X | 192-bit | 1920 MHz | 21000 MHz |\n| GeForce RTX 40 Series | GeForce RTX 4060 Ti | AD106 | May 24th, 2023 | PCIe 4.0 x16 | 8 GB | GDDR6 | 128-bit | 2535 MHz | 18000 MHz |\n| GeForce RTX 40 Series | GeForce RTX 4060 | AD107 | Jun 29th, 2023 | PCIe 4.0 x16 | 8 GB | GDDR6 | 128-bit | 1830 MHz | 17000 MHz |\n```",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781015152.7000613,
+          1781015152.7000613
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

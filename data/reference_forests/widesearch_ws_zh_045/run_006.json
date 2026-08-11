@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_zh_045_run6",
+  "task_id": "widesearch_ws_zh_045",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2038,
+  "final_answer": "```markdown\n| 娱乐公司 | 女团名 | 出道日期 | 专辑名 | 发行时间 | 包含歌曲 |\n| --- | --- | --- | --- | --- | --- |\n| SM | aespa | 2020年11月17日 | Savage | 2021年10月5日 | aenergy, Savage, I'll Make You Cry, YEPPI YEPPI, ICONIC, Lucid Dream |\n| SM | aespa | 2020年11月17日 | Girls | 2022年7月8日 | Girls, Illusion, Lingo, Life's Too Short, ICU, Black Mamba (English Ver.) |\n| SM | aespa | 2020年11月17日 | MY WORLD | 2023年5月8日 | Welcome To My World, Spicy, Salty & Sweet, Thirsty, I'm Unhappy, 'Til We Meet Again |\n| SM | aespa | 2020年11月17日 | Drama | 2023年11月10日 | Drama, Trick or Trick, Don't Blink, Hot Air Balloon, YOLO, You |\n| SM | aespa | 2020年11月17日 | Armageddon | 2024年5月27日 | Supernova, Armageddon, Set The Tone, Mine, Licorice, BAHAMA, Long Chat (#♥), Prologue, Live My Life, Melody |\n| SM | Hearts2Hearts | 2025年2月24日 | The Chase | 2025年2月24日 | The Chase, Butterflies, It's Alright, Roses, Secret, Fantasy |\n| YG | BLACKPINK | 2016年8月8日 | SQUARE UP | 2018年6月15日 | DDU-DU DDU-DU, Forever Young, Really, See U Later |\n| YG | BLACKPINK | 2016年8月8日 | KILL THIS LOVE | 2019年4月5日 | Kill This Love, Don't Know What To Do, Kick It, Hope Not |\n| YG | BLACKPINK | 2016年8月8日 | THE ALBUM | 2020年10月2日 | How You Like That, Ice Cream, Pretty Savage, Bet You Wanna, Lovesick Girls, Crazy Over You, Love To Hate Me, You Never Know |\n| YG | BLACKPINK | 2016年8月8日 | BORN PINK | 2022年9月16日 | Pink Venom, Shut Down, Typa Girl, Yeah Yeah Yeah, Hard to Love, The Happiest Girl, Tally, Ready For Love |\n| YG | BABYMONSTER | 2024年4月1日 | BABYMONS7ER | 2024年4月1日 | MONSTERS, SHEESH, BATTER UP, Stuck in the Middle, LIKE THAT, DREAM |\n| YG | BABYMONSTER | 2024年4月1日 | DRIP | 2024年11月1日 | DRIP, CLIK CLAK, Woke Up In Tokyo, Really Like You, Love In My Heart, BILLIONAIRE, AH! |\n```",
+  "rank_score": 2.504,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "07779fbb"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9799f932"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4d150bac"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "18619978"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781036876.4368296,
+          1781036876.4768295
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8725
+}

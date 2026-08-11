@@ -1,0 +1,95 @@
+{
+  "graph_id": "widesearch_ws_zh_001_run0",
+  "task_id": "widesearch_ws_zh_001",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1881,
+  "final_answer": "```markdown\n| 年份 | 国家 | 电影名 | 导演 | 本国累计票房收益 | 电影类型 |\n|------|------|--------|------|------------------|----------|\n| 2020 | 中国 | 八佰 | 管虎 | 31.1亿元 | 战争、历史 |\n| 2020 | 中国 | 我和我的家乡 | 宁浩等 | 28.3亿元 | 喜剧、剧情 |\n| 2020 | 中国 | 姜子牙 | 程腾、李炜 | 16.0亿元 | 动画、奇幻 |\n| 2020 | 中国 | 金刚川 | 管虎等 | 11.2亿元 | 战争 |\n| 2020 | 中国 | 夺冠 | 陈可辛 | 8.4亿元 | 剧情、运动 |\n| 2020 | 美国 | Bad Boys for Life | Adil El Arbi, Bilall Fallah | 2.064亿美元 | 动作、喜剧 |\n| 2020 | 美国 | Sonic the Hedgehog | Jeff Fowler | 1.461亿美元 | 动画、冒险 |\n| 2020 | 美国 | Birds of Prey | Cathy Yan | 0.842亿美元 | 动作、犯罪 |\n| 2020 | 美国 | Dolittle | Stephen Gaghan | 0.770亿美元 | 奇幻、冒险 |\n| 2020 | 美国 | The Invisible Man | Leigh Whannell | 0.649亿美元 | 恐怖、科幻 |\n| 2021 | 中国 | 长津湖 | 陈凯歌、徐克、林超贤 | 57.8亿元 | 战争、历史 |\n| 2021 | 中国 | 你好，李焕英 | 贾玲 | 54.1亿元 | 喜剧、剧情 |\n| 2021 | 中国 | 唐人街探案3 | 陈思诚 | 45.2亿元 | 喜剧、悬疑 |\n| 2021 | 中国 | 我和我的父辈 | 吴京等 | 14.8亿元 | 剧情 |\n| 2021 | 中国 | 怒火·重案 | 陈木胜 | 13.3亿元 | 动作、犯罪 |\n| 2021 | 美国 | Spider-Man: No Way Home | Jon Watts | 8.048亿美元 | 超级英雄、动作 |\n| 2021 | 美国 | Shang-Chi and the Legend of the Ten Rings | Destin Daniel Cretton | 2.245亿美元 | 超级英雄、动作 |\n| 2021 | 美国 | Venom: Let There Be Carnage | Andy Serkis | 2.136亿美元 | 超级英雄、动作 |\n| 2021 | 美国 | Black Widow | Cate Shortland | 1.837亿美元 | 超级英雄、动作 |\n| 2021 | 美国 | F9 | Justin Lin | 1.730亿美元 | 动作、冒险 |\n| 2022 | 中国 | 长津湖之水门桥 | 陈凯歌、徐克、林超贤 | 40.7亿元 | 战争、历史 |\n| 2022 | 中国 | 独行月球 | 张吃鱼 | 31.0亿元 | 喜剧、科幻 |\n| 2022 | 中国 | 这个杀手不太冷静 | 邢文雄 | 26.3亿元 | 喜剧 |\n| 2022 | 中国 | 人生大事 | 刘江江 | 17.1亿元 | 剧情、家庭 |\n| 2022 | 中国 | 奇迹·笨小孩 | 文牧野 | 13.8亿元 | 剧情 |\n| 2022 | 美国 | Top Gun: Maverick | Joseph Kosinski | 7.187亿美元 | 动作、剧情 |\n| 2022 | 美国 | Avatar: The Way of Water | James Cameron | 6.837亿美元 | 科幻、冒险 |\n| 2022 | 美国 | Black Panther: Wakanda Forever | Ryan Coogler | 4.538亿美元 | 超级英雄、动作 |\n| 2022 | 美国 | Doctor Strange in the Multiverse of Madness | Sam Raimi | 4.113亿美元 | 超级英雄、动作 |\n| 2022 | 美国 | Jurassic World Dominion | Colin Trevorrow | 3.760亿美元 | 科幻、冒险 |\n| 2023 | 中国 | 满江红 | 张艺谋 | 45.4亿元 | 悬疑、历史 |\n| 2023 | 中国 | 流浪地球2 | 郭帆 | 40.3亿元 | 科幻 |\n| 2023 | 中国 | 孤注一掷 | 申奥 | 38.5亿元 | 犯罪、剧情 |\n| 2023 | 中国 | 消失的她 | 崔睿、刘翔 | 35.2亿元 | 悬疑、犯罪 |\n| 2023 | 中国 | 封神第一部：朝歌风云 | 乌尔善 | 26.3亿元 | 奇幻、动作 |\n| 2023 | 美国 | Barbie | Greta Gerwig | 6.362亿美元 | 喜剧、奇幻 |\n| 2023 | 美国 | The Super Mario Bros. Movie | Aaron Horvath, Michael Jelenic | 5.749亿美元 | 动画、冒险 |\n| 2023 | 美国 | Spider-Man: Across the Spider-Verse | Joaquim Dos Santos等 | 3.813亿美元 | 动画、超级英雄 |\n| 2023 | 美国 | Guardians of the Galaxy Vol. 3 | James Gunn | 3.590亿美元 | 超级英雄、动作 |\n| 2023 | 美国 | Oppenheimer | Christopher Nolan | 3.261亿美元 | 剧情、历史 |\n| 2024 | 中国 | 热辣滚烫 | 贾玲 | 34.6亿元 | 喜剧、剧情 |\n| 2024 | 中国 | 飞驰人生2 | 韩寒 | 33.9亿元 | 喜剧、运动 |\n| 2024 | 中国 | 抓娃娃 | 闫非、彭大魔 | 33.3亿元 | 喜剧 |\n| 2024 | 中国 | 第二十条 | 张艺谋 | 24.5亿元 | 剧情、喜剧 |\n| 2024 | 中国 | 熊出没·逆转时空 | 林永长 | 20.1亿元 | 动画、喜剧 |\n| 2024 | 美国 | Inside Out 2 | Kelsey Mann | 6.529亿美元 | 动画、喜剧 |\n| 2024 | 美国 | Deadpool & Wolverine | Shawn Levy | 6.327亿美元 | 超级英雄、动作 |\n| 2024 | 美国 | Despicable Me 4 | Chris Renaud | 3.610亿美元 | 动画、喜剧 |\n| 2024 | 美国 | Dune: Part Two | Denis Villeneuve | 2.821亿美元 | 科幻、冒险 |\n| 2024 | 美国 | Twisters | Lee Isaac Chung | 2.678亿美元 | 动作、灾难 |\n```",
+  "rank_score": 2.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 56,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781022960.72906,
+          1781022960.8390598
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781022960.8390598,
+          1781022960.93906
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781022960.93906,
+          1781022961.0490599
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781022961.0490599,
+          1781022961.14906
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781022961.14906,
+          1781022961.25906
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781022961.25906,
+          1781022961.27906
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 6,
+    "parallelism_factor": 0.16666666666666666
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 0.16666666666666666,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

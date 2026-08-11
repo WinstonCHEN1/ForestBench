@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_zh_074_run2",
+  "task_id": "widesearch_ws_zh_074",
+  "run_idx": 2,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 3586,
+  "final_answer": " 《再见》 | 蔡少芬、秋瓷炫、李彩桦、贾静雯、吴倩 | 880 |\n| 第5季 | 一公 | 《发如雪》 | 陈丽君、萨顶顶、柳岩、韩雪、郭碧婷 | 847 |\n| 第5季 | 一公 | 《热冬》 | 刘忻、戚薇、杨谨华、蔡文静、王琳 | 835 |\n| 第5季 | 一公 | 《有你在》 | 何洁、尚雯婕、李溪芮、张予曦、Yamy | 850 |\n| 第5季 | 一公 | 《不该》 | 袁娅维、万妮达、李嘉格、赵奕欢、吴恙 | 840 |\n| 第5季 | 一公 | 《留不住的雪》 | 谢金燕、郭书瑶、靳梦佳、苗苗、周扬青 | 825 |\n| 第5季 | 一公 | 《雪落下的声音》 | 王琳、范湉湉、朱丹、郑妮可、孙夏玲 | 820 |\n| 第5季 | 二公 | 《虚拟》 | 陈丽君、萨顶顶、柳岩、韩雪、郭碧婷 | 870 |\n| 第5季 | 二公 | 《青花瓷》 | 刘忻、戚薇、杨谨华、蔡文静、王琳 | 860 |\n| 第6季 | 一公 | 《免我蹉跎苦》 | 宋妍霏、罗予彤、马吟吟、李嘉琦、李晟 | 845 |\n| 第6季 | 一公 | 《逆光》 | 叶童、陈德容、侯佩岑、邓萃雯、",
+  "rank_score": 0.414,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "af236358"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c6ac9b62"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5517d64e"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6de6a8ef"
+    },
+    {
+      "src": "Worker_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e5e49b42"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "eef6c0d9"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781047100.2714517,
+          1781047100.3314517
+        ],
+        "agents": [
+          "Coordinator",
+          "User",
+          "Worker_A",
+          "Worker_B"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.5,
+    "fan_in": 1.5,
+    "fan_out": 1.5,
+    "redundancy": 0.1428571428571429,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8081
+}

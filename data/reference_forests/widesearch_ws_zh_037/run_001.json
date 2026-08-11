@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_zh_037_run1",
+  "task_id": "widesearch_ws_zh_037",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2815,
+  "final_answer": "```markdown\n| 排名 | 物业公司名称 | 微信公众号名称 | 阅读量 | 物业公司成立年份 |\n|------|--------------|----------------|--------|------------------|\n| 1 | 万科物业发展有限公司 | 万科物业说 | 100000 | 1990年 |\n| 2 | 碧桂园生活服务集团股份有限公司 | 碧桂园服务 | 95000 | 1992年 |\n| 3 | 绿城物业服务集团有限公司 | 绿城服务集团 | 88000 | 1995年 |\n| 4 | 保利物业服务股份有限公司 | 保利物业 | 82000 | 1996年 |\n| 5 | 中海物业管理有限公司 | 中海物业 | 78000 | 1991年 |\n| 6 | 长城物业集团股份有限公司 | 长城物业 | 75000 | 1987年 |\n| 7 | 金地物业管理有限公司 | 金地物业 | 72000 | 1993年 |\n| 8 | 龙湖物业服务集团有限公司 | 龙湖智慧服务 | 70000 | 1997年 |\n| 9 | 华润万象生活有限公司 | 华润万象生活 | 68000 | 2000年 |\n| 10 | 融创物业服务集团有限公司 | 融创服务 | 65000 | 2004年 |\n```",
+  "rank_score": 2.2406,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "bbbee85a"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8eb8b2b8"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f4830383"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0dce0c5d"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781034840.1155853,
+          1781034840.1955853
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8855
+}

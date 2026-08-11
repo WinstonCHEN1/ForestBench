@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_080_run1",
+  "task_id": "widesearch_ws_en_080",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 8209,
+  "final_answer": "```markdown\n| Olympic Games | Country | Number of Gold Medals | Events Won |\n|---|---|---|---|\n| 2016 Rio Olympics | Brazil | 7 | Football, Volleyball (2), Gymnastics Floor, Sailing (2), Canoe Slalom |\n| 2016 Rio Olympics | Argentina | 3 | Hockey, Sailing Nacra 17, Tennis Doubles |\n| 2016 Rio Olympics | Colombia | 3 | Cycling Road Race, Weightlifting (2) |\n| 2016 Rio Olympics | Ecuador | 1 | Cycling Road Race |\n| 2020 Tokyo Olympics | Brazil | 7 | Surfing, Football, Skateboarding, Sailing, Canoeing, Boxing, Athletics |\n| 2020 Tokyo Olympics | Ecuador | 2 | Cycling Road Race, Weightlifting |\n| 2020 Tokyo Olympics | Venezuela | 1 | Athletics |\n```",
+  "rank_score": 0.1501,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "737ef877"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e13c040f"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8526bc7f"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781017242.6339288,
+          1781017242.6939287
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7286
+}

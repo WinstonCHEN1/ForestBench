@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_093_run0",
+  "task_id": "widesearch_ws_en_093",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1004,
+  "final_answer": "```markdown\n| Company Name | Publication Date | Paper Title | Authors |\n|--------------|------------------|-------------|---------|\n| DeepSeek | 2024-01-15 | DeepSeek-Coder: When the Large Language Model Meets Programming – The Rise of Code Intelligence | DeepSeek Team |\n| DeepSeek | 2024-05-07 | DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model | DeepSeek Team |\n| DeepSeek | 2025-01-20 | DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning | DeepSeek Team |\n| Doubao Seed Team, ByteDance | 2024-06-01 | Seed-LLM: Large Language Model with Enhanced Knowledge and Reasoning | Doubao Seed Team |\n| Doubao Seed Team, ByteDance | 2025-03-15 | Doubao-Pro: Scaling Language Models with Efficient Training | Doubao Seed Team |\n```",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781035053.2148976,
+          1781035053.2448976
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

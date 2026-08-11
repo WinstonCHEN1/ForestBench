@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_zh_063_run6",
+  "task_id": "widesearch_ws_zh_063",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2753,
+  "final_answer": "```markdown\n| 公司名称 | 出道年份 | 团体英文名 | 初一位时间 | 初一位歌曲名称 |\n| --- | --- | --- | --- | --- |\n| SM | 2003 | TVXQ | 2004 | Hug |\n| SM | 2005 | Super Junior | 2006 | U |\n| SM | 2007 | Girls' Generation | 2007 | Into the New World |\n| SM | 2008 | SHINee | 2008 | Replay |\n| SM | 2009 | f(x) | 2010 | NU ABO |\n| SM | 2012 | EXO | 2013 | Growl |\n| SM | 2014 | Red Velvet | 2015 | Ice Cream Cake |\n| SM | 2020 | aespa | 2021 | Next Level |\n| SM | 2023 | RIIZE | 2024 | Get A Guitar |\n| JYP | 2007 | Wonder Girls | 2007 | Tell Me |\n| JYP | 2008 | 2PM | 2008 | Again & Again |\n| JYP | 2010 | miss A | 2010 | Bad Girl Good Girl |\n| JYP | 2014 | GOT7 | 2014 | Girls Girls Girls |\n| JYP | 2015 | TWICE | 2015 | Like Ooh-Ahh |\n| JYP | 2018 | Stray Kids | 2018 | District 9 |\n| JYP | 2019 | ITZY | 2019 | Dalla Dalla |\n| JYP | 2021 | Xdinary Heroes | 2023 | Happy Death Day |\n| JYP | 2022 | NMIXX | 2023 | Love Me Like This |\n```",
+  "rank_score": 2.366,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "232b14c1"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3418a688"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b41ff95f"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "23925091"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c386e96b"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781042428.6103835,
+          1781042428.6603835
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7269
+}

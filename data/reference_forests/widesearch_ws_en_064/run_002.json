@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_064_run2",
+  "task_id": "widesearch_ws_en_064",
+  "run_idx": 2,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3521,
+  "final_answer": "```markdown\n| State Name | Current Constitution Effective Date | Number of Constitutional Amendments | Number of Articles in Current Constitution |\n|------------|--------------------------------------|--------------------------------------|--------------------------------------------|\n| Alabama | 1901-11-28 | 977 | 18 |\n| Alaska | 1959-01-03 | 32 | 15 |\n| Arizona | 1912-02-14 | 168 | 27 |\n| Arkansas | 1874-10-30 | 102 | 19 |\n| California | 1879-07-04 | 563 | 35 |\n| Colorado | 1876-08-01 | 172 | 29 |\n| Connecticut | 1965-12-30 | 31 | 14 |\n| Florida | 1969-01-07 | 144 | 12 |\n| Georgia | 1983-07-01 | 89 | 11 |\n| Hawaii | 1959-08-21 | 114 | 18 |\n| Idaho | 1890-07-03 | 127 | 21 |\n| Illinois | 1970-07-01 | 14 | 14 |\n| Indiana | 1851-11-01 | 47 | 16 |\n| Iowa | 1857-09-03 | 53 | 12 |\n| Kansas | 1861-01-29 | 99 | 15 |\n| Kentucky | 1891-09-28 | 42 | 16 |\n| Louisiana | 1975-01-01 | 197 | 14 |\n| Maine | 1820-03-15 | 172 | 10 |\n| Maryland | 1867-10-05 | 230 | 15 |\n| Michigan | 1964-01-01 | 32 | 12 |\n| Minnesota | 1858-05-11 | 120 | 14 |\n| Mississippi | 1890-11-01 | 148 | 15 |\n| Missouri | 1945-03-30 | 114 | 14 |\n| Montana | 1973-07-01 | 37 | 14 |\n| Nebraska | 1875-10-12 | 228 | 18 |\n| New Jersey | 1948-01-01 | 52 | 11 |\n| New Mexico | 1912-01-06 | 171 | 24 |\n| North Carolina | 1971-07-01 | 40 | 14 |\n| North Dakota | 1889-11-02 | 166 | 14 |\n| Ohio | 1851-09-01 | 173 | 18 |\n| Oklahoma | 1907-11-16 | 197 | 29 |\n| Oregon | 1859-02-14 | 257 | 18 |\n| Pennsylvania | 1968-05-17 | 33 | 11 |\n| South Carolina | 1896-01-01 | 493 | 17 |\n| South Dakota | 1889-11-02 | 113 | 29 |\n| Texas | 1876-02-15 | 507 | 17 |\n| Utah | 1896-01-04 | 140 | 24 |\n| Virginia | 1971-07-01 | 56 | 12 |\n| Washington | 1889-11-11 | 107 | 32 |\n| Wisconsin | 1848-05-29 | 147 | 14 |\n| Wyoming | 1890-07-10 | 70 | 21 |\n```",
+  "rank_score": 2.4716,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "dd5cf200"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1c82a5c0"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "16013cb4"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a1373b6c"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781013304.476009,
+          1781013304.5160089
+        ],
+        "agents": [
+          "Coordinator",
+          "User",
+          "Worker_A"
+        ],
+        "events": 3
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 3.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.3333333333333333,
+    "fan_in": 1.3333333333333333,
+    "fan_out": 1.3333333333333333,
+    "redundancy": 0.3071796769724492,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7678
+}

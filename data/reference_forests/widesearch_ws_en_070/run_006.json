@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_070_run6",
+  "task_id": "widesearch_ws_en_070",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2946,
+  "final_answer": "```markdown\n| University | Major | Tuition (HKD) | Requirements |\n|------------|-------|---------------|--------------|\n| The University of Hong Kong (HKU) | Master of Accounting | 360,000 | Bachelor's degree; TOEFL ≥ 80 or IELTS ≥ 6.5 (no band <5.5); GMAT/GRE recommended |\n| The University of Hong Kong (HKU) | Master of Business Analytics | 390,000 | Bachelor's degree; TOEFL ≥ 80 or IELTS ≥ 6.5 (no band <5.5); GMAT/GRE recommended |\n| The University of Hong Kong (HKU) | Master of Economics | 360,000 | Bachelor's degree; TOEFL ≥ 80 or IELTS ≥ 6.5 (no band <5.5); GMAT/GRE recommended |\n| The University of Hong Kong (HKU) | Master of Finance | 462,000 | Bachelor's degree; TOEFL ≥ 80 or IELTS ≥ 6.5 (no band <5.5); GMAT/GRE required |\n| The University of Hong Kong (HKU) | Master of Marketing | 360,000 | Bachelor's degree; TOEFL ≥ 80 or IELTS ≥ 6.5 (no band <5.5); GMAT/GRE recommended |\n| The Chinese University of Hong Kong (CUHK) | Master of Accountancy | 350,000 | Bachelor's degree; TOEFL ≥ 79 or IELTS ≥ 6.5; GMAT/GRE required |\n| The Chinese University of Hong Kong (CUHK) | MSc in Business Analytics | 340,000 | Bachelor's degree; TOEFL ≥ 79 or IELTS ≥ 6.5; GMAT/GRE required |\n| The Chinese University of Hong Kong (CUHK) | MSc in Finance | 405,000 | Bachelor's degree; TOEFL ≥ 79 or IELTS ≥ 6.5; GMAT/GRE required |\n| The Chinese University of Hong Kong (CUHK) | MSc in Information and Technology Management | 290,000 | Bachelor's degree; TOEFL ≥ 79 or IELTS ≥ 6.5; GMAT/GRE recommended |\n| The Chinese University of Hong Kong (CUHK) | MSc in Management | 365,000 | Bachelor's degree; TOEFL ≥ 79 or IELTS ≥ 6.5; GMAT/GRE required |\n| The Chinese University of Hong Kong (CUHK) | MSc in Marketing | 320,000 | Bachelor's degree; TOEFL ≥ 79 or IELTS ≥ 6.5; GMAT/GRE required |\n| The Hong Kong University of Science and Technology (HKUST) | MSc in Accounting | 380,000 | Bachelor's degree; TOEFL ≥ 80 or IELTS ≥ 6.5 (no band <5.5); GMAT/GRE strongly recommended |\n| The Hong Kong University of Science and Technology (HKUST) | MSc in Business Analytics | 375,000 | Bachelor's degree; TOEFL ≥ 80 or IELTS ≥ 6.5 (no band <5.5); GMAT/GRE strongly recommended |\n| The Hong Kong University of Science and Technology (HKUST) | MSc in Economics | 295,000 | Bachelor's degree; TOEFL ≥ 80 or IELTS ≥ 6.5 (no band <5.5); GMAT/GRE recommended |\n| The Hong Kong University of Science and Technology (HKUST) | MSc in Finance | 448,800 | Bachelor's degree; TOEFL ≥ 80 or IELTS ≥ 6.5 (no band <5.5); GMAT/GRE required |\n| The Hong Kong University of Science and Technology (HKUST) | MSc in Global Operations | 320,000 | Bachelor's degree; TOEFL ≥ 80 or IELTS ≥ 6.5 (no band <5.5); GMAT/GRE strongly recommended |\n| The Hong Kong University of Science and Technology (HKUST) | MSc in Information Systems Management | 320,000 | Bachelor's degree; TOEFL ≥ 80 or IELTS ≥ 6.5 (no band <5.5); GMAT/GRE strongly recommended |\n| The Hong Kong University of Science and Technology (HKUST) | MSc in Marketing | 340,000 | Bachelor's degree; TOEFL ≥ 80 or IELTS ≥ 6.5 (no band <5.5); GMAT/GRE strongly recommended |\n```",
+  "rank_score": 0.448,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fc4bf28f"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6ef2256e"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c8b9ebbd"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "66189c34"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781015072.1504831,
+          1781015072.190483
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7093
+}

@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_046_run0",
+  "task_id": "widesearch_ws_en_046",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1877,
+  "final_answer": "```markdown\n| Year | Event | Event Venue | Roster of Female Competitors | Final Position |\n|------|-------|-------------|------------------------------|----------------|\n| 2005 | FIVB Volleyball Women's World Grand Champions Cup | Japan | Robyn Ah Mow-Santos, Ogonna Nnamani, Tayyiba Haneef-Park, Heather Bown, Danielle Scott-Arruda, Therese Crawford, Sarah Noriega, Elisabeth Bachman, Lindsey Berg, Nancy Metcalf, Stacy Sykora, Logan Tom | Silver Medal |\n| 2005 | FIVB Volleyball World Grand Prix | Japan | Robyn Ah Mow-Santos, Ogonna Nnamani, Tayyiba Haneef-Park, Heather Bown, Danielle Scott-Arruda, Therese Crawford, Sarah Noriega, Elisabeth Bachman, Lindsey Berg, Nancy Metcalf, Stacy Sykora, Logan Tom | Silver Medal |\n| 2005 | Montreux Volley Masters | Switzerland | - | 4th Place |\n| 2006 | FIVB Volleyball Women's World Championship | Japan | Robyn Ah Mow-Santos, Ogonna Nnamani, Tayyiba Haneef-Park, Heather Bown, Danielle Scott-Arruda, Therese Crawford, Sarah Noriega, Elisabeth Bachman, Lindsey Berg, Nancy Metcalf, Stacy Sykora, Logan Tom | 9th Place |\n| 2006 | FIVB Volleyball World Grand Prix | Italy | - | 7th Place |\n| 2006 | Montreux Volley Masters | Switzerland | - | Bronze Medal |\n| 2007 | FIVB Volleyball Women's World Cup | Japan | Robyn Ah Mow-Santos, Ogonna Nnamani, Tayyiba Haneef-Park, Heather Bown, Danielle Scott-Arruda, Cynthia Barboza, Therese Crawford, Elisabeth Bachman, Lindsey Berg, Nancy Metcalf, Stacy Sykora, Logan Tom | Bronze Medal |\n| 2007 | FIVB Volleyball World Grand Prix | China | - | 8th Place |\n| 2007 | Montreux Volley Masters | Switzerland | - | Silver Medal |\n| 2008 | Olympic Games | China | Robyn Ah Mow-Santos, Ogonna Nnamani, Tayyiba Haneef-Park, Heather Bown, Danielle Scott-Arruda, Cynthia Barboza, Kim Glass, Elisabeth Bachman, Lindsey Berg, Nancy Metcalf, Stacy Sykora, Logan Tom | Silver Medal |\n| 2008 | FIVB Volleyball World Grand Prix | Japan | - | 5th Place |\n| 2008 | Montreux Volley Masters | Switzerland | - | Silver Medal |\n```",
+  "rank_score": 0.2803,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781011200.97759,
+          1781011200.97759
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

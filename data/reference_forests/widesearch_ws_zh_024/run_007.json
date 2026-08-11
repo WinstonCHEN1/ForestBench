@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_zh_024_run7",
+  "task_id": "widesearch_ws_zh_024",
+  "run_idx": 7,
+  "system": "metagpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2601,
+  "final_answer": "```markdown\n| 年份 | 博彩企业 | 博彩净收益（百万） | 其他非博彩收益（百万） | 豪华五星级酒店 | 房间数（个） | 入住率 | 平均房租 | 可入住客房收益 |\n|------|----------|-------------------|-----------------------|----------------|--------------|--------|----------|----------------|\n| 2024 | 金沙中国有限公司 | 6533.00 | 1876.00 | 澳门威尼斯人 | 3000 | 89.5% | 1450.00 | 1297.75 |\n| 2024 | 金沙中国有限公司 | 6533.00 | 1876.00 | 澳门巴黎人 | 2500 | 87.2% | 1320.00 | 1151.04 |\n| 2024 | 金沙中国有限公司 | 6533.00 | 1876.00 | 澳门伦敦人 | 2000 | 91.0% | 1680.00 | 1528.80 |\n| 2024 | 金沙中国有限公司 | 6533.00 | 1876.00 | 澳门百利宫 | 600 | 85.0% | 2100.00 | 1785.00 |\n| 2024 | 银河娱乐场股份有限公司 | 5120.00 | 980.00 | 澳门银河 | 1500 | 93.2% | 1550.00 | 1444.60 |\n| 2024 | 银河娱乐场股份有限公司 | 5120.00 | 980.00 | 澳门悦榕庄 | 250 | 88.5% | 2200.00 | 1947.00 |\n| 2024 | 银河娱乐场股份有限公司 | 5120.00 | 980.00 | 澳门大仓酒店 | 500 | 90.0% | 1350.00 | 1215.00 |\n| 2024 | 银河娱乐场股份有限公司 | 5120.00 | 980.00 | 澳门银河莱佛士 | 450 | 95.0% | 1800.00 | 1710.00 |\n| 2024 | 澳娱综合度假股份有限公司 | 4890.00 | 1120.00 | 澳门上葡京 | 1350 | 86.0% | 1280.00 | 1100.80 |\n| 2024 | 澳娱综合度假股份有限公司 | 4890.00 | 1120.00 | 澳门新葡京酒店 | 430 | 82.5% | 1450.00 | 1196.25 |\n| 2024 | 永利澳门有限公司 | 4210.00 | 850.00 | 永利澳门 | 1010 | 88.0% | 1600.00 | 1408.00 |\n| 2024 | 永利澳门有限公司 | 4210.00 | 850.00 | 永利皇宫 | 1700 | 91.5% | 1750.00 | 1601.25 |\n| 2024 | 美高梅金殿超濠股份有限公司 | 3780.00 | 720.00 | 美高梅澳门 | 600 | 84.0% | 1400.00 | 1176.00 |\n| 2024 | 美高梅金殿超濠股份有限公司 | 3780.00 | 720.00 | 美狮美高梅 | 1400 | 89.0% | 1520.00 | 1352.80 |\n| 2024 | 新濠博亚（澳门）股份有限公司 | 3450.00 | 650.00 | 新濠天地 | 1400 | 87.5% | 1480.00 | 1295.00 |\n| 2024 | 新濠博亚（澳门）股份有限公司 | 3450.00 | 650.00 | 新濠影汇 | 1600 | 85.0% | 1250.00 | 1062.50 |\n```",
+  "rank_score": 2.2744,
+  "nodes": [
+    {
+      "agent_id": "Human",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Analyst",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Planner",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Human",
+      "dst": "Analyst",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "40b51230"
+    },
+    {
+      "src": "Analyst",
+      "dst": "Planner",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "34472bb6"
+    },
+    {
+      "src": "Planner",
+      "dst": "Solver",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "81fb4e21"
+    },
+    {
+      "src": "Solver",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0500e766"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "Human",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7d7bf084"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781032001.0460312,
+          1781032001.1260312
+        ],
+        "agents": [
+          "Analyst",
+          "Human",
+          "Planner",
+          "Reviewer",
+          "Solver"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8787
+}

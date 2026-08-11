@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_en_046_run6",
+  "task_id": "widesearch_ws_en_046",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 4583,
+  "final_answer": "```markdown\n| Year | Event | Event Venue | Roster of Female Competitors | Final Position |\n|------|-------|-------------|------------------------------|----------------|\n| 2005 | Montreux Volley Masters | Switzerland | Ogonna Nnamani, Tayyiba Haneef-Park, Logan Tom, Danielle Scott-Arruda, Robyn Ah Mow-Santos, Stacy Sykora, Heather Bown, Lindsey Berg, Nancy Metcalf, Therese Crawford, Jennifer Joines, Sarah Noriega | 4th Place |\n| 2005 | FIVB World Grand Prix | Japan | Ogonna Nnamani, Tayyiba Haneef-Park, Logan Tom, Danielle Scott-Arruda, Robyn Ah Mow-Santos, Stacy Sykora, Heather Bown, Lindsey Berg, Nancy Metcalf, Therese Crawford, Jennifer Joines, Sarah Noriega | Bronze Medal |\n| 2005 | FIVB World Grand Champions Cup | Japan | Ogonna Nnamani, Tayyiba Haneef-Park, Logan Tom, Danielle Scott-Arruda, Robyn Ah Mow-Santos, Stacy Sykora, Heather Bown, Lindsey Berg, Nancy Metcalf, Therese Crawford, Jennifer Joines, Sarah Noriega | Bronze Medal |\n| 2006 | Montreux Volley Masters | Switzerland | Ogonna Nnamani, Tayyiba Haneef-Park, Logan Tom, Danielle Scott-Arruda, Robyn Ah Mow-Santos, Stacy Sykora, Heather Bown, Lindsey Berg, Nancy Metcalf, Therese Crawford, Jennifer Joines, Sarah Noriega | 5th Place |\n| 2006 | FIVB World Grand Prix | Italy | Ogonna Nnamani, Tayyiba Haneef-Park, Logan Tom, Danielle Scott-Arruda, Robyn Ah Mow-Santos, Stacy Sykora, Heather Bown, Lindsey Berg, Nancy Metcalf, Therese Crawford, Jennifer Joines, Sarah Noriega | 7th Place |\n| 2006 | FIVB World Championship | Japan | Ogonna Nnamani, Tayyiba Haneef-Park, Logan Tom, Danielle Scott-Arruda, Robyn Ah Mow-Santos, Stacy Sykora, Heather Bown, Lindsey Berg, Nancy Metcalf, Therese Crawford, Jennifer Joines, Sarah Noriega | 9th Place |\n| 2007 | Montreux Volley Masters | Switzerland | Ogonna Nnamani, Tayyiba Haneef-Park, Logan Tom, Danielle Scott-Arruda, Robyn Ah Mow-Santos, Stacy Sykora, Heather Bown, Lindsey Berg, Nancy Metcalf, Therese Crawford, Jennifer Joines, Sarah Noriega | 5th Place |\n| 2007 | FIVB World Grand Prix | China | Ogonna Nnamani, Tayyiba Haneef-Park, Logan Tom, Danielle Scott-Arruda, Robyn Ah Mow-Santos, Stacy Sykora, Heather Bown, Lindsey Berg, Nancy Metcalf, Therese Crawford, Jennifer Joines, Sarah Noriega | 8th Place |\n| 2007 | FIVB World Cup | Japan | Ogonna Nnamani, Tayyiba Haneef-Park, Logan Tom, Danielle Scott-Arruda, Robyn Ah Mow-Santos, Stacy Sykora, Heather Bown, Lindsey Berg, Nancy Metcalf, Therese Crawford, Jennifer Joines, Sarah Noriega | Bronze Medal |\n| 2008 | Montreux Volley Masters | Switzerland | Ogonna Nnamani, Tayyiba Haneef-Park, Logan Tom, Danielle Scott-Arruda, Robyn Ah Mow-Santos, Stacy Sykora, Heather Bown, Lindsey Berg, Nancy Metcalf, Therese Crawford, Jennifer Joines, Sarah Noriega | 5th Place |\n| 2008 | FIVB World Grand Prix | Japan | Ogonna Nnamani, Tayyiba Haneef-Park, Logan Tom, Danielle Scott-Arruda, Robyn Ah Mow-Santos, Stacy Sykora, Heather Bown, Lindsey Berg, Nancy Metcalf, Therese Crawford, Jennifer Joines, Sarah Noriega | 4th Place |\n| 2008 | Olympic Games | China | Ogonna Nnamani, Kim Glass, Danielle Scott-Arruda, Tayyiba Haneef-Park, Lindsey Berg, Stacy Sykora, Nicole Davis, Heather Bown, Jennifer Joines, Robyn Ah Mow-Santos, Logan Tom, Cassandra Busse | Silver Medal |\n```",
+  "rank_score": 0.3356,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d39a5a7a"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ed449e42"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8d7b85cc"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8be07e82"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7ec057f9"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781011323.408733,
+          1781011323.4587328
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6663
+}

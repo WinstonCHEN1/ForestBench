@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_069_run6",
+  "task_id": "widesearch_ws_en_069",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 3135,
+  "final_answer": "```markdown\n| Year | Film | Director | Lifetime Gross in Domestic Box Office (USD Billion) | Genre |\n|------|------|----------|---------------------------------------------------|-------|\n| 2020 | Bad Boys for Life | Adil & Bilall | 0.206 | Action Comedy |\n| 2020 | Sonic the Hedgehog | Jeff Fowler | 0.149 | Family Adventure |\n| 2020 | Birds of Prey | Cathy Yan | 0.084 | Action Crime |\n| 2020 | Dolittle | Stephen Gaghan | 0.077 | Fantasy Adventure |\n| 2020 | The Invisible Man | Leigh Whannell | 0.065 | Horror Thriller |\n| 2021 | Spider-Man: No Way Home | Jon Watts | 0.814 | Superhero Action |\n| 2021 | Shang-Chi and the Legend of the Ten Rings | Destin Daniel Cretton | 0.225 | Superhero Action |\n| 2021 | Venom: Let There Be Carnage | Andy Serkis | 0.214 | Superhero Action |\n| 2021 | Black Widow | Cate Shortland | 0.183 | Superhero Action |\n| 2021 | F9 | Justin Lin | 0.173 | Action |\n| 2022 | Top Gun: Maverick | Joseph Kosinski | 0.718 | Action Drama |\n| 2022 | Black Panther: Wakanda Forever | Ryan Coogler | 0.454 | Superhero Action |\n| 2022 | Doctor Strange in the Multiverse of Madness | Sam Raimi | 0.411 | Superhero Action |\n| 2022 | Minions: The Rise of Gru | Kyle Balda | 0.370 | Animated Comedy |\n| 2022 | The Batman | Matt Reeves | 0.369 | Superhero Crime |\n| 2023 | Barbie | Greta Gerwig | 0.636 | Comedy Fantasy |\n| 2023 | The Super Mario Bros. Movie | Aaron Horvath & Michael Jelenic | 0.575 | Animated Adventure |\n| 2023 | Spider-Man: Across the Spider-Verse | Joaquim Dos Santos, Kemp Powers, Justin K. Thompson | 0.381 | Animated Superhero |\n| 2023 | Guardians of the Galaxy Vol. 3 | James Gunn | 0.359 | Superhero Action |\n| 2023 | Oppenheimer | Christopher Nolan | 0.329 | Historical Drama |\n| 2024 | Inside Out 2 | Kelsey Mann | 0.653 | Animated Comedy |\n| 2024 | Deadpool & Wolverine | Shawn Levy | 0.637 | Superhero Action |\n| 2024 | Wicked | Jon M. Chu | 0.400 | Musical Fantasy |\n| 2024 | Despicable Me 4 | Chris Renaud | 0.361 | Animated Comedy |\n| 2024 | Dune: Part Two | Denis Villeneuve | 0.282 | Sci-Fi Adventure |\n```",
+  "rank_score": 0.4654,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "01f3b8ae"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f19ef45f"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cfb7a68e"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0dadd5e1"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781014855.4053652,
+          1781014855.4453652
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8009
+}

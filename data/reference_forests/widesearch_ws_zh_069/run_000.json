@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_zh_069_run0",
+  "task_id": "widesearch_ws_zh_069",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 922,
+  "final_answer": "{\"unique_columns\": [\"论文名称\"], \"required\": [\"公司名称\", \"发表日期\", \"论文名称\", \"论文作者\"], \"eval_pipeline\": {\"发表日期\": {\"preprocess\": [\"norm_str\"], \"metric\": [\"exact_match\"]}, \"公司名称\": {\"preprocess\": [\"norm_str\"], \"metric\": [\"llm_judge\"], \"criterion\": \"和参考答案语义相同大致、或者指向的实体一致即可，不需要字字对应。\"}, \"论文作者\": {\"preprocess\": [\"norm_str\"], \"metric\": [\"llm_judge\"], \"criterion\": \"和参考答案语义相同大致、或者指向的实体一致即可，不需要字字对应。\"}, \"论文名称\": {\"preprocess\": [\"norm_str\"], \"metric\": [\"llm_judge\"], \"criterion\": \"和参考答案语义相同大致、或者指向的实体一致即可，不需要字字对应。\"}}}",
+  "rank_score": 2.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781044498.82988,
+          1781044498.82988
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

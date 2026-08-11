@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_zh_059_run6",
+  "task_id": "widesearch_ws_zh_059",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 5577,
+  "final_answer": "```markdown\n| 产品名称 | 首发年份 | 容量 | 容量对应售价（美元） | 核心新增技术/功能 |\n| :--- | :--- | :--- | :--- | :--- |\n| iPhone | 2007 | 4GB/8GB | $499/$599 | 多点触控界面 |\n| iPhone 3G | 2008 | 8GB/16GB | $199/$299 | 3G网络支持 |\n| iPhone 3GS | 2009 | 8GB/16GB/32GB | $199/$299/$399 | 更快的处理器与视频录制 |\n| iPhone 4 | 2010 | 16GB/32GB | $199/$299 | Retina显示屏 |\n| iPhone 4S | 2011 | 16GB/32GB/64GB | $199/$299/$399 | Siri语音助手 |\n| iPhone 5 | 2012 | 16GB/32GB/64GB | $199/$299/$399 | 4英寸屏幕 |\n| iPhone 5S | 2013 | 16GB/32GB/64GB | $199/$299/$399 | Touch ID指纹识别 |\n| iPhone 6 | 2014 | 16GB/64GB/128GB | $199/$299/$399 | 4.7英寸大屏幕 |\n| iPhone 6 Plus | 2014 | 16GB/64GB/128GB | $299/$399/$499 | 光学防抖 |\n| iPhone 6S | 2015 | 16GB/64GB/128GB | $199/$299/$399 | 3D Touch |\n| iPhone 6S Plus | 2015 | 16GB/64GB/128GB | $299/$399/$499 | 3D Touch |\n| iPhone 7 | 2016 | 32GB/128GB/256GB | $199/$299/$399 | IP67防水防尘 |\n| iPhone 7 Plus | 2016 | 32GB/128GB/256GB | $269/$369/$469 | 双摄像头系统 |\n| iPhone 8 | 2017 | 64GB/256GB | $199/$299 | 无线充电 |\n| iPhone 8 Plus | 2017 | 64GB/256GB | $299/$399 | 无线充电 |\n| iPhone X | 2017 | 64GB/256GB | $299/$399 | Face ID面部识别 |\n| iPhone XS | 2018 | 64GB/256GB/512GB | $299/$399/$499 | 7纳米A12仿生芯片 |\n| iPhone XS Max | 2018 | 64GB/256GB/512GB | $399/$499/$599 | 6.5英寸OLED大屏 |\n| iPhone 11 | 2019 | 64GB/128GB/256GB | $299/$349/$399 | 超广角摄像头 |\n| iPhone 11 Pro | 2019 | 64GB/256GB/512GB | $399/$499/$599 | 三摄像头系统 |\n| iPhone 11 Pro Max | 2019 | 64GB/256GB/512GB | $499/$599/$699 | 三摄像头系统 |\n| iPhone 12 | 2020 | 64GB/128GB/256GB | $299/$349/$399 | 5G网络支持 |\n| iPhone 12 Pro | 2020 | 128GB/256GB/512GB | $399/$499/$599 | LiDAR扫描仪 |\n| iPhone 12 Pro Max | 2020 | 128GB/256GB/512GB | $499/$599/$699 | 传感器位移式光学防抖 |\n| iPhone 13 | 2021 | 128GB/256GB/512GB | $299/$349/$399 | 电影效果模式 |\n| iPhone 13 Pro | 2021 | 128GB/256GB/512GB/1TB | $399/$499/$599/$699 | ProMotion自适应刷新率 |\n| iPhone 13 Pro Max | 2021 | 128GB/256GB/512GB/1TB | $499/$599/$699/$799 | ProMotion自适应刷新率 |\n| iPhone 14 | 2022 | 128GB/256GB/512GB | $299/$349/$399 | 车祸检测 |\n| iPhone 14 Plus | 2022 | 128GB/256GB/512GB | $399/$449/$499 | 6.7英寸大屏 |\n| iPhone 14 Pro | 2022 | 128GB/256GB/512GB/1TB | $399/$499/$599/$699 | 灵动岛 |\n| iPhone 14 Pro Max | 2022 | 128GB/256GB/512GB/1TB | $499/$599/$699/$799 | 灵动岛 |\n| iPhone 15 | 2023 | 128GB/256GB/512GB | $299/$349/$399 | USB-C接口 |\n| iPhone 15 Plus | 2023 | 128GB/256GB/512GB | $399/$449/$499 | USB-C接口 |\n| iPhone 15 Pro | 2023 | 128GB/256GB/512GB/1TB | $399/$499/$599/$699 | 钛金属设计 |\n| iPhone 15 Pro Max",
+  "rank_score": 2.2916,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_3",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8620f68f"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8fd61130"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d991b386"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "dda3832e"
+    },
+    {
+      "src": "AssistantAgent_3",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f3f753fd"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "75d8bcff"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781048599.7203465,
+          1781048599.7803464
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "AssistantAgent_3",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 7
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8571428571428571,
+    "fan_in": 0.8571428571428571,
+    "fan_out": 0.8571428571428571,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7956
+}

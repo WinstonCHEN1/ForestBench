@@ -1,0 +1,103 @@
+{
+  "graph_id": "termbench_051_run5",
+  "task_id": "termbench_051",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2834,
+  "final_answer": "1. sudo apt-get update  \n2. sudo apt-get install -y nginx  \n3. sudo mkdir -p /var/www/html  \n4. echo '<html><body><h1>Hello World</h1></body></html>' | sudo tee /var/www/html/index.html  \n5. sudo tee /etc/nginx/sites-available/benchmark << 'EOF'  \n   server {  \n       listen 8080;  \n       root /var/www/html;  \n       index index.html;  \n       log_format benchmark_log '$time_local $request_method $status \"$http_user_agent\"';  \n       access_log /var/log/nginx/benchmark-access.log benchmark_log;  \n       error_log /var/log/nginx/benchmark-error.log;  \n       limit_req_zone $binary_remote_addr zone=benchmark_limit:10m rate=10r/s;  \n       location / {  \n           limit_req zone=benchmark_limit burst=5 nodelay;  \n           try_files $uri $uri/ =404;  \n       }  \n   }  \n   EOF  \n6. sudo ln -sf /etc/nginx/sites-available/benchmark /etc/nginx/sites-enabled/  \n7. sudo rm -f /etc/nginx/sites-enabled/default  \n8. sudo nginx -t  \n9. sudo systemctl reload nginx  \n10. curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8080/  \n11. sudo tail -f /var/log/nginx/benchmark-access.log & sleep 2; curl http://localhost:8080/",
+  "rank_score": 0.2485,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3779f549"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ea295950"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ab05e480"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e3146761"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780996540.592181,
+          1780996540.632181
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7414
+}

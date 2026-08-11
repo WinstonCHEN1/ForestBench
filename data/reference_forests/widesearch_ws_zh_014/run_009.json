@@ -1,0 +1,96 @@
+{
+  "graph_id": "widesearch_ws_zh_014_run9",
+  "task_id": "widesearch_ws_zh_014",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 4983,
+  "final_answer": " 西安曲江国际会展中心 |\n| 2015年02月07日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 沈阳 | 辽宁体育馆 |\n| 2015年02月14日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 天津 | 天津体育中心 |\n| 2015年03月07日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 广州 | 广州体育馆 |\n| 2015年03月14日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 深圳 | 深圳湾体育中心体育馆 |\n| 2015年03月21日 | G.E.M. X.X.X. Live 世界巡回演唱会 | G.E.M. X.X.X. Live World Tour | 中国 | 上海 | 上海梅赛德斯-奔驰文化中心",
+  "rank_score": 0.3906,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b2ca858d"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "490b0a9f"
+    },
+    {
+      "src": "Programmer",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4d10da55"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "31b48c4c"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781028603.895406,
+          1781028603.925406
+        ],
+        "agents": [
+          "Custom",
+          "Programmer",
+          "Reviewer",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8609
+}

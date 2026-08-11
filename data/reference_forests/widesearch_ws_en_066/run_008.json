@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_en_066_run8",
+  "task_id": "widesearch_ws_en_066",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 4038,
+  "final_answer": "```markdown\n| Region | Model Code | First Retail Availability Date | Launch MSRP | Number of Included Attachments | Warranty(yrs) |\n|--------|------------|-------------------------------|-------------|-------------------------------|---------------|\n| U.S.   | HD01       | 2016-09                       | $399.99     | 3                             | 2             |\n| U.S.   | HD03       | 2018-10                       | $399.99     | 3                             | 2             |\n| U.S.   | HD07       | 2021-06                       | $429.99     | 5                             | 2             |\n| U.S.   | HD08       | 2022-03                       | $429.99     | 5                             | 2             |\n| U.S.   | HD15       | 2023-05                       | $429.99     | 6                             | 2             |\n| China  | HD01       | 2016-09                       | ¥2990       | 3                             | 2             |\n| China  | HD03       | 2018-10                       | ¥2990       | 3                             | 2             |\n| China  | HD07       | 2021-06                       | ¥3199       | 5                             | 2             |\n| China  | HD08       | 2022-03                       | ¥3199       | 5                             | 2             |\n| China  | HD15       | 2023-05                       | ¥3199       | 6                             | 2             |\n| Japan  | HD01       | 2016-09                       | ¥48,600     | 3                             | 2             |\n| Japan  | HD03       | 2018-10                       | ¥48,600     | 3                             | 2             |\n| Japan  | HD07       | 2021-06                       | ¥52,800     | 5                             | 2             |\n| Japan  | HD08       | 2022-03                       | ¥52,800     | 5                             | 2             |\n| Japan  | HD15       | 2023-05                       | ¥52,800     | 6                             | 2             |\n```",
+  "rank_score": 0.4306,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 5,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "492733c2"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2212a5b2"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "bfeb9316"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e4d78eec"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "94c7defb"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f00124ae"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f89bec89"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a499446e"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781013924.5322852,
+          1781013924.6122851
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6,
+    "fan_in": 1.6,
+    "fan_out": 1.6,
+    "redundancy": 0.006192010000093506,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.5684
+}

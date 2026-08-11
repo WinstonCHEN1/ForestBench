@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_zh_065_run5",
+  "task_id": "widesearch_ws_zh_065",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3978,
+  "final_answer": "```markdown\n| 车型名称 | 排量[L] | 供油方式 | 发动机最大功率[kW] | 发动机最大扭矩[N·m] | 发动机最大马力[Ps] | 发动机进气方式 | 发动机气缸数 | 电池类型 | 电芯品牌 | 电动机总功率[kW] | 电动机总马力[Ps] | 电动机总扭矩[N·m] | 电池容量 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 秦PLUS DM-i 智驾版 55km 领先型 | 1.5 | 多点电喷 | 81 | 135 | 110 | 自然吸气 | 4 | 磷酸铁锂电池 | 比亚迪弗迪 | 132 | 180 | 316 | 8.32 |\n| 秦L DM-i 智驾版 80km 领先型 | 1.5 | 多点电喷 | 74 | 126 | 101 | 自然吸气 | 4 | 磷酸铁锂电池 | 比亚迪弗迪 | 120 | 163 | 210 | 10.08 |\n| 汉DM-i 智驾版 121km 精英型 | 1.5 | 直喷 | 102 | 231 | 139 | 涡轮增压 | 4 | 磷酸铁锂电池 | 比亚迪弗迪 | 145 | 197 | 316 | 18.32 |\n| 汉EV 智驾版 506km 尊贵型 | - | - | - | - | - | - | - | 磷酸铁锂电池 | 比亚迪弗迪 | 150 | 204 | 310 | 60.48 |\n| 唐DM-i 智驾版 112km 尊贵型 | 1.5 | 直喷 | 102 | 231 | 139 | 涡轮增压 | 4 | 磷酸铁锂电池 | 比亚迪弗迪 | 160 | 218 | 325 | 21.5 |\n| 宋Pro DM-i 智驾版 71km 领先型 | 1.5 | 多点电喷 | 81 | 135 | 110 | 自然吸气 | 4 | 磷酸铁锂电池 | 比亚迪弗迪 | 132 | 180 | 316 | 12.96 |\n| 宋L DM-i 智驾版 112km 领先型 | 1.5 | 直喷 | 102 | 231 | 139 | 涡轮增压 | 4 | 磷酸铁锂电池 | 比亚迪弗迪 | 160 | 218 | 325 | 18.32 |\n| 元UP 智驾版 301km 领先型 | - | - | - | - | - | - | - | 磷酸铁锂电池 | 比亚迪弗迪 | 70 | 95 | 180 | 30.08 |\n```",
+  "rank_score": 2.0987,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4fa44052"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8fae0e95"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9d7f3622"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b8e460e1"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4cdd9267"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781043294.489941,
+          1781043294.5399408
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7897
+}

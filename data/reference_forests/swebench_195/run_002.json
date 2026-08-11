@@ -1,0 +1,110 @@
+{
+  "graph_id": "swebench_195_run2",
+  "task_id": "swebench_195",
+  "run_idx": 2,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2666,
+  "final_answer": "The minimal code change is in `django/core/serializers/base.py`, in the `build_instance` function. Before calling `natural_key()` on the temporary model instance, set `instance._state.db = using` to ensure any foreign key lookups within `natural_key()` use the correct database. The diff is:\n\n```diff\n--- a/django/core/serializers/base.py\n+++ b/django/core/serializers/base.py\n@@ -329,7 +329,9 @@ class Deserializer:\n             # Handle natural keys\n             if natural_key:\n                 data = dict([(field.attname, field.get_prep_value(field.to_python(val))) for field, val in data.items()])\n-                natural_key = Model(**data).natural_key()\n+                instance = Model(**data)\n+                instance._state.db = using\n+                natural_key = instance.natural_key()\n                 obj = Model.objects.using(using).get_by_natural_key(*natural_key)\n             else:\n                 obj = Model(**data)\n```",
+  "rank_score": 2.4434,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "01ea09f9"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f57889e6"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8bf2aaa8"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fe0bb8ff"
+    },
+    {
+      "src": "Worker_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d9ca755c"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4938df55"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780983549.8944457,
+          1780983549.9544456
+        ],
+        "agents": [
+          "Coordinator",
+          "User",
+          "Worker_A",
+          "Worker_B"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.5,
+    "fan_in": 1.5,
+    "fan_out": 1.5,
+    "redundancy": 0.1428571428571429,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8707
+}

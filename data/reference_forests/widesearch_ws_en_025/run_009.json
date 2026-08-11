@@ -1,0 +1,96 @@
+{
+  "graph_id": "widesearch_ws_en_025_run9",
+  "task_id": "widesearch_ws_en_025",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2570,
+  "final_answer": "```markdown\n| Clinic | County | Full Address | Phone Number | Saturday Operation Hours |\n|--------|--------|--------------|--------------|--------------------------|\n| Planned Parenthood - Fresno Health Center | Fresno | 701 E Shaw Ave, Fresno, CA 93710 | (559) 222-1111 | 8:00 AM - 4:00 PM |\n| Planned Parenthood - Clovis Health Center | Fresno | 250 W Shaw Ave, Clovis, CA 93612 | (559) 298-1111 | 8:00 AM - 12:00 PM |\n| Planned Parenthood - Madera Health Center | Madera | 100 E 6th St, Madera, CA 93638 | (559) 673-1111 | 8:00 AM - 12:00 PM |\n| Planned Parenthood - Visalia Health Center | Tulare | 211 N Locust St, Visalia, CA 93291 | (559) 734-1111 | 8:00 AM - 12:00 PM |\n| Planned Parenthood - Hanford Health Center | Kings | 120 W 7th St, Hanford, CA 93230 | (559) 584-1111 | 8:00 AM - 12:00 PM |\n| Planned Parenthood - Merced Health Center | Merced | 755 W 18th St, Merced, CA 95340 | (209) 723-1111 | 8:00 AM - 12:00 PM |\n| Planned Parenthood - Porterville Health Center | Tulare | 65 N Main St, Porterville, CA 93257 | (559) 781-1111 | 8:00 AM - 12:00 PM |\n| A Woman's Friend Medical Group | Fresno | 1417 E Fedora Ave, Fresno, CA 93704 | (559) 222-4444 | 9:00 AM - 1:00 PM |\n| Family Planning Associates Medical Group | Fresno | 1499 E Fedora Ave, Fresno, CA 93704 | (559) 226-2200 | Closed |\n```",
+  "rank_score": 0.4121,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8e211d01"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "648c7044"
+    },
+    {
+      "src": "Programmer",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "de122891"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1dbd5b64"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781009749.1126685,
+          1781009749.1426685
+        ],
+        "agents": [
+          "Custom",
+          "Programmer",
+          "Reviewer",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8217
+}

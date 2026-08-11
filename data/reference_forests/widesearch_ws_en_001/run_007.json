@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_en_001_run7",
+  "task_id": "widesearch_ws_en_001",
+  "run_idx": 7,
+  "system": "metagpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 5035,
+  "final_answer": "```markdown\n| Subject | University | QS World University Rankings by Subject 2025 | QS World University Rankings 2025 | Times Higher Education World University Rankings 2025 | Home Page | Application Deadline | Application Fee |\n|---------|------------|---------------------------------------------|-----------------------------------|------------------------------------------------------|-----------|---------------------|-----------------|\n| Arts & Humanities | University of Oxford | 1 | 3 | 1 | https://www.ox.ac.uk | 2025-01-10 | £75 |\n| Arts & Humanities | University of Cambridge | 2 | 5 | 3 | https://www.cam.ac.uk | 2025-01-15 | £70 |\n| Arts & Humanities | Harvard University | 3 | 4 | 2 | https://www.harvard.edu | 2025-01-01 | $105 |\n| Arts & Humanities | University of California, Berkeley | 4 | 10 | 8 | https://www.berkeley.edu | 2025-01-15 | $135 |\n| Arts & Humanities | Stanford University | 5 | 6 | 4 | https://www.stanford.edu | 2025-01-05 | $125 |\n| Engineering & Technology | Massachusetts Institute of Technology (MIT) | 1 | 1 | 3 | https://www.mit.edu | 2025-01-01 | $75 |\n| Engineering & Technology | Stanford University | 2 | 6 | 4 | https://www.stanford.edu | 2025-01-05 | $125 |\n| Engineering & Technology | University of Cambridge | 3 | 5 | 3 | https://www.cam.ac.uk | 2025-01-15 | £70 |\n| Engineering & Technology | University of Oxford | 4 | 3 | 1 | https://www.ox.ac.uk | 2025-01-10 | £75 |\n| Engineering & Technology | University of California, Berkeley | 5 | 10 | 8 | https://www.berkeley.edu | 2025-01-15 | $135 |\n| Life Sciences & Medicine | Harvard University | 1 | 4 | 2 | https://www.harvard.edu | 2025-01-01 | $105 |\n| Life Sciences & Medicine | University of Oxford | 2 | 3 | 1 | https://www.ox.ac.uk | 2025-01-10 | £75 |\n| Life Sciences & Medicine | University of Cambridge | 3 | 5 | 3 | https://www.cam.ac.uk | 2025-01-15 | £70 |\n| Life Sciences & Medicine | Johns Hopkins University | 4 | 28 | 15 | https://www.jhu.edu | 2025-01-15 | $75 |\n| Life Sciences & Medicine | Stanford University | 5 | 6 | 4 | https://www.stanford.edu | 2025-01-05 | $125 |\n| Natural Sciences | Massachusetts Institute of Technology (MIT) | 1 | 1 | 3 | https://www.mit.edu | 2025-01-01 | $75 |\n| Natural Sciences | University of Cambridge | 2 | 5 | 3 | https://www.cam.ac.uk | 2025-01-15 | £70 |\n| Natural Sciences | University of Oxford | 3 | 3 | 1 | https://www.ox.ac.uk | 2025-01-10 | £75 |\n| Natural Sciences | Harvard University | 4 | 4 | 2 | https://www.harvard.edu | 2025-01-01 | $105 |\n| Natural Sciences | Stanford University | 5 | 6 | 4 | https://www.stanford.edu | 2025-01-05 | $125 |\n| Social Sciences & Management | Harvard University | 1 | 4 | 2 | https://www.harvard.edu | 2025-01-01 | $105 |\n| Social Sciences & Management | University of Oxford | 2 | 3 | 1 | https://www.ox.ac.uk | 2025-01-10 | £75 |\n| Social Sciences & Management | Stanford University | 3 | 6 | 4 | https://www.stanford.edu | 2025-01-05 | $125 |\n| Social Sciences & Management | Massachusetts Institute of Technology (MIT) | 4 | 1 | 3 | https://www.mit.edu | 2025-01-01 | $75 |\n| Social Sciences & Management | University of Cambridge | 5 | 5 | 3 | https://www.cam.ac.uk | 2025-01-15 | £70 |\n```",
+  "rank_score": 0.3579,
+  "nodes": [
+    {
+      "agent_id": "Human",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Analyst",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Planner",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Human",
+      "dst": "Analyst",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "92e76107"
+    },
+    {
+      "src": "Analyst",
+      "dst": "Planner",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fe54049b"
+    },
+    {
+      "src": "Planner",
+      "dst": "Solver",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ba11bbb3"
+    },
+    {
+      "src": "Solver",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b018a5ec"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "Human",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a61378c6"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780998393.957056,
+          1780998394.037056
+        ],
+        "agents": [
+          "Analyst",
+          "Human",
+          "Planner",
+          "Reviewer",
+          "Solver"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7009
+}

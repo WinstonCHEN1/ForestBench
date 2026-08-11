@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_012_run1",
+  "task_id": "widesearch_ws_en_012",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 11759,
+  "final_answer": "```markdown\n| Year of Award | Full Name | Gender | Date of Birth | Country of Birth | University | Devoted Country | Background/Occupation | Major Contributions |\n|---------------|-----------|--------|---------------|-----------------|------------|----------------|------------------------|---------------------|\n| 2007 | Dr. Roy Prosterman | Male | -, 1935 | United States | Harvard University | Global (primarily Asia and Africa) | Law professor, land reform advocate | Promoting land rights for poor farmers in over 40 countries |\n| 2008 | Liz McCartney | Female | -, 1972 | United States | University of Michigan | United States | Nonprofit founder | Rebuilding homes for Hurricane Katrina victims in St. Bernard Parish, Louisiana |\n| 2009 | Doc Hendley | Male | -, 1976 | United States | NA | Global (primarily developing countries) | Musician, humanitarian | Founding Wine to Water, providing clean water to communities in need globally |\n| 2010 | Anuradha Koirala | Female | Apr 14, 1949 | Nepal | NA | Nepal | Social activist | Rescuing and rehabilitating victims of human trafficking and sexual exploitation |\n| 2011 | Sal Dimiceli | Male | -, 1954 | United States | NA | United States | Real estate agent, humanitarian | Providing food, shelter, and emergency aid to struggling families in Wisconsin |\n| 2012 | Pushpa Basnet | Female | -, 1984 | Nepal | NA | Nepal | Social worker | Running a home for children of incarcerated parents, offering education and care |\n| 2013 | Chad Pregracke | Male | -, 1974 | United States | NA | United States | Environmentalist | Organizing river cleanups and environmental restoration projects along the Mississippi River |\n| 2014 | Pen Hadow | Male | -, 1962 | United Kingdom | NA | United Kingdom | Polar explorer, ocean advocate | Leading scientific expeditions to measure Arctic ocean acidification and raise climate awareness |\n| 2015 | Maggie Doyne | Female | -, 1986 | United States | NA | Nepal | Social entrepreneur | Building schools and homes for orphaned children in Nepal, fostering self-sufficiency |\n| 2016 | Jeison Aristizábal | Male | -, 1982 | Colombia | NA | Colombia | Disability rights activist | Providing education and therapy for children with cerebral palsy and disabilities |\n| 2017 | Amy Wright | Female | -, 1972 | United States | NA | United States | Disability advocate | Opening a coffee shop employing people with disabilities, promoting inclusion |\n| 2018 | Ricardo Pun-Chong | Male | -, 1972 | Peru | NA | Peru | Pediatric surgeon | Providing free housing and support for children with medical needs and their families |\n| 2019 | Dr. Lorna Breen | Female | -, 1970 | United States | NA | United States | Emergency physician | Raising awareness for healthcare worker mental health and suicide prevention (posthumous) |\n| 2021 | Shirley Raines | Female | -, 1961 | United States | NA | United States | Homeless advocate | Providing free beauty services, food, and community for homeless individuals in Los Angeles |\n| 2022 | Nelly Cheboi | Female | -, 1989 | Kenya | NA | Kenya | Educator, tech entrepreneur | Building computer labs and teaching coding to children in rural Kenya |\n| 2023 | Dr. Kwane Stewart | Male | -, 1970 | United States | NA | United States | Veterinarian | Providing free veterinary care to pets of homeless individuals through Project Street Vet |\n| 2024 | Dr. Jody Thomas | Female | -, 1973 | United States | NA | United States | Psychologist, nonprofit leader | Expanding mental health support and suicide prevention for veterans and first responders |\n```",
+  "rank_score": 0.144,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "01b112cd"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "296ded60"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5abc52fe"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "50773682"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781001407.9117637,
+          1781001407.9917636
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7309
+}

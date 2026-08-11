@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_069_run5",
+  "task_id": "widesearch_ws_en_069",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 8728,
+  "final_answer": "```markdown\n| Year | Film | Director | Lifetime Gross in Domestic Box Office (USD Billion) | Genre |\n|------|------|----------|---------------------------------------------------|-------|\n| 2020 | Bad Boys for Life | Adil El Arbi & Bilall Fallah | 0.206 | Action, Comedy |\n| 2020 | Sonic the Hedgehog | Jeff Fowler | 0.146 | Adventure, Comedy |\n| 2020 | Birds of Prey | Cathy Yan | 0.084 | Action, Crime |\n| 2020 | Dolittle | Stephen Gaghan | 0.077 | Fantasy, Adventure |\n| 2020 | The Invisible Man | Leigh Whannell | 0.064 | Horror, Thriller |\n| 2021 | Shang-Chi and the Legend of the Ten Rings | Destin Daniel Cretton | 0.224 | Action, Fantasy |\n| 2021 | Venom: Let There Be Carnage | Andy Serkis | 0.213 | Action, Sci-Fi |\n| 2021 | Black Widow | Cate Shortland | 0.183 | Action, Sci-Fi |\n| 2021 | F9 | Justin Lin | 0.173 | Action, Crime |\n| 2021 | A Quiet Place Part II | John Krasinski | 0.160 | Horror, Thriller |\n| 2022 | Top Gun: Maverick | Joseph Kosinski | 0.718 | Action, Drama |\n| 2022 | Avatar: The Way of Water | James Cameron | 0.684 | Sci-Fi, Adventure |\n| 2022 | Black Panther: Wakanda Forever | Ryan Coogler | 0.453 | Action, Sci-Fi |\n| 2022 | Doctor Strange in the Multiverse of Madness | Sam Raimi | 0.411 | Action, Fantasy |\n| 2022 | Jurassic World Dominion | Colin Trevorrow | 0.376 | Action, Sci-Fi |\n| 2023 | Barbie | Greta Gerwig | 0.636 | Comedy, Fantasy |\n| 2023 | The Super Mario Bros. Movie | Aaron Horvath & Michael Jelenic | 0.574 | Animation, Adventure |\n| 2023 | Spider-Man: Across the Spider-Verse | Joaquim Dos Santos, Kemp Powers, Justin K. Thompson | 0.381 | Animation, Action |\n| 2023 | Guardians of the Galaxy Vol. 3 | James Gunn | 0.358 | Action, Sci-Fi |\n| 2023 | Oppenheimer | Christopher Nolan | 0.325 | Drama, Historical |\n| 2024 | Inside Out 2 | Kelsey Mann | 0.652 | Animation, Comedy |\n| 2024 | Deadpool & Wolverine | Shawn Levy | 0.636 | Action, Comedy |\n| 2024 | Wicked | Jon M. Chu | 0.467 | Musical, Fantasy |\n| 2024 | Moana 2 | David Derrick Jr., Jason Hand, Dana Ledoux Miller | 0.459 | Animation, Adventure |\n| 2024 | Despicable Me 4 | Chris Renaud | 0.361 | Animation, Comedy |\n```",
+  "rank_score": 0.1879,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a87e4ccb"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a6135e92"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b4e46dc6"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "30500132"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781014854.8305087,
+          1781014854.8705087
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6929
+}

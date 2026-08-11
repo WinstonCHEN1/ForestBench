@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_078_run5",
+  "task_id": "widesearch_ws_en_078",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 6895,
+  "final_answer": "```markdown\n| Award Year | Name | Published Work | Year of First Publication |\n| --- | --- | --- | --- |\n| 1909 | Selma Lagerlöf | Gösta Berlings saga | 1891 |\n| 1909 | Selma Lagerlöf | Osynliga länkar | 1894 |\n| 1909 | Selma Lagerlöf | Antikrists mirakler | 1897 |\n| 1926 | Grazia Deledda | Fior di Sardegna | 1892 |\n| 1926 | Grazia Deledda | La via del male | 1896 |\n| 1926 | Grazia Deledda | Il tesoro | 1897 |\n| 1928 | Sigrid Undset | Fru Marta Oulie | 1907 |\n| 1928 | Sigrid Undset | Den lykkelige alder | 1908 |\n| 1928 | Sigrid Undset | Fortællingen om Viga-Ljot og Vigdis | 1909 |\n| 1938 | Pearl S. Buck | East Wind: West Wind | 1930 |\n| 1938 | Pearl S. Buck | The Good Earth | 1931 |\n| 1938 | Pearl S. Buck | Sons | 1932 |\n| 1945 | Gabriela Mistral | Sonetos de la muerte | 1914 |\n| 1945 | Gabriela Mistral | Desolación | 1922 |\n| 1945 | Gabriela Mistral | Ternura | 1924 |\n| 1966 | Nelly Sachs | In den Wohnungen des Todes | 1947 |\n| 1966 | Nelly Sachs | Sternverdunkelung | 1949 |\n| 1966 | Nelly Sachs | Und niemand weiß weiter | 1957 |\n| 1991 | Nadine Gordimer | Face to Face | 1949 |\n| 1991 | Nadine Gordimer | The Soft Voice of the Serpent | 1952 |\n| 1991 | Nadine Gordimer | The Lying Days | 1953 |\n| 1993 | Toni Morrison | The Bluest Eye | 1970 |\n| 1993 | Toni Morrison | Sula | 1973 |\n| 1993 | Toni Morrison | Song of Solomon | 1977 |\n| 1996 | Wisława Szymborska | Dlatego żyjemy | 1952 |\n| 1996 | Wisława Szymborska | Pytania zadawane sobie | 1954 |\n| 1996 | Wisława Szymborska | Wołanie do Yeti | 1957 |\n| 2004 | Elfriede Jelinek | wir sind lockvögel baby! | 1970 |\n| 2004 | Elfriede Jelinek | Michael. Ein Jugendbuch für die Infantilgesellschaft | 1972 |\n| 2004 | Elfriede Jelinek | Die Liebhaberinnen | 1975 |\n| 2007 | Doris Lessing | The Grass Is Singing | 1950 |\n| 2007 | Doris Lessing | This Was the Old Chief's Country | 1951 |\n| 2007 | Doris Lessing | Martha Quest | 1952 |\n| 2009 | Herta Müller | Niederungen | 1982 |\n| 2009 | Herta Müller | Drückender Tango | 1984 |\n| 2009 | Herta Müller | Der Mensch ist ein großer Fasan auf der Welt | 1986 |\n| 2013 | Alice Munro | Dance of the Happy Shades | 1968 |\n| 2013 | Alice Munro | Lives of Girls and Women | 1971 |\n| 2013 | Alice Munro | Something I've Been Meaning to Tell You | 1974 |\n| 2015 | Svetlana Alexievich | У войны не женское лицо | 1985 |\n| 2015 | Svetlana Alexievich | Последние свидетели | 1985 |\n| 2015 | Svetlana Alexievich | Цинковые мальчики | 1989 |\n| 2018 | Olga Tokarczuk | Podróż ludzi księgi | 1993 |\n| 2018 | Olga Tokarczuk | E.E. | 1995 |\n| 2018 | Olga Tokarczuk | Prawiek i inne czasy | 1996 |\n| 2020 | Louise Glück | Firstborn | 1968 |\n| 2020 | Louise Glück | The House on Marshland | 1975 |\n| 2020 | Louise Glück | Descending Figure | 1980 |\n| 2022 | Annie Ernaux | Les Armoires vides | 1974 |\n| 2022 | Annie Ernaux | Ce qu'ils disent ou rien | 1977 |\n| 2022 | Annie Ernaux | La Femme gelée | 1981 |\n```",
+  "rank_score": 0.3336,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9db68897"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "56282044"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "017c806a"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "de74b8e4"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781016758.303048,
+          1781016758.3430479
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7192
+}

@@ -1,0 +1,183 @@
+{
+  "graph_id": "widesearch_ws_zh_029_run3",
+  "task_id": "widesearch_ws_zh_029",
+  "run_idx": 3,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3914,
+  "final_answer": "```markdown\n| 书名 | 作者 | 出版时间 |\n| :--- | :--- | :--- |\n| 习近平著作选读第一卷、第二卷 | 习近平 | 2023-01 |\n| 习近平新时代中国特色社会主义思想学习纲要 | 中共中央宣传部 | 2023-01 |\n| 中国共产党简史 | 本书编写组 | 2021-01 |\n| 百年大党面对面 | 中共中央宣传部理论局 | 2022-01 |\n| 红岩 | 罗广斌、杨益言 | 1961-01 |\n| 平凡的世界 | 路遥 | 1986-01 |\n| 人世间 | 梁晓声 | 2017-01 |\n| 活着 | 余华 | 1993-01 |\n| 三体 | 刘慈欣 | 2008-01 |\n| 额尔古纳河右岸 | 迟子建 | 2005-01 |\n| 我与地坛 | 史铁生 | 2002-01 |\n| 围城 | 钱钟书 | 1947-01 |\n| 红楼梦 | 曹雪芹 | 1791-01 |\n| 西游记 | 吴承恩 | 1592-01 |\n| 水浒传 | 施耐庵 | 1290-01 |\n| 三国演义 | 罗贯中 | 1522-01 |\n| 朝花夕拾 | 鲁迅 | 1928-01 |\n| 骆驼祥子 | 老舍 | 1936-01 |\n| 家 | 巴金 | 1933-01 |\n| 子夜 | 茅盾 | 1933-01 |\n| 边城 | 沈从文 | 1934-01 |\n| 雷雨 | 曹禺 | 1934-01 |\n| 茶馆 | 老舍 | 1957-01 |\n| 白鹿原 | 陈忠实 | 1993-01 |\n| 秦腔 | 贾平凹 | 2005-01 |\n| 蛙 | 莫言 | 2009-01 |\n| 长恨歌 | 王安忆 | 1995-01 |\n| 尘埃落定 | 阿来 | 1998-01 |\n| 暗算 | 麦家 | 2003-01 |\n| 繁花 | 金宇澄 | 2013-01 |\n| 北上 | 徐则臣 | 2018-01 |\n| 牵风记 | 徐怀中 | 2018-01 |\n| 主角 | 陈彦 | 2018-01 |\n| 应物兄 | 李洱 | 2018-01 |\n| 云中记 | 阿来 | 2019-01 |\n| 敦煌本纪 | 叶舟 | 2019-01 |\n| 北鸢 | 葛亮 | 2016-01 |\n| 望春风 | 格非 | 2016-01 |\n| 江南 | 格非 | 2011-01 |\n| 百年孤独 | 加西亚·马尔克斯、Gabriel García Márquez | 1967-01 |\n| 霍乱时期的爱情 | 加西亚·马尔克斯、Gabriel García Márquez | 1985-01 |\n| 小王子 | 安托万·德·圣-埃克苏佩里、Antoine de Saint-Exupéry | 1943-01 |\n| 解忧杂货店 | 东野圭吾、Keigo Higashino | 2012-01 |\n| 白夜行 | 东野圭吾、Keigo Higashino | 1999-01 |\n| 追风筝的人 | 卡勒德·胡赛尼、Khaled Hosseini | 2003-01 |\n| 杀死一只知更鸟 | 哈珀·李、Harper Lee | 1960-01 |\n| 飘 | 玛格丽特·米切尔、Margaret Mitchell | 1936-01 |\n| 傲慢与偏见 | 简·奥斯汀、Jane Austen | 1813-01 |\n```",
+  "rank_score": 2.1344,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_A",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Workers",
+      "role": "unknown",
+      "msg_count": 0,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_B",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e7469efe"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "69612542"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0ae79de1"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "69612542"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d1d8fa99"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a39e1537"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8ea3a1ed"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fa66dc10"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Worker_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "659531ae"
+    },
+    {
+      "src": "Worker_B",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d5f08e47"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "865939ce"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f756dad4"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781033197.998224,
+          1781033198.108224
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_A",
+          "TeamLead_B",
+          "User",
+          "Worker_A",
+          "Worker_B"
+        ],
+        "events": 6
+      },
+      {
+        "time_window": [
+          1781033198.108224,
+          1781033198.1182241
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_B"
+        ],
+        "events": 2
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.7142857142857142,
+    "fan_in": 1.7142857142857142,
+    "fan_out": 1.7142857142857142,
+    "redundancy": 0.21177301800310777,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.867
+}

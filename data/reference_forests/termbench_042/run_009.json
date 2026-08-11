@@ -1,0 +1,96 @@
+{
+  "graph_id": "termbench_042_run9",
+  "task_id": "termbench_042",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1963,
+  "final_answer": "the current state before making changes.\",\n  \"commands\": [\n    {\n      \"keystrokes\": \"ls -la /etc/mailman3/\\n\",\n      \"duration\": 0.1\n    },\n    {\n      \"keystrokes\": \"ls -la /etc/postfix/\\n\",\n      \"duration\": 0.1\n    },\n    {\n      \"keystrokes\": \"which mailman\\n\",\n      \"duration\": 0.1\n    },\n    {\n      \"keystrokes\": \"which postfix\\n\",\n      \"duration\": 0.1\n    },\n    {\n      \"keystrokes\": \"dpkg -l | grep -E 'mailman|postfix'\\n\",\n      \"duration\": 0.3\n    }\n  ],\n  \"task_complete\": false\n}\n```",
+  "rank_score": 2.4308,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "24318e9f"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "47fb615f"
+    },
+    {
+      "src": "Programmer",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "abf14043"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "47fb615f"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780999890.823918,
+          1780999890.853918
+        ],
+        "agents": [
+          "Custom",
+          "Programmer",
+          "Reviewer",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.4316
+}

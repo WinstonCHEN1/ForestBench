@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_en_066_run9",
+  "task_id": "widesearch_ws_en_066",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 3160,
+  "final_answer": "```markdown\n| Region | Model Code | First Retail Availability Date | Launch MSRP | Number of Included Attachments | Warranty(yrs) |\n|--------|------------|-------------------------------|-------------|-------------------------------|---------------|\n| U.S. | HD01 | 2016-04 | $399 | 3 | 2 |\n| U.S. | HD03 | 2018-09 | $399 | 3 | 2 |\n| U.S. | HD05 | 2019-06 | $399 | 4 | 2 |\n| U.S. | HD07 | 2020-03 | $399 | 4 | 2 |\n| U.S. | HD08 | 2021-06 | $429 | 5 | 2 |\n| U.S. | HD09 | 2022-03 | $429 | 5 | 2 |\n| U.S. | HD11 | 2022-09 | $429 | 5 | 2 |\n| U.S. | HD12 | 2023-06 | $429 | 5 | 2 |\n| U.S. | HD15 | 2024-03 | $429 | 5 | 2 |\n| U.S. | HD16 | 2024-09 | $429 | 5 | 2 |\n| China | HD01 | 2016-04 | ¥2,990 | 3 | 2 |\n| China | HD03 | 2018-09 | ¥2,990 | 3 | 2 |\n| China | HD05 | 2019-06 | ¥2,990 | 4 | 2 |\n| China | HD07 | 2020-03 | ¥2,990 | 4 | 2 |\n| China | HD08 | 2021-06 | ¥3,190 | 5 | 2 |\n| China | HD09 | 2022-03 | ¥3,190 | 5 | 2 |\n| China | HD11 | 2022-09 | ¥3,190 | 5 | 2 |\n| China | HD12 | 2023-06 | ¥3,190 | 5 | 2 |\n| China | HD15 | 2024-03 | ¥3,190 | 5 | 2 |\n| China | HD16 | 2024-09 | ¥3,190 | 5 | 2 |\n| Japan | HD01 | 2016-04 | ¥40,000 | 3 | 2 |\n| Japan | HD03 | 2018-09 | ¥40,000 | 3 | 2 |\n| Japan | HD05 | 2019-06 | ¥40,000 | 4 | 2 |\n| Japan | HD07 | 2020-03 | ¥40,000 | 4 | 2 |\n| Japan | HD08 | 2021-06 | ¥43,000 | 5 | 2 |\n| Japan | HD09 | 2022-03 | ¥43,000 | 5 | 2 |\n| Japan | HD11 | 2022-09 | ¥43,000 | 5 | 2 |\n| Japan | HD12 | 2023-06 | ¥43,000 | 5 | 2 |\n| Japan | HD15 | 2024-03 | ¥43,000 | 5 | 2 |\n| Japan | HD16 | 2024-09 | ¥43,000 | 5 | 2 |\n```",
+  "rank_score": 0.3282,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "ScEnsemble",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "492733c2"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2c9a2567"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2c9a2567"
+    },
+    {
+      "src": "Programmer_0",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "35ec8104"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "ScEnsemble",
+      "edge_type": "message",
+      "weight": 2.0,
+      "content_hash": "5c7c5943"
+    },
+    {
+      "src": "Programmer_1",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "761f1dae"
+    },
+    {
+      "src": "ScEnsemble",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ce868d95"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781013929.9577773,
+          1781013930.0277772
+        ],
+        "agents": [
+          "Custom",
+          "Programmer_0",
+          "Programmer_1",
+          "Reviewer",
+          "ScEnsemble",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.1666666666666667,
+    "fan_in": 1.1666666666666667,
+    "fan_out": 1.1666666666666667,
+    "redundancy": 0.6127016653792583,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7596
+}

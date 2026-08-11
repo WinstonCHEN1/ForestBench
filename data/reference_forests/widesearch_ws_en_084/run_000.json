@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_084_run0",
+  "task_id": "widesearch_ws_en_084",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2023,
+  "final_answer": "```markdown\n| Incident Date | State | Location (School) | Shooter | Identity | Age of Shooter | Outcome | Death Toll |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 2010/02/12 | Alabama | University of Alabama in Huntsville | Amy Bishop | Professor | 45 | Arrested | 3 |\n| 2012/04/02 | California | Oikos University | One Goh | Former Student | 43 | Arrested | 7 |\n| 2012/12/14 | Connecticut | Sandy Hook Elementary School | Adam Lanza | Former Student | 20 | Suicide | 26 |\n| 2013/06/07 | California | Santa Monica College | John Zawahri | Non-Student | 23 | Killed by Police | 4 |\n| 2014/06/05 | Washington | Seattle Pacific University | Aaron Ybarra | Non-Student | 26 | Arrested | 1 |\n| 2014/10/24 | Washington | Marysville Pilchuck High School | Jaylen Fryberg | Student | 15 | Suicide | 4 |\n| 2015/02/10 | North Carolina | University of North Carolina at Chapel Hill | Craig Hicks | Non-Student | 46 | Arrested | 3 |\n| 2015/10/01 | Oregon | Umpqua Community College | Christopher Harper-Mercer | Student | 26 | Suicide | 9 |\n| 2018/02/14 | Florida | Marjory Stoneman Douglas High School | Nikolas Cruz | Former Student | 19 | Arrested | 17 |\n| 2018/05/18 | Texas | Santa Fe High School | Dimitrios Pagourtzis | Student | 17 | Arrested | 10 |\n| 2019/04/30 | North Carolina | University of North Carolina at Charlotte | Trystan Terrell | Former Student | 22 | Arrested | 2 |\n| 2021/11/30 | Michigan | Oxford High School | Ethan Crumbley | Student | 15 | Arrested | 4 |\n| 2022/05/24 | Texas | Robb Elementary School | Salvador Ramos | Former Student | 18 | Killed by Police | 21 |\n| 2022/10/24 | Missouri | Central Visual and Performing Arts High School | Orlando Harris | Former Student | 19 | Killed by Police | 2 |\n| 2023/02/13 | Michigan | Michigan State University | Anthony McRae | Non-Student | 43 | Suicide | 3 |\n| 2024/09/04 | Georgia | Apalachee High School | Colt Gray | Student | 14 | Arrested | 4 |\n```",
+  "rank_score": 0.2985,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781018369.6340482,
+          1781018369.6540482
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_zh_032_run8",
+  "task_id": "widesearch_ws_zh_032",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 5123,
+  "final_answer": "| 2024年4月 | 西南 | 大理荒草坝 | 12 | 500000 |\n| 2024年4月 | 西南 | 德宏芒市 | 13 | 470000 |\n| 2024年4月 | 西南 | 毕节飞雄 | 14 | 450000 |\n| 2024年4月 | 西南 | 遵义新舟 | 15 | 420000 |\n| 2024年4月 | 西南 | 黔江武陵山 | 16 | 400000 |\n| 2024年4月 | 西南 | 万州五桥 | 17 | 380000 |\n| 2024年4月 | 西南 | 南充高坪 | 18 | 350000 |\n| 2024年4月 | 西南 | 达州金垭 | 19 | 320000 |\n| 2024年4月 | 西南 | 昭通 | 20 | 300000 |\n| 2024年5月 | 华东 | 上海浦东 | 1 | 7300000 |\n| 2024年5月 | 华东 | 杭州萧山 | 2 | 4600000 |\n| 2024年5月 | 华东 | 南京禄口 | 3 | 3500000 |\n| 2024年5月 | 华东 | 厦门高崎 | 4 | 3200000 |\n| 2024",
+  "rank_score": 0.389,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "af9d2f09"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a7496e28"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "211e099a"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ca90953b"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "21cf2e66"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7328c8d0"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781042767.2675705,
+          1781042767.3275704
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.5,
+    "fan_in": 1.5,
+    "fan_out": 1.5,
+    "redundancy": 0.1428571428571429,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.872
+}

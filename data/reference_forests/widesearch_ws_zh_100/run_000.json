@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_zh_100_run0",
+  "task_id": "widesearch_ws_zh_100",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1902,
+  "final_answer": "```markdown\n| 开售日期 | 手机品牌 | 手机型号 | 折叠后最小屏幕尺寸 | 打开后最大屏幕尺寸 | 电池大小 | 内存种类 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| 2019-11-15 | 华为 | Mate X | / | 8.0英寸 | 4500mAh | 512GB |\n| 2020-03-05 | 华为 | Mate Xs | / | 8.0英寸 | 4500mAh | 512GB |\n| 2021-02-25 | 华为 | Mate X2 | 6.45英寸 | 8.0英寸 | 4500mAh | 256GB/512GB |\n| 2022-04-28 | 华为 | Mate Xs 2 | / | 7.8英寸 | 4600mAh | 256GB/512GB |\n| 2023-03-23 | 华为 | Mate X3 | 6.4英寸 | 7.85英寸 | 4800mAh | 256GB/512GB/1TB |\n| 2023-09-14 | 华为 | Mate X5 | 6.4英寸 | 7.85英寸 | 5060mAh | 256GB/512GB/1TB |\n| 2022-11-10 | 华为 | Pocket S | 1.04英寸 | 6.9英寸 | 4000mAh | 128GB/256GB/512GB |\n| 2024-03-01 | 华为 | Pocket 2 | 1.15英寸 | 6.94英寸 | 4520mAh | 256GB/512GB/1TB |\n| 2023-11-28 | 华为 | Mate V | 1.04英寸 | 6.9英寸 | 4000mAh | 256GB/512GB |\n| 2019-09-06 | 三星 | Galaxy Z Fold | 4.6英寸 | 7.3英寸 | 4235mAh | 256GB/512GB |\n| 2020-09-18 | 三星 | Galaxy Z Fold2 | 6.23英寸 | 7.6英寸 | 4500mAh | 256GB/512GB |\n| 2021-08-27 | 三星 | Galaxy Z Fold3 | 6.2英寸 | 7.6英寸 | 4400mAh | 256GB/512GB |\n| 2022-08-26 | 三星 | Galaxy Z Fold4 | 6.2英寸 | 7.6英寸 | 4400mAh | 256GB/512GB/1TB |\n| 2023-08-11 | 三星 | Galaxy Z Fold5 | 6.2英寸 | 7.6英寸 | 4400mAh | 256GB/512GB/1TB |\n| 2024-07-24 | 三星 | Galaxy Z Fold6 | 6.3英寸 | 7.6英寸 | 4400mAh | 256GB/512GB/1TB |\n| 2020-02-14 | 三星 | Galaxy Z Flip | 1.1英寸 | 6.7英寸 | 3300mAh | 256GB |\n| 2021-03-26 | 三星 | Galaxy Z Flip3 | 1.9英寸 | 6.7英寸 | 3300mAh | 128GB/256GB |\n| 2022-08-26 | 三星 | Galaxy Z Flip4 | 1.9英寸 | 6.7英寸 | 3700mAh | 256GB/512GB |\n| 2023-08-11 | 三星 | Galaxy Z Flip5 | 3.4英寸 | 6.7英寸 | 3700mAh | 256GB/512GB |\n| 2024-07-24 | 三星 | Galaxy Z Flip6 | 3.4英寸 | 6.7英寸 | 4000mAh | 256GB/512GB |\n| 2020-11-06 | 三星 | W21 | 6.23英寸 | 7.6英寸 | 4500mAh | 256GB |\n| 2021-10-22 | 三星 | W22 | 6.2英寸 | 7.6英寸 | 4400mAh | 256GB |\n| 2022-11-02 | 三星 | W23 | 6.2英寸 | 7.6英寸 | 4400mAh | 256GB/512GB |\n| 2023-11-02 | 三星 | W24 | 6.2英寸 | 7.6英寸 | 4400mAh | 256GB/512GB/1TB |\n| 2024-09-06 | 三星 | W25 | 6.3英寸 | 7.6英寸 | 4400mAh | 256GB/512GB/1TB |\n| 2021-04-16 | 小米 | MIX Fold | 6.52英寸 | 8.01英寸 | 5020mAh | 256GB/512GB |\n| 2022-08-16 | 小米 | MIX Fold2 | 6.56英寸 | 8.02英寸 | 4500mAh | 256GB/512GB/1TB |\n| 2023-08-16 | 小米 | MIX Fold3 | 6.56英寸 | 8.03英寸 | 4800mAh | 256GB/512GB/1TB |\n| 2024-07-19 | 小米 | MIX Fold4 | 6.56英寸 | 7.98英寸 | 5100mAh | 256GB/512GB/1TB |\n| 2024-07-19 | 小米 | MIX Flip | 4.01英寸 | 6.86英寸 | 4780mAh | 256GB/512GB/1TB |\n| 2021-12-23 | OPPO | Find N | 5.49英寸 | 7.1英寸 | 4500mAh | 256GB/512GB |\n| 2022-12-23 | OPPO | Find N2 | 5.54英寸 | 7.1英寸 | 4520mAh | 256GB/512GB |\n| 2022-12-30 | OPPO | Find N2 Flip | 3.26英寸 | 6.8英寸 | 4300mAh | 256GB/512GB |\n| 2023-10-27 | OPPO | Find N3 | 6.31英寸 | 7.82英寸 | 4805mAh | 256GB/512GB/1TB |\n| 2023-09-08 | OPPO | Find N3 Flip | 3.26英寸 | 6.8英寸 | 4300mAh | 256GB/512GB |\n| 2022-04-22 | vivo | X Fold | 6.53英寸 | 8.03英寸 | 4600mAh | 256GB/512GB |\n| 2022-06-06 | vivo | X Fold+ | 6.53英寸 | 8.03英寸 | 4730mAh | 256GB/512GB |\n| 2023-04-22 | vivo | X Fold2 | 6.53英寸 | 8.03英寸 | 4800mAh | 256GB/512GB |\n| 2024-03-29 | vivo | X Fold3 | 6.53英寸 | 8.03英寸 | 5500mAh | 256GB/512GB/1TB |\n| 2023-04-22 | vivo | X Flip | 3.0英寸 | 6.74英寸 | 4400mAh | 256GB/512GB |\n| 2022-01-18 | 荣耀 | Magic V | 6.45英寸 | 7.9英寸 | 4750mAh | 256GB/512GB |\n| 2022-11-30 | 荣耀 | Magic Vs | 6.45英寸 | 7.9英寸 | 5000mAh | 256GB/512GB |\n| 2023-07-20 | 荣耀 | Magic V2 | 6.43英寸 | 7.92英寸 | 5000mAh | 256GB/512GB/1TB |\n| 2023-10-12 | 荣耀 | Magic Vs2 | 6.43英寸 | 7.92英寸 | 5000mAh | 256GB/512GB |\n| 2023-09-19 | 荣耀 | V Purse | / | 7.71英寸 | 4500mAh | 256GB/512GB |\n| 2024-03-22 | 荣耀 | Magic V3 | 6.43英寸 | 7.92英寸 | 5150mAh | 256GB/512GB/1TB |\n| 2020-09-10 | 摩托罗拉 | moto razr 5G | 2.7英寸 | 6.2英寸 | 2800mAh | 256GB |\n| 2022-08-11 | 摩托罗拉 | moto razr 2022 | 3.0英寸 | 6.7英寸 | 3500mAh | 256GB/512GB |\n| 2023-06-05 | 摩托罗拉 | moto razr 40 | 1.5英寸 | 6.9英寸 | 4200mAh | 256GB |\n| 2023-06-05 | 摩托罗拉 | moto razr 40 Ultra | 3.6英寸 | 6.9英寸 | 3800mAh | 256GB/512GB |\n| 2024-06-25 | 摩托罗拉 | moto razr 50 | 3.6英寸 | 6.9英寸 | 4200mAh | 256GB/512GB |\n| 2024-06-25 | 摩托罗拉 | moto razr 50 Ultra | 4.0英寸 | 6.9英寸 | 4000mAh | 256GB/512GB/1TB |\n| 2024-04-16 | 努比亚 | nubia Flip | 1.43英寸 | 6.9英寸 | 4310mAh | 256GB/512GB |\n| 2023-04-20 | 传音 | Tecno Phantom V Fold | 6.42英寸 | 7.85英寸 | 5000mAh | 256GB/512GB |\n| 2023-09-22 | 传音 | Tecno Phantom V Flip | 1.32英寸 | 6.9英寸 | 4000mAh | 256GB/512GB |\n```",
+  "rank_score": 2.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 6,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781051840.1067414,
+          1781051840.1567414
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

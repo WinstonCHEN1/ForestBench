@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_en_064_run6",
+  "task_id": "widesearch_ws_en_064",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3875,
+  "final_answer": "```markdown\n| State Name | Current Constitution Effective Date | Number of Constitutional Amendments | Number of Articles in Current Constitution |\n|---|---|---|---|\n| Alabama | 1901-11-28 | 978 | 18 |\n| Alaska | 1959-01-03 | 36 | 15 |\n| Arizona | 1912-02-14 | 168 | 22 |\n| Arkansas | 1874-10-30 | 102 | 19 |\n| California | 1879-07-04 | 587 | 35 |\n| Colorado | 1876-08-01 | 172 | 20 |\n| Connecticut | 1965-12-30 | 31 | 14 |\n| Florida | 1969-01-07 | 144 | 12 |\n| Georgia | 1983-07-01 | 89 | 11 |\n| Hawaii | 1959-08-21 | 114 | 16 |\n| Idaho | 1890-07-03 | 127 | 20 |\n| Illinois | 1970-07-01 | 14 | 14 |\n| Indiana | 1851-11-01 | 47 | 16 |\n| Iowa | 1857-09-03 | 54 | 12 |\n| Kansas | 1861-01-29 | 99 | 14 |\n| Kentucky | 1891-09-28 | 42 | 16 |\n| Louisiana | 1975-01-01 | 197 | 14 |\n| Maine | 1820-03-15 | 172 | 10 |\n| Maryland | 1867-10-05 | 230 | 15 |\n| Michigan | 1964-01-01 | 31 | 12 |\n| Minnesota | 1858-05-11 | 120 | 14 |\n| Mississippi | 1890-11-01 | 148 | 15 |\n| Missouri | 1945-03-30 | 116 | 14 |\n| Montana | 1973-07-01 | 37 | 14 |\n| Nebraska | 1875-10-12 | 227 | 17 |\n| New Jersey | 1948-01-01 | 53 | 11 |\n| New Mexico | 1912-01-06 | 171 | 24 |\n| North Carolina | 1971-07-01 | 42 | 14 |\n| North Dakota | 1889-11-02 | 166 | 14 |\n| Ohio | 1851-09-01 | 172 | 18 |\n| Oklahoma | 1907-11-16 | 195 | 29 |\n| Oregon | 1859-02-14 | 257 | 18 |\n| Pennsylvania | 1968-05-17 | 33 | 11 |\n| South Carolina | 1896-01-01 | 489 | 17 |\n| South Dakota | 1889-11-02 | 110 | 24 |\n| Texas | 1876-02-15 | 507 | 17 |\n| Utah | 1896-01-04 | 142 | 24 |\n| Virginia | 1971-07-01 | 56 | 12 |\n| Washington | 1889-11-11 | 107 | 31 |\n| Wisconsin | 1848-05-29 | 147 | 14 |\n| Wyoming | 1890-07-10 | 99 | 21 |\n```",
+  "rank_score": 2.3517,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_3",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "dd5cf200"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "233b09bd"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "706f108b"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7a82027b"
+    },
+    {
+      "src": "AssistantAgent_3",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "97a42c15"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e5418336"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781013407.1499276,
+          1781013407.2099276
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "AssistantAgent_3",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 7
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8571428571428571,
+    "fan_in": 0.8571428571428571,
+    "fan_out": 0.8571428571428571,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7148
+}

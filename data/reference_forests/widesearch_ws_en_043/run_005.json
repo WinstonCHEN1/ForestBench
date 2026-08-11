@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_en_043_run5",
+  "task_id": "widesearch_ws_en_043",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 8788,
+  "final_answer": "```markdown\n| Park | States | Price (per adult) | Mountain Scenery |\n|------|--------|-------------------|------------------|\n| Acadia | Maine | 15 | Yes |\n| American Samoa | American Samoa | Free | Yes |\n| Arches | Utah | 15 | Yes |\n| Badlands | South Dakota | 15 | Yes |\n| Big Bend | Texas | 15 | Yes |\n| Biscayne | Florida | 15 | No |\n| Black Canyon of the Gunnison | Colorado | 15 | Yes |\n| Bryce Canyon | Utah | 20 | Yes |\n| Canyonlands | Utah | 15 | Yes |\n| Capitol Reef | Utah | 10 | Yes |\n| Carlsbad Caverns | New Mexico | 15 | Yes |\n| Channel Islands | California | Free | Yes |\n| Congaree | South Carolina | Free | No |\n| Crater Lake | Oregon | 15 | Yes |\n| Cuyahoga Valley | Ohio | Free | Yes |\n| Death Valley | California, Nevada | 15 | Yes |\n| Denali | Alaska | 15 | Yes |\n| Dry Tortugas | Florida | 15 | No |\n| Everglades | Florida | 15 | No |\n| Gates of the Arctic | Alaska | Free | Yes |\n| Gateway Arch | Missouri | Free | No |\n| Glacier | Montana | 20 | Yes |\n| Glacier Bay | Alaska | Free | Yes |\n| Grand Canyon | Arizona | 20 | Yes |\n| Grand Teton | Wyoming | 20 | Yes |\n| Great Basin | Nevada | Free | Yes |\n| Great Sand Dunes | Colorado | 15 | Yes |\n| Great Smoky Mountains | North Carolina, Tennessee | Free | Yes |\n| Guadalupe Mountains | Texas | 10 | Yes |\n| Haleakalā | Hawaii | 15 | Yes |\n| Hawaiʻi Volcanoes | Hawaii | 15 | Yes |\n| Hot Springs | Arkansas | Free | No |\n| Indiana Dunes | Indiana | Free | No |\n| Isle Royale | Michigan | 7 | Yes |\n| Joshua Tree | California | 15 | Yes |\n| Katmai | Alaska | Free | Yes |\n| Kenai Fjords | Alaska | Free | Yes |\n| Kings Canyon | California | 15 | Yes |\n| Kobuk Valley | Alaska | Free | Yes |\n| Lake Clark | Alaska | Free | Yes |\n| Lassen Volcanic | California | 15 | Yes |\n| Mammoth Cave | Kentucky | 15 | No |\n| Mesa Verde | Colorado | 15 | Yes |\n| Mount Rainier | Washington | 15 | Yes |\n| New River Gorge | West Virginia | Free | Yes |\n| North Cascades | Washington | Free | Yes |\n| Olympic | Washington | 15 | Yes |\n| Petrified Forest | Arizona | 15 | No |\n| Pinnacles | California | 15 | Yes |\n| Redwood | California | Free | No |\n| Rocky Mountain | Colorado | 20 | Yes |\n| Saguaro | Arizona | 15 | Yes |\n| Shenandoah | Virginia | 15 | Yes |\n| Theodore Roosevelt | North Dakota | Free | Yes |\n| Virgin Islands | U.S. Virgin Islands | Free | Yes |\n| Voyageurs | Minnesota | Free | No |\n| White Sands | New Mexico | 15 | No |\n| Wind Cave | South Dakota | 10 | Yes |\n| Wrangell-St. Elias | Alaska | Free | Yes |\n| Yellowstone | Wyoming, Montana, Idaho | 20 | Yes |\n| Yosemite | California | 20 | Yes |\n| Zion | Utah | 20 | Yes |\n```",
+  "rank_score": 0.1556,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f59e01b2"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a2a203c5"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "71ddd9fe"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ebafd2de"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3ecd345e"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781008067.2116501,
+          1781008067.26165
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.5962
+}

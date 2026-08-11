@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_en_024_run5",
+  "task_id": "widesearch_ws_en_024",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 9559,
+  "final_answer": "```markdown\n| Year | Champion | Host Stadium | Host City | Nielsen HHLD Rating | Viewership (million) | Half-time Show Sponsors |\n|------|----------|--------------|-----------|---------------------|----------------------|-------------------------|\n| 2001 | Baltimore Ravens | Raymond James Stadium | Tampa | 40.0 | 84.3 | None |\n| 2002 | New England Patriots | Louisiana Superdome | New Orleans | 40.0 | 86.8 | None |\n| 2003 | Tampa Bay Buccaneers | Qualcomm Stadium | San Diego | 40.0 | 88.6 | None |\n| 2004 | New England Patriots | Reliant Stadium | Houston | 40.0 | 89.8 | None |\n| 2005 | New England Patriots | Alltel Stadium | Jacksonville | 41.0 | 86.1 | None |\n| 2006 | Pittsburgh Steelers | Ford Field | Detroit | 41.0 | 90.7 | None |\n| 2007 | Indianapolis Colts | Dolphin Stadium | Miami Gardens | 42.0 | 93.2 | None |\n| 2008 | New York Giants | University of Phoenix Stadium | Glendale | 43.0 | 97.5 | None |\n| 2009 | Pittsburgh Steelers | Raymond James Stadium | Tampa | 42.0 | 98.7 | None |\n| 2010 | New Orleans Saints | Sun Life Stadium | Miami Gardens | 45.0 | 106.5 | None |\n| 2011 | Green Bay Packers | Cowboys Stadium | Arlington | 46.0 | 111.0 | None |\n| 2012 | New York Giants | Lucas Oil Stadium | Indianapolis | 47.0 | 111.3 | None |\n| 2013 | Baltimore Ravens | Mercedes-Benz Superdome | New Orleans | 46.0 | 108.4 | Pepsi |\n| 2014 | Seattle Seahawks | MetLife Stadium | East Rutherford | 46.0 | 112.2 | Pepsi |\n| 2015 | New England Patriots | University of Phoenix Stadium | Glendale | 47.0 | 114.4 | Pepsi |\n| 2016 | Denver Broncos | Levi's Stadium | Santa Clara | 46.0 | 111.9 | Pepsi |\n| 2017 | New England Patriots | NRG Stadium | Houston | 45.0 | 111.3 | Pepsi |\n| 2018 | Philadelphia Eagles | U.S. Bank Stadium | Minneapolis | 47.0 | 103.4 | Pepsi |\n| 2019 | New England Patriots | Mercedes-Benz Stadium | Atlanta | 44.0 | 98.2 | Pepsi |\n| 2020 | Kansas City Chiefs | Hard Rock Stadium | Miami Gardens | 45.0 | 99.9 | Pepsi |\n| 2021 | Tampa Bay Buccaneers | Raymond James Stadium | Tampa | 41.0 | 96.4 | Pepsi |\n| 2022 | Los Angeles Rams | SoFi Stadium | Inglewood | 42.0 | 99.2 | Pepsi |\n| 2023 | Kansas City Chiefs | State Farm Stadium | Glendale | 43.0 | 113.0 | Apple Music |\n| 2024 | Kansas City Chiefs | Allegiant Stadium | Paradise | 42.0 | 123.4 | Apple Music |\n| 2025 | Philadelphia Eagles | Caesars Superdome | New Orleans | - | - | Apple Music |\n```",
+  "rank_score": 0.08,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9f306a0f"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ee646d88"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "69727ccb"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "eaceb04b"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "78793a27"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781003965.0802097,
+          1781003965.1302097
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6535
+}

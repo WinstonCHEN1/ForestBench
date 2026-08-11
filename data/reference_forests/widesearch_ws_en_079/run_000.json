@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_079_run0",
+  "task_id": "widesearch_ws_en_079",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1916,
+  "final_answer": "```markdown\n| Year | Gambling Enterprise | Net Gambling Revenue (in millions) | Non-Gambling Revenue (in millions) | 5-Star Deluxe Hotels/Resorts | Number of Rooms | Occupancy Rate | Average Room Rate | Revenue per Available Room |\n|------|---------------------|-----------------------------------|-----------------------------------|------------------------------|----------------|----------------|------------------|---------------------------|\n| 2024 | Galaxy Entertainment | 35,100.0 | 9,400.0 | Galaxy Macau | 2,500 | 87% | 1,520.0 | 1,322.0 |\n| 2024 | Galaxy Entertainment | 35,100.0 | 9,400.0 | StarWorld Macau | 500 | 82% | 1,380.0 | 1,132.0 |\n| 2024 | Melco Resorts | 18,400.0 | 3,100.0 | City of Dreams | 1,400 | 83% | 1,600.0 | 1,328.0 |\n| 2024 | Melco Resorts | 18,400.0 | 3,100.0 | Studio City | 1,600 | 80% | 1,350.0 | 1,080.0 |\n| 2024 | MGM China | 19,500.0 | 3,800.0 | MGM Macau | 600 | 84% | 1,850.0 | 1,554.0 |\n| 2024 | MGM China | 19,500.0 | 3,800.0 | MGM Cotai | 1,400 | 88% | 1,720.0 | 1,514.0 |\n| 2024 | SJM Holdings | 16,200.0 | 2,100.0 | Grand Lisboa | 430 | 75% | 1,200.0 | 900.0 |\n| 2024 | SJM Holdings | 16,200.0 | 2,100.0 | Grand Lisboa Palace | 1,800 | 68% | 1,100.0 | 748.0 |\n| 2024 | Sands China | 39,200.0 | 11,800.0 | The Venetian Macao | 3,000 | 88% | 1,650.0 | 1,452.0 |\n| 2024 | Sands China | 39,200.0 | 11,800.0 | The Parisian Macao | 2,500 | 85% | 1,280.0 | 1,088.0 |\n| 2024 | Sands China | 39,200.0 | 11,800.0 | The Plaza Macao | 1,200 | 90% | 1,750.0 | 1,575.0 |\n| 2024 | Wynn Macau | 21,800.0 | 5,200.0 | Wynn Macau | 1,010 | 86% | 2,100.0 | 1,806.0 |\n| 2024 | Wynn Macau | 21,800.0 | 5,200.0 | Wynn Palace | 1,706 | 89% | 1,980.0 | 1,762.0 |\n```",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781017614.9549568,
+          1781017614.9549568
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

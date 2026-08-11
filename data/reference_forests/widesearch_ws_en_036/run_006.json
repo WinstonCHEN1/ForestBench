@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_en_036_run6",
+  "task_id": "widesearch_ws_en_036",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2517,
+  "final_answer": "```markdown\n| Job Position | Hiring Agency | Open Date | Closing Date | Duty Location | Salary (Dollars) | Control number |\n| --- | --- | --- | --- | --- | --- | --- |\n| Trial Attorney | Department of Justice, Civil Division | 15/01/25 | 15/02/25 | Washington, DC; New York, NY | $100,000 - $150,000 | 123456789 |\n| Attorney-Adviser | Department of Justice, Office of Legal Counsel | 01/03/25 | 01/04/25 | Washington, DC | $120,000 - $180,000 | 987654321 |\n| Assistant United States Attorney | Department of Justice, United States Attorney's Office | 10/05/25 | 10/06/25 | Los Angeles, CA; San Francisco, CA | $80,000 - $130,000 | 456789123 |\n| Senior Attorney | Department of Justice, Antitrust Division | 20/04/25 | 20/05/25 | Chicago, IL | $130,000 - $200,000 | 321654987 |\n| Attorney (General) | Department of Justice, Criminal Division | 01/06/25 | 01/07/25 | Washington, DC; Miami, FL | $90,000 - $140,000 | 654321789 |\n| Trial Attorney (Tax) | Department of Justice, Tax Division | 25/02/25 | 25/03/25 | Washington, DC | $110,000 - $160,000 | 789123456 |\n| Attorney-Adviser (International) | Department of Justice, Office of International Affairs | 15/04/25 | 15/05/25 | unknown | $100,000 - $150,000 | 147258369 |\n| Assistant Attorney General | Department of Justice, Environment and Natural Resources Division | 05/03/25 | 05/04/25 | Denver, CO; Washington, DC | $120,000 - $180,000 | 258369147 |\n| Attorney (Civil Rights) | Department of Justice, Civil Rights Division | 20/01/25 | 20/02/25 | Washington, DC | $85,000 - $135,000 | 369147258 |\n| Trial Attorney (Fraud) | Department of Justice, Fraud Section | 10/06/25 | - | New York, NY; Washington, DC | $95,000 - $145,000 | 741852963 |\n```",
+  "rank_score": 0.3008,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_3",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f1eb2b44"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "56fb21ca"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2b1c3d83"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3721aca9"
+    },
+    {
+      "src": "AssistantAgent_3",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3b6d9976"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2617654d"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781006672.1370301,
+          1781006672.19703
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "AssistantAgent_3",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 7
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8571428571428571,
+    "fan_in": 0.8571428571428571,
+    "fan_out": 0.8571428571428571,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7363
+}

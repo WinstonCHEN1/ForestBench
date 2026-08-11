@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_en_065_run8",
+  "task_id": "widesearch_ws_en_065",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3396,
+  "final_answer": "```markdown\n| Year | Total Population (Million) | Male Population (Million) | Female Population (Million) | Birth Rate | Death Rate |\n|------|----------------------------|---------------------------|-----------------------------|------------|------------|\n| 2012 | 313.9                      | 154.8                     | 159.1                       | 12.6       | 8.1        |\n| 2013 | 316.1                      | 155.9                     | 160.2                       | 12.4       | 8.2        |\n| 2014 | 318.4                      | 157.0                     | 161.4                       | 12.5       | 8.2        |\n| 2015 | 320.7                      | 158.2                     | 162.5                       | 12.4       | 8.3        |\n| 2016 | 323.1                      | 159.3                     | 163.8                       | 12.2       | 8.3        |\n| 2017 | 325.1                      | 160.3                     | 164.8                       | 11.8       | 8.4        |\n| 2018 | 327.2                      | 161.4                     | 165.8                       | 11.6       | 8.5        |\n| 2019 | 328.2                      | 161.8                     | 166.4                       | 11.4       | 8.7        |\n| 2020 | 331.5                      | 163.5                     | 168.0                       | 11.0       | 10.4       |\n| 2021 | 332.0                      | 163.7                     | 168.3                       | 11.0       | 10.5       |\n| 2022 | 333.3                      | 164.4                     | 168.9                       | 11.1       | 9.8        |\n| 2023 | 334.9                      | 165.3                     | 169.6                       | 11.0       | 9.5        |\n```",
+  "rank_score": 2.4423,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 5,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "94113745"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "97db6067"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f32d2380"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e6b2f7d6"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f32d2380"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1a60c48c"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f32d2380"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6b6117c1"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781014275.1169617,
+          1781014275.1969616
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6,
+    "fan_in": 1.6,
+    "fan_out": 1.6,
+    "redundancy": 0.006192010000093506,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.5846
+}

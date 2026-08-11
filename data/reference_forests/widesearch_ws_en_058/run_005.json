@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_en_058_run5",
+  "task_id": "widesearch_ws_en_058",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 11230,
+  "final_answer": "```markdown\n| Year | Total Naturalized | Born in Africa | Born in Asia | Born in Europe | Born in Caribbean | Born in Central America | Born in other North America | Born in Oceania | Born in South America |\n|------|-------------------|----------------|--------------|----------------|-------------------|-------------------------|-----------------------------|-----------------|-----------------------|\n| 2002 | NA | NA | NA | NA | NA | NA | NA | NA | NA |\n| 2003 | NA | NA | NA | NA | NA | NA | NA | NA | NA |\n| 2004 | NA | NA | NA | NA | NA | NA | NA | NA | NA |\n| 2005 | NA | NA | NA | NA | NA | NA | NA | NA | NA |\n| 2006 | NA | NA | NA | NA | NA | NA | NA | NA | NA |\n| 2007 | NA | NA | NA | NA | NA | NA | NA | NA | NA |\n| 2008 | NA | NA | NA | NA | NA | NA | NA | NA | NA |\n| 2009 | NA | NA | NA | NA | NA | NA | NA | NA | NA |\n| 2010 | NA | NA | NA | NA | NA | NA | NA | NA | NA |\n| 2011 | NA | NA | NA | NA | NA | NA | NA | NA | NA |\n| 2012 | NA | NA | NA | NA | NA | NA | NA | NA | NA |\n| 2013 | NA | NA | NA | NA | NA | NA | NA | NA | NA |\n| 2014 | NA | NA | NA | NA | NA | NA | NA | NA | NA |\n| 2015 | NA | NA | NA | NA | NA | NA | NA | NA | NA |\n| 2016 | NA | NA | NA | NA | NA | NA | NA | NA | NA |\n| 2017 | NA | NA | NA | NA | NA | NA | NA | NA | NA |\n| 2018 | NA | NA | NA | NA | NA | NA | NA | NA | NA |\n| 2019 | NA | NA | NA | NA | NA | NA | NA | NA | NA |\n| 2020 | NA | NA | NA | NA | NA | NA | NA | NA | NA |\n| 2021 | NA | NA | NA | NA | NA | NA | NA | NA | NA |\n| 2022 | NA | NA | NA | NA | NA | NA | NA | NA | NA |\n```",
+  "rank_score": 2.1062,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ba39535f"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "00ceac7f"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "09937870"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "10e47c22"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "33a889d2"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781012663.416895,
+          1781012663.4668949
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.665
+}

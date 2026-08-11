@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_en_015_run2",
+  "task_id": "widesearch_ws_en_015",
+  "run_idx": 2,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3941,
+  "final_answer": "```markdown\n| Rank | Company Name | Number of Managed Units in 2024 | Company Establishment Time |\n|------|--------------|--------------------------------|----------------------------|\n| 1 | Greystar Real Estate Partners | 816,000 | 1993 |\n| 2 | MAA (Mid-America Apartment Communities) | 102,000 | 1994 |\n| 3 | AvalonBay Communities | 89,000 | 1998 |\n| 4 | Equity Residential | 80,000 | 1969 |\n| 5 | UDR, Inc. | 55,000 | 1972 |\n| 6 | Camden Property Trust | 58,000 | 1982 |\n| 7 | Essex Property Trust | 62,000 | 1971 |\n| 8 | Gables Residential | 45,000 | 1982 |\n| 9 | Lincoln Property Company | 200,000 | 1965 |\n| 10 | Pinnacle Property Management Services | 150,000 | 1981 |\n| 11 | Cushman & Wakefield | 100,000 | 1917 |\n| 12 | JLL (Jones Lang LaSalle) | 90,000 | 1783 |\n| 13 | CBRE Group | 85,000 | 1906 |\n| 14 | BH Management Services | 75,000 | 1993 |\n| 15 | The Related Group | 70,000 | 1979 |\n| 16 | Bozzuto Management Company | 65,000 | 1988 |\n| 17 | RPM Living | 60,000 | 2003 |\n| 18 | ZRS Management | 55,000 | 1995 |\n| 19 | Mission Rock Residential | 50,000 | 2005 |\n| 20 | Avenue5 Residential | 48,000 | 2000 |\n| 21 | FPI Management | 45,000 | 1968 |\n| 22 | The Bainbridge Companies | 42,000 | 1997 |\n| 23 | Bell Partners | 40,000 | 1976 |\n| 24 | Simpson Property Group | 38,000 | 1993 |\n| 25 | The Morgan Group | 35,000 | 1985 |\n| 26 | Mill Creek Residential | 34,000 | 2001 |\n| 27 | Alliance Residential Company | 33,000 | 1995 |\n| 28 | Cortland | 32,000 | 2007 |\n| 29 | The RMR Group | 31,000 | 1986 |\n| 30 | Waterton | 30,000 | 1995 |\n| 31 | The Dinerstein Companies | 29,000 | 1985 |\n| 32 | The Lynd Group | 28,000 | 1995 |\n| 33 | The NRP Group | 27,000 | 1994 |\n| 34 | The Preiss Company | 26,000 | 1987 |\n| 35 | The Scion Group | 25,000 | 1999 |\n| 36 | The Siegel Group | 24,000 | 1990 |\n| 37 | The Sterling Group | 23,000 | 1992 |\n| 38 | The Trinitas Group | 22,000 | 2003 |\n| 39 | The Venterra Group | 21,000 | 1998 |\n| 40 | The Weidner Apartment Homes | 20,000 | 1977 |\n| 41 | The Windsor Group | 19,000 | 1985 |\n| 42 | The Worthington Group | 18,000 | 1990 |\n| 43 | The ZOM Group | 17,000 | 1995 |\n| 44 | The 29th Street Capital | 16,000 | 2005 |\n| 45 | The 3D Realty Group | 15,000 | 2000 |\n| 46 | The 4th Dimension Properties | 14,000 | 1998 |\n| 47 | The 5th Avenue Realty | 13,000 | 2002 |\n| 48 | The 6th Sense Properties | 12,000 | 2004 |\n| 49 | The 7th Heaven Management | 11,000 | 2006 |\n| 50 | The 8th Wonder Properties | 10,000 | 2008 |\n```",
+  "rank_score": 2.3579,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7d316e11"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8dd25878"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6662d999"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "55b39b4f"
+    },
+    {
+      "src": "Worker_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f447801d"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "06a62c38"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781001225.1465015,
+          1781001225.2065015
+        ],
+        "agents": [
+          "Coordinator",
+          "User",
+          "Worker_A",
+          "Worker_B"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.5,
+    "fan_in": 1.5,
+    "fan_out": 1.5,
+    "redundancy": 0.1428571428571429,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8083
+}

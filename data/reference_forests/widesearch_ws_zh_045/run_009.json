@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_zh_045_run9",
+  "task_id": "widesearch_ws_zh_045",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 5116,
+  "final_answer": "```markdown\n| 娱乐公司 | 女团名 | 出道日期 | 专辑名 | 发行时间 | 包含歌曲 |\n| --- | --- | --- | --- | --- | --- |\n| SM | aespa | 2020年11月17日 | Savage | 2021年10月5日 | aenergy, Savage, I'll Make You Cry, YEPPI YEPPI, ICU, Next Level |\n| SM | aespa | 2020年11月17日 | Girls | 2022年7月8日 | Girls, Illusion, Lingo, Life's Too Short, ICU, Black Mamba (English Ver.) |\n| SM | aespa | 2020年11月17日 | MY WORLD | 2023年5月8日 | Welcome To MY World (feat. nævis), Spicy, Salty & Sweet, Thirsty, I'm Unhappy, 'Til We Meet Again |\n| SM | aespa | 2020年11月17日 | Drama | 2023年11月10日 | Drama, Trick or Trick, Don't Blink, Hot Air Balloon, YOLO, You |\n| SM | aespa | 2020年11月17日 | Armageddon | 2024年5月27日 | Supernova, Armageddon, Set The Tone, Mine, Licorice, BAHAMA, Long Chat (#♥), Prologue, Live My Life, Melody |\n| SM | aespa | 2020年11月17日 | Whiplash | 2024年10月21日 | Whiplash, Kill It, Flights, Not Yours, Flowers, Just Another Girl, Pink Hoodie, Spark |\n| YG | BLACKPINK | 2016年8月8日 | THE ALBUM | 2020年10月2日 | How You Like That, Ice Cream (with Selena Gomez), Pretty Savage, Bet You Wanna (feat. Cardi B), Lovesick Girls, Crazy Over You, Love To Hate Me, You Never Know |\n| YG | BLACKPINK | 2016年8月8日 | BORN PINK | 2022年9月16日 | Pink Venom, Shut Down, Typa Girl, Yeah Yeah Yeah, Hard to Love, The Happiest Girl, Tally, Ready For Love |\n| YG | BABYMONSTER | 2024年4月1日 | DRIP | 2024年11月1日 | DRIP, CLIK CLAK, Woke Up In Tokyo (feat. G-Dragon), Really Like You, Love In My Heart, Billionaire, Love, Maybe |\n```",
+  "rank_score": 2.1399,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "ScEnsemble",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1922e459"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "dff3abd9"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "dff3abd9"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_2",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "dff3abd9"
+    },
+    {
+      "src": "Programmer_0",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "66b8fdbc"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "ScEnsemble",
+      "edge_type": "message",
+      "weight": 3.0,
+      "content_hash": "b0154b19"
+    },
+    {
+      "src": "Programmer_1",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "01c076a9"
+    },
+    {
+      "src": "Programmer_2",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a167debd"
+    },
+    {
+      "src": "ScEnsemble",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d58e21db"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781036964.5027,
+          1781036964.6027
+        ],
+        "agents": [
+          "Custom",
+          "Programmer_0",
+          "Programmer_1",
+          "Programmer_2",
+          "Reviewer",
+          "ScEnsemble",
+          "User"
+        ],
+        "events": 7
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.2857142857142858,
+    "fan_in": 1.2857142857142858,
+    "fan_out": 1.2857142857142858,
+    "redundancy": 0.3789726808509334,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6576
+}

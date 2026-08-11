@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_085_run1",
+  "task_id": "widesearch_ws_en_085",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 10210,
+  "final_answer": "```markdown\n| Title | Director | Genre | Country/Region of Production | Runtime |\n|-------|----------|-------|------------------------------|---------|\n| Joker | Todd Phillips | Drama, Crime, Thriller | United States | 122 min |\n| The Laundromat | Steven Soderbergh | Drama, Comedy | United States | 96 min |\n| Marriage Story | Noah Baumbach | Drama, Romance | United States | 137 min |\n| Ad Astra | James Gray | Sci-Fi, Drama, Adventure | United States | 124 min |\n| The Truth (La Vérité) | Hirokazu Kore-eda | Drama | France, Japan | 106 min |\n| Martin Eden | Pietro Marcello | Drama | Italy, France, Germany | 129 min |\n| The Perfect Candidate | Haifaa Al-Mansour | Drama | Saudi Arabia, Germany | 100 min |\n| Waiting for the Barbarians | Ciro Guerra | Drama, Thriller | Italy, United States | 112 min |\n| The Painted Bird | Václav Marhoul | Drama, War | Czech Republic, Slovakia, Ukraine | 169 min |\n| No. 7 Cherry Lane | Yonfan | Animation, Drama, Romance | Hong Kong, China | 126 min |\n| An Officer and a Spy (J'accuse) | Roman Polanski | Drama, History, Thriller | France, Italy | 132 min |\n| The Mayor of Rione Sanità | Mario Martone | Drama | Italy | 113 min |\n| Ema | Pablo Larraín | Drama, Music | Chile | 107 min |\n| About Endlessness | Roy Andersson | Drama, Comedy | Sweden, Germany, Norway | 78 min |\n| Zana | Antoneta Kastrati | Drama | Kosovo, Albania | 97 min |\n| The Mafia Is No Longer What It Used to Be | Franco Maresco | Documentary, Comedy | Italy | 100 min |\n| The Domain (A Herdade) | Tiago Guedes | Drama | Portugal, France | 165 min |\n| The Gang (La banda) | Roberto Baggio | Drama, Crime | Italy | 100 min |\n| Saturday Fiction | Lou Ye | Drama, Thriller | China | 126 min |\n| The Burnt Orange Heresy | Giuseppe Capotondi | Thriller, Drama | Italy, United States | 99 min |\n| The King | David Michôd | Drama, History | Australia, United States | 140 min |\n```",
+  "rank_score": 0.144,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "518fdf61"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8922c1fb"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "462b5fe7"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8789b39b"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781019267.2670426,
+          1781019267.3470426
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6003
+}

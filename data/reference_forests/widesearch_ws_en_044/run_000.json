@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_044_run0",
+  "task_id": "widesearch_ws_en_044",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1471,
+  "final_answer": "```markdown\n| Museum | Address | Business Hours | Admission Fee Status (free or charged) |\n|--------|---------|----------------|----------------------------------------|\n| National Museum of Modern and Contemporary Art (MMCA) Seoul | 30 Samcheong-ro, Jongno District, Seoul | 10:00-18:00 (Closed Mondays) | Charged |\n| Seoul Museum of History | 55 Saemunan-ro, Jongno District, Seoul | 09:00-18:00 (Closed Mondays) | Free |\n| Horim Museum | 53-1 Sinsa-dong, Gangnam District, Seoul | 10:30-18:00 (Closed Mondays) | Charged |\n| Museum of Korean Embroidery | 12-1 Nonhyeon-dong, Gangnam District, Seoul | 10:00-17:00 (Closed Sundays) | Charged |\n```",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781008167.680171,
+          1781008167.710171
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

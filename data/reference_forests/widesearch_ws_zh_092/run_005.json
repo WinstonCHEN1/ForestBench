@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_zh_092_run5",
+  "task_id": "widesearch_ws_zh_092",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2660,
+  "final_answer": "```markdown\n| 电视剧名称 | 首播时间 | 导演 | 集数 |\n| :--- | :--- | :--- | :--- |\n| 觉醒年代 | 2021年2月1日 | 张永新 | 43 |\n| 山海情 | 2021年1月12日 | 孔笙、孙墨龙 | 23 |\n| 人世间 | 2022年1月28日 | 李路 | 58 |\n| 狂飙 | 2023年1月14日 | 徐纪周 | 39 |\n| 漫长的季节 | 2023年4月22日 | 辛爽 | 12 |\n| 繁花 | 2023年12月27日 | 王家卫 | 30 |\n| 大江大河 | 2018年12月10日 | 孔笙、黄伟 | 47 |\n| 大江大河2 | 2020年12月20日 | 李雪、黄伟 | 39 |\n| 都挺好 | 2019年3月1日 | 简川訸 | 46 |\n| 琅琊榜 | 2015年9月19日 | 孔笙、李雪 | 54 |\n| 父母爱情 | 2014年2月2日 | 孔笙 | 44 |\n| 平凡的世界 | 2015年2月26日 | 毛卫宁 | 56 |\n| 白鹿原 | 2017年4月16日 | 刘进 | 77 |\n| 鸡毛飞上天 | 2017年3月3日 | 余丁 | 55 |\n| 情满四合院 | 2015年11月7日 | 刘家成 | 46 |\n| 正阳门下小女人 | 2018年10月16日 | 刘家成 | 48 |\n| 破冰行动 | 2019年5月7日 | 傅东育、刘璋牧 | 48 |\n| 小欢喜 | 2019年7月31日 | 汪俊 | 49 |\n| 安家 | 2020年2月21日 | 安建 | 53 |\n| 三十而已 | 2020年7月17日 | 张晓波 | 43 |\n| 跨过鸭绿江 | 2020年12月27日 | 董亚春 | 40 |\n| 装台 | 2020年11月29日 | 李少飞 | 33 |\n| 流金岁月 | 2020年12月28日 | 沈严 | 38 |\n| 叛逆者 | 2021年6月7日 | 周游 | 43 |\n| 功勋 | 2021年9月26日 | 郑晓龙、沈严、林楠、杨文军、毛卫宁、康洪雷、阎建钢、杨阳 | 48 |\n| 对手 | 2021年12月16日 | 卢伦常 | 38 |\n| 开端 | 2022年1月11日 | 孙墨龙、刘洪源、老算 | 15 |\n| 超越 | 2022年1月9日 | 张晓波 | 29 |\n| 警察荣誉 | 2022年5月28日 | 丁黑、鲍成志、符策欣 | 38 |\n| 风吹半夏 | 2022年11月27日 | 傅东育、毛溦 | 36 |\n| 县委大院 | 2022年12月7日 | 孔笙、毛珺琳、王宏 | 24 |\n| 三体 | 2023年1月15日 | 杨磊 | 30 |\n| 去有风的地方 | 2023年1月3日 | 丁梓光 | 40 |\n| 父辈的荣耀 | 2023年8月27日 | 康洪雷、刘翰轩 | 30 |\n| 问苍茫 | 2023年12月12日 | 王伟 | 32 |\n| 南来北往 | 2024年2月6日 | 郑晓龙、刘璋牧 | 39 |\n```",
+  "rank_score": 2.0801,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8ae07aad"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "165044d7"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1b8b95e9"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "22ba1d3d"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "65e8c1e6"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781050009.0148563,
+          1781050009.0648563
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8182
+}

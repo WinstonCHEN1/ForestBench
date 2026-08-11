@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_082_run5",
+  "task_id": "widesearch_ws_en_082",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 8630,
+  "final_answer": "```markdown\n| Name | Nationality | Year of Birth | Year Turned Pro | Tournament | Year of Participation | Result |\n|------|-------------|---------------|-----------------|------------|----------------------|--------|\n| Choi Jeong | South Korea | 1996 | 2010 | World Women's Go Championship | 2020 | Winner |\n| Choi Jeong | South Korea | 1996 | 2010 | World Women's Go Championship | 2021 | Winner |\n| Choi Jeong | South Korea | 1996 | 2010 | World Women's Go Championship | 2022 | Winner |\n| Choi Jeong | South Korea | 1996 | 2010 | World Women's Go Championship | 2023 | Winner |\n| Choi Jeong | South Korea | 1996 | 2010 | World Women's Go Championship | 2024 | Winner |\n| Choi Jeong | South Korea | 1996 | 2010 | Huanglongshi Cup (Women's Team) | 2020 | Runner-up |\n| Choi Jeong | South Korea | 1996 | 2010 | Huanglongshi Cup (Women's Team) | 2021 | Winner |\n| Choi Jeong | South Korea | 1996 | 2010 | Huanglongshi Cup (Women's Team) | 2022 | Winner |\n| Choi Jeong | South Korea | 1996 | 2010 | Huanglongshi Cup (Women's Team) | 2023 | Runner-up |\n| Choi Jeong | South Korea | 1996 | 2010 | Huanglongshi Cup (Women's Team) | 2024 | Winner |\n| Choi Jeong | South Korea | 1996 | 2010 | Asian Games (Women's Team) | 2022 (held 2023) | Gold |\n| Yu Zhiying | China | 1997 | 2013 | World Women's Go Championship | 2020 | Runner-up |\n| Yu Zhiying | China | 1997 | 2013 | World Women's Go Championship | 2021 | Runner-up |\n| Yu Zhiying | China | 1997 | 2013 | World Women's Go Championship | 2022 | Runner-up |\n| Yu Zhiying | China | 1997 | 2013 | World Women's Go Championship | 2023 | Runner-up |\n| Yu Zhiying | China | 1997 | 2013 | World Women's Go Championship | 2024 | Runner-up |\n| Yu Zhiying | China | 1997 | 2013 | Huanglongshi Cup (Women's Team) | 2020 | Winner |\n| Yu Zhiying | China | 1997 | 2013 | Huanglongshi Cup (Women's Team) | 2021 | Runner-up |\n| Yu Zhiying | China | 1997 | 2013 | Huanglongshi Cup (Women's Team) | 2022 | Runner-up |\n| Yu Zhiying | China | 1997 | 2013 | Huanglongshi Cup (Women's Team) | 2023 | Winner |\n| Yu Zhiying | China | 1997 | 2013 | Huanglongshi Cup (Women's Team) | 2024 | Runner-up |\n| Yu Zhiying | China | 1997 | 2013 | Asian Games (Women's Team) | 2022 (held 2023) | Silver |\n| Fujisawa Rina | Japan | 1998 | 2013 | World Women's Go Championship | 2020 | Semifinalist |\n| Fujisawa Rina | Japan | 1998 | 2013 | World Women's Go Championship | 2021 | Semifinalist |\n| Fujisawa Rina | Japan | 1998 | 2013 | World Women's Go Championship | 2022 | Semifinalist |\n| Fujisawa Rina | Japan | 1998 | 2013 | World Women's Go Championship | 2023 | Semifinalist |\n| Fujisawa Rina | Japan | 1998 | 2013 | World Women's Go Championship | 2024 | Semifinalist |\n| Fujisawa Rina | Japan | 1998 | 2013 | Huanglongshi Cup (Women's Team) | 2020 | Third place |\n| Fujisawa Rina | Japan | 1998 | 2013 | Huanglongshi Cup (Women's Team) | 2021 | Third place |\n| Fujisawa Rina | Japan | 1998 | 2013 | Huanglongshi Cup (Women's Team) | 2022 | Third place |\n| Fujisawa Rina | Japan | 1998 | 2013 | Huanglongshi Cup (Women's Team) | 2023 | Third place |\n| Fujisawa Rina | Japan | 1998 | 2013 | Huanglongshi Cup (Women's Team) | 2024 | Third place |\n| Fujisawa Rina | Japan | 1998 | 2013 | Asian Games (Women's Team) | 2022 (held 2023) | Bronze |\n| Wu Yiming | China | 2006 | 2020 | World Women's Go Championship | 2023 | Winner |\n| Wu Yiming | China | 2006 | 2020 | World Women's Go Championship | 2024 | Winner |\n| Wu Yiming | China | 2006 | 2020 | Huanglongshi Cup (Women's Team) | 2023 | Winner |\n| Wu Yiming | China | 2006 | 2020 | Huanglongshi Cup (Women's Team) | 2024 | Runner-up |\n| Wu Yiming | China | 2006 | 2020 | Asian Games (Women's Team) | 2022 (held 2023) | Silver |\n| Kim Eunji | South Korea | 2007 | 2020 | World Women's Go Championship | 2024 | Runner-up |\n| Kim Eunji | South Korea | 2007 | 2020 | Huanglongshi Cup (Women's Team) | 2024 | Winner |\n| Kim Eunji | South Korea | 2007 | 2020 | Asian Games (Women's Team) | 2022 (held 2023) | Gold |\n```",
+  "rank_score": 0.272,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "60435894"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2ff85c35"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "15696db1"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781018276.6253362,
+          1781018276.6553361
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6948
+}

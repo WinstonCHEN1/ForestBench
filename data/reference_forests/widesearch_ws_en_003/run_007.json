@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_en_003_run7",
+  "task_id": "widesearch_ws_en_003",
+  "run_idx": 7,
+  "system": "metagpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2988,
+  "final_answer": "```markdown\n| Date | Event Name | Level | Discipline | Result | Top 3 Players |\n|------|------------|-------|------------|--------|---------------|\n| 2019-01 | X Games – Aspen | Invitational | Women's Slopestyle | Bronze | Kelly Sildaru, Maggie Voisin, Eileen Gu |\n| 2019-01 | X Games – Aspen | Invitational | Women's Big Air | Bronze | Mathilde Gremaud, Elena Gaskell, Eileen Gu |\n| 2020-02 | Winter Youth Olympic Games – Lausanne | Youth Olympic | Women's Big Air | Gold | Eileen Gu, Ksenia Orlova, Jennie-Lee Burmansson |\n| 2020-02 | Winter Youth Olympic Games – Lausanne | Youth Olympic | Women's Slopestyle | Gold | Eileen Gu, Jennie-Lee Burmansson, Abi Harrigan |\n| 2020-03 | FIS Freestyle Ski World Cup – Calgary | World Cup | Women's Halfpipe | Gold | Eileen Gu, Rachael Karker, Cassie Sharpe |\n| 2021-01 | X Games – Aspen | Invitational | Women's SuperPipe | Gold | Eileen Gu, Cassie Sharpe, Rachael Karker |\n| 2021-01 | X Games – Aspen | Invitational | Women's Slopestyle | Gold | Eileen Gu, Megan Oldham, Tess Ledeux |\n| 2021-03 | FIS Freestyle Ski World Cup – Aspen | World Cup | Women's Halfpipe | Gold | Eileen Gu, Rachael Karker, Zoe Atkin |\n| 2021-03 | FIS Freestyle Ski World Cup – Aspen | World Cup | Women's Slopestyle | Gold | Eileen Gu, Mathilde Gremaud, Kelly Sildaru |\n| 2021-12 | FIS Freestyle Ski World Cup – Steamboat Springs | World Cup | Women's Big Air | Gold | Eileen Gu, Tess Ledeux, Mathilde Gremaud |\n| 2022-01 | X Games – Aspen | Invitational | Women's SuperPipe | Gold | Eileen Gu, Cassie Sharpe, Rachael Karker |\n| 2022-01 | X Games – Aspen | Invitational | Women's Big Air | Gold | Eileen Gu, Mathilde Gremaud, Megan Oldham |\n| 2022-02 | Winter Olympic Games – Beijing | Olympic | Women's Big Air | Gold | Eileen Gu, Tess Ledeux, Mathilde Gremaud |\n| 2022-02 | Winter Olympic Games – Beijing | Olympic | Women's Halfpipe | Gold | Eileen Gu, Cassie Sharpe, Rachael Karker |\n| 2022-02 | Winter Olympic Games – Beijing | Olympic | Women's Slopestyle | Silver | Mathilde Gremaud, Eileen Gu, Kelly Sildaru |\n| 2023-01 | X Games – Aspen | Invitational | Women's Halfpipe | Gold | Eileen Gu, Cassie Sharpe, Rachael Karker |\n| 2023-01 | X Games – Aspen | Invitational | Women's Slopestyle | Gold | Eileen Gu, Megan Oldham, Tess Ledeux |\n| 2023-02 | FIS Freestyle Ski World Championships – Bakuriani | World Championship | Women's Halfpipe | Gold | Eileen Gu, Rachael Karker, Zoe Atkin |\n| 2023-02 | FIS Freestyle Ski World Championships – Bakuriani | World Championship | Women's Slopestyle | Gold | Eileen Gu, Mathilde Gremaud, Kelly Sildaru |\n| 2025-01 | FIS Freestyle Ski World Cup – Calgary | World Cup | Women's Halfpipe | Gold | Eileen Gu, Rachael Karker, Cassie Sharpe |\n```",
+  "rank_score": 0.4469,
+  "nodes": [
+    {
+      "agent_id": "Human",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Analyst",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Planner",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Human",
+      "dst": "Analyst",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "66a482b4"
+    },
+    {
+      "src": "Analyst",
+      "dst": "Planner",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9455b8f8"
+    },
+    {
+      "src": "Planner",
+      "dst": "Solver",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0f2dd889"
+    },
+    {
+      "src": "Solver",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9808a516"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "Human",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8f059f86"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780998821.8435423,
+          1780998821.9235423
+        ],
+        "agents": [
+          "Analyst",
+          "Human",
+          "Planner",
+          "Reviewer",
+          "Solver"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6678
+}

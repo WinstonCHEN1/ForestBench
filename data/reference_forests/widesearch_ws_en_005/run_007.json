@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_en_005_run7",
+  "task_id": "widesearch_ws_en_005",
+  "run_idx": 7,
+  "system": "metagpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2294,
+  "final_answer": "```markdown\n| Country | University | Alliance | Minimum GPA Requirement |\n|---------|-----------|----------|------------------------|\n| USA | Harvard University | Ivy League | no minimum GPA specified |\n| USA | Yale University | Ivy League | no minimum GPA specified |\n| USA | Princeton University | Ivy League | no minimum GPA specified |\n| USA | Columbia University | Ivy League | 3.0 (on 4.0 scale) |\n| USA | Brown University | Ivy League | no minimum GPA specified |\n| USA | Dartmouth College | Ivy League | no minimum GPA specified |\n| USA | University of Pennsylvania | Ivy League | no minimum GPA specified |\n| USA | Cornell University | Ivy League | no minimum GPA specified |\n| Australia | Australian National University | Group of Eight | 5.0/7.0 (or equivalent) |\n| Australia | University of Sydney | Group of Eight | no minimum GPA specified |\n| Australia | University of Melbourne | Group of Eight | no minimum GPA specified |\n| Australia | University of Queensland | Group of Eight | no minimum GPA specified |\n| Australia | University of Adelaide | Group of Eight | no minimum GPA specified |\n| Australia | Monash University | Group of Eight | no minimum GPA specified |\n| Australia | UNSW Sydney | Group of Eight | no minimum GPA specified |\n| Australia | University of Western Australia | Group of Eight | no minimum GPA specified |\n```",
+  "rank_score": 0.4018,
+  "nodes": [
+    {
+      "agent_id": "Human",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Analyst",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Planner",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Human",
+      "dst": "Analyst",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "09e48bae"
+    },
+    {
+      "src": "Analyst",
+      "dst": "Planner",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5eb45d5f"
+    },
+    {
+      "src": "Planner",
+      "dst": "Solver",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9c673c79"
+    },
+    {
+      "src": "Solver",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9c673c79"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "Human",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7e66d7e4"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780999006.267968,
+          1780999006.3479679
+        ],
+        "agents": [
+          "Analyst",
+          "Human",
+          "Planner",
+          "Reviewer",
+          "Solver"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6849
+}

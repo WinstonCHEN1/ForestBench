@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_zh_074_run8",
+  "task_id": "widesearch_ws_zh_074",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 5390,
+  "final_answer": "张予曦 | 820 |\n| 5 | 二公 | 《身后》 | 尚雯婕、何洁、李霄云、刘忻 | 812 |\n| 5 | 二公 | 《神奇》 | 郑妮可、孙夏铃、郭书瑶、杨谨华、朱丹 | 805 |\n| 5 | 二公 | 《万物盛开法则》 | 刘忻、郭碧婷、苗苗、赵奕欢、李溪芮 | 798 |\n| 5 | 二公 | 《绝雾》 | 韩雪、王琳、范湉湉、周扬青、蔡诗芸 | 790 |\n| 5 | 三公 | 《Bang Bang》 | 戚薇、蔡文静、谢金燕、Mai、张予曦 | 840 |\n| 5 | 三公 | 《下雨天》 | 陈丽君、萨顶顶、柳岩、陈昊宇、张予曦 | 832 |\n| 5 | 三公 | 《过》 | 尚雯婕、何洁、李霄云、刘忻 | 825 |\n| 5 | 三公 | 《招牌动作》 | 郑妮可、孙夏铃、郭书瑶、杨谨华、朱丹 | 818 |\n| 5 | 三公 | 《拥抱一场》 | 刘忻、郭碧婷、苗苗、赵奕欢、李溪芮 | 810 |\n| 5 | 三公 | 《时间煮雨》 | 韩雪、王琳、范湉湉、周扬青、蔡诗芸 | 802 |\n| 5 | 四公 | 《精卫》 | 戚薇、蔡文静、谢金燕、Mai、张予",
+  "rank_score": 0.3364,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "af236358"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "88591b50"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7d383a53"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a8194aa1"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9041aba1"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b2f47e9b"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781047371.852577,
+          1781047371.912577
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.5,
+    "fan_in": 1.5,
+    "fan_out": 1.5,
+    "redundancy": 0.1428571428571429,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6704
+}

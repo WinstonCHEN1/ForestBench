@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_en_018_run5",
+  "task_id": "widesearch_ws_en_018",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 6284,
+  "final_answer": "```markdown\n| Fiscal Year | Federal Budget | Federal Spending | Federal Deficit | National Debt | Net Interest Cost |\n|-------------|----------------|------------------|-----------------|---------------|-------------------|\n| FY2015      | 3.25           | 3.69             | 0.44            | 18.15         | 0.40              |\n| FY2016      | 3.27           | 3.85             | 0.59            | 19.57         | 0.43              |\n| FY2017      | 3.32           | 3.98             | 0.67            | 20.24         | 0.46              |\n| FY2018      | 3.33           | 4.11             | 0.78            | 21.52         | 0.52              |\n| FY2019      | 3.46           | 4.45             | 0.98            | 22.72         | 0.58              |\n| FY2020      | 3.42           | 6.55             | 3.13            | 26.95         | 0.53              |\n| FY2021      | 4.05           | 6.82             | 2.77            | 29.62         | 0.56              |\n| FY2022      | 4.90           | 6.27             | 1.38            | 30.93         | 0.72              |\n| FY2023      | 4.44           | 6.13             | 1.70            | 33.17         | 0.88              |\n| FY2024      | 4.92           | 6.75             | 1.83            | 35.46         | 1.03              |\n```",
+  "rank_score": 2.1472,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "bc5f15fb"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2707ecd1"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "40a841cc"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e77a4d4a"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "564eec4e"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781002323.9190311,
+          1781002323.969031
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7474
+}

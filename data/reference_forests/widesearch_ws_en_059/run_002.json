@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_059_run2",
+  "task_id": "widesearch_ws_en_059",
+  "run_idx": 2,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2194,
+  "final_answer": "```markdown\n| Award Year | Laureate | Talk Title | Event City |\n|------------|----------|------------|------------|\n| 2005 | Bono | The good news on poverty (Yes, there's good news) | Monterey |\n| 2006 | Larry Brilliant | The story of smallpox eradication | Monterey |\n| 2007 | Bill Clinton | My wish: Rebuilding Rwanda | Monterey |\n| 2008 | Neil Turok | My wish: To unlock the genius of Africa | Monterey |\n| 2009 | Sylvia Earle | My wish: Protect our oceans | Long Beach |\n| 2010 | Jamie Oliver | Teach every child about food | Long Beach |\n| 2011 | JR | One year of turning the world inside out | Long Beach |\n| 2012 | The City 2.0 | The City 2.0 | Long Beach |\n| 2013 | Sugata Mitra | Build a School in the Cloud | Long Beach |\n| 2014 | Charmian Gooch | My wish: To launch a new era of openness in business | Vancouver |\n| 2015 | Dave Isay | Everyone around you has a story the world needs to hear | Vancouver |\n```",
+  "rank_score": 0.4931,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4509c2bb"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9473ff83"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5ef0d54b"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d0965d62"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781012379.518791,
+          1781012379.558791
+        ],
+        "agents": [
+          "Coordinator",
+          "User",
+          "Worker_A"
+        ],
+        "events": 3
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 3.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.3333333333333333,
+    "fan_in": 1.3333333333333333,
+    "fan_out": 1.3333333333333333,
+    "redundancy": 0.3071796769724492,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7563
+}

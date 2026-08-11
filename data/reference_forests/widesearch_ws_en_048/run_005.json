@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_en_048_run5",
+  "task_id": "widesearch_ws_en_048",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 6496,
+  "final_answer": "```markdown\n| City | FY 2024 Police Budget (USD bn) | Sworn Officers | 2023 Violent-Crime Rate | 2023 Homicides | 2024 Mayor | Party | Population (2020 Census) |\n|------|--------------------------------|----------------|-------------------------|----------------|------------|-------|--------------------------|\n| New York City | 5.5 | 33000 | 523 | 5 | Eric Adams | Democrat | 8804190 |\n| Los Angeles | 1.8 | 9000 | 634 | 7 | Karen Bass | Democrat | 3898747 |\n| Chicago | 1.9 | 11500 | 1012 | 23 | Brandon Johnson | Democrat | 2746388 |\n| Houston | 1.0 | 5200 | 1100 | 17 | John Whitmire | Democrat | 2304580 |\n| Phoenix | 0.7 | 3100 | 700 | 11 | Kate Gallego | Democrat | 1608139 |\n| Philadelphia | 0.9 | 6300 | 1200 | 23 | Cherelle Parker | Democrat | 1603797 |\n| San Antonio | 0.5 | 2500 | 712 | 12 | Ron Nirenberg | Independent | 1434625 |\n| San Diego | 0.6 | 2000 | 543 | 5 | Todd Gloria | Democrat | 1386932 |\n| Dallas | 0.6 | 3200 | 1089 | 19 | Eric Johnson | Republican | 1304379 |\n| San Jose | 0.4 | 1100 | 487 | 5 | Matt Mahan | Democrat | 1013240 |\n```",
+  "rank_score": 2.0801,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0b116eb2"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "aee0e040"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d9e1eb08"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "93f2e9db"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "96e0f702"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781009218.7239869,
+          1781009218.7739868
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.5619
+}

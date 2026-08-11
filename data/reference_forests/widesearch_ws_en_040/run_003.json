@@ -1,0 +1,183 @@
+{
+  "graph_id": "widesearch_ws_en_040_run3",
+  "task_id": "widesearch_ws_en_040",
+  "run_idx": 3,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 5296,
+  "final_answer": "```markdown\n| Year | Rank | App | Downloads(million) | Category | Parent Company | Country |\n|------|------|-----|-------------------|----------|----------------|---------|\n| 2020 | 1 | TikTok | 850 | Social Media | ByteDance | China |\n| 2020 | 2 | WhatsApp | 600 | Messaging | Meta | USA |\n| 2020 | 3 | Facebook | 540 | Social Media | Meta | USA |\n| 2020 | 4 | Instagram | 500 | Social Media | Meta | USA |\n| 2020 | 5 | Zoom | 480 | Business | Zoom Video Communications | USA |\n| 2020 | 6 | Messenger | 400 | Messaging | Meta | USA |\n| 2020 | 7 | Snapchat | 350 | Social Media | Snap Inc. | USA |\n| 2020 | 8 | Telegram | 300 | Messaging | Telegram FZ-LLC | UAE |\n| 2020 | 9 | Netflix | 280 | Entertainment | Netflix Inc. | USA |\n| 2020 | 10 | Spotify | 250 | Music & Audio | Spotify Technology | Sweden |\n| 2021 | 1 | TikTok | 900 | Social Media | ByteDance | China |\n| 2021 | 2 | Instagram | 650 | Social Media | Meta | USA |\n| 2021 | 3 | Facebook | 600 | Social Media | Meta | USA |\n| 2021 | 4 | WhatsApp | 550 | Messaging | Meta | USA |\n| 2021 | 5 | Telegram | 450 | Messaging | Telegram FZ-LLC | UAE |\n| 2021 | 6 | Snapchat | 400 | Social Media | Snap Inc. | USA |\n| 2021 | 7 | Messenger | 380 | Messaging | Meta | USA |\n| 2021 | 8 | Zoom | 350 | Business | Zoom Video Communications | USA |\n| 2021 | 9 | Netflix | 300 | Entertainment | Netflix Inc. | USA |\n| 2021 | 10 | Spotify | 280 | Music & Audio | Spotify Technology | Sweden |\n| 2022 | 1 | TikTok | 950 | Social Media | ByteDance | China |\n| 2022 | 2 | Instagram | 700 | Social Media | Meta | USA |\n| 2022 | 3 | WhatsApp | 650 | Messaging | Meta | USA |\n| 2022 | 4 | Facebook | 600 | Social Media | Meta | USA |\n| 2022 | 5 | Telegram | 500 | Messaging | Telegram FZ-LLC | UAE |\n| 2022 | 6 | Snapchat | 450 | Social Media | Snap Inc. | USA |\n| 2022 | 7 | Messenger | 400 | Messaging | Meta | USA |\n| 2022 | 8 | Zoom | 350 | Business | Zoom Video Communications | USA |\n| 2022 | 9 | Netflix | 320 | Entertainment | Netflix Inc. | USA |\n| 2022 | 10 | Spotify | 300 | Music & Audio | Spotify Technology | Sweden |\n```",
+  "rank_score": 2.2202,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_A",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Workers",
+      "role": "unknown",
+      "msg_count": 0,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_B",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7fa0f9c3"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ce89fccb"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "816456b4"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "113bac9b"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6f0f7719"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a53aadc0"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9d37a1df"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "902ed987"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Worker_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "46827613"
+    },
+    {
+      "src": "Worker_C",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0bc5a1e1"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b0aab872"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7ef7b52b"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781007836.7224948,
+          1781007836.8324947
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_A",
+          "TeamLead_B",
+          "User",
+          "Worker_A",
+          "Worker_C"
+        ],
+        "events": 6
+      },
+      {
+        "time_window": [
+          1781007836.8324947,
+          1781007836.842495
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_B"
+        ],
+        "events": 2
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.7142857142857142,
+    "fan_in": 1.7142857142857142,
+    "fan_out": 1.7142857142857142,
+    "redundancy": 0.21177301800310777,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.674
+}

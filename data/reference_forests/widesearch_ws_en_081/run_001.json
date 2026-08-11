@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_081_run1",
+  "task_id": "widesearch_ws_en_081",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 8599,
+  "final_answer": "```markdown\n| 2024 Steam Best-Selling Games | Publisher | Award-Winning Games |\n|-------------------------------|-----------|---------------------|\n| Counter-Strike 2 | Valve | None |\n| Dota 2 | Valve | None |\n| PUBG: Battlegrounds | Krafton | None |\n| Apex Legends | Electronic Arts | It Takes Two (Best Action/Adventure 2021) |\n| Destiny 2 | Bungie | None |\n| Elden Ring | Bandai Namco Entertainment | Elden Ring (Best Action/Adventure 2022), Armored Core VI (Best Action 2023) |\n| Baldur's Gate 3 | Larian Studios | None |\n| Call of Duty: Modern Warfare III | Activision | Sekiro: Shadows Die Twice (Best Action/Adventure 2019) |\n| Grand Theft Auto V | Rockstar Games | None |\n| Tom Clancy's Rainbow Six Siege | Ubisoft | None |\n| War Thunder | Gaijin Entertainment | None |\n| Dead by Daylight | Behaviour Interactive | None |\n| Cyberpunk 2077 | CD Projekt | The Witcher 3: Wild Hunt (Best Action/Adventure 2015) |\n| Hogwarts Legacy | Warner Bros. Games | Middle-earth: Shadow of Mordor (Best Action/Adventure 2014) |\n| Starfield | Bethesda Softworks | Wolfenstein: The New Order (Best Action 2014), Doom (Best Action 2016) |\n```",
+  "rank_score": 0.144,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fccf279e"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "adf369b1"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "28c8bbbd"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "277efcfc"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781017465.5729654,
+          1781017465.6529653
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.5912
+}

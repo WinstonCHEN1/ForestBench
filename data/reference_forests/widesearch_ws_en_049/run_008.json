@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_en_049_run8",
+  "task_id": "widesearch_ws_en_049",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 4904,
+  "final_answer": "```markdown\n| Model Name | Price (USD, launch MSRPs) | Dimensions L/W/H (mm) | Wheelbase (mm) | Max Torque (N·m) | Front Suspension | Rear Suspension | Advanced-Driver-Assist Systems (ADAS²) | Intelligent Parking Assist |\n|------------|---------------------------|-----------------------|----------------|------------------|------------------|-----------------|----------------------------------------|----------------------------|\n| Ford F-150 (2015) | $26,540 | 5892/2029/1935 | 3683 | 508 | Double wishbone | Leaf spring | - | - |\n| Ford Mustang (2015) | $24,425 | 4784/1915/1381 | 2720 | 400 | MacPherson strut | Multi-link | - | - |\n| Ford Focus (2012) | $16,500 | 4358/1823/1484 | 2649 | 198 | MacPherson strut | Multi-link | - | - |\n| Ford Escape (2013) | $22,700 | 4524/1838/1689 | 2690 | 240 | MacPherson strut | Multi-link | - | - |\n| Ford Explorer (2011) | $28,170 | 5006/2004/1788 | 2860 | 343 | MacPherson strut | Multi-link | - | - |\n| Ford Edge (2011) | $27,320 | 4679/1930/1702 | 2824 | 250 | MacPherson strut | Multi-link | - | - |\n| Ford Taurus (2010) | $25,170 | 5154/1935/1542 | 2868 | 340 | MacPherson strut | Multi-link | - | - |\n| Ford Fusion (2010) | $19,270 | 4841/1834/1445 | 2728 | 184 | MacPherson strut | Multi-link | - | - |\n| Ford Fiesta (2011) | $13,200 | 4067/1722/1473 | 2489 | 112 | MacPherson strut | Torsion beam | - | - |\n| Ford Transit Connect (2010) | $21,475 | 4587/1796/2014 | 2911 | 145 | MacPherson strut | Leaf spring | - | - |\n| Ford C-Max (2013) | $24,170 | 4419/1824/1626 | 2649 | 173 | MacPherson strut | Multi-link | - | - |\n| Ford Bronco (2021) | $28,500 | 4412/1928/1826 | 2550 | 420 | Independent double wishbone | Solid axle | - | - |\n| Ford Maverick (2022) | $19,995 | 5072/1844/1745 | 3076 | 260 | MacPherson strut | Torsion beam | - | - |\n| Ford E-Transit (2022) | $43,295 | 5982/2074/2113 | 3500 | 430 | MacPherson strut | Leaf spring | - | - |\n| Ford F-150 Lightning (2022) | $39,974 | 5911/2032/2004 | 3696 | 1050 | Double wishbone | Independent rear suspension | - | - |\n| Ford Mustang Mach-E (2021) | $42,895 | 4713/1881/1624 | 2984 | 430 | MacPherson strut | Multi-link | - | - |\n| Ford Bronco Sport (2021) | $26,660 | 4387/2088/1814 | 2670 | 250 | MacPherson strut | Multi-link | - | - |\n```",
+  "rank_score": 0.4482,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 5,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5c4dc580"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5da039ad"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "acae53e9"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2c5377a9"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "35f4fc33"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "22e201f8"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ee6444a0"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3546a3c2"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781009505.1801271,
+          1781009505.260127
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6,
+    "fan_in": 1.6,
+    "fan_out": 1.6,
+    "redundancy": 0.006192010000093506,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6117
+}

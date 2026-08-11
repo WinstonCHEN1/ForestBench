@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_zh_089_run0",
+  "task_id": "widesearch_ws_zh_089",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1699,
+  "final_answer": "32 | N/A |\n| 北京理工大学 | 1940年 | 中华人民共和国工业和信息化部 | http://www.bit.edu.cn | 33 | N/A |\n| 华东师范大学 | 1924年 | 中华人民共和国教育部 | http://www.ecnu.edu.cn | 34 | N/A |\n| 东北大学 | 1923年 | 中华人民共和国教育部 | http://www.neu.edu.cn | 35 | N/A |\n| 中国海洋大学 | 1924年 | 中华人民共和国教育部 | http://www.ouc.edu.cn | 36 | N/A |\n| 西北农林科技大学 | 1934年 | 中华人民共和国教育部 | http://www.nwsuaf.edu.cn | 37 | N/A |\n| 中央民族大学 | 1941年 | 中华人民共和国国家民族事务委员会 | http://www.muc.edu.cn | 38 | N/A |\n| 国防科技大学 | 1953年 | 中国共产党中央军事委员会 | http://www.nudt.edu.cn | 39 | N/A |\n```",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781050546.4388924,
+          1781050546.4588923
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

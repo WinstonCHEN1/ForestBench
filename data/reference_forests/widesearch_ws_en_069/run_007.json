@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_en_069_run7",
+  "task_id": "widesearch_ws_en_069",
+  "run_idx": 7,
+  "system": "metagpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2710,
+  "final_answer": "```markdown\n| Year | Film | Director | Lifetime Gross in Domestic Box Office (USD Billion) | Genre |\n|------|------|----------|-----------------------------------------------------|-------|\n| 2020 | Bad Boys for Life | Adil El Arbi, Bilall Fallah | 0.206 | Action/Comedy |\n| 2020 | Sonic the Hedgehog | Jeff Fowler | 0.146 | Adventure/Comedy |\n| 2020 | Birds of Prey | Cathy Yan | 0.084 | Action/Comedy |\n| 2020 | The Invisible Man | Leigh Whannell | 0.064 | Horror/Thriller |\n| 2020 | The Call of the Wild | Chris Sanders | 0.062 | Adventure/Drama |\n| 2021 | Spider-Man: No Way Home | Jon Watts | 0.804 | Action/Adventure |\n| 2021 | Shang-Chi and the Legend of the Ten Rings | Destin Daniel Cretton | 0.224 | Action/Adventure |\n| 2021 | Venom: Let There Be Carnage | Andy Serkis | 0.213 | Action/Sci-Fi |\n| 2021 | Black Widow | Cate Shortland | 0.183 | Action/Adventure |\n| 2021 | F9 | Justin Lin | 0.173 | Action/Crime |\n| 2022 | Top Gun: Maverick | Joseph Kosinski | 0.718 | Action/Drama |\n| 2022 | Avatar: The Way of Water | James Cameron | 0.684 | Sci-Fi/Adventure |\n| 2022 | Black Panther: Wakanda Forever | Ryan Coogler | 0.453 | Action/Adventure |\n| 2022 | Jurassic World Dominion | Colin Trevorrow | 0.376 | Action/Sci-Fi |\n| 2022 | Minions: The Rise of Gru | Kyle Balda | 0.369 | Animation/Comedy |\n| 2023 | Barbie | Greta Gerwig | 0.636 | Comedy/Fantasy |\n| 2023 | The Super Mario Bros. Movie | Aaron Horvath, Michael Jelenic | 0.574 | Animation/Adventure |\n| 2023 | Spider-Man: Across the Spider-Verse | Joaquim Dos Santos, Kemp Powers, Justin K. Thompson | 0.381 | Animation/Action |\n| 2023 | Guardians of the Galaxy Vol. 3 | James Gunn | 0.358 | Action/Sci-Fi |\n| 2023 | Oppenheimer | Christopher Nolan | 0.325 | Drama/History |\n| 2024 | Inside Out 2 | Kelsey Mann | 0.652 | Animation/Comedy |\n| 2024 | Deadpool & Wolverine | Shawn Levy | 0.636 | Action/Comedy |\n| 2024 | Despicable Me 4 | Chris Renaud | 0.361 | Animation/Comedy |\n| 2024 | Dune: Part Two | Denis Villeneuve | 0.282 | Sci-Fi/Adventure |\n| 2024 | Twisters | Lee Isaac Chung | 0.267 | Action/Disaster |\n```",
+  "rank_score": 0.4279,
+  "nodes": [
+    {
+      "agent_id": "Human",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Analyst",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Planner",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Human",
+      "dst": "Analyst",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "01f3b8ae"
+    },
+    {
+      "src": "Analyst",
+      "dst": "Planner",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "baaa34e3"
+    },
+    {
+      "src": "Planner",
+      "dst": "Solver",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a0a991f7"
+    },
+    {
+      "src": "Solver",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4a03110f"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "Human",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c87527fd"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781014888.9664953,
+          1781014889.0464952
+        ],
+        "agents": [
+          "Analyst",
+          "Human",
+          "Planner",
+          "Reviewer",
+          "Solver"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6967
+}

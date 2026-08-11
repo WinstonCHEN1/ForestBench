@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_zh_056_run8",
+  "task_id": "widesearch_ws_zh_056",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1771,
+  "final_answer": "```markdown\n| 学校名称 | 院士姓名 | 出生年份 | 获得奖项 |\n| :--- | :--- | :--- | :--- |\n| 北京大学 | 张恭庆 | 1936 | 华罗庚数学奖 |\n| 北京大学 | 姜伯驹 | 1937 | 华罗庚数学奖 |\n| 北京大学 | 田刚 | 1958 | 陈省身数学奖 |\n| 北京大学 | 鄂维南 | 1963 | NA |\n| 北京大学 | 张平文 | 1966 | 陈省身数学奖 |\n| 北京大学 | 陈松蹊 | 1961 | NA |\n| 复旦大学 | 李大潜 | 1937 | 华罗庚数学奖 |\n| 复旦大学 | 洪家兴 | 1942 | 华罗庚数学奖 |\n| 复旦大学 | 陈恕行 | 1941 | 陈省身数学奖 |\n| 复旦大学 | 李骏 | 1961 | 陈省身数学奖 |\n| 山东大学 | 彭实戈 | 1947 | 华罗庚数学奖 |\n| 山东大学 | 王小云 | 1966 | NA |\n```",
+  "rank_score": 2.4328,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 5,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9bada003"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e4e65fe2"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0ee42caf"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9a873f17"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "549f23fb"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b20ed01d"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7943b2d5"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9e04c8e8"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781041538.0219069,
+          1781041538.1019068
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6,
+    "fan_in": 1.6,
+    "fan_out": 1.6,
+    "redundancy": 0.006192010000093506,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.9088
+}

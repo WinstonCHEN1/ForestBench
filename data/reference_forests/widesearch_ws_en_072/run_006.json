@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_en_072_run6",
+  "task_id": "widesearch_ws_en_072",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 5698,
+  "final_answer": "```markdown\n| Year | President | Vice President | Party | Popular Vote Count | Electoral Vote Count |\n|------|-----------|----------------|-------|--------------------|----------------------|\n| 1789 | George Washington | John Adams | Independent | - | 69 |\n| 1792 | George Washington | John Adams | Independent | - | 132 |\n| 1796 | John Adams | Thomas Jefferson | Federalist | - | 71 |\n| 1800 | Thomas Jefferson | Aaron Burr | Democratic-Republican | - | 73 |\n| 1804 | Thomas Jefferson | George Clinton | Democratic-Republican | - | 162 |\n| 1808 | James Madison | George Clinton | Democratic-Republican | - | 122 |\n| 1812 | James Madison | Elbridge Gerry | Democratic-Republican | - | 128 |\n| 1816 | James Monroe | Daniel D. Tompkins | Democratic-Republican | - | 183 |\n| 1820 | James Monroe | Daniel D. Tompkins | Democratic-Republican | - | 231 |\n| 1824 | John Quincy Adams | John C. Calhoun | Democratic-Republican | 113,122 | 84 |\n| 1828 | Andrew Jackson | John C. Calhoun | Democratic | 642,553 | 178 |\n| 1832 | Andrew Jackson | Martin Van Buren | Democratic | 701,780 | 219 |\n| 1836 | Martin Van Buren | Richard M. Johnson | Democratic | 764,176 | 170 |\n| 1840 | William Henry Harrison | John Tyler | Whig | 1,275,390 | 234 |\n| 1844 | James K. Polk | George M. Dallas | Democratic | 1,339,494 | 170 |\n| 1848 | Zachary Taylor | Millard Fillmore | Whig | 1,361,393 | 163 |\n| 1852 | Franklin Pierce | William R. King | Democratic | 1,607,510 | 254 |\n| 1856 | James Buchanan | John C. Breckinridge | Democratic | 1,836,072 | 174 |\n| 1860 | Abraham Lincoln | Hannibal Hamlin | Republican | 1,865,908 | 180 |\n| 1864 | Abraham Lincoln | Andrew Johnson | Republican | 2,218,388 | 212 |\n| 1868 | Ulysses S. Grant | Schuyler Colfax | Republican | 3,013,650 | 214 |\n| 1872 | Ulysses S. Grant | Henry Wilson | Republican | 3,598,235 | 286 |\n| 1876 | Rutherford B. Hayes | William A. Wheeler | Republican | 4,034,311 | 185 |\n| 1880 | James A. Garfield | Chester A. Arthur | Republican | 4,446,158 | 214 |\n| 1884 | Grover Cleveland | Thomas A. Hendricks | Democratic | 4,874,621 | 219 |\n| 1888 | Benjamin Harrison | Levi P. Morton | Republican | 5,443,892 | 233 |\n| 1892 | Grover Cleveland | Adlai E. Stevenson I | Democratic | 5,553,898 | 277 |\n| 1896 | William McKinley | Garret Hobart | Republican | 7,111,607 | 271 |\n| 1900 | William McKinley | Theodore Roosevelt | Republican | 7,228,864 | 292 |\n| 1904 | Theodore Roosevelt | Charles W. Fairbanks | Republican | 7,630,457 | 336 |\n| 1908 | William Howard Taft | James S. Sherman | Republican | 7,678,395 | 321 |\n| 1912 | Woodrow Wilson | Thomas R. Marshall | Democratic | 6,296,284 | 435 |\n| 1916 | Woodrow Wilson | Thomas R. Marshall | Democratic | 9,126,868 | 277 |\n| 1920 | Warren G. Harding | Calvin Coolidge | Republican | 16,144,093 | 404 |\n| 1924 | Calvin Coolidge | Charles G. Dawes | Republican | 15,723,789 | 382 |\n| 1928 | Herbert Hoover | Charles Curtis | Republican | 21,427,123 | 444 |\n| 1932 | Franklin D. Roosevelt | John N. Garner | Democratic | 22,821,277 | 472 |\n| 1936 | Franklin D. Roosevelt | John N. Garner | Democratic | 27,747,636 | 523 |\n| 1940 | Franklin D. Roosevelt | Henry A. Wallace | Democratic | 27,313,945 | 449 |\n| 1944 | Franklin D. Roosevelt | Harry S. Truman | Democratic | 25,612,916 | 432 |\n| 1948 | Harry S. Truman | Alben W. Barkley | Democratic | 24,179,347 | 303 |\n| 1952 | Dwight D. Eisenhower | Richard Nixon | Republican | 34,075,529 | 442 |\n| 1956 | Dwight D. Eisenhower | Richard Nixon | Republican | 35,579,180 | 457 |\n| 1960 | John F. Kennedy | Lyndon B. Johnson | Democratic | 34,220,984 | 303 |\n| 1964 | Lyndon B.",
+  "rank_score": 0.3587,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_3",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7701d43b"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b932677b"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6e34c3bc"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "067b6d56"
+    },
+    {
+      "src": "AssistantAgent_3",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "55fd09d8"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "59ecfc63"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781017055.8038538,
+          1781017055.8638537
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "AssistantAgent_3",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 7
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8571428571428571,
+    "fan_in": 0.8571428571428571,
+    "fan_out": 0.8571428571428571,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8024
+}

@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_zh_067_run0",
+  "task_id": "widesearch_ws_zh_067",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1675,
+  "final_answer": "```json\n{\"unique_columns\": [\"区域\"], \"required\": [\"区域\", \"2022/01房价\", \"2022/02房价\", \"2022/03房价\", \"2022/04房价\", \"2022/05房价\", \"2022/06房价\", \"2022/07房价\", \"2022/08房价\", \"2022/09房价\", \"2022/10房价\", \"2022/11房价\", \"2022/12房价\", \"2023/01房价\", \"2023/02房价\", \"2023/03房价\", \"2023/04房价\", \"2023/05房价\", \"2023/06房价\", \"2023/07房价\", \"2023/08房价\", \"2023/09房价\", \"2023/10房价\", \"2023/11房价\", \"2023/12房价\", \"2024/01房价\", \"2024/02房价\", \"2024/03房价\", \"2024/04房价\", \"2024/05房价\", \"2024/06房价\", \"2024/07房价\", \"2024/08房价\", \"2024/09房价\", \"2024/10房价\", \"2024/11房价\", \"2024/12房价\", \"2025/01房价\", \"2025/02房价\", \"2025/03房价\", \"2025/04房价\", \"2025/05房价\"], \"eval_pipeline\": {\"2022/01房价\": {\"preprocess\": [\"extract_number\"], \"metric\": [\"number_near\"], \"criterion\": 0.05}, \"2022/02房价\": {\"preprocess\": [\"extract_number\"], \"metric\": [\"number_near\"], \"criterion\": 0.05}, \"2022/03房价\": {\"preprocess\": [\"extract_number\"], \"metric\": [\"number_near\"], \"criterion\": 0.05}, \"2022/04房价\": {\"preprocess\": [\"extract_number\"], \"metric\": [\"number_near\"], \"criterion\": 0.05}, \"2022/05房价\": {\"preprocess\": [\"extract_number\"], \"metric\": [\"number_near\"], \"criterion\": 0.05}, \"2022/06房价\": {\"preprocess\": [\"extract_number\"], \"metric\": [\"number_near\"], \"criterion\": 0.05}, \"2022/07房价\": {\"preprocess\": [\"extract_number\"], \"metric\": [\"number_near\"], \"criterion\": 0.05}, \"2022/08房价\": {\"preprocess\": [\"extract_number\"], \"metric\": [\"number_near\"], \"criterion\": 0.05}, \"2022/09房价\": {\"preprocess\": [\"extract_number\"], \"metric\": [\"number_near\"], \"criterion\": 0.05}, \"2022/10房价\": {\"preprocess\": [\"extract_number\"], \"metric\": [\"number_near\"], \"criterion\": 0.05}, \"2022/11房价\": {\"preprocess\": [\"extract_number\"], \"metric\": [\"number_near\"], \"criterion\": 0.05}, \"2022/12房价\": {\"preprocess\": [\"extract_number\"], \"metric\": [\"number_near\"], \"criterion\": 0.05}, \"2023/01房价\": {\"preprocess\": [\"extract_number\"], \"metric\": [\"number_near\"], \"criterion\": 0.05}, \"2023/02房价\": {\"preprocess\": [\"extract_number\"], \"metric\": [\"number_near\"], \"criterion\": 0.05}, \"2023/03房价\": {\"preprocess\": [\"extract_number\"], \"metric\": [\"number_near\"], \"criterion\": 0.05}, \"2023/04房价\": {\"preprocess\": [\"extract_number\"], \"metric\": [\"number_near\"], \"criterion\": 0.05}, \"2023/05房价\": {\"preprocess\": [\"extract_number\"], \"metric\": [\"number_near\"], \"criterion\": 0.05}, \"2023/06房价\": {\"preprocess\": [\"extract_number\"], \"metric\": [\"number_near\"], \"criterion\": 0.05}, \"2023/07房价\": {\"preprocess\": [\"extract_number\"], \"metric\": [\"number_near\"], \"criterion\": 0.05}, \"2023/08房价\": {\"preprocess\": [\"extract_number\"], \"metric\": [\"number_near\"], \"criterion\": 0.05}, \"2023/09房价\": {\"preprocess\": [\"extract_number\"], \"metric\": [\"number_near\"], \"criterion\": 0.05}, \"2023/10房价\": {\"preprocess\": [\"extract_number\"], \"metric\": [\"number_near\"], \"criterion\": 0.05}, \"2023/11房价\": {\"preprocess\": [\"extract_number\"], \"metric\": [\"number_near\"], \"criterion\": 0.05}, \"2023/12房价\": {\"preprocess\": [\"extract_number\"], \"metric\": [\"number_near\"], \"criterion\": 0.05}, \"2024/01房价\": {\"preprocess\": [\"extract_number\"], \"metric\": [\"number_near\"], \"criterion\": 0.05}, \"2024/02房价\": {\"preprocess\": [\"extract_number\"], \"metric\": [\"number_near\"], \"criterion\": 0.05}, \"2024/03房价\": {\"preprocess\": [\"extract_number\"], \"metric\": [\"number_near\"], \"criterion\": 0.05}, \"2024/04房价\": {\"preprocess\": [\"extract_number\"], \"metric\": [\"number_near\"], \"criterion\": 0.05}, \"2024/05房价\": {\"preprocess\": [\"extract_number\"], \"metric\": [\"number_near\"], \"criterion\": 0.05}, \"2024/06房价\": {\"preprocess\": [\"extract_number\"], \"metric\": [\"number_near\"], \"criterion\": 0.05}, \"2024/07房价\": {\"preprocess\": [\"extract_number\"], \"metric\": [\"number_near\"], \"criterion\": 0.05}, \"2024/08房价\": {\"preprocess\": [\"extract_number\"], \"metric\": [\"number_near\"], \"criterion\": 0.05}, \"2024/09房价\": {\"preprocess\": [\"extract_number\"], \"metric\": [\"number_near\"], \"criterion\": 0.05}, \"2024/10房价\": {\"preprocess\": [\"extract_number\"], \"metric\": [\"number_near\"], \"criterion\": 0.05}, \"2024/11房价\": {\"preprocess\": [\"extract_number\"], \"metric\": [\"number_near\"], \"criterion\": 0.05}, \"2024/12房价\": {\"preprocess\": [\"extract_number\"], \"metric\": [\"number_near\"], \"criterion\": 0.05}, \"2025/01房价\": {\"preprocess\": [\"extract_number\"], \"metric\": [\"number_near\"], \"criterion\": 0.05}, \"2025/02房价\": {\"preprocess\": [\"extract_number\"], \"metric\": [\"number_near\"], \"criterion\": 0.05}, \"2025/03房价\": {\"preprocess\": [\"extract_number\"], \"metric\": [\"number_near\"], \"criterion\": 0.05}, \"2025/04房价\": {\"preprocess\": [\"extract_number\"], \"metric\": [\"number_near\"], \"criterion\": 0.05}, \"2025/05房价\": {\"preprocess\": [\"extract_number\"], \"metric\": [\"number_near\"], \"criterion\": 0.05}}}\n```",
+  "rank_score": 2.2756,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 5,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781044163.6798775,
+          1781044163.7198775
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

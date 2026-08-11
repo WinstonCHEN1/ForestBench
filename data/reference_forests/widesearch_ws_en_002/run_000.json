@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_002_run0",
+  "task_id": "widesearch_ws_en_002",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1254,
+  "final_answer": "```markdown\n| Brand | Product | Category | Sub-category | Pack Size (Bottle) | ABV % |\n|-------|---------|----------|--------------|-------------------|-------|\n| Johnnie Walker | Red Label | Scotch Whisky | Blended | 700ml | 40% |\n| Johnnie Walker | Black Label | Scotch Whisky | Blended | 700ml | 40% |\n| Johnnie Walker | Double Black | Scotch Whisky | Blended | 700ml | 40% |\n| Johnnie Walker | Gold Label Reserve | Scotch Whisky | Blended | 700ml | 40% |\n| Johnnie Walker | Blue Label | Scotch Whisky | Blended | 700ml | 40% |\n| Chivas Regal | 12 Year | Scotch Whisky | Blended | 700ml | 40% |\n| Chivas Regal | 18 Year | Scotch Whisky | Blended | 700ml | 40% |\n| Chivas Regal | 25 Year | Scotch Whisky | Blended | 700ml | 40% |\n| Chivas Regal | XV | Scotch Whisky | Blended | 700ml | 40% |\n| Smirnoff | No. 21 Vodka | Vodka | Vodka | 700ml | 40% |\n| Grey Goose | Original | Vodka | Premium Vodka | 700ml | 40% |\n| Absolut Vodka | Original | Vodka | Vodka | 700ml | 40% |\n| Bacardi | Superior | Rum | White Rum | 700ml | 40% |\n| Bacardi | Gold | Rum | Gold Rum | 700ml | 40% |\n| Bacardi | Black | Rum | Dark Rum | 700ml | 40% |\n| Bacardi | Añejo Cuatro | Rum | Aged Rum | 700ml | 40% |\n| Bacardi | 8 Year | Rum | Aged Rum | 700ml | 40% |\n```",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780998013.2410772,
+          1780998013.2410772
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

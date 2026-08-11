@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_005_run1",
+  "task_id": "widesearch_ws_en_005",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 5179,
+  "final_answer": "```markdown\n| Country       | University                     | Alliance       | Minimum GPA Requirement       |\n|---------------|--------------------------------|----------------|-------------------------------|\n| US            | Harvard University             | Ivy League     | no minimum GPA specified      |\n| US            | Yale University                | Ivy League     | no minimum GPA specified      |\n| US            | Princeton University           | Ivy League     | no minimum GPA specified      |\n| US            | Columbia University            | Ivy League     | no minimum GPA specified      |\n| US            | University of Pennsylvania     | Ivy League     | no minimum GPA specified      |\n| US            | Brown University               | Ivy League     | no minimum GPA specified      |\n| US            | Dartmouth College              | Ivy League     | no minimum GPA specified      |\n| US            | Cornell University             | Ivy League     | no minimum GPA specified      |\n| Australia     | University of Melbourne        | Group of Eight | no minimum GPA specified      |\n| Australia     | Australian National University | Group of Eight | no minimum GPA specified      |\n| Australia     | University of Sydney           | Group of Eight | no minimum GPA specified      |\n| Australia     | University of Queensland       | Group of Eight | no minimum GPA specified      |\n| Australia     | University of Western Australia| Group of Eight | no minimum GPA specified      |\n| Australia     | University of Adelaide         | Group of Eight | no minimum GPA specified      |\n| Australia     | Monash University              | Group of Eight | no minimum GPA specified      |\n| Australia     | UNSW Sydney                    | Group of Eight | no minimum GPA specified      |\n```",
+  "rank_score": 0.263,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c96a1dce"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "282ffb81"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c048061d"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780998909.0603106,
+          1780998909.1203105
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6296
+}

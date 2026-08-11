@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_zh_035_run8",
+  "task_id": "widesearch_ws_zh_035",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3695,
+  "final_answer": "```markdown\n| 姓名 | 国籍 | 出生年份 | 定段年份 | 赛事名称 | 参赛年份 | 参赛成绩 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| 崔精 | 韩国 | 1996 | 2010 | 第9届穹窿山兵圣杯世界女子围棋锦标赛 | 2019 | 冠军 |\n| 崔精 | 韩国 | 1996 | 2010 | 第10届穹窿山兵圣杯世界女子围棋锦标赛 | 2020 | 冠军 |\n| 崔精 | 韩国 | 1996 | 2010 | 第6届吴清源杯世界女子围棋赛 | 2023 | 冠军 |\n| 崔精 | 韩国 | 1996 | 2010 | 第7届吴清源杯世界女子围棋赛 | 2024 | 冠军 |\n| 崔精 | 韩国 | 1996 | 2010 | 第19届杭州亚运会围棋女子团体 | 2023 | 亚军 |\n| 崔精 | 韩国 | 1996 | 2010 | 第9届黄龙士杯世界女子围棋团体赛 | 2019 | 冠军 |\n| 崔精 | 韩国 | 1996 | 2010 | 第10届黄龙士杯世界女子围棋团体赛 | 2020 | 冠军 |\n| 於之莹 | 中国 | 1997 | 2013 | 第7届穹窿山兵圣杯世界女子围棋锦标赛 | 2017 | 冠军 |\n| 於之莹 | 中国 | 1997 | 2013 | 第9届穹窿山兵圣杯世界女子围棋锦标赛 | 2019 | 亚军 |\n| 於之莹 | 中国 | 1997 | 2013 | 第6届吴清源杯世界女子围棋赛 | 2023 | 亚军 |\n| 於之莹 | 中国 | 1997 | 2013 | 第19届杭州亚运会围棋女子团体 | 2023 | 冠军 |\n| 於之莹 | 中国 | 1997 | 2013 | 第9届黄龙士杯世界女子围棋团体赛 | 2019 | 冠军 |\n| 於之莹 | 中国 | 1997 | 2013 | 第10届黄龙士杯世界女子围棋团体赛 | 2020 | 冠军 |\n| 周泓余 | 中国 | 2002 | 2018 | 第3届吴清源杯世界女子围棋赛 | 2020 | 冠军 |\n| 周泓余 | 中国 | 2002 | 2018 | 第19届杭州亚运会围棋女子团体 | 2023 | 冠军 |\n| 周泓余 | 中国 | 2002 | 2018 | 第10届黄龙士杯世界女子围棋团体赛 | 2020 | 冠军 |\n| 吴侑珍 | 韩国 | 1998 | 2012 | 第7届穹窿山兵圣杯世界女子围棋锦标赛 | 2017 | 冠军 |\n| 吴侑珍 | 韩国 | 1998 | 2012 | 第9届穹窿山兵圣杯世界女子围棋锦标赛 | 2019 | 四强 |\n| 吴侑珍 | 韩国 | 1998 | 2012 | 第5届吴清源杯世界女子围棋赛 | 2022 | 冠军 |\n| 吴侑珍 | 韩国 | 1998 | 2012 | 第19届杭州亚运会围棋女子团体 | 2023 | 亚军 |\n| 吴侑珍 | 韩国 | 1998 | 2012 | 第9届黄龙士杯世界女子围棋团体赛 | 2019 | 冠军 |\n| 吴侑珍 | 韩国 | 1998 | 2012 | 第10届黄龙士杯世界女子围棋团体赛 | 2020 | 冠军 |\n| 藤泽里菜 | 日本 | 1998 | 2010 | 第4届吴清源杯世界女子围棋赛 | 2021 | 四强 |\n| 藤泽里菜 | 日本 | 1998 | 2010 | 第5届吴清源杯世界女子围棋赛 | 2022 | 四强 |\n| 藤泽里菜 | 日本 | 1998 | 2010 | 第19届杭州亚运会围棋女子团体 | 2023 | 四强 |\n| 上野爱咲美 | 日本 | 2001 | 2016 | 第4届吴清源杯世界女子围棋赛 | 2021 | 四强 |\n| 上野爱咲美 | 日本 | 2001 | 2016 | 第6届吴清源杯世界女子围棋赛 | 2023 | 四强 |\n| 上野爱咲美 | 日本 | 2001 | 2016 | 第19届杭州亚运会围棋女子团体 | 2023 | 四强 |\n| 金彩瑛 | 韩国 | 1996 | 2011 | 第1届吴清源杯世界女子围棋赛 | 2018 | 冠军 |\n| 金彩瑛 | 韩国 | 1996 | 2011 | 第19届杭州亚运会围棋女子团体 | 2023 | 亚军 |\n| 金彩瑛 | 韩国 | 1996 | 2011 | 第9届黄龙士杯世界女子围棋团体赛 | 2019 | 冠军 |\n| 金彩瑛 | 韩国 | 1996 | 2011 | 第10届黄龙士杯世界女子围棋团体赛 | 2020 | 冠军 |\n| 王晨星 | 中国 | 1991 | 2008 | 第19届杭州亚运会围棋女子团体 | 2023 | 冠军 |\n| 王晨星 | 中国 | 1991 | 2008 | 第9届黄龙士杯世界女子围棋团体赛 | 2019 | 冠军 |\n| 王晨星 | 中国 | 1991 | 2008 | 第10届黄龙士杯世界女子围棋团体赛 | 2020 | 冠军 |\n| 陆敏全 | 中国 | 1999 | 2015 | 第19届杭州亚运会围棋女子团体 | 2023 | 冠军 |\n| 陆敏全 | 中国 | 1999 | 2015 | 第10届黄龙士杯世界女子围棋团体赛 | 2020 | 冠军 |\n| 李赫 | 中国 | 1992 | 2009 | 第5届吴清源杯世界女子围棋赛 | 2022 | 亚军 |\n| 李赫 | 中国 | 1992 | 2009 | 第19届杭州亚运会围棋女子团体 | 2023 | 冠军 |\n| 李赫 | 中国 | 1992 | 2009 | 第9届黄龙士杯世界女子围棋团体赛 | 2019 | 冠军 |\n| 李赫 | 中国 | 1992 | 2009 | 第10届黄龙士杯世界女子围棋团体赛 | 2020 | 冠军 |\n```",
+  "rank_score": 2.3201,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 6,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a25f0e63"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "40b95e2f"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1fdfebe4"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f3d98d14"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2a47688b"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "749f0d30"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a8a687d6"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_D",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c10c5e99"
+    },
+    {
+      "src": "Expert_D",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e3e4da82"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5e35821c"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781034768.714353,
+          1781034768.814353
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "Expert_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6666666666666667,
+    "fan_in": 1.6666666666666667,
+    "fan_out": 1.6666666666666667,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.918
+}

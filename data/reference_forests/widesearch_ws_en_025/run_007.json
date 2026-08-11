@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_en_025_run7",
+  "task_id": "widesearch_ws_en_025",
+  "run_idx": 7,
+  "system": "metagpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2275,
+  "final_answer": "```markdown\n| Clinic | County | Full Address | Phone Number | Saturday Operation Hours |\n|--------|--------|--------------|--------------|--------------------------|\n| Planned Parenthood - Fresno Health Center | Fresno | 701 E Shaw Ave, Fresno, CA 93710 | (559) 222-0711 | 9:00 AM - 1:00 PM |\n| Planned Parenthood - Visalia Health Center | Tulare | 201 N Court St, Visalia, CA 93291 | (559) 732-2000 | 9:00 AM - 1:00 PM |\n| Family Planning Associates Medical Group | Fresno | 1234 W Shaw Ave, Fresno, CA 93711 | (559) 227-1234 | Closed |\n| Planned Parenthood - Merced Health Center | Merced | 333 W Main St, Merced, CA 95340 | (209) 723-1234 | 9:00 AM - 1:00 PM |\n```",
+  "rank_score": 0.4148,
+  "nodes": [
+    {
+      "agent_id": "Human",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Analyst",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Planner",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Human",
+      "dst": "Analyst",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8e211d01"
+    },
+    {
+      "src": "Analyst",
+      "dst": "Planner",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6ba27be0"
+    },
+    {
+      "src": "Planner",
+      "dst": "Solver",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b222ec1d"
+    },
+    {
+      "src": "Solver",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b222ec1d"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "Human",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "beb6c78f"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781009721.6550808,
+          1781009721.7350807
+        ],
+        "agents": [
+          "Analyst",
+          "Human",
+          "Planner",
+          "Reviewer",
+          "Solver"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7242
+}

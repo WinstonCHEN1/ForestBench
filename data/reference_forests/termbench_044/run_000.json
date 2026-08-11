@@ -1,0 +1,45 @@
+{
+  "graph_id": "termbench_044_run0",
+  "task_id": "termbench_044",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1109,
+  "final_answer": "inal answer should be 'mcmc-sampling-stan' as specified. Let me start by checking the environment and available tools.\",\n  \"plan\": \"First, I'll check if R and required tools are available, then install RStan and dependencies, write the Stan model, and run the analysis.\",\n  \"commands\": [\n    {\n      \"keystrokes\": \"which R && R --version | head -3\\n\",\n      \"duration\": 0.1\n    },\n    {\n      \"keystrokes\": \"cat /app/data.csv | head -10\\n\",\n      \"duration\": 0.1\n    }\n  ],\n  \"task_complete\": false\n}",
+  "rank_score": 2.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780995891.838963,
+          1780995891.838963
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_en_087_run8",
+  "task_id": "widesearch_ws_en_087",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 6811,
+  "final_answer": "```markdown\n| Country | Capital City | Surface Area (km²) | Population Density (people/km² of land area) | Total Population (thousands) | Merchandise Trade (% of GDP) |\n|---------|--------------|--------------------|---------------------------------------------|-----------------------------|------------------------------|\n| Algeria | Algiers | 2,381,741 | 19 | 45,606 | 42.3 |\n| Angola | Luanda | 1,246,700 | 27 | 36,684 | 44.8 |\n| Benin | Porto-Novo | 112,622 | 117 | 13,713 | 33.2 |\n| Botswana | Gaborone | 581,730 | 4 | 2,675 | 72.1 |\n| Burkina Faso | Ouagadougou | 274,200 | 80 | 23,025 | 38.5 |\n| Burundi | Gitega | 27,830 | 435 | 13,238 | 21.4 |\n| Cabo Verde | Praia | 4,033 | 146 | 598 | 54.3 |\n| Cameroon | Yaoundé | 475,442 | 58 | 28,647 | 30.1 |\n| Central African Republic | Bangui | 622,984 | 8 | 5,742 | 25.6 |\n| Chad | N'Djamena | 1,284,000 | 13 | 18,278 | 35.2 |\n| Comoros | Moroni | 2,235 | 467 | 852 | 27.8 |\n| Congo, Dem. Rep. | Kinshasa | 2,344,858 | 44 | 102,263 | 41.5 |\n| Congo, Rep. | Brazzaville | 342,000 | 17 | 6,097 | 62.3 |\n| Côte d'Ivoire | Yamoussoukro | 322,463 | 87 | 28,873 | 33.9 |\n| Djibouti | Djibouti | 23,200 | 47 | 1,136 | 67.4 |\n| Egypt | Cairo | 1,002,450 | 112 | 112,716 | 27.8 |\n| Equatorial Guinea | Malabo | 28,051 | 50 | 1,715 | 51.2 |\n| Eritrea | Asmara | 117,600 | 35 | 3,748 | 29.5 |\n| Eswatini | Mbabane | 17,364 | 67 | 1,211 | 68.9 |\n| Ethiopia | Addis Ababa | 1,104,300 | 115 | 126,527 | 28.3 |\n| Gabon | Libreville | 267,668 | 9 | 2,436 | 44.6 |\n| Gambia | Banjul | 11,295 | 239 | 2,773 | 32.1 |\n| Ghana | Accra | 238,533 | 137 | 34,121 | 43.7 |\n| Guinea | Conakry | 245,857 | 57 | 14,190 | 38.4 |\n| Guinea-Bissau | Bissau | 36,125 | 77 | 2,151 | 29.8 |\n| Kenya | Nairobi | 580,367 | 94 | 55,101 | 31.5 |\n| Lesotho | Maseru | 30,355 | 71 | 2,331 | 67.2 |\n| Liberia | Monrovia | 111,369 | 53 | 5,418 | 30.6 |\n| Libya | Tripoli | 1,759,540 | 4 | 6,888 | 45.1 |\n| Madagascar | Antananarivo | 587,041 | 49 | 30,326 | 36.7 |\n| Malawi | Lilongwe | 118,484 | 203 | 20,931 | 28.4 |\n| Mali | Bamako | 1,240,192 | 18 | 23,293 | 32.5 |\n| Mauritania | Nouakchott | 1,030,700 | 5 | 4,863 | 41.2 |\n| Mauritius | Port Louis | 2,040 | 626 | 1,300 | 49.8 |\n| Morocco | Rabat | 446,550 | 83 | 37,840 | 44.1 |\n| Mozambique | Maputo | 786,380 | 40 | 33,897 | 39.6 |\n| Namibia | Windhoek | 824,292 | 3 | 2,604 | 58.3 |\n| Niger | Niamey | 1,267,000 | 20 | 27,203 | 27.9 |\n| Nigeria | Abuja | 923,768 | 246 | 223,804 | 22.5 |\n| Rwanda | Kigali | 26,338 | 525 | 14,095 | 28.7 |\n| São Tomé and Príncipe | São Tomé | 964 | 228 | 231 | 38.2 |\n| Senegal | Dakar | 196,722 | 87 | 17,763 | 35.4 |\n| Seychelles | Victoria | 455 | 214 | 108 | 68.1 |\n| Sierra Leone | Freetown | 72,300 | 107 | 8,791 | 31.9 |\n| Somalia | Mogadishu | 637,657 | 27 | 18,143 | 33.6 |\n| South Africa | Pretoria | 1,219,090 | 49 | 60,414 | 44.8 |\n| South Sudan | Juba | 619,745 | 18 | 11,277 | 29.2 |\n| Sudan | Khartoum | 1,886,068 | 25 | 48,109 | 26.4 |\n| Tanzania | Dodoma | 947,300 | 70 | 67,438 | 30.2 |\n| Togo | Lomé | 56,785 | 152 | 9,054 | 41.3 |\n| Tunisia | Tunis | 163,610 | 76 | 12,458 | 47.6 |\n| Uganda | Kampala | 241,038 | 229 | 48,656 | 25.1 |\n| Zambia | Lusaka | 752,612 | 25 | 20,570 | 40.8 |\n| Zimbabwe | Harare | 390,757 | 43 | 16,665 | 37.5 |\n```",
+  "rank_score": 0.3239,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 5,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "eb5cfbc0"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ecff98e0"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "09e0af85"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0eeb6295"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7635ee35"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a27fd5c1"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f506a59a"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "55a9cf3a"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781020055.4868436,
+          1781020055.5668435
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6,
+    "fan_in": 1.6,
+    "fan_out": 1.6,
+    "redundancy": 0.006192010000093506,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.4835
+}

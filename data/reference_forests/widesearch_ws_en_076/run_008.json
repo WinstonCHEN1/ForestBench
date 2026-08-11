@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_en_076_run8",
+  "task_id": "widesearch_ws_en_076",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 4980,
+  "final_answer": "```markdown\n| Year | Country | Global Ranking | Military Expenditure (Billion) | GDP (Trillion) | President/Prime Minister | Minister of Defense |\n|------|---------|----------------|-------------------------------|----------------|--------------------------|---------------------|\n| 2019 | United States | 1 | 732 | 21.4 | Donald Trump | Mark Esper |\n| 2019 | Russia | 4 | 65.1 | 1.7 | Vladimir Putin | Sergei Shoigu |\n| 2019 | Germany | 9 | 49.3 | 3.9 | Angela Merkel | Annegret Kramp-Karrenbauer |\n| 2019 | India | 3 | 71.1 | 2.8 | Narendra Modi | Rajnath Singh |\n| 2019 | Japan | 8 | 47.6 | 5.1 | Shinzo Abe | Takeshi Iwaya |\n| 2020 | United States | 1 | 778 | 21.0 | Donald Trump | Mark Esper |\n| 2020 | Russia | 4 | 61.7 | 1.5 | Vladimir Putin | Sergei Shoigu |\n| 2020 | Germany | 9 | 52.8 | 3.9 | Angela Merkel | Annegret Kramp-Karrenbauer |\n| 2020 | India | 3 | 72.9 | 2.7 | Narendra Modi | Rajnath Singh |\n| 2020 | Japan | 8 | 49.1 | 5.0 | Yoshihide Suga | Nobuo Kishi |\n| 2021 | United States | 1 | 801 | 23.3 | Joe Biden | Lloyd Austin |\n| 2021 | Russia | 5 | 65.9 | 1.8 | Vladimir Putin | Sergei Shoigu |\n| 2021 | Germany | 9 | 56.0 | 4.3 | Angela Merkel | Annegret Kramp-Karrenbauer |\n| 2021 | India | 3 | 76.6 | 3.2 | Narendra Modi | Rajnath Singh |\n| 2021 | Japan | 8 | 54.1 | 5.0 | Yoshihide Suga | Nobuo Kishi |\n| 2022 | United States | 1 | 877 | 25.7 | Joe Biden | Lloyd Austin |\n| 2022 | Russia | 3 | 86.4 | 2.2 | Vladimir Putin | Sergei Shoigu |\n| 2022 | Germany | 7 | 55.8 | 4.1 | Olaf Scholz | Christine Lambrecht |\n| 2022 | India | 4 | 81.4 | 3.5 | Narendra Modi | Rajnath Singh |\n| 2022 | Japan | 10 | 46.0 | 4.2 | Fumio Kishida | Yasukazu Hamada |\n| 2023 | United States | 1 | 916 | 27.4 | Joe Biden | Lloyd Austin |\n| 2023 | Russia | 3 | 109 | 2.0 | Vladimir Putin | Sergei Shoigu |\n| 2023 | Germany | 7 | 66.8 | 4.5 | Olaf Scholz | Boris Pistorius |\n| 2023 | India | 4 | 83.6 | 3.7 | Narendra Modi | Rajnath Singh |\n| 2023 | Japan | 10 | 50.2 | 4.2 | Fumio Kishida | Minoru Kihara |\n| 2024 | United States | 1 | 968 | 28.8 | Joe Biden | Lloyd Austin |\n| 2024 | Russia | 3 | 120 | 2.0 | Vladimir Putin | Andrey Belousov |\n| 2024 | Germany | 7 | 73.1 | 4.7 | Olaf Scholz | Boris Pistorius |\n| 2024 | India | 4 | 86.4 | 3.9 | Narendra Modi | Rajnath Singh |\n| 2024 | Japan | 10 | 53.0 | 4.2 | Fumio Kishida | Minoru Kihara |\n```",
+  "rank_score": 0.3969,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 5,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a68978df"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "640dc87a"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5ed9bfe4"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fc9b4341"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3d4e9a0a"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3d250dfd"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5ed9bfe4"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "563b9d45"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781018058.6619892,
+          1781018058.7419891
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6,
+    "fan_in": 1.6,
+    "fan_out": 1.6,
+    "redundancy": 0.006192010000093506,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.5185
+}

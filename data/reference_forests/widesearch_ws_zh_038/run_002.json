@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_zh_038_run2",
+  "task_id": "widesearch_ws_zh_038",
+  "run_idx": 2,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 5540,
+  "final_answer": " | 北京 | 2023年 |\n| 天津西青杨柳青古镇旅游度假区 | 天津 | 2023年 |\n| 河北石家庄西柏坡旅游度假区 | 河北 | 2023年 |\n| 山西大同云冈石窟旅游度假区 | 山西 | 2023年 |\n| 内蒙古阿拉善胡杨林旅游度假区 | 内蒙古 | 2023年 |\n| 辽宁锦州笔架山旅游度假区 | 辽宁 | 2023年 |\n| 吉林松原查干湖旅游度假区 | 吉林 | 2023年 |\n| 黑龙江大兴安岭漠河北极村旅游度假区 | 黑龙江 | 2023年 |\n| 江苏徐州云龙湖旅游度假区 | 江苏 | 2023年 |\n| 浙江舟山普陀山旅游度假区 | 浙江 | 2023年 |\n| 安徽宣城绩溪龙川旅游度假区 | 安徽 | 2023年 |\n| 福建宁德太姥山旅游度假区 | 福建 | 2023年 |\n| 江西赣州瑞金共和国摇篮旅游度假区 | 江西 | 2023年 |\n| 山东临沂沂蒙山旅游度假区 | 山东 | 2023年 |\n| 河南信阳鸡公山旅游度假区 | 河南 | 2023年 |\n| 湖北黄冈大别山旅游度假区 | 湖北 | 2023年 |\n| 湖南郴州东江湖旅游度假区 |",
+  "rank_score": 0.2877,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 6,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "68a388e4"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3d22fcea"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "85beefcb"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e76b40db"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_D",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0e705320"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "707abeef"
+    },
+    {
+      "src": "Worker_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "17b63698"
+    },
+    {
+      "src": "Worker_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0324fb77"
+    },
+    {
+      "src": "Worker_D",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4964bd62"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "83944fd1"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781035457.888802,
+          1781035457.988802
+        ],
+        "agents": [
+          "Coordinator",
+          "User",
+          "Worker_A",
+          "Worker_B",
+          "Worker_C",
+          "Worker_D"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6666666666666667,
+    "fan_in": 1.6666666666666667,
+    "fan_out": 1.6666666666666667,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8864
+}

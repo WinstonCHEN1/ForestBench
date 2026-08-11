@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_zh_098_run0",
+  "task_id": "widesearch_ws_zh_098",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1451,
+  "final_answer": "干预对抑郁症患者认知功能的影响 | 运动干预；抑郁症；认知功能；随机对照试验 | 施六，张七，孔八 |\n| 体育文化导刊 | 中国武术国际传播的文化适应策略 | 武术；国际传播；文化适应；策略 | 曹九，严十，华一 |\n| 中国体育科技 | 基于机器学习的运动损伤风险预测模型 | 机器学习；运动损伤；风险预测；模型构建 | 金二，魏三，陶四 |\n| 体育学研究 | 体育强国建设背景下竞技体育发展路径 | 体育强国；竞技体育；发展路径；治理体系 | 姜五，戚六，谢七 |\n| 沈阳体育学院学报 | 冰雪运动进校园的实施效果与优化建议 | 冰雪运动；校园推广；实施效果；优化 | 邹八，喻九，柏十 |\n| 山东体育学院学报 | 不同运动方式对大学生心理健康的影响 | 运动方式；心理健康；大学生；比较研究 | 水一，窦二，章三 |\n| 广州体育学院学报 | 粤港澳大湾区体育产业协同发展研究 | 粤港澳大湾区；体育产业；协同发展；政策协同 | 云四，苏五，潘六 |\n| 首都体育学院学报 | 体育教师专业发展核心素养的构建 | 体育教师；专业发展；核心素养；指标体系 | 葛七，范八，彭九 |\n```",
+  "rank_score": 0.2423,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 5,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781051604.102314,
+          1781051604.142314
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

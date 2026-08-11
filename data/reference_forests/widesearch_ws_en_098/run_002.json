@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_098_run2",
+  "task_id": "widesearch_ws_en_098",
+  "run_idx": 2,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2495,
+  "final_answer": "```markdown\n| Country | 2024 GDP growth (%) | 2023 GDP growth (%) | 2022 GDP growth (%) |\n|---------|---------------------|---------------------|---------------------|\n| Angola | NA | 0.9 | 3.0 |\n| Benin | NA | 6.4 | 6.3 |\n| Botswana | NA | 2.7 | 5.5 |\n| Burkina Faso | NA | 3.6 | 1.8 |\n| Burundi | NA | 2.7 | 1.8 |\n| Cabo Verde | NA | 5.1 | 17.7 |\n| Cameroon | NA | 3.6 | 3.6 |\n| Central African Republic | NA | 0.9 | 0.5 |\n| Chad | NA | 3.3 | 3.1 |\n| Comoros | NA | 2.9 | 2.6 |\n| Congo, Dem. Rep. | NA | 6.2 | 8.9 |\n| Congo, Rep. | NA | 2.0 | 1.5 |\n| Côte d'Ivoire | NA | 6.2 | 6.7 |\n| Djibouti | NA | 4.9 | 3.7 |\n| Equatorial Guinea | NA | -5.7 | 3.7 |\n| Eritrea | NA | 2.9 | 2.9 |\n| Eswatini | NA | 4.8 | 3.9 |\n| Ethiopia | NA | 7.1 | 6.4 |\n| Gabon | NA | 2.3 | 3.0 |\n| Gambia, The | NA | 5.6 | 4.9 |\n| Ghana | NA | 2.9 | 3.8 |\n| Guinea | NA | 5.7 | 4.7 |\n| Guinea-Bissau | NA | 4.5 | 3.5 |\n| Kenya | NA | 5.6 | 4.9 |\n| Lesotho | NA | 1.1 | 0.9 |\n| Liberia | NA | 4.5 | 4.8 |\n| Madagascar | NA | 4.0 | 4.3 |\n| Malawi | NA | 1.6 | 0.9 |\n| Mali | NA | 3.5 | 3.7 |\n| Mauritania | NA | 4.3 | 5.3 |\n| Mauritius | NA | 7.0 | 8.9 |\n| Mozambique | NA | 5.0 | 4.4 |\n| Namibia | NA | 3.6 | 4.6 |\n| Niger | NA | 2.4 | 11.9 |\n| Nigeria | NA | 2.9 | 3.3 |\n| Rwanda | NA | 6.9 | 8.2 |\n| São Tomé and Príncipe | NA | 1.9 | 0.1 |\n| Senegal | NA | 4.6 | 4.0 |\n| Seychelles | NA | 3.2 | 15.4 |\n| Sierra Leone | NA | 3.5 | 3.5 |\n| Somalia | NA | 2.8 | 2.4 |\n| South Africa | NA | 0.7 | 1.9 |\n| South Sudan | NA | -0.1 | -5.2 |\n| Sudan | NA | -12.0 | -1.9 |\n| Tanzania | NA | 5.1 | 4.7 |\n| Togo | NA | 5.4 | 5.8 |\n| Uganda | NA | 4.6 | 4.9 |\n| Zambia | NA | 5.8 | 4.9 |\n| Zimbabwe | NA | 5.3 | 6.5 |\n```",
+  "rank_score": 0.4526,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e66dbd25"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9a48c058"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "86cb6d51"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e6e2301b"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781022474.3428755,
+          1781022474.3828754
+        ],
+        "agents": [
+          "Coordinator",
+          "User",
+          "Worker_A"
+        ],
+        "events": 3
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 3.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.3333333333333333,
+    "fan_in": 1.3333333333333333,
+    "fan_out": 1.3333333333333333,
+    "redundancy": 0.3071796769724492,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8102
+}

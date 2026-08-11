@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_zh_004_run1",
+  "task_id": "widesearch_ws_zh_004",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 9426,
+  "final_answer": "```markdown\n| 年度 | 排名 | 姓名（中文） | 姓名（英文） | 财富值（亿美元） | 财富来源 |\n|------|------|--------------|--------------|------------------|----------|\n| 2019 | 1 | 杰夫·贝索斯 | Jeff Bezos | 1310 | 亚马逊 |\n| 2019 | 2 | 比尔·盖茨 | Bill Gates | 965 | 微软 |\n| 2019 | 3 | 沃伦·巴菲特 | Warren Buffett | 825 | 伯克希尔·哈撒韦 |\n| 2019 | 4 | 伯纳德·阿尔诺 | Bernard Arnault | 760 | 路威酩轩 |\n| 2019 | 5 | 卡洛斯·斯利姆 | Carlos Slim Helu | 640 | 美洲电信 |\n| 2019 | 6 | 阿曼西奥·奥特加 | Amancio Ortega | 627 | Inditex |\n| 2019 | 7 | 拉里·埃里森 | Larry Ellison | 625 | 甲骨文 |\n| 2019 | 8 | 马克·扎克伯格 | Mark Zuckerberg | 623 | 脸书 |\n| 2019 | 9 | 迈克尔·布隆伯格 | Michael Bloomberg | 555 | 彭博 |\n| 2019 | 10 | 拉里·佩奇 | Larry Page | 508 | 谷歌 |\n| 2020 | 1 | 杰夫·贝索斯 | Jeff Bezos | 1130 | 亚马逊 |\n| 2020 | 2 | 比尔·盖茨 | Bill Gates | 980 | 微软 |\n| 2020 | 3 | 伯纳德·阿尔诺 | Bernard Arnault | 760 | 路威酩轩 |\n| 2020 | 4 | 沃伦·巴菲特 | Warren Buffett | 675 | 伯克希尔·哈撒韦 |\n| 2020 | 5 | 拉里·埃里森 | Larry Ellison | 590 | 甲骨文 |\n| 2020 | 6 | 阿曼西奥·奥特加 | Amancio Ortega | 551 | Inditex |\n| 2020 | 7 | 马克·扎克伯格 | Mark Zuckerberg | 547 | 脸书 |\n| 2020 | 8 | 吉姆·沃尔顿 | Jim Walton | 546 | 沃尔玛 |\n| 2020 | 9 | 爱丽丝·沃尔顿 | Alice Walton | 544 | 沃尔玛 |\n| 2020 | 10 | 罗伯·沃尔顿 | Rob Walton | 541 | 沃尔玛 |\n| 2021 | 1 | 杰夫·贝索斯 | Jeff Bezos | 1770 | 亚马逊 |\n| 2021 | 2 | 埃隆·马斯克 | Elon Musk | 1510 | 特斯拉、SpaceX |\n| 2021 | 3 | 伯纳德·阿尔诺 | Bernard Arnault | 1500 | 路威酩轩 |\n| 2021 | 4 | 比尔·盖茨 | Bill Gates | 1240 | 微软 |\n| 2021 | 5 | 马克·扎克伯格 | Mark Zuckerberg | 970 | 脸书 |\n| 2021 | 6 | 沃伦·巴菲特 | Warren Buffett | 960 | 伯克希尔·哈撒韦 |\n| 2021 | 7 | 拉里·埃里森 | Larry Ellison | 930 | 甲骨文 |\n| 2021 | 8 | 拉里·佩奇 | Larry Page | 915 | 谷歌 |\n| 2021 | 9 | 谢尔盖·布林 | Sergey Brin | 890 | 谷歌 |\n| 2021 | 10 | 穆克什·安巴尼 | Mukesh Ambani | 845 | 信实工业 |\n| 2022 | 1 | 埃隆·马斯克 | Elon Musk | 2190 | 特斯拉、SpaceX |\n| 2022 | 2 | 杰夫·贝索斯 | Jeff Bezos | 1710 | 亚马逊 |\n| 2022 | 3 | 伯纳德·阿尔诺 | Bernard Arnault | 1580 | 路威酩轩 |\n| 2022 | 4 | 比尔·盖茨 | Bill Gates | 1290 | 微软 |\n| 2022 | 5 | 沃伦·巴菲特 | Warren Buffett | 1180 | 伯克希尔·哈撒韦 |\n| 2022 | 6 | 拉里·佩奇 | Larry Page | 1110 | 谷歌 |\n| 2022 | 7 | 谢尔盖·布林 | Sergey Brin | 1070 | 谷歌 |\n| 2022 | 8 | 拉里·埃里森 | Larry Ellison | 1060 | 甲骨文 |\n| 2022 | 9 | 史蒂夫·鲍尔默 | Steve Ballmer | 914 | 微软 |\n| 2022 | 10 | 穆克什·安巴尼 | Mukesh Ambani | 907 | 信实工业 |\n| 2023 | 1 | 伯纳德·阿尔诺 | Bernard Arnault | 2110 | 路威酩轩 |\n| 2023 | 2 | 埃隆·马斯克 | Elon Musk | 1800 | 特斯拉、SpaceX |\n| 2023 | 3 | 杰夫·贝索斯 | Jeff Bezos | 1140 | 亚马逊 |\n| 2023 | 4 | 拉里·埃里森 | Larry Ellison | 1070 | 甲骨文 |\n| 2023 | 5 | 沃伦·巴菲特 | Warren Buffett | 1060 | 伯克希尔·哈撒韦 |\n| 2023 | 6 | 比尔·盖茨 | Bill Gates | 1040 | 微软 |\n| 2023 | 7 | 迈克尔·布隆伯格 | Michael Bloomberg | 945 | 彭博 |\n| 2023 | 8 | 卡洛斯·斯利姆 | Carlos Slim Helu | 930 | 美洲电信 |\n| 2023 | 9 | 穆克什·安巴尼 | Mukesh Ambani | 834 | 信实工业 |\n| 2023 | 10 | 史蒂夫·鲍尔默 | Steve Ballmer | 807 | 微软 |\n| 2024 | 1 | 伯纳德·阿尔诺 | Bernard Arnault | 2330 | 路威酩轩 |\n| 2024 | 2 | 埃隆·马斯克 | Elon Musk | 1950 | 特斯拉、SpaceX |\n| 2024 | 3 | 杰夫·贝索斯 | Jeff Bezos | 1940 | 亚马逊 |\n| 2024 | 4 | 马克·扎克伯格 | Mark Zuckerberg | 1770 | 脸书 |\n| 2024 | 5 | 拉里·埃里森 | Larry Ellison | 1410 | 甲骨文 |\n| 2024 | 6 | 沃伦·巴菲特 | Warren Buffett | 1330 | 伯克希尔·哈撒韦 |\n| 2024 | 7 | 比尔·盖茨 | Bill Gates | 1280 | 微软 |\n| 2024 | 8 | 史蒂夫·鲍尔默 | Steve Ballmer | 1210 | 微软 |\n| 2024 | 9 | 穆克什·安巴尼 | Mukesh Ambani | 1160 | 信实工业 |\n| 2024 | 10 | 拉里·佩奇 | Larry Page | 1140 | 谷歌 |\n```",
+  "rank_score": 0.15,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f5112b38"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c12ca847"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "33b6fc49"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781024067.7260487,
+          1781024067.7860487
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7139
+}

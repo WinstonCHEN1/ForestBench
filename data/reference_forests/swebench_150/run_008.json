@@ -1,0 +1,110 @@
+{
+  "graph_id": "swebench_150_run8",
+  "task_id": "swebench_150",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2196,
+  "final_answer": "** The minimal code change is to add an early validation check in `django/core/validators.py` inside the `URLValidator.__call__()` method. The diff sketch:\n\n```diff\n--- a/django/core/validators.py\n+++ b/django/core/validators.py\n@@ -93,6 +93,9 @@ class URLValidator(RegexValidator):\n     def __call__(self, value):\n+        # Reject URLs containing control characters that may be stripped by\n+        # Python's URL parsing on Python 3.9+ (bpo-43882)\n+        if set(value) & {'\\n', '\\r', '\\t'}:\n+            raise ValidationError(self.message, code=self.code)\n+\n         # Check first if the scheme is valid\n         scheme = value.split('://')[0].lower()\n         if scheme not in self.schemes:\n```\n\nThis ensures that URLs with embedded newlines, carriage returns, or tabs are always rejected, regardless of Python version.",
+  "rank_score": 2.4179,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1c3872bd"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f72dd78b"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7bd15bd3"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b2e9b4b6"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e67ff9eb"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "395d9e49"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780981633.52125,
+          1780981633.58125
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.5,
+    "fan_in": 1.5,
+    "fan_out": 1.5,
+    "redundancy": 0.1428571428571429,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8534
+}

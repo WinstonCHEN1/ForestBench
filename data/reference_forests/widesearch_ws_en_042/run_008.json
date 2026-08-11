@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_en_042_run8",
+  "task_id": "widesearch_ws_en_042",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 4181,
+  "final_answer": "```markdown\n| Company | Quarter | GMV (USD bn) | Revenue (USD bn) | Net Profit (USD bn) |\n|---------|---------|--------------|------------------|---------------------|\n| Amazon  | Q1      | -            | 143.31           | 10.43               |\n| Amazon  | Q2      | -            | 147.98           | 13.49               |\n| Amazon  | Q3      | -            | 158.88           | 15.33               |\n| Amazon  | Q4      | -            | 187.79           | 20.04               |\n| eBay    | Q1      | 18.6         | 2.56             | 0.44                |\n| eBay    | Q2      | 18.4         | 2.57             | 0.23                |\n| eBay    | Q3      | 18.3         | 2.57             | 0.64                |\n| eBay    | Q4      | 19.3         | 2.60             | 0.65                |\n| Shopee (Sea) | Q1 | 23.6*        | 3.73             | 0.09                |\n| Shopee (Sea) | Q2 | 25.0*        | 3.82             | 0.23                |\n| Shopee (Sea) | Q3 | 26.5*        | 4.32             | 0.32                |\n| Shopee (Sea) | Q4 | 28.1*        | 4.91             | 0.46                |\n| Alibaba | Q1      | -            | 30.73            | 2.67                |\n| Alibaba | Q2      | -            | 33.42            | 3.89                |\n| Alibaba | Q3      | -            | 33.70            | 4.35                |\n| Alibaba | Q4      | -            | 38.02            | 4.89                |\n```",
+  "rank_score": 2.3589,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 6,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a2e55d72"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d28193c7"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "96d7a160"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2fef2ed2"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d0d1383e"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "24ec4876"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b2dd4546"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_D",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "721de159"
+    },
+    {
+      "src": "Expert_D",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c0b639e9"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1bce771c"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781008853.788053,
+          1781008853.888053
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "Expert_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6666666666666667,
+    "fan_in": 1.6666666666666667,
+    "fan_out": 1.6666666666666667,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7079
+}

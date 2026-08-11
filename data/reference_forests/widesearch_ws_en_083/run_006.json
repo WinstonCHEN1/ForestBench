@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_en_083_run6",
+  "task_id": "widesearch_ws_en_083",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2973,
+  "final_answer": "```markdown\n| League | Season | Champion Club | MVP Player | Club | Rating |\n|--------|--------|---------------|------------|------|--------|\n| Premier League | 2020–21 | Manchester City | Kevin De Bruyne | Manchester City | 7.72 |\n| Premier League | 2021–22 | Manchester City | Kevin De Bruyne | Manchester City | 7.72 |\n| Premier League | 2022–23 | Manchester City | Kevin De Bruyne | Manchester City | 7.71 |\n| Premier League | 2023–24 | Manchester City | Phil Foden | Manchester City | 7.73 |\n| Premier League | 2024–25 | Manchester City | Erling Haaland | Manchester City | 7.68 |\n| Bundesliga | 2020–21 | Bayern Munich | Robert Lewandowski | Bayern Munich | 7.82 |\n| Bundesliga | 2021–22 | Bayern Munich | Robert Lewandowski | Bayern Munich | 7.76 |\n| Bundesliga | 2022–23 | Bayern Munich | Jude Bellingham | Borussia Dortmund | 7.68 |\n| Bundesliga | 2023–24 | Bayer Leverkusen | Florian Wirtz | Bayer Leverkusen | 7.75 |\n| Bundesliga | 2024–25 | Bayer Leverkusen | Florian Wirtz | Bayer Leverkusen | 7.80 |\n| La Liga | 2020–21 | Atlético Madrid | Lionel Messi | Barcelona | 8.27 |\n| La Liga | 2021–22 | Real Madrid | Karim Benzema | Real Madrid | 7.68 |\n| La Liga | 2022–23 | Barcelona | Robert Lewandowski | Barcelona | 7.64 |\n| La Liga | 2023–24 | Real Madrid | Jude Bellingham | Real Madrid | 7.82 |\n| La Liga | 2024–25 | Barcelona | Robert Lewandowski | Barcelona | 7.70 |\n| Serie A | 2020–21 | Inter Milan | Romelu Lukaku | Inter Milan | 7.68 |\n| Serie A | 2021–22 | AC Milan | Rafael Leão | AC Milan | 7.42 |\n| Serie A | 2022–23 | Napoli | Khvicha Kvaratskhelia | Napoli | 7.55 |\n| Serie A | 2023–24 | Inter Milan | Lautaro Martínez | Inter Milan | 7.56 |\n| Serie A | 2024–25 | Inter Milan | Lautaro Martínez | Inter Milan | 7.58 |\n| Ligue 1 | 2020–21 | Lille | Kylian Mbappé | Paris Saint-Germain | 7.68 |\n| Ligue 1 | 2021–22 | Paris Saint-Germain | Kylian Mbappé | Paris Saint-Germain | 7.82 |\n| Ligue 1 | 2022–23 | Paris Saint-Germain | Lionel Messi | Paris Saint-Germain | 7.77 |\n| Ligue 1 | 2023–24 | Paris Saint-Germain | Kylian Mbappé | Paris Saint-Germain | 7.88 |\n| Ligue 1 | 2024–25 | Paris Saint-Germain | Ousmane Dembélé | Paris Saint-Germain | 7.72 |\n```",
+  "rank_score": 0.4004,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f662fe91"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "664c61c3"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b8092485"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4727c99a"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "28432327"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781019154.6038969,
+          1781019154.6538968
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.725
+}

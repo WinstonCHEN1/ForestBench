@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_zh_059_run1",
+  "task_id": "widesearch_ws_zh_059",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 10762,
+  "final_answer": "```markdown\n| 产品名称 | 首发年份 | 容量 | 容量对应售价（美元） | 核心新增技术/功能 |\n| :--- | :--- | :--- | :--- | :--- |\n| iPhone | 2007 | 4GB/8GB | 499$/599$ | 多点触控界面 |\n| iPhone 3G | 2008 | 8GB/16GB | 199$/299$ | 3G网络支持 |\n| iPhone 3GS | 2009 | 8GB/16GB/32GB | 199$/299$/399$ | 更快的处理器与视频录制 |\n| iPhone 4 | 2010 | 16GB/32GB | 199$/299$ | Retina显示屏 |\n| iPhone 4S | 2011 | 16GB/32GB/64GB | 199$/299$/399$ | Siri语音助手 |\n| iPhone 5 | 2012 | 16GB/32GB/64GB | 199$/299$/399$ | 4英寸屏幕与Lightning接口 |\n| iPhone 5s | 2013 | 16GB/32GB/64GB | 199$/299$/399$ | Touch ID指纹识别 |\n| iPhone 6 | 2014 | 16GB/64GB/128GB | 199$/299$/399$ | 4.7英寸大屏幕 |\n| iPhone 6 Plus | 2014 | 16GB/64GB/128GB | 299$/399$/499$ | 5.5英寸大屏幕与光学防抖 |\n| iPhone 6s | 2015 | 16GB/64GB/128GB | 199$/299$/399$ | 3D Touch压力触控 |\n| iPhone 6s Plus | 2015 | 16GB/64GB/128GB | 299$/399$/499$ | 3D Touch压力触控 |\n| iPhone 7 | 2016 | 32GB/128GB/256GB | 199$/299$/399$ | 取消3.5mm耳机孔，IP67防水 |\n| iPhone 7 Plus | 2016 | 32GB/128GB/256GB | 299$/399$/499$ | 双摄像头系统（广角+长焦） |\n| iPhone 8 | 2017 | 64GB/256GB | 199$/299$ | 玻璃后盖与无线充电 |\n| iPhone 8 Plus | 2017 | 64GB/256GB | 299$/399$ | 玻璃后盖与无线充电 |\n| iPhone X | 2017 | 64GB/256GB | 199$/299$ | 全面屏设计与Face ID |\n| iPhone Xs | 2018 | 64GB/256GB/512GB | 199$/299$/399$ | 7纳米A12仿生芯片 |\n| iPhone Xs Max | 2018 | 64GB/256GB/512GB | 299$/399$/499$ | 6.5英寸超视网膜显示屏 |\n| iPhone XR | 2018 | 64GB/128GB/256GB | 199$/299$/399$ | Liquid Retina LCD全面屏 |\n| iPhone 11 | 2019 | 64GB/128GB/256GB | 199$/299$/399$ | 超广角双摄系统 |\n| iPhone 11 Pro | 2019 | 64GB/256GB/512GB | 199$/299$/399$ | 三摄系统（广角+超广角+长焦） |\n| iPhone 11 Pro Max | 2019 | 64GB/256GB/512GB | 299$/399$/499$ | 三摄系统与最大电池 |\n| iPhone 12 | 2020 | 64GB/128GB/256GB | 199$/299$/399$ | 5G网络支持 |\n| iPhone 12 Pro | 2020 | 128GB/256GB/512GB | 199$/299$/399$ | 激光雷达扫描仪 |\n| iPhone 12 Pro Max | 2020 | 128GB/256GB/512GB | 299$/399$/499$ | 传感器位移式光学图像防抖 |\n| iPhone 13 | 2021 | 128GB/256GB/512GB | 199$/299$/399$ | 更小刘海与A15仿生芯片 |\n| iPhone 13 Pro | 2021 | 128GB/256GB/512GB/1TB | 199$/299$/399$/499$ | ProMotion 120Hz自适应刷新率 |\n| iPhone 13 Pro Max | 2021 | 128GB/256GB/512GB/1TB | 299$/399$/499$/599$ | ProMotion 120Hz自适应刷新率 |\n| iPhone 14 | 2022 | 128GB/256GB/512GB | 199$/299$/399$ | 车祸检测与卫星SOS紧急联络 |\n| iPhone 14 Plus | 2022 | 128GB/256GB/512GB | 199$/299$/399$ | 6.7英寸大屏基础款 |\n| iPhone 14 Pro | 2022 | 128GB/256GB/512GB/1TB | 199$/299$/399$/499$ | 灵动岛与全天候显示 |\n| iPhone 14 Pro Max | 2022 | 128GB/256GB/512GB/1TB | 299$/399$/499$/599$ | 灵动岛与全天候显示 |\n| iPhone 15 | 2023 | 128GB/256GB/512GB | 199$/299$/399$ | USB-C接口 |\n| iPhone 15 Plus | 2023 | 128GB/256GB/512GB | 199$/299$/399$ | USB-C接口 |\n| iPhone 15 Pro | 2023 | 128GB/256GB/512GB/1TB | 199$/299$/399$/499$ | 钛金属设计与A17 Pro芯片 |\n| iPhone 15 Pro Max | 2023 | 256GB/512GB/1TB | 299$/399$/499$ | 5倍光学变焦长焦镜头 |\n| iPhone 16 | 2024 | 128GB/256GB/512GB | 199$/299$/399$ | Apple Intelligence（AI功能） |\n| iPhone 16 Plus | 2024 | 128GB/256GB/512GB | 199$/299$/399$ | Apple Intelligence（AI功能） |\n| iPhone 16 Pro | 2024 | 128GB/256GB/512GB/1TB | 199$/299$/399$/499$ | Apple Intelligence（AI功能） |\n| iPhone 16 Pro Max | 2024 | 256GB/512GB/1TB | 299$/399$/499$ | Apple Intelligence（AI功能） |\n```",
+  "rank_score": 2.15,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ad38a424"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ed10f43b"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "dc7398ba"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781048458.9832344,
+          1781048459.0432343
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8544
+}

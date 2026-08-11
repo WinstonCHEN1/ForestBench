@@ -1,0 +1,183 @@
+{
+  "graph_id": "widesearch_ws_en_089_run3",
+  "task_id": "widesearch_ws_en_089",
+  "run_idx": 3,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 8120,
+  "final_answer": "```markdown\n| Product | Launch Year | Capacity | Launch Price (USD) | Core New Technologies/Features |\n|---|---|---|---|---|\n| iPhone | 2007 | 4GB/8GB | $499/$599 | Multi-touch display |\n| iPhone 3G | 2008 | 8GB/16GB | $199/$299 | 3G connectivity and App Store |\n| iPhone 3GS | 2009 | 8GB/16GB/32GB | $199/$299 | Voice Control and improved camera |\n| iPhone 4 | 2010 | 8GB/16GB/32GB | $199/$299 | Retina display |\n| iPhone 4S | 2011 | 8GB/16GB/32GB/64GB | $199/$299 | Siri voice assistant |\n| iPhone 5 | 2012 | 16GB/32GB/64GB | $199/$299 | 4-inch display and Lightning connector |\n| iPhone 5S | 2013 | 16GB/32GB/64GB | $199/$299 | Touch ID fingerprint sensor |\n| iPhone 6 | 2014 | 16GB/64GB/128GB | $199/$299 | 4.7-inch Retina HD display |\n| iPhone 6 Plus | 2014 | 16GB/64GB/128GB | $299/$399 | 5.5-inch display and optical image stabilization |\n| iPhone 6S | 2015 | 16GB/32GB/64GB/128GB | $199/$299 | 3D Touch |\n| iPhone 6S Plus | 2015 | 16GB/32GB/64GB/128GB | $299/$399 | 12MP camera and Live Photos |\n| iPhone 7 | 2016 | 32GB/128GB/256GB | $199/$299 | Water resistance and no headphone jack |\n| iPhone 7 Plus | 2016 | 32GB/128GB/256GB | $299/$399 | Dual-camera system with Portrait mode |\n| iPhone 8 | 2017 | 64GB/256GB | $699 | Wireless charging and True Tone display |\n| iPhone 8 Plus | 2017 | 64GB/256GB | $799 | Portrait Lighting |\n| iPhone X | 2017 | 64GB/256GB | $999 | Face ID and Super Retina OLED display |\n| iPhone XS | 2018 | 64GB/256GB/512GB | $999 | 7nm A12 Bionic chip |\n| iPhone XS Max | 2018 | 64GB/256GB/512GB | $1,099 | 6.5-inch Super Retina OLED display |\n| iPhone XR | 2018 | 64GB/128GB/256GB | $749 | Liquid Retina LCD display |\n| iPhone 11 | 2019 | 64GB/128GB/256GB | $699 | Dual-camera system with Ultra Wide lens |\n| iPhone 11 Pro | 2019 | 64GB/256GB/512GB | $999 | Triple-camera system with Night mode |\n| iPhone 11 Pro Max | 2019 | 64GB/256GB/512GB | $1,099 | Largest battery in an iPhone at launch |\n| iPhone 12 | 2020 | 64GB/128GB/256GB | $799 | 5G connectivity |\n| iPhone 12 mini | 2020 | 64GB/128GB/256GB | $699 | Compact 5.4-inch design |\n| iPhone 12 Pro | 2020 | 128GB/256GB/512GB | $999 | LiDAR scanner for AR |\n| iPhone 12 Pro Max | 2020 | 128GB/256GB/512GB | $1,099 | Sensor-shift optical image stabilization |\n| iPhone 13 | 2021 | 128GB/256GB/512GB | $799 | Cinematic mode for video |\n| iPhone 13 mini | 2021 | 128GB/256GB/512GB | $699 | Smaller notch and improved battery |\n| iPhone 13 Pro | 2021 | 128GB/256GB/512GB/1TB | $999 | ProMotion 120Hz display |\n| iPhone 13 Pro Max | 2021 | 128GB/256GB/512GB/1TB | $1,099 | Best battery life in iPhone history at launch |\n| iPhone 14 | 2022 | 128GB/256GB/512GB | $799 | Emergency SOS via satellite |\n| iPhone 14 Plus | 2022 | 128GB/256GB/512GB | $899 | 6.7-inch display in a standard model |\n| iPhone 14 Pro | 2022 | 128GB/256GB/512GB/1TB | $999 | Dynamic Island and Always-On display |\n| iPhone 14 Pro Max | 2022 | 128GB/256GB/512GB/1TB | $1,099 | 48MP main camera sensor |\n| iPhone 15 | 2023 | 128GB/256GB/512GB | $799 | USB-C port |\n| iPhone 15 Plus | 2023 | 128GB/256GB/512GB | $899 | 6.7-inch OLED display with Dynamic Island |\n| iPhone 15 Pro | 2023 | 128GB/256GB/512GB/1TB | $999 | Titanium frame and A17 Pro chip |\n| iPhone 15 Pro Max | 2023 | 256GB/512GB/1TB | $1,199 | 5x optical zoom telephoto camera |\n| iPhone 16 | 2024 | 128GB/256GB/512GB | $799 | A18 chip and Camera Control button |\n| iPhone 16 Plus | 2024 | 128GB/256GB/512GB | $899 | Larger battery with improved thermal design |\n| iPhone 16 Pro | 2024 | 128GB/256GB/512GB/1TB | $999 | 48MP Ultra Wide camera |\n| iPhone 16 Pro Max | 2024 | 256GB/512GB/1TB | $1,199 | Largest iPhone display at 6.9 inches |\n```",
+  "rank_score": 0.2809,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_A",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Workers",
+      "role": "unknown",
+      "msg_count": 0,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_B",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "475d1023"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b7dff328"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "73f01303"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "70be63b5"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "09e7f15a"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cd203dfd"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "012bd270"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ec85376a"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Worker_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ff129833"
+    },
+    {
+      "src": "Worker_C",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "dbef942e"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f26fac37"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "907c5cc4"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781023722.2125204,
+          1781023722.3225203
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_A",
+          "TeamLead_B",
+          "User",
+          "Worker_A",
+          "Worker_C"
+        ],
+        "events": 6
+      },
+      {
+        "time_window": [
+          1781023722.3225203,
+          1781023722.3325205
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_B"
+        ],
+        "events": 2
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.7142857142857142,
+    "fan_in": 1.7142857142857142,
+    "fan_out": 1.7142857142857142,
+    "redundancy": 0.21177301800310777,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6818
+}

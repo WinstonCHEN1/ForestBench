@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_en_061_run9",
+  "task_id": "widesearch_ws_en_061",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 10544,
+  "final_answer": "```markdown\n| Name | State/Territory | Office / Position | Party | Start Date | End Date | Accession Mode | Leaving Reason |\n|------|----------------|-------------------|-------|------------|----------|----------------|----------------|\n| Mike Baird | New South Wales | Premier | LIB | 2015-01-01 | 2017-01-23 | General election | Resignation |\n| Gladys Berejiklian | New South Wales | Premier | LIB | 2017-01-23 | 2021-10-05 | Party leadership change | Resignation |\n| Dominic Perrottet | New South Wales | Premier | LIB | 2021-10-05 | 2023-03-28 | Party leadership change | Election defeat |\n| Chris Minns | New South Wales | Premier | ALP | 2023-03-28 | incumbent | General election | - |\n| Daniel Andrews | Victoria | Premier | ALP | 2015-01-01 | 2023-09-27 | General election | Resignation |\n| Jacinta Allan | Victoria | Premier | ALP | 2023-09-27 | incumbent | Party leadership change | - |\n| Campbell Newman | Queensland | Premier | LNP | 2015-01-01 | 2015-02-14 | General election | Election defeat |\n| Annastacia Palaszczuk | Queensland | Premier | ALP | 2015-02-14 | 2023-12-15 | General election | Resignation |\n| Steven Miles | Queensland | Premier | ALP | 2023-12-15 | incumbent | Party leadership change | - |\n| Colin Barnett | Western Australia | Premier | LIB | 2015-01-01 | 2017-03-17 | General election | Election defeat |\n| Mark McGowan | Western Australia | Premier | ALP | 2017-03-17 | 2023-06-08 | General election | Resignation |\n| Roger Cook | Western Australia | Premier | ALP | 2023-06-08 | incumbent | Party leadership change | - |\n| Jay Weatherill | South Australia | Premier | ALP | 2015-01-01 | 2018-03-19 | General election | Election defeat |\n| Steven Marshall | South Australia | Premier | LIB | 2018-03-19 | 2022-03-21 | General election | Election defeat |\n| Peter Malinauskas | South Australia | Premier | ALP | 2022-03-21 | incumbent | General election | - |\n| Will Hodgman | Tasmania | Premier | LIB | 2015-01-01 | 2020-01-20 | General election | Resignation |\n| Peter Gutwein | Tasmania | Premier | LIB | 2020-01-20 | 2022-04-08 | Party leadership change | Resignation |\n| Jeremy Rockliff | Tasmania | Premier | LIB | 2022-04-08 | incumbent | Party leadership change | - |\n| Andrew Barr | Australian Capital Territory | Chief Minister | ALP | 2015-01-01 | incumbent | General election | - |\n| Adam Giles | Northern Territory | Chief Minister | CLP | 2015-01-01 | 2016-08-31 | General election | Party leadership change |\n| Michael Gunner | Northern Territory | Chief Minister | ALP | 2016-08-31 | 2022-05-13 | General election | Resignation |\n| Natasha Fyles | Northern Territory | Chief Minister | ALP | 2022-05-13 | 2023-12-21 | Party leadership change | Resignation |\n| Eva Lawler | Northern Territory | Chief Minister | ALP | 2023-12-21 | 2024-08-28 | Party leadership change | Election defeat |\n| Lia Finocchiaro | Northern Territory | Chief Minister | CLP | 2024-08-28 | incumbent | General election | - |\n```",
+  "rank_score": 2.1159,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "ScEnsemble",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e8af032e"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "708e12c1"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "708e12c1"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_2",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "708e12c1"
+    },
+    {
+      "src": "Programmer_0",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "393a8434"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "ScEnsemble",
+      "edge_type": "message",
+      "weight": 3.0,
+      "content_hash": "363d52e3"
+    },
+    {
+      "src": "Programmer_1",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "393a8434"
+    },
+    {
+      "src": "Programmer_2",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "393a8434"
+    },
+    {
+      "src": "ScEnsemble",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "792a1039"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781012985.6203032,
+          1781012985.720303
+        ],
+        "agents": [
+          "Custom",
+          "Programmer_0",
+          "Programmer_1",
+          "Programmer_2",
+          "Reviewer",
+          "ScEnsemble",
+          "User"
+        ],
+        "events": 7
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.2857142857142858,
+    "fan_in": 1.2857142857142858,
+    "fan_out": 1.2857142857142858,
+    "redundancy": 0.3789726808509334,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6011
+}

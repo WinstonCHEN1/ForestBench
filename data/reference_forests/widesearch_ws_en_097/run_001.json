@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_097_run1",
+  "task_id": "widesearch_ws_en_097",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 9163,
+  "final_answer": "```markdown\n| Movie Title | Director | Leading Actress | Year of Premiere | Distributor | Awards |\n|-------------|----------|-----------------|------------------|-------------|--------|\n| In the Mood for Love | Wong Kar-wai | Maggie Cheung | 2000 | Block 2 Pictures | Hong Kong Film Award for Best Actor |\n| Hero | Zhang Yimou | Zhang Ziyi | 2002 | Beijing New Picture Film Co. | Hong Kong Film Award for Best Supporting Actor |\n| Infernal Affairs | Andrew Lau, Alan Mak | - | 2002 | Media Asia Films | Hong Kong Film Award for Best Actor |\n| 2046 | Wong Kar-wai | Zhang Ziyi | 2004 | Block 2 Pictures | - |\n| Lust, Caution | Ang Lee | Tang Wei | 2007 | Focus Features | Golden Horse Award for Best Actor |\n| Red Cliff | John Woo | Zhao Wei | 2008 | China Film Group | - |\n| Red Cliff II | John Woo | Zhao Wei | 2009 | China Film Group | - |\n| The Grandmaster | Wong Kar-wai | Zhang Ziyi | 2013 | Block 2 Pictures | Hong Kong Film Award for Best Actor, Asian Film Award for Best Actor |\n| Shang-Chi and the Legend of the Ten Rings | Destin Daniel Cretton | Awkwafina | 2021 | Walt Disney Studios Motion Pictures | - |\n| Where the Wind Blows | Philip Yung | Karena Lam | 2023 | Media Asia Films | - |\n| Hidden Blade | Cheng Er | Zhou Xun | 2023 | Shanghai Film Group | - |\n```",
+  "rank_score": 0.144,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "98e9140b"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "627eba01"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "65e6eb41"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "dc5949d4"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781021861.2540634,
+          1781021861.3340633
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6299
+}

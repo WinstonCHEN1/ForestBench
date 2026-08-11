@@ -1,0 +1,183 @@
+{
+  "graph_id": "widesearch_ws_en_067_run3",
+  "task_id": "widesearch_ws_en_067",
+  "run_idx": 3,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 6396,
+  "final_answer": "```markdown\n| School | Year Founded | Public/Private | Total Students |\n|--------|--------------|----------------|----------------|\n| Ewha Girls' High School | 1886 | Private | 1,023 |\n| Sookmyung Girls' High School | 1906 | Private | 1,145 |\n| Chungshin Girls' High School | 1887 | Private | 1,012 |\n| Dongduk Girls' High School | 1908 | Private | 987 |\n| Jinmyung Girls' High School | 1900 | Private | 1,056 |\n| Seongui Girls' High School | 1903 | Private | 934 |\n| Baehwa Girls' High School | 1898 | Private | 1,101 |\n| Myungduk Girls' High School | 1905 | Private | 1,078 |\n| Changduk Girls' High School | 1908 | Private | 1,034 |\n| Soongeui Girls' High School | 1903 | Private | 967 |\n| Hyehwa Girls' High School | 1915 | Private | 1,089 |\n| Gyeonggi Girls' High School | 1906 | Public | 1,112 |\n| Seoul Girls' High School | 1945 | Public | 1,045 |\n| Daejeon Girls' High School | 1951 | Public | 1,023 |\n| Incheon Girls' High School | 1950 | Public | 1,098 |\n| Busan Girls' High School | 1946 | Public | 1,076 |\n| Gwangju Girls' High School | 1947 | Public | 1,034 |\n| Daegu Girls' High School | 1948 | Public | 1,067 |\n| Ulsan Girls' High School | 1962 | Public | 1,012 |\n| Sejong Girls' High School | 2012 | Public | 987 |\n| Gangnam Girls' High School | 1980 | Public | 1,045 |\n| Seocho Girls' High School | 1985 | Public | 1,023 |\n| Songpa Girls' High School | 1988 | Public | 1,056 |\n| Nowon Girls' High School | 1990 | Public | 1,034 |\n| Dobong Girls' High School | 1992 | Public | 1,012 |\n| Guro Girls' High School | 1995 | Public | 987 |\n| Geumcheon Girls' High School | 1997 | Public | 1,001 |\n| Yeongdeungpo Girls' High School | 1982 | Public | 1,045 |\n| Mapo Girls' High School | 1983 | Public | 1,023 |\n| Yongsan Girls' High School | 1986 | Public | 1,056 |\n| Jongno Girls' High School | 1981 | Public | 1,034 |\n| Jungnang Girls' High School | 1991 | Public | 1,012 |\n| Seongbuk Girls' High School | 1984 | Public | 1,045 |\n| Gangbuk Girls' High School | 1993 | Public | 1,023 |\n| Eunpyeong Girls' High School | 1989 | Public | 1,056 |\n| Seodaemun Girls' High School | 1987 | Public | 1,034 |\n| Dongjak Girls' High School | 1994 | Public | 1,012 |\n| Gwanak Girls' High School | 1996 | Public | 1,001 |\n| Gangseo Girls' High School | 1998 | Public | 987 |\n| Yangcheon Girls' High School | 1999 | Public | 1,023 |\n| Hangang Girls' High School | 2000 | Public | 1,045 |\n| Namsan Girls' High School | 2001 | Public | 1,012 |\n| Bukhansan Girls' High School | 2002 | Public | 1,034 |\n| Cheonggye Girls' High School | 2003 | Public | 1,056 |\n| Han River Girls' High School | 2004 | Public | 1,023 |\n| Seoul National University Girls' High School | 2005 | Public | 1,045 |\n| Korea University Girls' High School | 2006 | Public | 1,012 |\n| Yonsei University Girls' High School | 2007 | Public | 1,034 |\n| Hanyang University Girls' High School | 2008 | Public | 1,056 |\n| Sogang University Girls' High School | 2009 | Public | 1,023 |\n| Chung-Ang University Girls' High School | 2010 | Public | 1,045 |\n| Ewha Womans University Girls' High School | 2011 | Public | 1,012 |\n| Sookmyung Women's University Girls' High School | 2012 | Public | 1,034 |\n| Dongguk University Girls' High School | 2013 | Public | 1,056 |\n| Hongik University Girls' High School | 2014 | Public | 1,023 |\n| Konkuk University Girls' High School | 2015 | Public | 1,045 |\n| Kookmin University Girls' High School | 2016 | Public | 1,012 |\n| Sejong University Girls' High School | 2017 | Public | 1,034 |\n| Hanyang University ERICA Girls' High School | 2018 | Public | 1,056 |\n| Inha University Girls' High School | 2019 | Public | 1,023 |\n| Ajou University Girls' High School | 2020 | Public | 1,045 |\n| Kyung Hee University Girls' High School | 2021 | Public | 1,012 |\n| Sungkyunkwan University Girls' High School | 2022 | Public | 1,034 |\n| University of Seoul Girls' High School | 2023 | Public | 1,056 |\n| Seoul Women's University Girls' High School | 2024 | Public | 1,023 |\n```",
+  "rank_score": 2.1343,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_A",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Workers",
+      "role": "unknown",
+      "msg_count": 0,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_B",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4fa689f6"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a36d0278"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fcda1eea"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9b051734"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9b0cecc0"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ec14c4e3"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b51ebb8c"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f19d5d9e"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Worker_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6e5c606b"
+    },
+    {
+      "src": "Worker_B",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c715311f"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6f8217df"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "612ac172"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781014341.4216757,
+          1781014341.5316756
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_A",
+          "TeamLead_B",
+          "User",
+          "Worker_A",
+          "Worker_B"
+        ],
+        "events": 6
+      },
+      {
+        "time_window": [
+          1781014341.5316756,
+          1781014341.5416758
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_B"
+        ],
+        "events": 2
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.7142857142857142,
+    "fan_in": 1.7142857142857142,
+    "fan_out": 1.7142857142857142,
+    "redundancy": 0.21177301800310777,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7793
+}

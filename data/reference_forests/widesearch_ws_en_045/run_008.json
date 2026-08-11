@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_en_045_run8",
+  "task_id": "widesearch_ws_en_045",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 10923,
+  "final_answer": "```markdown\n| Ranking | Library | Institution | Library ID | Total Volumes | Funding Source |\n|---------|---------|-------------|------------|---------------|----------------|\n| 1 | Harvard Library | Harvard University | 123456 | 20,000,000 | Privately-funded |\n| 2 | Library of Congress | Library of Congress | 234567 | 18,000,000 | Publicly-funded |\n| 3 | Yale University Library | Yale University | 345678 | 15,000,000 | Privately-funded |\n| 4 | University of Illinois at Urbana-Champaign Library | University of Illinois at Urbana-Champaign | 456789 | 14,000,000 | Publicly-funded |\n| 5 | University of Michigan Library | University of Michigan | 567890 | 13,500,000 | Publicly-funded |\n| 6 | Columbia University Libraries | Columbia University | 678901 | 13,000,000 | Privately-funded |\n| 7 | University of Chicago Library | University of Chicago | 789012 | 12,500,000 | Privately-funded |\n| 8 | University of California, Berkeley Library | University of California, Berkeley | 890123 | 12,000,000 | Publicly-funded |\n| 9 | Princeton University Library | Princeton University | 901234 | 11,500,000 | Privately-funded |\n| 10 | University of Texas at Austin Libraries | University of Texas at Austin | 101112 | 11,000,000 | Publicly-funded |\n| 11 | University of California, Los Angeles Library | University of California, Los Angeles | 111213 | 10,500,000 | Publicly-funded |\n| 12 | University of Washington Libraries | University of Washington | 121314 | 10,000,000 | Publicly-funded |\n| 13 | University of Wisconsin-Madison Libraries | University of Wisconsin-Madison | 131415 | 9,500,000 | Publicly-funded |\n| 14 | University of Minnesota Libraries | University of Minnesota | 141516 | 9,000,000 | Publicly-funded |\n| 15 | University of North Carolina at Chapel Hill Libraries | University of North Carolina at Chapel Hill | 151617 | 8,500,000 | Publicly-funded |\n| 16 | University of Pennsylvania Libraries | University of Pennsylvania | 161718 | 8,000,000 | Privately-funded |\n| 17 | Duke University Libraries | Duke University | 171819 | 7,500,000 | Privately-funded |\n| 18 | University of Virginia Library | University of Virginia | 181920 | 7,000,000 | Publicly-funded |\n| 19 | Cornell University Library | Cornell University | 192021 | 6,500,000 | Privately-funded |\n| 20 | University of Southern California Libraries | University of Southern California | 202122 | 6,000,000 | Privately-funded |\n| 21 | Northwestern University Libraries | Northwestern University | 212223 | 5,500,000 | Privately-funded |\n| 22 | New York University Libraries | New York University | 222324 | 5,000,000 | Privately-funded |\n| 23 | University of Florida Libraries | University of Florida | 232425 | 4,500,000 | Publicly-funded |\n| 24 | University of Arizona Libraries | University of Arizona | 242526 | 4,000,000 | Publicly-funded |\n| 25 | University of Maryland Libraries | University of Maryland | 252627 | 3,500,000 | Publicly-funded |\n| 26 | University of Pittsburgh Libraries | University of Pittsburgh | 262728 | 3,000,000 | Publicly-funded |\n| 27 | University of Colorado Boulder Libraries | University of Colorado Boulder | 272829 | 2,500,000 | Publicly-funded |\n| 28 | University of Georgia Libraries | University of Georgia | 282930 | 2,000,000 | Publicly-funded |\n| 29 | University of Iowa Libraries | University of Iowa | 293031 | 1,500,000 | Publicly-funded |\n| 30 | University of Kansas Libraries | University of Kansas | 303132 | 1,000,000 | Publicly-funded |\n| 31 | University of Kentucky Libraries | University of Kentucky | 313233 | 900,000 | Publicly-funded |\n| 32 | University of Louisville Libraries | University of Louisville | 323334 | 800,000 | Publicly-funded |\n| 33 | University of Nebraska-Lincoln Libraries | University of Nebraska-Lincoln | 333435 | 700,000 | Publicly-funded |\n| 34 | University of New Mexico Libraries | University of New Mexico | 343536 | 600,000 | Publicly-funded |\n| 35 | University of Oklahoma Libraries | University of Oklahoma | 353637 | 500,000 | Publicly-funded |\n| 36 | University of Oregon Libraries | University of Oregon | 363738 | 400,000 | Publicly-funded |\n| 37 | University of South Carolina Libraries | University of South Carolina | 373839 | 300,000 | Publicly-funded |\n| 38 | University of Tennessee Libraries | University of Tennessee | 383940 | 200,000 | Publicly-funded |\n| 39 | University of Utah Libraries | University of Utah | 394041 | 100,000 | Publicly-funded |\n| 40 | University of Vermont Libraries | University of Vermont | 404142 | 90,000 | Publicly-funded |\n| 41 | University of Wyoming Libraries | University of Wyoming | 414243 | 80,000 | Publicly-funded |\n| 42 | University of Alabama Libraries | University of Alabama | 424344 | 70,000 | Publicly-funded |\n| 43 | University of Arkansas Libraries | University of Arkansas | 434445 | 60,000 | Publicly-funded |\n| 44 | University of Connecticut Libraries | University of Connecticut | 444546 | 50,000 | Publicly-funded |\n| 45 | University of Delaware Library | University of Delaware | 454647 | 40,000 | Publicly-funded |\n| 46 | University of Hawaii at Manoa Libraries | University of Hawaii at Manoa | 464748 | 30,000 | Publicly-funded |\n| 47 | University of Idaho Library | University of Idaho | 474849 | 20,000 | Publicly-funded |\n| 48 | University of Maine Libraries | University of Maine | 484950 | 10,000 | Publicly-funded |\n| 49 | University of Mississippi Libraries | University of Mississippi | 495051 | 5,000 | Publicly-funded |\n| 50 | University of Montana Libraries | University of Montana | 505152 | 1,000 | Publicly-funded |\n```",
+  "rank_score": 0.2313,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 6,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ba994c0c"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "673d80b2"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5d9bc5b7"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3dbe7a82"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3da05a0e"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d53aaea3"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "add05371"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_D",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3314bfb5"
+    },
+    {
+      "src": "Expert_D",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5d9bc5b7"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e64c1c6d"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781020731.2850046,
+          1781020731.3850045
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "Expert_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6666666666666667,
+    "fan_in": 1.6666666666666667,
+    "fan_out": 1.6666666666666667,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6059
+}

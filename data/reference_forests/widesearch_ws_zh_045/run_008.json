@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_zh_045_run8",
+  "task_id": "widesearch_ws_zh_045",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2910,
+  "final_answer": "<answer>```markdown\n| 娱乐公司 | 女团名 | 出道日期 | 专辑名 | 发行时间 | 包含歌曲 |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| SM Entertainment | aespa | 2020年11月17日 | Savage | 2021年10月5日 | Savage, I'll Make You Cry, YEPPI YEPPI, ICONIC, Lucid Dream |\n| SM Entertainment | aespa | 2020年11月17日 | Girls | 2022年7月8日 | Girls, Illusion, Lingo, Life's Too Short, ICU |\n| SM Entertainment | aespa | 2020年11月17日 | MY WORLD | 2023年5月8日 | Welcome To My World, Spicy, Salty & Sweet, Thirsty, I'm Unhappy, 'Til We Meet Again |\n| SM Entertainment | aespa | 2020年11月17日 | Drama | 2023年11月10日 | Drama, Trick or Trick, Don't Blink, Hot Air Balloon, YOLO, You |\n| SM Entertainment | aespa | 2020年11月17日 | Armageddon | 2024年5月27日 | Supernova, Armageddon, Set The Tone, Mine, Licorice, BAHAMA, Long Chat (#♥), Prologue, Live My Life, Melody |\n| YG Entertainment | BLACKPINK | 2016年8月8日 | SQUARE UP | 2018年6月15日 | DDU-DU DDU-DU, Forever Young, Really, See U Later |\n| YG Entertainment | BLACKPINK | 2016年8月8日 | KILL THIS LOVE | 2019年4月5日 | Kill This Love, Don't Know What To Do, Kick It, Hope Not, DDU-DU DDU-DU (Remix) |\n| YG Entertainment | BLACKPINK | 2016年8月8日 | THE ALBUM | 2020年10月2日 | How You Like That, Ice Cream, Pretty Savage, Bet You Wanna, Lovesick Girls, Crazy Over You, Love To Hate Me, You Never Know |\n| YG Entertainment | BLACKPINK | 2016年8月8日 | BORN PINK | 2022年9月16日 | Pink Venom, Shut Down, Typa Girl, Yeah Yeah Yeah, Hard to Love, The Happiest Girl, Tally, Ready For Love |\n| YG Entertainment | BABYMONSTER | 2024年4月1日 | BABYMONS7ER | 2024年4月1日 | MONSTERS, SHEESH, Like That, Stuck in the Middle, BATTER UP, Dream |\n```</answer>",
+  "rank_score": 2.464,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 5,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4346a4b6"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "838755da"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "33a87d7a"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b89e9ff0"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2bbb8f00"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e883db97"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "388cc217"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "388cc217"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781036925.0704925,
+          1781036925.1504924
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6,
+    "fan_in": 1.6,
+    "fan_out": 1.6,
+    "redundancy": 0.006192010000093506,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8535
+}

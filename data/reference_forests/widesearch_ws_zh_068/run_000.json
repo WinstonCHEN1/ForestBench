@@ -1,0 +1,65 @@
+{
+  "graph_id": "widesearch_ws_zh_068_run0",
+  "task_id": "widesearch_ws_zh_068",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1695,
+  "final_answer": "其他NA\n16. 2023-03-27: 准备金率调整（前10.0%，后9.75%），其他NA\n17. 2023-06-13: 7天逆回购调整（前2.00%，后1.90%），其他NA\n18. 2023-06-20: LPR调整（1年期3.65%->3.55%，5年期4.30%->4.20%），其他NA\n19. 2023-08-15: 7天逆回购调整（前1.90%，后1.80%），其他NA\n20. 2023-08-21: LPR调整（1年期3.55%->3.45%，5年期未变，所以5年期前后NA），其他NA\n21. 2023-09-15: 准备金率调整（前9.75%，后9.5%），其他NA\n22. 2024-02-05: 准备金率调整（前9.5%，后9.0%），其他NA\n23. 2024-02-20: LPR调整（1年期未变，3.45%->3.45%？实际未变所以NA；5年期4.20%->3.95%），其他NA\n24. 2024-07-22: 同时调整LPR和逆回购？实际上2024年7月22日：1年期LPR从3.45%降至3.35%，5年期从3.95%降至3.85%；同时7天逆回购从1.",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 28,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781043887.3241696,
+          1781043887.4341695
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781043887.4341695,
+          1781043887.5341697
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781043887.5341697,
+          1781043887.5941696
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 3,
+    "parallelism_factor": 0.3333333333333333
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 0.3333333333333333,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

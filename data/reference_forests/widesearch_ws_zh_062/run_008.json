@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_zh_062_run8",
+  "task_id": "widesearch_ws_zh_062",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 5988,
+  "final_answer": "```markdown\n| 场景名称 | 具体事项 | 实施方式 | 牵头部门 | 配合部门 | 完成时限 |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| 企业开办 | 企业设立登记 | 一网通办 | 市市场监管局 | 市公安局、市税务局、市人力社保局、市公积金中心 | 2022年底前 |\n| 企业开办 | 公章刻制备案 | 一网通办 | 市市场监管局 | 市公安局、市税务局、市人力社保局、市公积金中心 | 2022年底前 |\n| 企业开办 | 税务登记信息确认 | 一网通办 | 市市场监管局 | 市公安局、市税务局、市人力社保局、市公积金中心 | 2022年底前 |\n| 企业开办 | 社保登记 | 一网通办 | 市市场监管局 | 市公安局、市税务局、市人力社保局、市公积金中心 | 2022年底前 |\n| 企业开办 | 住房公积金企业缴存登记 | 一网通办 | 市市场监管局 | 市公安局、市税务局、市人力社保局、市公积金中心 | 2022年底前 |\n| 新生儿出生 | 出生医学证明签发 | 一次办 | 市卫生健康委 | 市公安局、市人力社保局、市医保局 | 2022年底前 |\n| 新生儿出生 | 预防接种证办理 | 一次办 | 市卫生健康委 | 市公安局、市人力社保局、市医保局 | 2022年底前 |\n| 新生儿出生 | 户口登记 | 一次办 | 市卫生健康委 | 市公安局、市人力社保局、市医保局 | 2022年底前 |\n| 新生儿出生 | 城乡居民基本医疗保险参保登记 | 一次办 | 市卫生健康委 | 市公安局、市人力社保局、市医保局 | 2022年底前 |\n| 新生儿出生 | 社保卡申领 | 一次办 | 市卫生健康委 | 市公安局、市人力社保局、市医保局 | 2022年底前 |\n| 灵活就业 | 就业登记 | 一网通办 | 市人力社保局 | 市医保局、市税务局、市公积金中心 | 2022年底前 |\n| 灵活就业 | 社保参保登记（养老、失业） | 一网通办 | 市人力社保局 | 市医保局、市税务局、市公积金中心 | 2022年底前 |\n| 灵活就业 | 医保参保登记 | 一网通办 | 市人力社保局 | 市医保局、市税务局、市公积金中心 | 2022年底前 |\n| 灵活就业 | 住房公积金缴存登记 | 一网通办 | 市人力社保局 | 市医保局、市税务局、市公积金中心",
+  "rank_score": 2.3435,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5ab307ba"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6be0bb61"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ada6e279"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "12675eb3"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "163df914"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "163df914"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781043104.3899355,
+          1781043104.4499354
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.5,
+    "fan_in": 1.5,
+    "fan_out": 1.5,
+    "redundancy": 0.1428571428571429,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8202
+}

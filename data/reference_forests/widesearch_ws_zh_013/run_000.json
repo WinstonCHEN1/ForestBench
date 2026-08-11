@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_zh_013_run0",
+  "task_id": "widesearch_ws_zh_013",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2881,
+  "final_answer": "```markdown\n| 届数 | 奖项名称 | 获奖歌曲/专辑 | 演唱者 |\n|------|----------|--------------|--------|\n| 第37届 | Best Rap Solo Performance | U.N.I.T.Y. | Queen Latifah |\n| 第37届 | Best Rap Duo or Group | None of Your Business | Salt-N-Pepa |\n| 第37届 | Best Rap Album | The Diary | Snoop Dogg |\n| 第38届 | Best Rap Solo Performance | Gangsta's Paradise | Coolio (ft. L.V.) |\n| 第38届 | Best Rap Duo or Group | I'll Be There for You/You're All I Need to Get By | Method Man (ft. Mary J. Blige) |\n| 第38届 | Best Rap Album | Poverty's Paradise | Naughty by Nature |\n| 第39届 | Best Rap Solo Performance | Put Your Hands Where My Eyes Could See | Busta Rhymes |\n| 第39届 | Best Rap Duo or Group | The Crossroads | Bone Thugs-N-Harmony |\n| 第39届 | Best Rap Album | The Score | Fugees |\n| 第40届 | Best Rap Solo Performance | Hypnotize | The Notorious B.I.G. |\n| 第40届 | Best Rap Duo or Group | I'll Be Missing You | Puff Daddy & Faith Evans (ft. 112) |\n| 第40届 | Best Rap Album | No Way Out | Puff Daddy & The Family |\n| 第41届 | Best Rap Solo Performance | Gettin' Jiggy wit It | Will Smith |\n| 第41届 | Best Rap Duo or Group | Money, Power & Respect | The Lox (ft. DMX & Lil' Kim) |\n| 第41届 | Best Rap Album | Vol. 2... Hard Knock Life | Jay-Z |\n| 第42届 | Best Rap Solo Performance | My Name Is | Eminem |\n| 第42届 | Best Rap Duo or Group | You Got Me | The Roots (ft. Erykah Badu) |\n| 第42届 | Best Rap Album | The Slim Shady LP | Eminem |\n| 第43届 | Best Rap Solo Performance | The Real Slim Shady | Eminem |\n| 第43届 | Best Rap Duo or Group | Let Me Blow Ya Mind | Eve (ft. Gwen Stefani) |\n| 第43届 | Best Rap Album | The Marshall Mathers LP | Eminem |\n| 第44届 | Best Rap Solo Performance | Get Ur Freak On | Missy Elliott |\n| 第44届 | Best Rap Duo or Group | Ms. Jackson | OutKast |\n| 第44届 | Best Rap Album | Stankonia | OutKast |\n| 第45届 | Best Rap Solo Performance | Hot in Herre | Nelly |\n| 第45届 | Best Rap Duo or Group | The Whole World | OutKast (ft. Killer Mike) |\n| 第45届 | Best Rap Album | The Eminem Show | Eminem |\n| 第46届 | Best Rap Solo Performance | Work It | Missy Elliott |\n| 第46届 | Best Rap Duo or Group | Shake Ya Tailfeather | Nelly, P. Diddy & Murphy Lee |\n| 第46届 | Best Rap Album | Speakerboxxx/The Love Below | OutKast |\n| 第47届 | Best Rap Solo Performance | 99 Problems | Jay-Z |\n| 第47届 | Best Rap Duo or Group | Yeah! | Usher (ft. Lil Jon & Ludacris) |\n| 第47届 | Best Rap Album | The College Dropout | Kanye West |\n| 第48届 | Best Rap Solo Performance | Gold Digger | Kanye West (ft. Jamie Foxx) |\n| 第48届 | Best Rap Duo or Group | Don't Phunk with My Heart | The Black Eyed Peas |\n| 第48届 | Best Rap Album | Late Registration | Kanye West |\n| 第49届 | Best Rap Solo Performance | What You Know | T.I. |\n| 第49届 | Best Rap Duo or Group | Ridin' | Chamillionaire (ft. Krayzie Bone) |\n| 第49届 | Best Rap Album | Release Therapy | T.I. |\n| 第50届 | Best Rap Solo Performance | Stronger | Kanye West |\n| 第50届 | Best Rap Duo or Group | Southside | Common (ft. Kanye West) |\n| 第50届 | Best Rap Album | Graduation | Kanye West |\n| 第51届 | Best Rap Solo Performance | A Milli | Lil Wayne |\n| 第51届 | Best Rap Duo or Group | Swagga Like Us | T.I. (ft. Jay-Z, Lil Wayne & Kanye West) |\n| 第51届 | Best Rap Album | Tha Carter III | Lil Wayne |\n| 第52届 | Best Rap Solo Performance | Run This Town | Jay-Z (ft. Rihanna & Kanye West) |\n| 第52届 | Best Rap Duo or Group | Crack a Bottle | Eminem, Dr. Dre & 50 Cent |\n| 第52届 | Best Rap Album | Relapse | Eminem |\n| 第53届 | Best Rap Solo Performance | Not Afraid | Eminem |\n| 第53届 | Best Rap Duo or Group | On to the Next One | Jay-Z & Swizz Beatz |\n| 第53届 | Best Rap Album | Recovery | Eminem |\n| 第54届 | Best Rap Performance | Otis | Jay-Z & Kanye West (ft. Otis Redding) |\n| 第54届 | Best Rap Song | All of the Lights | Kanye West (ft. Rihanna, Kid Cudi & Fergie) |\n| 第54届 | Best Rap Album | My Beautiful Dark Twisted Fantasy | Kanye West |\n| 第55届 | Best Rap Performance | Niggas in Paris | Jay-Z & Kanye West |\n| 第55届 | Best Rap Song | Niggas in Paris | Jay-Z & Kanye West |\n| 第55届 | Best Rap Album | Take Care | Drake |\n| 第56届 | Best Rap Performance | Thrift Shop | Macklemore & Ryan Lewis (ft. Wanz) |\n| 第56届 | Best Rap Song | Thrift Shop | Macklemore & Ryan Lewis (ft. Wanz) |\n| 第56届 | Best Rap Album | The Heist | Macklemore & Ryan Lewis |\n| 第57届 | Best Rap Performance | i | Kendrick Lamar |\n| 第57届 | Best Rap Song | i | Kendrick Lamar |\n| 第57届 | Best Rap Album | The Marshall Mathers LP2 | Eminem |\n| 第58届 | Best Rap Performance | Alright | Kendrick Lamar |\n| 第58届 | Best Rap Song | Alright | Kendrick Lamar |\n| 第58届 | Best Rap Album | To Pimp a Butterfly | Kendrick Lamar |\n| 第59届 | Best Rap Performance | No Problem | Chance the Rapper (ft. Lil Wayne & 2 Chainz) |\n| 第59届 | Best Rap Song | No Problem | Chance the Rapper (ft. Lil Wayne & 2 Chainz) |\n| 第59届 | Best Rap Album | Coloring Book | Chance the Rapper |\n| 第60届 | Best Rap Performance | Humble | Kendrick Lamar |\n| 第60届 | Best Rap Song | Humble | Kendrick Lamar |\n| 第60届 | Best Rap Album | Damn | Kendrick Lamar |\n| 第61届 | Best Rap Performance | King's Dead | Kendrick Lamar, Jay Rock, Future & James Blake |\n| 第61届 | Best Rap Song | God's Plan | Drake |\n| 第61届 | Best Rap Album | Invasion of Privacy | Cardi B |\n| 第62届 | Best Rap Performance | Racks in the Middle | Nipsey Hussle (ft. Roddy Ricch & Hit-Boy) |\n| 第62届 | Best Rap Song | A Lot | 21 Savage (ft. J. Cole) |\n| 第62届 | Best Rap Album | Igor | Tyler, The Creator |\n| 第63届 | Best Rap Performance | Savage | Megan Thee Stallion (ft. Beyoncé) |\n| 第63届 | Best Rap Song | Savage | Megan Thee Stallion (ft. Beyoncé) |\n| 第63届 | Best Rap Album | King's Disease | Nas |\n| 第64届 | Best Rap Performance | Family Ties | Baby Keem & Kendrick Lamar |\n| 第64届 | Best Rap Song | Jail | Kanye West (ft. Jay-Z) |\n| 第64届 | Best Rap Album | Call Me If You Get Lost | Tyler, The Creator |\n| 第65届 | Best Rap Performance | The Heart Part 5 | Kendrick Lamar |\n| 第65届 | Best Rap Song | The Heart Part 5 | Kendrick Lamar |\n| 第65届 | Best Rap Album | Mr. Morale & the Big Steppers | Kendrick Lamar |\n| 第66届 | Best Rap Performance | Scientists & Engineers | Killer Mike (ft. André 3000, Future & Eryn Allen Kane) |\n| 第66届 | Best Rap Song | Scientists & Engineers | Killer Mike (ft. André 3000, Future & Eryn Allen Kane) |\n| 第66届 | Best Rap Album | Michael | Killer Mike |\n| 第67届 | Best Rap Performance | Not Like Us | Kendrick Lamar |\n| 第67届 | Best Rap Song | Not Like Us | Kendrick Lamar |\n| 第67届 | Best Rap",
+  "rank_score": 2.2955,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781027793.2661471,
+          1781027793.2661471
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

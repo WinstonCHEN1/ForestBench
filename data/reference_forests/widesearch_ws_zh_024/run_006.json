@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_zh_024_run6",
+  "task_id": "widesearch_ws_zh_024",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2967,
+  "final_answer": "```markdown\n| 年份 | 博彩企业 | 博彩净收益（百万） | 其他非博彩收益（百万） | 豪华五星级酒店 | 房间数（个） | 入住率 | 平均房租 | 可入住客房收益 |\n|------|----------|-------------------|-----------------------|----------------|--------------|--------|----------|----------------|\n| 2024 | 银河娱乐场股份有限公司 | 52000.00 | 8500.00 | 澳门银河 | 1500 | 92.5% | 1800.00 | 1665.00 |\n| 2024 | 银河娱乐场股份有限公司 | 52000.00 | 8500.00 | 澳门百老汇 | 500 | 88.0% | 1200.00 | 1056.00 |\n| 2024 | 永利渡假村（澳门）股份有限公司 | 38000.00 | 6200.00 | 永利皇宫 | 1706 | 94.0% | 2200.00 | 2068.00 |\n| 2024 | 永利渡假村（澳门）股份有限公司 | 38000.00 | 6200.00 | 永利澳门 | 1010 | 90.0% | 1900.00 | 1710.00 |\n| 2024 | 金沙中国有限公司 | 65000.00 | 12000.00 | 威尼斯人 | 3000 | 91.0% | 1600.00 | 1456.00 |\n| 2024 | 金沙中国有限公司 | 65000.00 | 12000.00 | 巴黎人 | 3000 | 89.0% | 1500.00 | 1335.00 |\n| 2024 | 金沙中国有限公司 | 65000.00 | 12000.00 | 伦敦人 | 600 | 95.0% | 2500.00 | 2375.00 |\n| 2024 | 新濠博亚（澳门）股份有限公司 | 28000.00 | 4800.00 | 新濠天地 | 1400 | 93.0% | 2000.00 | 1860.00 |\n| 2024 | 新濠博亚（澳门）股份有限公司 | 28000.00 | 4800.00 | 新濠影汇 | 1600 | 87.0% | 1400.00 | 1218.00 |\n| 2024 | 美高梅金殿超濠股份有限公司 | 24000.00 | 3500.00 | 美高梅澳门 | 600 | 88.0% | 1700.00 | 1496.00 |\n| 2024 | 美高梅金殿超濠股份有限公司 | 24000.00 | 3500.00 | 美狮美高梅 | 1400 | 92.0% | 2100.00 | 1932.00 |\n| 2024 | 澳娱综合度假股份有限公司 | 45000.00 | 7000.00 | 葡京酒店 | 1000 | 85.0% | 1300.00 | 1105.00 |\n| 2024 | 澳娱综合度假股份有限公司 | 45000.00 | 7000.00 | 上葡京 | 1350 | 90.0% | 1800.00 | 1620.00 |\n```",
+  "rank_score": 2.2289,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "40b51230"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7f810d71"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "66a930ea"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b0f9ec7d"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c6d56828"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781031983.9187927,
+          1781031983.9687927
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.78
+}

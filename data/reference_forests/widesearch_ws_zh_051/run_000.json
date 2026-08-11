@@ -1,0 +1,75 @@
+{
+  "graph_id": "widesearch_ws_zh_051_run0",
+  "task_id": "widesearch_ws_zh_051",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1605,
+  "final_answer": "博士2：疯狂多元宇宙 | Doctor Strange in the Multiverse of Madness | 未上映 | - |\n| 雷神4：爱与雷霆 | Thor: Love and Thunder | 2022年9月8日 | 1.1亿 |\n| 黑豹2：瓦坎达万岁 | Black Panther: Wakanda Forever | 2023年2月7日 | 1.1亿 |\n| 蚁人与黄蜂女：量子狂潮 | Ant-Man and the Wasp: Quantumania | 2023年2月17日 | 2.7亿 |\n| 银河护卫队3 | Guardians of the Galaxy Vol. 3 | 2023年5月5日 | 6.0亿 |\n| 惊奇队长2 | The Marvels | 2023年11月10日 | 1.1亿 |\n| 死侍与金刚狼 | Deadpool & Wolverine | 2024年7月26日 | 4.3亿 |\n| 美国队长4：美丽新世界 | Captain America: Brave New World | 2025年2月14日 | 1.0亿 |\n```",
+  "rank_score": 0.2887,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 36,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781039963.3576715,
+          1781039963.4676714
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781039963.4676714,
+          1781039963.5676715
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781039963.5676715,
+          1781039963.6776714
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781039963.6776714,
+          1781039963.7076714
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 4,
+    "parallelism_factor": 0.25
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 0.25,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

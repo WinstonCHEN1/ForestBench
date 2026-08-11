@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_009_run0",
+  "task_id": "widesearch_ws_en_009",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1694,
+  "final_answer": "```markdown\n| Program Name | Length | Annual International Tuition Fees | IELTS Score Requirement | Compulsory Module Titles | Credits |\n|--------------|--------|-----------------------------------|------------------------|--------------------------|---------|\n| MA Media & Communications | 1 year | £18,500 | IELTS 6.5 with 6.0 in writing | Media, Culture and Society; Research Methods | 180 |\n| MA Digital Media | 1 year | £18,500 | IELTS 6.5 with 6.0 in writing | Digital Media: Theory and Practice; Research Methods | 180 |\n| MA Film & Screen Studies | 1 year | £18,500 | IELTS 6.5 with 6.0 in writing | Film and Screen Studies: Key Debates; Research Methods | 180 |\n| MA Journalism | 1 year | £20,500 | IELTS 7.0 with 6.5 in writing | Journalism: Theory and Practice; Research Methods | 180 |\n| MA Promotional Media | 1 year | £18,500 | IELTS 6.5 with 6.0 in writing | Promotional Media: Culture and Power; Research Methods | 180 |\n| MA Race, Media & Social Justice | 1 year | £18,500 | IELTS 6.5 with 6.0 in writing | Race, Media and Social Justice; Research Methods | 180 |\n| MA Television Journalism | 1 year | £20,500 | IELTS 7.0 with 6.5 in writing | Television Journalism: Production and Context; Research Methods | 180 |\n| MA Transnational Communications and Global Media | 1 year | £18,500 | IELTS 6.5 with 6.0 in writing | Transnational Media and Communication; Research Methods | 180 |\n```",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 9,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781000586.4401426,
+          1781000586.5201426
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

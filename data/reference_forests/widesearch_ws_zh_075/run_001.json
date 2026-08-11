@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_zh_075_run1",
+  "task_id": "widesearch_ws_zh_075",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2960,
+  "final_answer": "```markdown\n| 作品名称 | 开播时间 | 作品导演 | 作品集数 | 作品相关获奖记录 |\n| :--- | :--- | :--- | :--- | :--- |\n| 杀人者的购物中心 | 2024年1月17日 | 李权 | 8集 | 第60届百想艺术大赏 电视剧部门 最佳新人男演员（金圣喆，提名） |\n| 遗赠的秘密 | 2024年1月19日 | 金敏善 | 6集 | / |\n| 眼泪女王 | 2024年3月9日 | 张荣佑 | 16集 | 第60届百想艺术大赏 电视剧部门 大赏（作品）、最佳女主角（金智媛，提名）、最佳导演（提名）、最佳剧本（提名）、最佳男主角（金秀贤，提名）；第45届青龙系列大奖 电视剧部门 大赏（作品） |\n| 寄生兽：灰色部队 | 2024年4月5日 | 延尚昊 | 6集 | / |\n| The 8 Show | 2024年5月17日 | 韩在林 | 8集 | / |\n| 名校的阶梯 | 2024年6月7日 | 裴贤镇 | 8集 | / |\n| 政坛旋风 | 2024年6月28日 | 金容完 | 12集 | / |\n| 乌有之地 | 2024年8月9日 | 许明行 | 6集 | / |\n| 京城怪物 第二季 | 2024年9月27日 | 郑东允 | 7集 | / |\n| 地狱公使 第二季 | 2024年10月25日 | 延尚昊 | 6集 | / |\n| 浮游先生 | 2024年11月8日 | 洪智暎 | 10集 | / |\n| 一箱情缘 | 2024年11月29日 | 金奎泰 | 8集 | / |\n| 江南B-Side | 2024年11月6日 | 朴珍锡 | 8集 | / |\n| 鱿鱼游戏2 | 2024年12月26日 | 黄东赫 | 7集 | / |\n```",
+  "rank_score": 2.2511,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e052a3f2"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "db47461a"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "996c2548"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781045841.9746149,
+          1781045842.0346148
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8692
+}

@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_zh_051_run5",
+  "task_id": "widesearch_ws_zh_051",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 4555,
+  "final_answer": "```markdown\n| 中文名称 | 英文名称 | 中国上映时间 | 中国大陆票房（单位：人民币） |\n| --- | --- | --- | --- |\n| 钢铁侠 | Iron Man | 2008年4月30日 | 约9200万 |\n| 无敌浩克 | The Incredible Hulk | 2008年8月20日 | 约6000万 |\n| 钢铁侠2 | Iron Man 2 | 2010年5月7日 | 约1.76亿 |\n| 雷神 | Thor | 2011年5月8日 | 约9800万 |\n| 美国队长：复仇者先锋 | Captain America: The First Avenger | 2011年9月9日 | 约1.02亿 |\n| 复仇者联盟 | The Avengers | 2012年5月5日 | 约5.68亿 |\n| 钢铁侠3 | Iron Man 3 | 2013年5月1日 | 约7.55亿 |\n| 雷神2：黑暗世界 | Thor: The Dark World | 2013年11月8日 | 约3.44亿 |\n| 美国队长2：冬日战士 | Captain America: The Winter Soldier | 2014年4月4日 | 约7.21亿 |\n| 银河护卫队 | Guardians of the Galaxy | 2014年10月10日 | 约5.96亿 |\n| 复仇者联盟2：奥创纪元 | Avengers: Age of Ultron | 2015年5月12日 | 约14.64亿 |\n| 蚁人 | Ant-Man | 2015年10月16日 | 约6.72亿 |\n| 美国队长3：内战 | Captain America: Civil War | 2016年5月6日 | 约12.46亿 |\n| 奇异博士 | Doctor Strange | 2016年11月4日 | 约7.52亿 |\n| 银河护卫队2 | Guardians of the Galaxy Vol. 2 | 2017年5月5日 | 约6.86亿 |\n| 蜘蛛侠：英雄归来 | Spider-Man: Homecoming | 2017年9月8日 | 约7.74亿 |\n| 雷神3：诸神黄昏 | Thor: Ragnarok | 2017年11月3日 | 约7.43亿 |\n| 黑豹 | Black Panther | 2018年3月9日 | 约6.62亿 |\n| 复仇者联盟3：无限战争 | Avengers: Infinity War | 2018年5月11日 | 约23.90亿 |\n| 蚁人2：黄蜂女现身 | Ant-Man and the Wasp | 2018年8月24日 | 约8.31亿 |\n| 惊奇队长 | Captain Marvel | 2019年3月8日 | 约10.33亿 |\n| 复仇者联盟4：终局之战 | Avengers: Endgame | 2019年4月24日 | 约42.50亿 |\n| 蜘蛛侠：英雄远征 | Spider-Man: Far From Home | 2019年6月28日 | 约14.17亿 |\n| 黑寡妇 | Black Widow | 2021年7月9日 | 约3.28亿 |\n| 尚气与十环传奇 | Shang-Chi and the Legend of the Ten Rings | 2021年9月3日 | 约3.99亿 |\n| 永恒族 | Eternals | 2021年11月5日 | 约4.57亿 |\n| 蜘蛛侠：英雄无归 | Spider-Man: No Way Home | 未上映 | - |\n| 奇异博士2：疯狂多元宇宙 | Doctor Strange in the Multiverse of Madness | 2022年5月4日 | 约3.99亿 |\n| 雷神4：爱与雷霆 | Thor: Love and Thunder | 2022年7月8日 | 约4.26亿 |\n| 黑豹2：瓦坎达万岁 | Black Panther: Wakanda Forever | 2022年11月11日 | 约1.06亿 |\n| 蚁人与黄蜂女：量子狂潮 | Ant-Man and the Wasp: Quantumania | 2023年2月17日 | 约2.72亿 |\n| 银河护卫队3 | Guardians of the Galaxy Vol. 3 | 2023年5月5日 | 约5.53亿 |\n| 惊奇队长2 | The Marvels | 2023年11月10日 | 约1.10亿 |\n| 死侍与金刚狼 | Deadpool & Wolverine | 2024年7月26日 | 约4.30亿 |\n| 美国队长4：美丽新世界 | Captain America: Brave New World | 2025年2月14日 | 约1.05亿 |\n```",
+  "rank_score": 2.3174,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "19a58513"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2a9e925d"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "dc17ba72"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "13498202"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781040075.79531,
+          1781040075.83531
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6801
+}

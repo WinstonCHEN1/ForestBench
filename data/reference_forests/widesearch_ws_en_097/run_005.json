@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_en_097_run5",
+  "task_id": "widesearch_ws_en_097",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 8242,
+  "final_answer": "```markdown\n| Movie Title | Director | Leading Actress | Year of Premiere | Distributor | Awards |\n|-------------|----------|----------------|------------------|-------------|--------|\n| In the Mood for Love | Wong Kar-wai | Maggie Cheung | 2000 | Block 2 Pictures | Cannes Film Festival Best Actor |\n| Hero | Zhang Yimou | Zhang Ziyi | 2002 | Miramax | - |\n| Infernal Affairs | Andrew Lau & Alan Mak | Kelly Chen | 2002 | Media Asia | Hong Kong Film Award for Best Actor |\n| 2046 | Wong Kar-wai | Zhang Ziyi | 2004 | Sony Pictures Classics | Hong Kong Film Award for Best Actor |\n| The Banquet | Feng Xiaogang | Zhang Ziyi | 2006 | Huayi Brothers | - |\n| Confession of Pain | Andrew Lau & Alan Mak | Zhou Xun | 2006 | Media Asia | - |\n| Lust, Caution | Ang Lee | Tang Wei | 2007 | Focus Features | - |\n| Red Cliff | John Woo | Zhao Wei | 2008 | Showbox / Magnolia | - |\n| The Great Magician | Derek Yee | Zhou Xun | 2011 | Emperor Motion Pictures | - |\n| The Silent War | Alan Mak & Felix Chong | Zhou Xun | 2012 | Media Asia | - |\n| The Grandmaster | Wong Kar-wai | Zhang Ziyi | 2013 | The Weinstein Company / Sil-Metropole | Hong Kong Film Award for Best Actor |\n| The Great Wall | Zhang Yimou | Jing Tian | 2016 | Universal Pictures | - |\n| Shang-Chi and the Legend of the Ten Rings | Destin Daniel Cretton | Awkwafina | 2021 | Walt Disney Studios Motion Pictures | MTV Movie & TV Award for Best Villain |\n| Hidden Blade | Cheng Er | Zhou Xun | 2023 | Shanghai Film Group | - |\n| The Goldfinger | Felix Chong | Charlene Choi | 2023 | Emperor Motion Pictures | - |\n```",
+  "rank_score": 0.1214,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f7e264be"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "868367d3"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4d1e5e00"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8265bd1b"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "42d51461"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781022002.4844704,
+          1781022002.5344703
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6722
+}

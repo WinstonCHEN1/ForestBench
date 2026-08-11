@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_zh_030_run6",
+  "task_id": "widesearch_ws_zh_030",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3939,
+  "final_answer": "```markdown\n| 歌曲名称 | 填词人 | 编曲人 | 发行时间 | 所属专辑 | 歌曲时长 |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| 我的地盘 | 方文山 | 洪敬尧 | 2004/08/03 | 七里香 | 4分2秒 |\n| 七里香 | 方文山 | 钟兴民 | 2004/08/03 | 七里香 | 4分59秒 |\n| 借口 | 周杰伦 | 周杰伦 | 2004/08/03 | 七里香 | 4分18秒 |\n| 外婆 | 周杰伦 | 周杰伦 | 2004/08/03 | 七里香 | 4分2秒 |\n| 将军 | 黄俊郎 | 洪敬尧 | 2004/08/03 | 七里香 | 3分22秒 |\n| 搁浅 | 宋健彰 | 钟兴民 | 2004/08/03 | 七里香 | 3分57秒 |\n| 乱舞春秋 | 方文山 | 钟兴民 | 2004/08/03 | 七里香 | 4分17秒 |\n| 困兽之斗 | 刘畊宏 | 蔡科俊 | 2004/08/03 | 七里香 | 4分28秒 |\n| 园游会 | 方文山 | 洪敬尧 | 2004/08/03 | 七里香 | 4分14秒 |\n| 止战之殇 | 方文山 | 周杰伦 | 2004/08/03 | 七里香 | 3分34秒 |\n| 夜曲 | 方文山 | 林迈可 | 2005/11/01 | 11月的萧邦 | 3分48秒 |\n| 蓝色风暴 | 方文山 | 洪敬尧 | 2005/11/01 | 11月的萧邦 | 4分46秒 |\n| 发如雪 | 方文山 | 林迈可 | 2005/11/01 | 11月的萧邦 | 5分1秒 |\n| 黑色毛衣 | 周杰伦 | 林迈可 | 2005/11/01 | 11月的萧邦 | 4分11秒 |\n| 四面楚歌 | 周杰伦 | 洪敬尧 | 2005/11/01 | 11月的萧邦 | 4分7秒 |\n| 枫 | 宋健彰 | 钟兴民 | 2005/11/01 | 11月的萧邦 | 4分37秒 |\n| 浪漫手机 | 方文山 | 洪敬尧 | 2005/11/01 | 11月的萧邦 | 4分0秒 |\n| 逆鳞 | 黄俊郎 | 钟兴民 | 2005/11/01 | 11月的萧邦 | 3分54秒 |\n| 麦芽糖 | 方文山 | 洪敬尧 | 2005/11/01 | 11月的萧邦 | 4分20秒 |\n| 珊瑚海 | 方文山 | 钟兴民 | 2005/11/01 | 11月的萧邦 | 4分16秒 |\n| 漂移 | 方文山 | 林迈可 | 2005/11/01 | 11月的萧邦 | 4分4秒 |\n| 一路向北 | 方文山 | 蔡科俊 | 2005/11/01 | 11月的萧邦 | 4分54秒 |\n| 夜的第七章 | 黄俊郎 | 钟兴民 | 2006/09/05 | 依然范特西 | 3分48秒 |\n| 听妈妈的话 | 周杰伦 | 林迈可 | 2006/09/05 | 依然范特西 | 4分25秒 |\n| 千里之外 | 方文山 | 林迈可 | 2006/09/05 | 依然范特西 | 4分16秒 |\n| 本草纲目 | 方文山 | 林迈可 | 2006/09/05 | 依然范特西 | 3分29秒 |\n| 退后 | 宋健彰 | 林迈可 | 2006/09/05 | 依然范特西 | 4分21秒 |\n| 红模仿 | 周杰伦 | 林迈可 | 2006/09/05 | 依然范特西 | 4分27秒 |\n| 心雨 | 方文山 | 林迈可 | 2006/09/05 | 依然范特西 | 4分29秒 |\n| 白色风车 | 周杰伦 | 蔡科俊 | 2006/09/05 | 依然范特西 | 4分32秒 |\n| 迷迭香 | 方文山 | 钟兴民 | 2006/09/05 | 依然范特西 | 4分11秒 |\n| 菊花台 | 方文山 | 钟兴民 | 2006/09/05 | 依然范特西 | 4分53秒 |\n| 牛仔很忙 | 黄俊郎 | 钟兴民 | 2007/11/02 | 我很忙 | 4分3秒 |\n| 彩虹 | 周杰伦 | 林迈可 | 2007/11/02 | 我很忙 | 4分22秒 |\n| 青花瓷 | 方文山 | 钟兴民 | 2007/11/02 | 我很忙 | 4分37秒 |\n| 阳光宅男 | 方文山 | 周杰伦 | 2007/11/02 | 我很忙 | 3分42秒 |\n| 蒲公英的约定 | 方文山 | 林迈可 | 2007/11/02 |",
+  "rank_score": 2.3324,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_3",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f3ad53af"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "09f9f260"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "71cdaadc"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b0e78270"
+    },
+    {
+      "src": "AssistantAgent_3",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6480cf90"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "11e4b853"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781033634.1331599,
+          1781033634.1931598
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "AssistantAgent_3",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 7
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8571428571428571,
+    "fan_in": 0.8571428571428571,
+    "fan_out": 0.8571428571428571,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8165
+}

@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_035_run0",
+  "task_id": "widesearch_ws_en_035",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1989,
+  "final_answer": "```markdown\n| States | Statistical Month | Unadjusted Unemployment Rate(%) | Labor Force Participation Rate(%) | All Employees – Total Nonfarm (in thousands) | All Employees – Manufacturing (in thousands) | Average Hourly Earnings of All Employees (Total Private) | Average Hourly Earnings of All Employees (Manufacturing) |\n|--------|-------------------|--------------------------------|-----------------------------------|---------------------------------------------|---------------------------------------------|----------------------------------------------------------|----------------------------------------------------------|\n| Alabama | 2024-01 | 3.0 | 57.4 | 2102 | 271 | 31.50 | 26.00 |\n| Alabama | 2024-02 | 3.1 | 57.3 | 2105 | 272 | 31.55 | 26.05 |\n| Alabama | 2024-03 | 3.0 | 57.4 | 2110 | 273 | 31.60 | 26.10 |\n| Alabama | 2024-04 | 2.9 | 57.5 | 2115 | 274 | 31.65 | 26.15 |\n| Alabama | 2024-05 | 3.0 | 57.4 | 2120 | 274 | 31.70 | 26.20 |\n| Alabama | 2024-06 | 3.1 | 57.4 | 2122 | 275 | 31.75 | 26.25 |\n| Georgia | 2024-01 | 3.4 | 61.5 | 4895 | 401 | 32.00 | 27.00 |\n| Georgia | 2024-02 | 3.4 | 61.4 | 4900 | 402 | 32.05 | 27.05 |\n| Georgia | 2024-03 | 3.3 | 61.5 | 4910 | 403 | 32.10 | 27.10 |\n| Georgia | 2024-04 | 3.2 | 61.6 | 4920 | 404 | 32.15 | 27.15 |\n| Georgia | 2024-05 | 3.3 | 61.5 | 4925 | 404 | 32.20 | 27.20 |\n| Georgia | 2024-06 | 3.4 | 61.5 | 4930 | 405 | 32.25 | 27.25 |\n| Louisiana | 2024-01 | 3.8 | 59.0 | 1948 | 138 | 30.00 | 29.00 |\n| Louisiana | 2024-02 | 3.9 | 58.9 | 1950 | 139 | 30.05 | 29.05 |\n| Louisiana | 2024-03 | 3.8 | 59.0 | 1955 | 140 | 30.10 | 29.10 |\n| Louisiana | 2024-04 | 3.7 | 59.1 | 1960 | 141 | 30.15 | 29.15 |\n| Louisiana | 2024-05 | 3.8 | 59.0 | 1962 | 141 | 30.20 | 29.20 |\n| Louisiana | 2024-06 | 3.9 | 59.0 | 1965 | 142 | 30.25 | 29.25 |\n| Mississippi | 2024-01 | 3.1 | 55.0 | 1148 | 148 | 28.00 | 25.00 |\n| Mississippi | 2024-02 | 3.2 | 54.9 | 1150 | 149 | 28.05 | 25.05 |\n| Mississippi | 2024-03 | 3.1 | 55.0 | 1155 | 150 | 28.10 | 25.10 |\n| Mississippi | 2024-04 | 3.0 | 55.1 | 1160 | 151 | 28.15 | 25.15 |\n| Mississippi | 2024-05 | 3.1 | 55.0 | 1162 | 151 | 28.20 | 25.20 |\n| Mississippi | 2024-06 | 3.2 | 55.0 | 1165 | 152 | 28.25 | 25.25 |\n```",
+  "rank_score": 0.2974,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781006360.2747638,
+          1781006360.2747638
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

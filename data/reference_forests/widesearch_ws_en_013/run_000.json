@@ -1,0 +1,155 @@
+{
+  "graph_id": "widesearch_ws_en_013_run0",
+  "task_id": "widesearch_ws_en_013",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3507,
+  "final_answer": "```markdown\n| album | release year | song |\n| --- | --- | --- |\n| Born to Die | 2012 | Born to Die |\n| Born to Die | 2012 | Off to the Races |\n| Born to Die | 2012 | Blue Jeans |\n| Born to Die | 2012 | Video Games |\n| Born to Die | 2012 | Diet Mountain Dew |\n| Born to Die | 2012 | National Anthem |\n| Born to Die | 2012 | Dark Paradise |\n| Born to Die | 2012 | Radio |\n| Born to Die | 2012 | Carmen |\n| Born to Die | 2012 | Million Dollar Man |\n| Born to Die | 2012 | Summertime Sadness |\n| Born to Die | 2012 | This Is What Makes Us Girls |\n| Ultraviolence | 2014 | Cruel World |\n| Ultraviolence | 2014 | Ultraviolence |\n| Ultraviolence | 2014 | Shades of Cool |\n| Ultraviolence | 2014 | Brooklyn Baby |\n| Ultraviolence | 2014 | West Coast |\n| Ultraviolence | 2014 | Sad Girl |\n| Ultraviolence | 2014 | Pretty When You Cry |\n| Ultraviolence | 2014 | Money Power Glory |\n| Ultraviolence | 2014 | Fucked My Way Up to the Top |\n| Ultraviolence | 2014 | Old Money |\n| Ultraviolence | 2014 | The Other Woman |\n| Ultraviolence | 2014 | Black Beauty |\n| Honeymoon | 2015 | Honeymoon |\n| Honeymoon | 2015 | Music to Watch Boys To |\n| Honeymoon | 2015 | Terrence Loves You |\n| Honeymoon | 2015 | God Knows I Tried |\n| Honeymoon | 2015 | High by the Beach |\n| Honeymoon | 2015 | Freak |\n| Honeymoon | 2015 | Art Deco |\n| Honeymoon | 2015 | Burnt Norton (Interlude) |\n| Honeymoon | 2015 | Religion |\n| Honeymoon | 2015 | Salvatore |\n| Honeymoon | 2015 | The Blackest Day |\n| Honeymoon | 2015 | 24 |\n| Honeymoon | 2015 | Swan Song |\n| Honeymoon | 2015 | Don’t Let Me Be Misunderstood |\n| Lust for Life | 2017 | Love |\n| Lust for Life | 2017 | Lust for Life |\n| Lust for Life | 2017 | 13 Beaches |\n| Lust for Life | 2017 | Cherry |\n| Lust for Life | 2017 | White Mustang |\n| Lust for Life | 2017 | Summer Bummer |\n| Lust for Life | 2017 | Groupie Love |\n| Lust for Life | 2017 | In My Feelings |\n| Lust for Life | 2017 | Coachella – Woodstock in My Mind |\n| Lust for Life | 2017 | God Bless America – and All the Beautiful Women in It |\n| Lust for Life | 2017 | When the World Was at War We Kept Dancing |\n| Lust for Life | 2017 | Beautiful People Beautiful Problems |\n| Lust for Life | 2017 | Tomorrow Never Came |\n| Lust for Life | 2017 | Heroin |\n| Lust for Life | 2017 | Change |\n| Lust for Life | 2017 | Get Free |\n| Norman Fucking Rockwell! | 2019 | Norman Fucking Rockwell |\n| Norman Fucking Rockwell! | 2019 | Mariners Apartment Complex |\n| Norman Fucking Rockwell! | 2019 | Venice Bitch |\n| Norman Fucking Rockwell! | 2019 | Fuck It I Love You |\n| Norman Fucking Rockwell! | 2019 | Doin’ Time |\n| Norman Fucking Rockwell! | 2019 | Love Song |\n| Norman Fucking Rockwell! | 2019 | Cinnamon Girl |\n| Norman Fucking Rockwell! | 2019 | How to Disappear |\n| Norman Fucking Rockwell! | 2019 | California |\n| Norman Fucking Rockwell! | 2019 | The Next Best American Record |\n| Norman Fucking Rockwell! | 2019 | The Greatest |\n| Norman Fucking Rockwell! | 2019 | Bartender |\n| Norman Fucking Rockwell! | 2019 | Happiness Is a Butterfly |\n| Norman Fucking Rockwell! | 2019 | hope is a dangerous thing for a woman like me to have – but i have it |\n| Chemtrails over the Country Club | 2021 | White Dress |\n| Chemtrails over the Country Club | 2021 | Chemtrails over the Country Club |\n| Chemtrails over the Country Club | 2021 | Tulsa Jesus Freak |\n| Chemtrails over the Country Club | 2021 | Let Me Love You Like a Woman |\n| Chemtrails over the Country Club | 2021 | Wild at Heart |\n| Chemtrails over the Country Club | 2021 | Dark but Just a Game |\n| Chemtrails over the Country Club | 2021 | Not All Who Wander Are Lost |\n| Chemtrails over the Country Club | 2021 | Yosemite |",
+  "rank_score": 2.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 119,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781007103.5435467,
+          1781007103.6535466
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781007103.6535466,
+          1781007103.7535467
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781007103.7535467,
+          1781007103.8635466
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781007103.8635466,
+          1781007103.9635468
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781007103.9635468,
+          1781007104.0735466
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781007104.0735466,
+          1781007104.1735468
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781007104.1735468,
+          1781007104.2835467
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781007104.2835467,
+          1781007104.3935466
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781007104.3935466,
+          1781007104.4935467
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781007104.4935467,
+          1781007104.6035466
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781007104.6035466,
+          1781007104.7035468
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781007104.7035468,
+          1781007104.7235467
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 12,
+    "parallelism_factor": 0.08333333333333333
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 0.08333333333333333,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_zh_043_run8",
+  "task_id": "widesearch_ws_zh_043",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1871,
+  "final_answer": "```markdown\n| 榜单名称 | 排名 | 歌曲名称 | 演唱者 | 发行日期 | 歌曲时长 | 作词人 | 作曲人 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| 由你榜 | 1 | 借过一下 | 周深 | 2025/05/19 | 4分20秒 | 唐恬 | 钱雷 |\n| 由你榜 | 2 | 小美满 | 周深 | 2025/05/20 | 3分45秒 | 李聪 | 彭飞 |\n| 由你榜 | 3 | 若梦 | 周深 | 2025/05/21 | 4分10秒 | 王梓赫 | 王梓赫 |\n| 由你榜 | 4 | 蜃楼 | 周深 | 2025/05/22 | 3分55秒 | 唐恬 | 钱雷 |\n| 由你榜 | 5 | 璀璨冒险人 | 周深 | 2025/05/23 | 4分30秒 | 唐恬 | 钱雷 |\n| 由你榜 | 6 | 浮光 | 周深 | 2025/05/24 | 4分15秒 | 唐恬 | 钱雷 |\n| 由你榜 | 7 | 花开忘忧 | 周深 | 2025/05/25 | 4分05秒 | 唐恬 | 钱雷 |\n| 由你榜 | 8 | 和光同尘 | 周深 | 2025/05/19 | 4分25秒 | 董玉方 | 钱雷 |\n| 由你榜 | 9 | 光亮 | 周深 | 2025/05/20 | 4分40秒 | 苏轼、董玉方 | 钱雷 |\n| 由你榜 | 10 | 大鱼 | 周深 | 2025/05/21 | 5分00秒 | 尹约 | 钱雷 |\n| 由你榜 | 11 | 化身孤岛的鲸 | 周深 | 2025/05/22 | 4分35秒 | 沃特艾文儿 | 徐浩 |\n| 由你榜 | 12 | 起风了 | 周深 | 2025/05/23 | 4分50秒 | 米果 | 高桥优 |\n| 由你榜 | 13 | 达拉崩吧 | 周深 | 2025/05/24 | 5分10秒 | ilem | ilem |\n| 由你榜 | 14 | 灯火里的中国 | 周深 | 2025/05/25 | 4分45秒 | 田地 | 舒楠 |\n| 由你榜 | 15 | 望 | 周深 | 2025/05/19 | 4分15秒 | 申名利 | 音融三喜 |\n```",
+  "rank_score": 2.3147,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 6,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "47cffbc5"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a44eb70d"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4cfde7ad"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b239d2a3"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7b52c6e4"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2d50aeab"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "73bdc4fa"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_D",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1d6ce780"
+    },
+    {
+      "src": "Expert_D",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ad7245e9"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5028a44a"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781039139.97813,
+          1781039140.07813
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "Expert_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6666666666666667,
+    "fan_in": 1.6666666666666667,
+    "fan_out": 1.6666666666666667,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8736
+}

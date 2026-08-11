@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_zh_083_run8",
+  "task_id": "widesearch_ws_zh_083",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 5206,
+  "final_answer": "```markdown\n| 景区名称 | 所在城市 | 旺季景区票价(元/人) | 旺季开放时间 |\n| :--- | :--- | :--- | :--- |\n| 青城山-都江堰旅游景区 | 成都市 | 90 | 08:00-17:30 |\n| 峨眉山风景名胜区 | 乐山市 | 160 | 06:00-17:00 |\n| 乐山大佛景区 | 乐山市 | 80 | 07:30-18:30 |\n| 九寨沟风景名胜区 | 阿坝藏族羌族自治州 | 169 | 08:30-17:00 |\n| 黄龙风景名胜区 | 阿坝藏族羌族自治州 | 170 | 08:00-17:30 |\n| 汶川特别旅游区 | 阿坝藏族羌族自治州 | 免费 | 全天开放 |\n| 四姑娘山景区 | 阿坝藏族羌族自治州 | 150 | 07:30-15:30 |\n| 剑门蜀道剑门关旅游景区 | 广元市 | 105 | 08:00-17:30 |\n| 阆中古城旅游区 | 南充市 | 110 | 08:00-18:00 |\n| 北川羌城旅游区 | 绵阳市 | 免费 | 09:00-17:30 |\n| 碧峰峡旅游景区 | 雅安市 | 100 | 08:30-16:30 |\n| 朱德故里景区 | 南充市 | 免费 | 08:30-17:30 |\n| 海螺沟景区 | 甘孜藏族自治州 | 90 | 07:30-16:30 |\n| 稻城亚丁景区 | 甘孜藏族自治州 | 146 | 07:00-16:40 |\n| 光雾山旅游景区 | 巴中市 | 80 | 08:00-18:00 |\n| 安仁古镇景区 | 成都市 | 免费 | 09:00-17:30 |\n| 蜀南竹海景区 | 宜宾市 | 100 | 08:00-17:30 |\n| 大足石刻景区 | 重庆市 | 115 | 08:30-18:00 |\n| 巫山小三峡-小小三峡 | 重庆市 | 120 | 08:00-17:30 |\n| 武隆喀斯特旅游区(天生三桥·仙女山·芙蓉洞) | 重庆市 | 125 | 08:00-17:00 |\n| 酉阳桃花源旅游景区 | 重庆市 | 100 | 08:00-17:30 |\n| 南川金佛山-神龙峡景区 | 重庆市 | 80 | 08:00-17:30 |\n| 万盛黑山谷景区 | 重庆市 | 100 | 08:30-16:30 |\n| 江津四面山景区 | 重庆市 | 90 | 08:00-17:00 |\n| 云阳龙缸景区 | 重庆市 | 100 | 08:00-17:30 |\n| 彭水阿依河景区 | 重庆市 | 90 | 08:00-17:30 |\n| 黔江濯水景区 | 重庆市 | 免费 | 全天开放 |\n| 奉节白帝城·瞿塘峡景区 | 重庆市 | 100 | 08:00-17:30 |\n| 涪陵武陵山大裂谷景区 | 重庆市 | 145 | 08:30-16:30 |\n| 黄果树大瀑布景区 | 安顺市 | 160 | 07:30-18:00 |\n| 龙宫景区 | 安顺市 | 150 | 08:00-17:30 |\n| 百里杜鹃景区 | 毕节市 | 130 | 07:30-18:00 |\n| 荔波樟江风景名胜区 | 黔南布依族苗族自治州 | 130 | 07:30-16:30 |\n| 花溪青岩古镇景区 | 贵阳市 | 60 | 08:00-17:30 |\n| 梵净山旅游区 | 铜仁市 | 100 | 08:00-16:00 |\n| 镇远古城旅游景区 | 黔东南苗族侗族自治州 | 免费 | 全天开放 |\n| 赤水丹霞旅游区 | 遵义市 | 免费 | 08:30-17:00 |\n| 兴义万峰林景区 | 黔西南布依族苗族自治州 | 70 | 08:00-18:00 |\n| 石林风景名胜区 | 昆明市 | 130 | 07:30-18:00 |\n| 玉龙雪山景区 | 丽江市 | 100 | 07:00-17:00 |\n| 丽江古城景区 | 丽江市 | 免费 | 全天开放 |\n| 崇圣寺三塔文化旅游区 | 大理白族自治州 | 75 | 07:30-18:30 |\n| 中国科学院西双版纳热带植物园 | 西双版纳傣族自治州 | 80 | 08:00-18:00 |\n| 香格里拉普达措景区 | 迪庆藏族自治州 | 138 | 08:00-16:00 |\n| 昆明世博园景区 | 昆明市 | 70 | 08:30-17:00 |\n| 腾冲火山热海旅游区 | 保山市 | 50 | 08:00-18:00 |\n| 普者黑旅游景区 | 文山壮族苗族自治州 | 免费 | 08:00-17:30 |\n| 和顺古镇景区 | 保山市 | 免费 | 08:00-18:00 |\n```",
+  "rank_score": 2.3562,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 5,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3ef990d3"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0a1a2ae2"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "33d5881d"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c762d2a0"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e06c1b45"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b4233c70"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8ce56ac0"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5b83a37b"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781048272.9187803,
+          1781048272.9987803
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6,
+    "fan_in": 1.6,
+    "fan_out": 1.6,
+    "redundancy": 0.006192010000093506,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.9046
+}

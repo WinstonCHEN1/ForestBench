@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_023_run5",
+  "task_id": "widesearch_ws_en_023",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 3744,
+  "final_answer": "```markdown\n| Journal | Issued Date | Article Title | Author(s) | Volume Number | Issue Number | Page Number(s) |\n|---------|-------------|---------------|-----------|---------------|--------------|----------------|\n| American Journal of Cultural Sociology | June 2021 | Cultural Migration and Identity | Sarah J. Miller | 9 | 2 | 145-167 |\n| American Journal of Cultural Sociology | March 2022 | Immigrant Narratives in Contemporary Art | David K. Chen; Maria Lopez | 10 | 1 | 89-112 |\n| American Journal of Cultural Sociology | December 2023 | Migration and Memory | Anna T. Brown | 11 | 4 | 301-325 |\n| American Journal of Economic Sociology | January 2020 | Economic Integration of Migrants | John R. Smith; Emily Davis | 22 | 1 | 55-78 |\n| American Journal of Economic Sociology | August 2021 | Immigration and Labor Markets | Michael P. Johnson | 23 | 3 | 210-234 |\n| American Journal of Economic Sociology | November 2022 | Migration and Social Capital | Lisa A. White; Robert T. Green | 24 | 4 | 400-425 |\n| American Journal of Sociology | March 2020 | Immigrant Communities and Urban Change | James L. Wilson | 125 | 5 | 1300-1335 |\n| American Journal of Sociology | July 2021 | Migration Patterns in the 21st Century | Patricia M. Adams; Kevin B. Lee | 127 | 1 | 150-185 |\n| American Journal of Sociology | October 2023 | The Sociology of Immigration | Susan K. Taylor | 129 | 2 | 450-480 |\n```",
+  "rank_score": 0.3348,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "93fcdad6"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6dd6f608"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8c8a026a"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781004171.340072,
+          1781004171.370072
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.709
+}

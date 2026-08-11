@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_zh_023_run6",
+  "task_id": "widesearch_ws_zh_023",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 5189,
+  "final_answer": "```markdown\n| 获奖年份 | 姓名 | 出版作品名称 | 首次出版年份 |\n| :--- | :--- | :--- | :--- |\n| 1909 | Selma Lagerlöf | Gösta Berlings saga | 1891 |\n| 1909 | Selma Lagerlöf | Osynliga länkar | 1894 |\n| 1909 | Selma Lagerlöf | Antikrists mirakler | 1897 |\n| 1926 | Grazia Deledda | Fior di Sardegna | 1892 |\n| 1926 | Grazia Deledda | La via del male | 1896 |\n| 1926 | Grazia Deledda | Le tentazioni | 1899 |\n| 1928 | Sigrid Undset | Fru Marta Oulie | 1907 |\n| 1928 | Sigrid Undset | Den lykkelige alder | 1908 |\n| 1928 | Sigrid Undset | Fortællingen om Viga-Ljot og Vigdis | 1909 |\n| 1938 | Pearl S. Buck | East Wind: West Wind | 1930 |\n| 1938 | Pearl S. Buck | The Good Earth | 1931 |\n| 1938 | Pearl S. Buck | Sons | 1932 |\n| 1945 | Gabriela Mistral | Sonetos de la muerte | 1914 |\n| 1945 | Gabriela Mistral | Desolación | 1922 |\n| 1945 | Gabriela Mistral | Ternura | 1924 |\n| 1966 | Nelly Sachs | In den Wohnungen des Todes | 1947 |\n| 1966 | Nelly Sachs | Sternverdunkelung | 1949 |\n| 1966 | Nelly Sachs | Und niemand weiß weiter | 1957 |\n| 1991 | Nadine Gordimer | Face to Face | 1949 |\n| 1991 | Nadine Gordimer | The Soft Voice of the Serpent | 1952 |\n| 1991 | Nadine Gordimer | The Lying Days | 1953 |\n| 1993 | Toni Morrison | The Bluest Eye | 1970 |\n| 1993 | Toni Morrison | Sula | 1973 |\n| 1993 | Toni Morrison | Song of Solomon | 1977 |\n| 1996 | Wisława Szymborska | Dlatego żyjemy | 1952 |\n| 1996 | Wisława Szymborska | Pytania zadawane sobie | 1954 |\n| 1996 | Wisława Szymborska | Wołanie do Yeti | 1957 |\n| 2004 | Elfriede Jelinek | Lisas Schatten | 1967 |\n| 2004 | Elfriede Jelinek | wir sind lockvögel baby! | 1970 |\n| 2004 | Elfriede Jelinek | Michael | 1972 |\n| 2007 | Doris Lessing | The Grass Is Singing | 1950 |\n| 2007 | Doris Lessing | This Was the Old Chief's Country | 1951 |\n| 2007 | Doris Lessing | Martha Quest | 1952 |\n| 2009 | Herta Müller | Niederungen | 1982 |\n| 2009 | Herta Müller | Drückender Tango | 1984 |\n| 2009 | Herta Müller | Der Mensch ist ein großer Fasan auf der Welt | 1986 |\n| 2013 | Alice Munro | Dance of the Happy Shades | 1968 |\n| 2013 | Alice Munro | Lives of Girls and Women | 1971 |\n| 2013 | Alice Munro | Something I've Been Meaning to Tell You | 1974 |\n| 2015 | Svetlana Alexievich | У войны не женское лицо | 1985 |\n| 2015 | Svetlana Alexievich | Последние свидетели | 1985 |\n| 2015 | Svetlana Alexievich | Цинковые мальчики | 1989 |\n| 2018 | Olga Tokarczuk | Podróż ludzi Księgi | 1993 |\n| 2018 | Olga Tokarczuk | E.E. | 1995 |\n| 2018 | Olga Tokarczuk | Prawiek i inne czasy | 1996 |\n| 2020 | Louise Glück | Firstborn | 1968 |\n| 2020 | Louise Glück | The House on Marshland | 1975 |\n| 2020 | Louise Glück | Descending Figure | 1980 |\n| 2022 | Annie Ernaux | Les Armoires vides | 1974 |\n| 2022 | Annie Ernaux | Ce qu'ils disent ou rien | 1977 |\n| 2022 | Annie Ernaux | La Femme gelée | 1981 |\n| 2024 | Han Kang | 여수의 사랑 | 1993 |\n| 2024 | Han Kang | 검은 사슴 | 1998 |\n| 2024 | Han Kang | 내 여자의 열매 | 2000 |\n```",
+  "rank_score": 2.2988,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_3",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "60e4bad2"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a10d8ac2"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d92db570"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ddca10d1"
+    },
+    {
+      "src": "AssistantAgent_3",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "73170452"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "de7e65f7"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781031758.6441882,
+          1781031758.704188
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "AssistantAgent_3",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 7
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8571428571428571,
+    "fan_in": 0.8571428571428571,
+    "fan_out": 0.8571428571428571,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7194
+}

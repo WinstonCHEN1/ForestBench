@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_zh_066_run2",
+  "task_id": "widesearch_ws_zh_066",
+  "run_idx": 2,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1960,
+  "final_answer": "```markdown\n| 电商平台 | 年份 | 618 GMV | 618成交破亿的品牌数量 | 双11 GMV | 双11成交破亿的品牌数量 |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| 拼多多 | 2020 | 官方未公布 | 官方未公布 | 官方未公布 | 官方未公布 |\n| 拼多多 | 2021 | 官方未公布 | 官方未公布 | 官方未公布 | 官方未公布 |\n| 拼多多 | 2022 | 官方未公布 | 官方未公布 | 官方未公布 | 官方未公布 |\n| 拼多多 | 2023 | 官方未公布 | 官方未公布 | 官方未公布 | 官方未公布 |\n| 拼多多 | 2024 | 官方未公布 | 官方未公布 | 官方未公布 | 官方未公布 |\n| 淘宝天猫 | 2020 | 6982亿 | 官方未公布 | 4982亿 | 474 |\n| 淘宝天猫 | 2021 | 官方未公布 | 官方未公布 | 官方未公布 | 382 |\n| 淘宝天猫 | 2022 | 官方未公布 | 官方未公布 | 官方未公布 | 官方未公布 |\n| 淘宝天猫 | 2023 | 官方未公布 | 官方未公布 | 官方未公布 | 官方未公布 |\n| 淘宝天猫 | 2024 | 官方未公布 | 官方未公布 | 官方未公布 | 官方未公布 |\n| 京东 | 2020 | 2692亿 | 官方未公布 | 2715亿 | 官方未公布 |\n| 京东 | 2021 | 3438亿 | 官方未公布 | 3491亿 | 官方未公布 |\n| 京东 | 2022 | 官方未公布 | 官方未公布 | 官方未公布 | 官方未公布 |\n| 京东 | 2023 | 官方未公布 | 官方未公布 | 官方未公布 | 官方未公布 |\n| 京东 | 2024 | 官方未公布 | 官方未公布 | 官方未公布 | 官方未公布 |\n```",
+  "rank_score": 2.32,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 6,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3efe8cac"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "229f222f"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8a29d7b0"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7a3c14e2"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_D",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "58683bfb"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a5b577da"
+    },
+    {
+      "src": "Worker_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8d47079a"
+    },
+    {
+      "src": "Worker_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ae62256c"
+    },
+    {
+      "src": "Worker_D",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d82bf7a3"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0852ee2e"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781043411.9065275,
+          1781043412.0065274
+        ],
+        "agents": [
+          "Coordinator",
+          "User",
+          "Worker_A",
+          "Worker_B",
+          "Worker_C",
+          "Worker_D"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6666666666666667,
+    "fan_in": 1.6666666666666667,
+    "fan_out": 1.6666666666666667,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.9246
+}

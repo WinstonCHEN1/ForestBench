@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_en_068_run8",
+  "task_id": "widesearch_ws_en_068",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 4180,
+  "final_answer": "```markdown\n| Year | Book Title | Author | First Publisher | First Publication Time |\n|------|------------|--------|----------------|------------------------|\n| 2022 | The Candy House | Jennifer Egan | Scribner | 2022-04-05 |\n| 2022 | The Furrows | Namwali Serpell | Hogarth | 2022-09-27 |\n| 2022 | Trust | Hernan Diaz | Riverhead Books | 2022-05-03 |\n| 2022 | The Rabbit Hutch | Tess Gunty | Knopf | 2022-08-02 |\n| 2022 | The School for Good Mothers | Jessamine Chan | Simon & Schuster | 2022-01-04 |\n| 2022 | The Book of Form and Emptiness | Ruth Ozeki | Viking | 2022-09-20 |\n| 2022 | The Marriage Portrait | Maggie O'Farrell | Knopf | 2022-09-06 |\n| 2022 | The Last White Man | Mohsin Hamid | Riverhead Books | 2022-08-02 |\n| 2022 | The Trees | Percival Everett | Graywolf Press | 2022-09-06 |\n| 2022 | The Passenger | Cormac McCarthy | Knopf | 2022-10-25 |\n| 2023 | The Bee Sting | Paul Murray | Farrar, Straus and Giroux | 2023-08-15 |\n| 2023 | The Fraud | Zadie Smith | Penguin Press | 2023-09-05 |\n| 2023 | The Heaven & Earth Grocery Store | James McBride | Riverhead Books | 2023-08-08 |\n| 2023 | The House of Doors | Tan Twan Eng | Bloomsbury Publishing | 2023-09-05 |\n| 2023 | The Wren, The Wren | Anne Enright | W. W. Norton & Company | 2023-09-12 |\n| 2023 | The Covenant of Water | Abraham Verghese | Grove Press | 2023-05-02 |\n| 2023 | The Vaster Wilds | Lauren Groff | Riverhead Books | 2023-09-12 |\n| 2023 | The Berry Pickers | Amanda Peters | Catapult | 2023-10-03 |\n| 2023 | The Future | Naomi Alderman | Simon & Schuster | 2023-11-07 |\n| 2023 | The Guest | Emma Cline | Random House | 2023-05-16 |\n| 2024 | The Women | Kristin Hannah | St. Martin's Press | 2024-02-06 |\n| 2024 | James | Percival Everett | Doubleday | 2024-03-19 |\n| 2024 | The God of the Woods | Liz Moore | Riverhead Books | 2024-07-09 |\n| 2024 | The Ministry of Time | Kaliane Bradley | Avid Reader Press / Simon & Schuster | 2024-05-07 |\n| 2024 | The Empusium | Olga Tokarczuk | Riverhead Books | 2024-09-24 |\n| 2024 | The Mighty Red | Louise Erdrich | Harper | 2024-10-01 |\n| 2024 | The Book of Love | Kelly Link | Random House | 2024-02-13 |\n| 2024 | The Safekeep | Yael van der Wouden | Avid Reader Press / Simon & Schuster | 2024-05-07 |\n| 2024 | The Coin | Yasmin Zaher | Catapult | 2024-07-09 |\n| 2024 | The Anthropologists | Ayşegül Savaş | Bloomsbury Publishing | 2024-07-09 |\n```",
+  "rank_score": 0.4796,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "63b13726"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "256775a0"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e8d42f88"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "61e84dd6"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4f5cf368"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "566841e4"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781014687.5370934,
+          1781014687.5970933
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.5,
+    "fan_in": 1.5,
+    "fan_out": 1.5,
+    "redundancy": 0.1428571428571429,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6895
+}

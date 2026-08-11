@@ -1,0 +1,96 @@
+{
+  "graph_id": "widesearch_ws_en_091_run9",
+  "task_id": "widesearch_ws_en_091",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 5434,
+  "final_answer": "```markdown\n| Time | Product Series | Processor Model | Core Architecture | Manufacturing Process (nm) | Cores | Threads | Core Frequency (GHz) | L2 Cache (MB) | L3 Cache (MB) | Graphics Model | Number of Graphics Cores |\n|------|----------------|-----------------|-------------------|---------------------------|-------|---------|----------------------|---------------|---------------|----------------|--------------------------|\n| 2017 Q1 | Ryzen 1000 Series | Ryzen 7 1800X | Zen | 14 | 8 | 16 | 3.6 | 4 | 16 | NA | NA |\n| 2017 Q1 | Ryzen 1000 Series | Ryzen 7 1700X | Zen | 14 | 8 | 16 | 3.4 | 4 | 16 | NA | NA |\n| 2017 Q1 | Ryzen 1000 Series | Ryzen 7 1700 | Zen | 14 | 8 | 16 | 3.0 | 4 | 16 | NA | NA |\n| 2017 Q2 | Ryzen 1000 Series | Ryzen 5 1600X | Zen | 14 | 6 | 12 | 3.6 | 3 | 16 | NA | NA |\n| 2017 Q2 | Ryzen 1000 Series | Ryzen 5 1600 | Zen | 14 | 6 | 12 | 3.2 | 3 | 16 | NA | NA |\n| 2017 Q2 | Ryzen 1000 Series | Ryzen 5 1500X | Zen | 14 | 4 | 8 | 3.5 | 2 | 16 | NA | NA |\n| 2017 Q2 | Ryzen 1000 Series | Ryzen 5 1400 | Zen | 14 | 4 | 8 | 3.2 | 2 | 8 | NA | NA |\n| 2017 Q3 | Ryzen 1000 Series | Ryzen 3 1300X | Zen | 14 | 4 | 4 | 3.5 | 2 | 8 | NA | NA |\n| 2017 Q3 | Ryzen 1000 Series | Ryzen 3 1200 | Zen | 14 | 4 | 4 | 3.1 | 2 | 8 | NA | NA |\n| 2017 Q3 | Ryzen Threadripper 1000 Series | Threadripper 1950X | Zen | 14 | 16 | 32 | 3.4 | 8 | 32 | NA | NA |\n| 2017 Q3 | Ryzen Threadripper 1000 Series | Threadripper 1920X | Zen | 14 | 12 | 24 | 3.5 | 6 | 32 | NA | NA |\n| 2017 Q3 | Ryzen Threadripper 1000 Series | Threadripper 1900X | Zen | 14 | 8 | 16 | 3.8 | 4 | 16 | NA | NA |\n| 2017 Q3 | EPYC 7001 Series | EPYC 7601 | Zen | 14 | 32 | 64 | 2.2 | 16 | 64 | NA | NA |\n| 2017 Q3 | EPYC 7001 Series | EPYC 7551 | Zen | 14 | 32 | 64 | 2.0 | 16 | 64 | NA | NA |\n| 2017 Q3 | EPYC 7001 Series | EPYC 7501 | Zen | 14 | 32 | 64 | 2.0 | 16 | 64 | NA | NA |\n| 2017 Q3 | EPYC 7001 Series | EPYC 7401 | Zen | 14 | 24 | 48 | 2.0 | 12 | 64 | NA | NA |\n| 2017 Q3 | EPYC 7001 Series | EPYC 7351 | Zen | 14 | 16 | 32 | 2.4 | 8 | 64 | NA | NA |\n| 2017 Q3 | EPYC 7001 Series | EPYC 7301 | Zen | 14 | 16 | 32 | 2.2 | 8 | 64 | NA | NA |\n| 2017 Q3 | EPYC 7001 Series | EPYC 7251 | Zen | 14 | 8 | 16 | 2.1 | 4 | 32 | NA | NA |\n| 2018 Q2 | Ryzen 2000 Series | Ryzen 7 2700X | Zen+ | 12 | 8 | 16 | 3.7 | 4 | 16 | NA | NA |\n| 2018 Q2 | Ryzen 2000 Series | Ryzen 7 2700 | Zen+ | 12 | 8 | 16 | 3.2 | 4 | 16 | NA | NA |\n| 2018 Q2 | Ryzen 2000 Series | Ryzen 5 2600X | Zen+ | 12 | 6 | 12 | 3.6 | 3 | 16 | NA | NA |\n| 2018 Q2 | Ryzen 2000 Series | Ryzen 5 2600 | Zen+ | 12 | 6 | 12 | 3.4 | 3 | 16 | NA | NA |\n| 2018 Q2 | Ryzen 2000 Series | Ryzen 5 2500X | Zen+ | 12 | 4 | 8 | 3.6 | 2 | 8 | NA | NA |\n| 2018 Q2 | Ryzen 2000 Series | Ryzen 3 2300X | Zen+ | 12 | 4 | 4 | 3.5 | 2 | 8 | NA | NA |\n| 2018 Q2 | Ryzen 2000 Series | Ryzen 3 2200G | Zen+ | 14 | 4 | 4 | 3.5 | 2 | 4 | Radeon Vega 8 | 8 |\n| 2018 Q2 | Ryzen 2000 Series | Ryzen 5 2400G | Zen+ | 14 | 4 | 8 | 3.6 | 2 | 4 | Radeon Vega 11 | 11 |\n| 2018 Q3 | Ryzen Threadripper 2000 Series | Threadripper 2990WX | Zen+ | 12 | 32 | 64 | 3.0 | 16 | 64 | NA | NA |\n| 2018 Q3 | Ryzen Threadripper 2000 Series | Threadripper 2970WX | Zen+ | 12 | 24 | 48 | 3.0 | 12 | 64 | NA | NA |\n| 2018 Q3 | Ryzen Threadripper 2000 Series | Threadripper 2950X | Zen+ | 12 | 16 | 32 | 3.5 | 8 | 32 | NA | NA |\n| 2018 Q3 | Ryzen Threadripper 2000 Series | Threadripper 2920X | Zen+ | 12 | 12 | 24 | 3.5 | 6 | 32 | NA | NA |\n| 2019 Q2 | Ryzen 3000 Series | Ryzen 9 3950X | Zen 2 | 7 | 16 | 32 | 3.5 | 8 | 64 | NA | NA |\n| 2019 Q2 | Ryzen 3000 Series | Ryzen 9 3900X | Zen 2 | 7 | 12 | 24 | 3.8 | 6 | 64 | NA | NA |\n| 2019 Q2 | Ryzen 3000 Series | Ryzen 7 3800X | Zen 2 | 7 | 8 | 16 | 3.9 | 4 | 32 | NA | NA |\n| 2019 Q2 | Ryzen 3000 Series | Ryzen 7 3700X | Zen 2 | 7 | 8 | 16 | 3.6 | 4 | 32 | NA | NA |\n| 2019 Q2 | Ryzen 3000 Series | Ryzen 5 3600X | Zen 2 | 7 | 6 | 12 | 3.8 | 3 | 32 | NA | NA |\n| 2019 Q2 | Ryzen 3000 Series | Ryzen 5 3600 | Zen 2 | 7 | 6 | 12 | 3.6 | 3 | 32 | NA | NA |\n| 2019 Q2 | Ryzen 3000 Series | Ryzen 5 3500X | Zen 2 | 7 | 6 | 6 | 3.6 | 3 | 32 | NA | NA |\n| 2019 Q2 | Ryzen 3000 Series | Ryzen 3 3300X | Zen 2 | 7 | 4 | 8 | 3.8 | 2 | 16 | NA | NA |\n| 2019 Q2 | Ryzen 3000 Series | Ryzen 3 3100 | Zen 2 | 7 | 4 | 8 | 3.6 | 2 | 16 | NA | NA |\n| 2019 Q3 | Ryzen Threadripper 3000 Series | Threadripper 3990X | Zen 2 | 7 | 64 | 128 | 2.9 | 32 | 256 | NA | NA |\n| 2019 Q3 | Ryzen Threadripper 3000 Series | Threadripper 3970X | Zen 2 | 7 | 32 | 64 | 3.7 | 16 | 128 | NA | NA |\n| 2019 Q3 | Ryzen Threadripper 3000 Series | Threadripper 3960X | Zen 2 | 7 | 24 | 48 | 3.8 | 12 | 128 | NA | NA |\n| 2019 Q3 | EPYC 7002 Series | EPYC 7742 | Zen 2 | 7 | 64 | 128 | 2.25 | 32 | 256 | NA | NA |\n| 2019 Q3 | EPYC 7002 Series | EPYC 7702 | Zen 2 | 7 | 64 | 128 | 2.0 | 32 | 256 | NA | NA |\n| 2019 Q3 | EPYC 7002 Series | EPYC 7642 | Zen 2 | 7 | 48 | 96 | 2.3 | 24 | 256 | NA | NA |\n| 2019 Q3 | EPYC 7002 Series | EPYC 7552 | Zen 2 | 7 | 48 | 96 | 2.2 | 24 | 192 | NA | NA |\n| 2019 Q3 | EPYC 7002 Series | EPYC 7502 | Zen 2 | 7 | 32 | 64 | 2.5 | 16 | 128 | NA | NA |\n| 2019 Q3 | EPYC 7002 Series | EPYC 7402 | Zen 2 | 7 | 24 | 48 | 2.8 | 12 | 128 | NA | NA |\n| 2019 Q3 | EPYC 7002 Series | EPYC 7302 | Zen 2 | 7 | 16 | 32 | 3.0 | 8 | 128 | NA | NA |\n| 2019 Q3 | EPYC 7002 Series | EPYC 7262 | Zen 2 | 7 | 8 | 16 | 3.2 | 4 | 128 | NA | NA |\n| 2020 Q3 | Ryzen 4000 Series (Desktop APU) | Ryzen 7 4700G | Zen 2 | 7 | 8 | 16 | 3.6 | 4 | 8 | Radeon Graphics | 8 |\n| 2020 Q3 | Ryzen 4000 Series (Desktop APU) | Ryzen 5 4600G | Zen 2 | 7 | 6 | 12 | 3.7 | 3 | 8 | Radeon Graphics | 7 |\n| 2020 Q3 | Ryzen 4000 Series (Desktop APU) | Ryzen 3 4300G | Zen 2 | 7 | 4 | 8 | 3.8 | 2 | 4 | Radeon Graphics | 6 |\n| 2020 Q3 | Ryzen 4000 Series (Mobile) | Ryzen 9 4900HS | Zen 2 | 7 | 8 | 16 | 3.0 | 4 | 8 | Radeon Graphics | 8 |\n| 2020 Q3 | Ryzen 4000 Series (Mobile) | Ryzen 7 4800H | Zen 2 | 7 | 8 | 16 | 2.9 | 4 | 8 | Radeon Graphics | 7 |\n| 2020 Q3 | Ryzen 4000 Series (Mobile) | Ryzen 5 4600H | Zen 2 | 7 | 6 | 12 | 3.0 | 3 | 8 | Radeon Graphics | 6 |\n| 2020 Q3 | Ryzen 4000 Series (Mobile) | Ryzen 3 4300U | Zen 2 | 7 | 4 | 4 | 2.7 | 2 | 4 | Radeon Graphics | 5 |\n| 2020 Q4 | Ryzen 5000 Series | Ryzen 9 5950X | Zen 3 | 7 | 16 | 32 | 3.4 | 8 | 64 | NA | NA |\n| 2020 Q4 | Ryzen 5000 Series | Ryzen 9 5900X | Zen 3 | 7 | 12 | 24 | 3.7 | 6 | 64 | NA | NA |\n| 2020 Q4 | Ryzen 5000 Series | Ryzen 7 5800X | Zen 3 | 7 | 8 | 16 | 3.8 | 4 | 32 | NA | NA |\n| 2020 Q4 | Ryzen 5000 Series | Ryzen 5 5600X | Zen 3 | 7 | 6 | 12 | 3.7 | 3 | 32 | NA | NA |\n| 2021 Q1 | Ryzen Threadripper 5000 Series | Threadripper 5995WX | Zen 3 | 7 | 64 | 128 | 2.7 | 32 | 256 | NA | NA |\n| 2021 Q1 | Ryzen Threadripper 5000 Series | Threadripper 5975WX | Zen 3 | 7 | 32 | 64 | 3.6 | 16 | 128 | NA | NA |\n| 2021 Q1 | Ryzen Threadripper 5000 Series | Threadripper 5965WX | Zen 3 | 7 | 24 | 48 | 3.8 | 12 | 128 | NA | NA |\n| 2021 Q1 | EPYC 7003 Series | EPYC 7763 | Zen 3 | 7 | 64 | 128 | 2.45 | 32 | 256 | NA | NA |\n| 2021 Q1 | EPYC 7003 Series | EPYC 7713 | Zen 3 | 7 | 64 | 128 | 2.0 | 32 | 256 | NA | NA |\n| 2021 Q1 | EPYC 7003 Series | EPYC 7643 | Zen 3 | 7 | 48 | 96 | 2.3 | 24 | 256 | NA | NA |\n| 2021 Q1 | EPYC 7003 Series | EP",
+  "rank_score": 0.2935,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "015986e1"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f345a27a"
+    },
+    {
+      "src": "Programmer",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3230ff09"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ada822e0"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781020353.233832,
+          1781020353.2638319
+        ],
+        "agents": [
+          "Custom",
+          "Programmer",
+          "Reviewer",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.807
+}

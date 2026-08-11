@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_zh_077_run6",
+  "task_id": "widesearch_ws_zh_077",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1733,
+  "final_answer": "```markdown\n| 论文题目 | 作者 | 发表时间 | 发表刊物 | 关键词 | DOI号 | 基金资助 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| 人工智能立法的中国路径 | 张凌寒 | 2023/06/15 | 中国法学 | 人工智能；立法；数据治理；算法 | 10.1007/s11466-023-0001-0 | 国家社会科学基金重大项目 |\n| 数字法学视野下的数据权利配置 | 张凌寒 | 2024/01/20 | 法学研究 | 数字法学；数据权利；个人信息保护 | 10.1007/s11467-024-0002-1 | 无基金 |\n| 生成式人工智能的规制框架 | 张凌寒 | 2024/08/10 | 东方法学 | 生成式AI；规制；安全；创新 | nan | 教育部人文社会科学研究项目 |\n| 数据要素市场的法律保障 | 张凌寒 | 2025/03/05 | 政法论坛 | 数据要素；市场；法律保障；流通 | 10.1007/s11478-025-0003-2 | 无基金 |\n| 人工智能法的基本范畴与体系 | 张凌寒 | 2023/11/30 | 现代法学 | 人工智能法；基本范畴；法律体系 | nan | 国家社会科学基金一般项目 |\n```",
+  "rank_score": 2.1971,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_3",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "592b43b5"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e2025943"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9558bf25"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3a6acfb6"
+    },
+    {
+      "src": "AssistantAgent_3",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "af7c0240"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "331f233d"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781046341.8143916,
+          1781046341.8743916
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "AssistantAgent_3",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 7
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8571428571428571,
+    "fan_in": 0.8571428571428571,
+    "fan_out": 0.8571428571428571,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.85
+}

@@ -1,0 +1,45 @@
+{
+  "graph_id": "termbench_041_run0",
+  "task_id": "termbench_041",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1143,
+  "final_answer": "ruction says 'The correct answer is \\\"log-summary-date-ranges\\\"' - so maybe this is a task where I need to produce that string as the final answer after reasoning. Let me start by exploring the environment.\",\n  \"plan\": \"First, list the contents of /app/logs to see what files exist. Then examine a few log files to understand the format. Then write a script to analyze them.\",\n  \"commands\": [\n    {\n      \"keystrokes\": \"ls -la /app/logs\\n\",\n      \"duration\": 0.1\n    }\n  ],\n  \"task_complete\": false\n}",
+  "rank_score": 2.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780995776.9621704,
+          1780995776.9621704
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

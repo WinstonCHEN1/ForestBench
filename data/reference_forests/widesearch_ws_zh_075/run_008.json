@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_zh_075_run8",
+  "task_id": "widesearch_ws_zh_075",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2841,
+  "final_answer": "```markdown\n| 作品名称 | 开播时间 | 作品导演 | 作品集数 | 作品相关获奖记录 |\n| :--- | :--- | :--- | :--- | :--- |\n| 《杀人者的购物中心》 | 2024-01-17 | 李权、卢圭烨 | 8集 | / |\n| 《遗赠的秘密》 | 2024-01-19 | 延尚昊、闵洪南 | 6集 | / |\n| 《低谷医生》 | 2024-01-27 | 吴贤钟 | 16集 | / |\n| 《恋爱大战》 | 2024-02-10 | 金正权 | 10集 | / |\n| 《篡位》 | 2024-02-28 | 闵延洪 | 12集 | / |\n| 《炸鸡奇遇记》 | 2024-03-15 | 李炳宪 | 12集 | / |\n| 《泪之女王》 | 2024-03-09 | 张荣佑、金熙元 | 16集 | 第60届百想艺术大赏最佳女主角（金智媛）提名、最佳男配角（朴成勋）提名 |\n| 《寄生兽：灰色部队》 | 2024-04-05 | 延尚昊 | 6集 | / |\n| 《搜查班长1958》 | 2024-04-19 | 金成勋 | 10集 | / |\n| 《末日愚者》 | 2024-04-26 | 金镇民 | 12集 | / |\n| 《The 8 Show》 | 2024-05-17 | 韩在林 | 8集 | / |\n| 《名校的阶梯》 | 2024-06-07 | 裴贤镇 | 7集 | / |\n| 《她的日与夜》 | 2024-06-15 | 李亨民 | 16集 | / |\n| 《政坛旋风》 | 2024-06-28 | 金容完 | 12集 | / |\n| 《Sweet Home 3》 | 2024-07-19 | 李应福 | 8集 | / |\n| 《无路可逃：轮盘赌》 | 2024-07-31 | 崔国熙 | 8集 | / |\n| 《浪漫这一家》 | 2024-08-10 | 金多艺 | 12集 | / |\n| 《妈妈朋友的儿子》 | 2024-08-17 | 柳济元 | 16集 | / |\n| 《京城怪物 第二季》 | 2024-09-27 | 郑东允 | 7集 | / |\n| 《来自地狱的法官》 | 2024-09-21 | 朴镇表 | 14集 | / |\n| 《大都市的爱情法》 | 2024-10-21 | 许秦豪、洪智暎、孙泰谦、金世仁 | 8集 | / |\n| 《地狱公使 第二季》 | 2024-10-25 | 延尚昊 | 6集 | / |\n| 《浮游先生》 | 2024-11-08 | 张楠 | 10集 | / |\n| 《一箱情缘》 | 2024-11-29 | 金奎泰 | 8集 | / |\n| 《现在拨打的电话》 | 2024-11-22 | 金尚宇、裴贤镇 | 12集 | / |\n| 《照明商店》 | 2024-12-04 | 金熙元 | 8集 | / |\n| 《鱿鱼游戏 第二季》 | 2024-12-26 | 黄东赫 | 7集 | / |\n```",
+  "rank_score": 2.3545,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "664127cc"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "dec3d17e"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "764967a1"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "71b34b7a"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e5655b44"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b5d52dcb"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781046053.084541,
+          1781046053.144541
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.5,
+    "fan_in": 1.5,
+    "fan_out": 1.5,
+    "redundancy": 0.1428571428571429,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.9168
+}

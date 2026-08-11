@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_zh_056_run9",
+  "task_id": "widesearch_ws_zh_056",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 4196,
+  "final_answer": "```markdown\n| 学校名称 | 院士姓名 | 出生年份 | 获得奖项 |\n| :--- | :--- | :--- | :--- |\n| 北京大学 | 张恭庆 | 1936 | 陈省身数学奖, 华罗庚数学奖 |\n| 北京大学 | 姜伯驹 | 1937 | 华罗庚数学奖 |\n| 北京大学 | 田刚 | 1958 | 陈省身数学奖 |\n| 北京大学 | 鄂维南 | 1963 | NA |\n| 北京大学 | 张平文 | 1966 | NA |\n| 北京大学 | 汤涛 | 1963 | NA |\n| 复旦大学 | 李大潜 | 1937 | 华罗庚数学奖 |\n| 复旦大学 | 陈恕行 | 1941 | NA |\n| 复旦大学 | 李骏 | 1961 | NA |\n| 复旦大学 | 沈维孝 | 1975 | 陈省身数学奖 |\n| 山东大学 | 彭实戈 | 1947 | 华罗庚数学奖 |\n| 山东大学 | 王小云 | 1966 | NA |\n```",
+  "rank_score": 2.0881,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "ScEnsemble",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f1282193"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f41080eb"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f41080eb"
+    },
+    {
+      "src": "Programmer_0",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e5d103a6"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "ScEnsemble",
+      "edge_type": "message",
+      "weight": 2.0,
+      "content_hash": "8c1e08b9"
+    },
+    {
+      "src": "Programmer_1",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "086be83c"
+    },
+    {
+      "src": "ScEnsemble",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c369df73"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781041542.3945062,
+          1781041542.4645061
+        ],
+        "agents": [
+          "Custom",
+          "Programmer_0",
+          "Programmer_1",
+          "Reviewer",
+          "ScEnsemble",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.1666666666666667,
+    "fan_in": 1.1666666666666667,
+    "fan_out": 1.1666666666666667,
+    "redundancy": 0.6127016653792583,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.9202
+}

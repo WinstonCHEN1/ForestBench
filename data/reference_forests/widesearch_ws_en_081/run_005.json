@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_081_run5",
+  "task_id": "widesearch_ws_en_081",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 3326,
+  "final_answer": "```markdown\n| 2024 Steam Best-Selling Games | Publisher | Award-Winning Games |\n|-------------------------------|-----------|---------------------|\n| Destiny 2 | Bungie | |\n| Elden Ring | Bandai Namco Entertainment | Elden Ring, Armored Core VI |\n| Baldur's Gate 3 | Larian Studios | |\n| Call of Duty: Modern Warfare III | Activision | Sekiro |\n| Helldivers 2 | Sony Interactive Entertainment | Death Stranding, Returnal, God of War, The Last of Us Part II, God of War Ragnarök, Astro Bot |\n| Palworld | Pocketpair | |\n| Apex Legends | Electronic Arts | It Takes Two |\n| Counter-Strike 2 | Valve | |\n| Dota 2 | Valve | |\n| PUBG: Battlegrounds | Krafton | |\n| Lost Ark | Amazon Games | |\n| War Thunder | Gaijin Entertainment | |\n```",
+  "rank_score": 0.3661,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e56fa711"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d2a397f2"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "eddf9a34"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781017547.1734993,
+          1781017547.2034993
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7402
+}

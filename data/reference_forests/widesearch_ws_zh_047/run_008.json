@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_zh_047_run8",
+  "task_id": "widesearch_ws_zh_047",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 3832,
+  "final_answer": "```markdown\n| 国家 | 首都 | 面积（平方公里） | 人口密度（人/平方公里） | 总人口（万） | 商品贸易（GDP的百分比） |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| 阿尔及利亚 | 阿尔及尔 | 2381741 | 19 | 4561 | 45.5 |\n| 安哥拉 | 罗安达 | 1246700 | 28 | 3559 | 46.9 |\n| 贝宁 | 波多诺伏 | 112760 | 117 | 1371 | 46.5 |\n| 博茨瓦纳 | 哈博罗内 | 581730 | 4 | 268 | 62.5 |\n| 布基纳法索 | 瓦加杜古 | 274200 | 83 | 2325 | 44.2 |\n| 布隆迪 | 基特加 | 25680 | 519 | 1324 | 39.6 |\n| 赤道几内亚 | 马拉博 | 28050 | 53 | 171 | 68.4 |\n| 多哥 | 洛美 | 54390 | 157 | 905 | 72.9 |\n| 厄立特里亚 | 阿斯马拉 | 117600 | 32 | 374 | 28.7 |\n| 佛得角 | 普拉亚 | 4030 | 146 | 60 | 72.5 |\n| 冈比亚 | 班珠尔 | 10690 | 255 | 277 | 50.5 |\n| 刚果（布） | 布拉柴维尔 | 342000 | 18 | 615 | 83.8 |\n| 刚果（金） | 金沙萨 | 2344858 | 47 | 10579 | 52.8 |\n| 吉布提 | 吉布提市 | 23180 | 49 | 115 | 141.1 |\n| 几内亚 | 科纳克里 | 245720 | 59 | 1419 | 59.4 |\n| 几内亚比绍 | 比绍 | 28120 | 79 | 215 | 42.4 |\n| 加纳 | 阿克拉 | 227540 | 145 | 3412 | 52.5 |\n| 加蓬 | 利伯维尔 | 267670 | 9 | 244 | 53.1 |\n| 津巴布韦 | 哈拉雷 | 386850 | 44 | 1667 | 38.9 |\n| 喀麦隆 | 雅温得 | 472710 | 60 | 2865 | 37.5 |\n| 科摩罗 | 莫罗尼 | 1861 | 475 | 85 | 42.8 |\n| 科特迪瓦 | 亚穆苏克罗 | 322460 | 92 | 2887 | 44.1 |\n| 肯尼亚 | 内罗毕 | 569140 | 97 | 5510 | 31.9 |\n| 莱索托 | 马塞卢 | 30360 | 73 | 233 | 76.1 |\n| 利比里亚 | 蒙罗维亚 | 96320 | 56 | 542 | 49.2 |\n| 利比亚 | 的黎波里 | 1759540 | 4 | 694 | 73.1 |\n| 卢旺达 | 基加利 | 24670 | 580 | 1410 | 47.2 |\n| 马达加斯加 | 塔那那利佛 | 581795 | 52 | 3033 | 52.4 |\n| 马拉维 | 利隆圭 | 94280 | 220 | 2099 | 37.8 |\n| 马里 | 巴马科 | 1220190 | 18 | 2397 | 54.4 |\n| 毛里求斯 | 路易港 | 2030 | 626 | 130 | 82.6 |\n| 毛里塔尼亚 | 努瓦克肖特 | 1030700 | 5 | 486 | 82.2 |\n| 摩洛哥 | 拉巴特 | 446550 | 83 | 3784 | 73.5 |\n| 莫桑比克 | 马普托 | 786380 | 42 | 3437 | 86.2 |\n| 纳米比亚 | 温得和克 | 823290 | 3 | 261 | 73.8 |\n| 南非 | 比勒陀利亚 | 1213090 | 51 | 6042 | 59.6 |\n| 尼日尔 | 尼亚美 | 1266700 | 21 | 2720 | 28.5 |\n| 尼日利亚 | 阿布贾 | 910770 | 249 | 22380 | 22.6 |\n| 塞拉利昂 | 弗里敦 | 72180 | 115 | 879 | 49.5 |\n| 塞内加尔 | 达喀尔 | 192530 | 95 | 1776 | 53.1 |\n| 塞舌尔 | 维多利亚 | 460 | 222 | 13 | 113.5 |\n| 圣多美和普林西比 | 圣多美 | 960 | 242 | 23 | 46.8 |\n| 苏丹 | 喀土穆 | 1861484 | 26 | 4811 | 12.9 |\n| 索马里 | 摩加迪沙 | 627340 | 29 | 1814 | 75.1 |\n| 坦桑尼亚 | 多多马 | 885800 | 77 | 6744 | 39.1 |\n| 突尼斯 | 突尼斯市 | 155360 | 79 | 1246 | 93.1 |\n| 乌干达 | 坎帕拉 | 200520 | 243 | 4952 | 30.5 |\n| 赞比亚 | 卢萨卡 | 743390 | 27 | 2057 | 54.6 |\n| 乍得 | 恩贾梅纳 | 1259200 | 14 | 1830 | 48.2 |\n| 中非共和国 | 班吉 | 622980 | 8 | 574 | 30.4 |\n```",
+  "rank_score": 0.319,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 6,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cf1a7d9c"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ab0783ed"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0af3f68e"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a671c5c3"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "201e77e6"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d128a109"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a16d43f4"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_D",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f25bd6ac"
+    },
+    {
+      "src": "Expert_D",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6f064e44"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a26f2afc"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781038192.718041,
+          1781038192.8180408
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "Expert_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6666666666666667,
+    "fan_in": 1.6666666666666667,
+    "fan_out": 1.6666666666666667,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8269
+}

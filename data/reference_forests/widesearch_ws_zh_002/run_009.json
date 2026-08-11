@@ -1,0 +1,96 @@
+{
+  "graph_id": "widesearch_ws_zh_002_run9",
+  "task_id": "widesearch_ws_zh_002",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1634,
+  "final_answer": "```markdown\n| 学校名称 | 专业 | 学费 | 入学要求 |\n|---|---|---|---|\n| 香港大学 | 会计学硕士 | 36.0 | 本科学位，雅思6.5（小分6.0）或托福80，GMAT/GRE非必需但优先，有面试 |\n| 香港大学 | 金融学硕士 | 46.2 | 本科学位，雅思6.5（小分6.0）或托福80，GMAT/GRE非必需但优先，有面试 |\n| 香港大学 | 经济学硕士 | 36.0 | 本科学位，雅思6.5（小分6.0）或托福80，GMAT/GRE非必需但优先，有面试 |\n| 香港大学 | 商业分析硕士 | 39.0 | 本科学位，雅思6.5（小分6.0）或托福80，GMAT/GRE非必需但优先，有面试 |\n| 香港大学 | 市场营销硕士 | 36.0 | 本科学位，雅思6.5（小分6.0）或托福80，GMAT/GRE非必需但优先，有面试 |\n| 香港大学 | 环球管理学硕士 | 39.0 | 本科学位，雅思6.5（小分6.0）或托福80，GMAT/GRE非必需但优先，有面试 |\n| 香港中文大学 | 会计学硕士 | 39.0 | 本科学位，雅思6.5或托福79，GMAT/GRE非必需但优先，有面试 |\n| 香港中文大学 | 金融学硕士 | 43.0 | 本科学位，雅思6.5或托福79，GMAT/GRE非必需但优先，有面试 |\n| 香港中文大学 | 经济学硕士 | 29.5 | 本科学位，雅思6.5或托福79，GMAT/GRE非必需但优先，有面试 |\n| 香港中文大学 | 商业分析硕士 | 33.5 | 本科学位，雅思6.5或托福79，GMAT/GRE非必需但优先，有面试 |\n| 香港中文大学 | 市场营销硕士 | 32.0 | 本科学位，雅思6.5或托福79，GMAT/GRE非必需但优先，有面试 |\n| 香港中文大学 | 信息与技术管理硕士 | 29.5 | 本科学位，雅思6.5或托福79，GMAT/GRE非必需但优先，有面试 |\n| 香港中文大学 | 管理学硕士 | 39.5 | 本科学位，雅思6.5或托福79，GMAT/GRE非必需但优先，有面试 |\n| 香港中文大学 | 房地产及旅游资产管理硕士 | 27.0 | 本科学位，雅思6.5或托福79，GMAT/GRE非必需但优先，有面试 |\n| 香港科技大学 | 会计学硕士 | 38.0 | 本科学位，雅思6.5（小分5.5）或托福80，GMAT/GRE非必需但优先，有面试 |\n| 香港科技大学 | 金融学硕士 | 46.8 | 本科学位，雅思6.5（小分5.5）或托福80，GMAT/GRE非必需但优先，有面试 |\n| 香港科技大学 | 经济学硕士 | 29.0 | 本科学位，雅思6.5（小分5.5）或托福80，GMAT/GRE非必需但优先，有面试 |\n| 香港科技大学 | 商业分析硕士 | 36.0 | 本科学位，雅思6.5（小分5.5）或托福80，GMAT/GRE非必需但优先，有面试 |\n| 香港科技大学 | 环球运营硕士 | 33.0 | 本科学位，雅思6.5（小分5.5）或托福80，GMAT/GRE非必需但优先，有面试 |\n| 香港科技大学 | 信息系统管理硕士 | 33.0 | 本科学位，雅思6.5（小分5.5）或托福80，GMAT/GRE非必需但优先，有面试 |\n| 香港科技大学 | 市场营销硕士 | 36.0 | 本科学位，雅思6.5（小分5.5）或托福80，GMAT/GRE非必需但优先，有面试 |\n```",
+  "rank_score": 2.4009,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e6a9def2"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "491c342d"
+    },
+    {
+      "src": "Programmer",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "644f7388"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "644f7388"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781023595.5663955,
+          1781023595.5963955
+        ],
+        "agents": [
+          "Custom",
+          "Programmer",
+          "Reviewer",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7813
+}

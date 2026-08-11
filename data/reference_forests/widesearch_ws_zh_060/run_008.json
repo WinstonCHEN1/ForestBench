@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_zh_060_run8",
+  "task_id": "widesearch_ws_zh_060",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3047,
+  "final_answer": "```markdown\n| 模型名称 | 公司 | 上下文窗口 | AIME 2025 | SWE-bench Verified | TAU-bench-Airline | Tau-bench-Retail |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| Gemini 2.5 Pro (Experimental) | Google DeepMind | 1,048,576 tokens (1M) | NA | 63.8% | NA | NA |\n| Gemini 2.5 Flash (Experimental) | Google DeepMind | 1,048,576 tokens (1M) | NA | NA | NA | NA |\n| Gemini 2.5 Flash Lite (Experimental) | Google DeepMind | 1,048,576 tokens (1M) | NA | NA | NA | NA |\n| Claude 3.7 Sonnet | Anthropic | 200,000 tokens (200K) | NA | 62.3% | NA | NA |\n| o3 | OpenAI | 200,000 tokens (200K) | NA | 71.7% | NA | NA |\n| o3-mini | OpenAI | 200,000 tokens (200K) | NA | 49.2% | NA | NA |\n| o4-mini | OpenAI | 200,000 tokens (200K) | NA | NA | NA | NA |\n| 豆包 1.5 Pro (Doubao-1.5-pro) | 字节跳动 | 128,000 tokens (128K) | NA | NA | NA | NA |\n| 豆包 1.5 Lite (Doubao-1.5-lite) | 字节跳动 | 128,000 tokens (128K) | NA | NA | NA | NA |\n| 豆包 1.6 Thinking (Doubao-1.6-thinking) | 字节跳动 | 128,000 tokens (128K) | NA | NA | NA | NA |\n| DeepSeek V3 | 深度求索 | 128,000 tokens (128K) | NA | 42.0% | NA | NA |\n| DeepSeek R1 | 深度求索 | 128,000 tokens (128K) | NA | 49.2% | NA | NA |\n```",
+  "rank_score": 2.3739,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5cb84144"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e92e7303"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5fd5ed68"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4d6e7ae7"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6bf17a81"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "acb288ae"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781041966.8328054,
+          1781041966.8928053
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.5,
+    "fan_in": 1.5,
+    "fan_out": 1.5,
+    "redundancy": 0.1428571428571429,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8177
+}

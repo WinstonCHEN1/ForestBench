@@ -1,0 +1,65 @@
+{
+  "graph_id": "widesearch_ws_en_055_run0",
+  "task_id": "widesearch_ws_en_055",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1862,
+  "final_answer": "```markdown\n| Park | Location | Owning Entity/Company | Attendance (in thousands) |\n|------|----------|-----------------------|---------------------------|\n| Magic Kingdom | Lake Buena Vista, Florida, USA | The Walt Disney Company | 17100 |\n| Disneyland | Anaheim, California, USA | The Walt Disney Company | 16800 |\n| Tokyo Disneyland | Tokyo, Japan | Oriental Land Co., Ltd. | 15000 |\n| Tokyo DisneySea | Tokyo, Japan | Oriental Land Co., Ltd. | 14000 |\n| Universal Studios Japan | Osaka, Japan | Comcast (Universal Parks & Resorts) | 13500 |\n| Disney's Animal Kingdom | Lake Buena Vista, Florida, USA | The Walt Disney Company | 13200 |\n| Disney's Hollywood Studios | Lake Buena Vista, Florida, USA | The Walt Disney Company | 12800 |\n| Epcot | Lake Buena Vista, Florida, USA | The Walt Disney Company | 12500 |\n| Universal Islands of Adventure | Orlando, Florida, USA | Comcast (Universal Parks & Resorts) | 11500 |\n| Universal Studios Florida | Orlando, Florida, USA | Comcast (Universal Parks & Resorts) | 10500 |\n| Chimelong Ocean Kingdom | Hengqin, China | Chimelong Group | 10000 |\n| Disneyland Paris | Marne-la-Vallée, France | The Walt Disney Company | 9500 |\n| Disney California Adventure | Anaheim, California, USA | The Walt Disney Company | 9000 |\n| Shanghai Disneyland | Shanghai, China | Shanghai Shendi Group (joint venture with Disney) | 8500 |\n| Everland | Yongin, South Korea | Samsung Everland | 8000 |\n| Universal Beijing Resort | Beijing, China | Comcast (Universal) / Beijing Shouhuan | 7500 |\n| Hong Kong Disneyland | Hong Kong, China | Hong Kong International Theme Parks (Disney majority) | 7000 |\n| Nagashima Spa Land | Nagashima, Japan | Nagashima Resort | 6500 |\n| SeaWorld Orlando | Orlando, Florida, USA | SeaWorld Parks & Entertainment | 6000 |\n| Europa Park | Rust, Germany | Mack Family | 5800 |\n| Lotte World | Seoul, South Korea | Lotte Group | 5500 |\n| Tivoli Gardens | Copenhagen, Denmark | Tivoli A/S | 5000 |\n| Efteling | Kaatsheuvel, Netherlands | Efteling Nature Park Foundation | 4800 |\n| Gardaland | Castelnuovo del Garda, Italy | Merlin Entertainments | 4500 |\n| Ocean Park Hong Kong | Hong Kong, China | Ocean Park Corporation | 4200 |\n```",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 26,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781011979.0241442,
+          1781011979.134144
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781011979.134144,
+          1781011979.2341442
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781011979.2341442,
+          1781011979.2741442
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 3,
+    "parallelism_factor": 0.3333333333333333
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 0.3333333333333333,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

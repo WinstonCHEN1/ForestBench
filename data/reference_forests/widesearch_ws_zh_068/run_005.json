@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_zh_068_run5",
+  "task_id": "widesearch_ws_zh_068",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 5407,
+  "final_answer": "```markdown\n| 调整年份 | 调整生效日期 | 调整前的一年期LPR | 调整后的一年期LPR | 调整前的五年期LPR | 调整后的五年期LPR | 调整前的7天逆回购操作利率 | 调整后的7天逆回购操作利率 | 调整前的金融机构存款准备金率 | 调整后的金融机构存款准备金率 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 2020 | 2020-02-20 | 4.15% | 4.05% | 4.80% | 4.75% | NA | NA | NA | NA |\n| 2020 | 2020-03-30 | NA | NA | NA | NA | 2.40% | 2.20% | NA | NA |\n| 2020 | 2020-04-15 | NA | NA | NA | NA | NA | NA | 9.0% | 8.5% |\n| 2020 | 2020-04-20 | 4.05% | 3.85% | 4.75% | 4.65% | NA | NA | NA | NA |\n| 2021 | 2021-12-15 | NA | NA | NA | NA | NA | NA | 8.5% | 8.4% |\n| 2021 | 2021-12-20 | 3.85% | 3.80% | 4.65% | 4.65% | NA | NA | NA | NA |\n| 2022 | 2022-01-17 | NA | NA | NA | NA | 2.20% | 2.10% | NA | NA |\n| 2022 | 2022-01-20 | 3.80% | 3.70% | 4.65% | 4.60% | NA | NA | NA | NA |\n| 2022 | 2022-04-15 | NA | NA | NA | NA | NA | NA | 8.4% | 8.1% |\n| 2022 | 2022-05-20 | 3.70% | 3.70% | 4.60% | 4.45% | NA | NA | NA | NA |\n| 2022 | 2022-08-15 | NA | NA | NA | NA | 2.10% | 2.00% | NA | NA |\n| 2022 | 2022-08-22 | 3.70% | 3.65% | 4.45% | 4.30% | NA | NA | NA | NA |\n| 2023 | 2023-06-13 | NA | NA | NA | NA | 2.00% | 1.90% | NA | NA |\n| 2023 | 2023-06-20 | 3.65% | 3.55% | 4.30% | 4.20% | NA | NA | NA | NA |\n| 2023 | 2023-08-15 | NA | NA | NA | NA | 1.90% | 1.80% | NA | NA |\n| 2023 | 2023-08-21 | 3.55% | 3.45% | 4.20% | 4.20% | NA | NA | NA | NA |\n| 2023 | 2023-09-14 | NA | NA | NA | NA | NA | NA | 8.1% | 7.8% |\n| 2024 | 2024-01-24 | NA | NA | NA | NA | NA | NA | 7.8% | 7.5% |\n| 2024 | 2024-02-20 | 3.45% | 3.45% | 4.20% | 3.95% | NA | NA | NA | NA |\n| 2024 | 2024-07-22 | 3.45% | 3.35% | 3.95% | 3.85% | 1.80% | 1.70% | NA | NA |\n| 2024 | 2024-09-27 | NA | NA | NA | NA | NA | NA | 7.5% | 6.9% |\n| 2024 | 2024-10-21 | 3.35% | 3.10% | 3.85% | 3.60% | NA | NA | NA | NA |\n| 2025 | 2025-01-10 | NA | NA | NA | NA | NA | NA | 6.9% | 6.6% |\n| 2025 | 2025-03-20 | 3.10% | 3.00% | 3.60% | 3.50% | NA | NA | NA | NA |\n| 2025 | 2025-06-16 | NA | NA | NA | NA | 1.70% | 1.60% | NA | NA |\n```",
+  "rank_score": 2.2284,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e81cebf4"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ab750842"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6a158d50"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "dedd8350"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ced4e6e6"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781044026.9421456,
+          1781044026.9921455
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8227
+}

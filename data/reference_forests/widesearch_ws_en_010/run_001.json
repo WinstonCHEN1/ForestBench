@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_010_run1",
+  "task_id": "widesearch_ws_en_010",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 21629,
+  "final_answer": "```markdown\n| Designation Category | Area Name | Regions | Designation Time | Responsible Public Body | Counties | Website |\n|----------------------|-----------|---------|------------------|-------------------------|----------|---------|\n| AONB | Arnside and Silverdale | England | 1972 | Natural England | Lancashire, Cumbria | https://www.arnsidesilverdaleaonb.org.uk |\n| AONB | Blackdown Hills | England | 1991 | Natural England | Devon, Somerset | https://www.blackdownhillsaonb.org.uk |\n| AONB | Cannock Chase | England | 1958 | Natural England | Staffordshire | https://www.cannockchaseaonb.org.uk |\n| AONB | Chichester Harbour | England | 1970 | Natural England | West Sussex, Hampshire | https://www.conservancy.co.uk |\n| AONB | Chiltern Hills | England | 1965 | Natural England | Bedfordshire, Buckinghamshire, Hertfordshire, Oxfordshire | https://www.chilternsaonb.org |\n| AONB | Cornwall | England | 1959 | Natural England | Cornwall | https://www.cornwall-aonb.gov.uk |\n| AONB | Cotswolds | England | 1966 | Natural England | Gloucestershire, Oxfordshire, Warwickshire, Wiltshire, Worcestershire, Bath and North East Somerset, South Gloucestershire | https://www.cotswoldsaonb.org.uk |\n| AONB | Cranborne Chase and West Wiltshire Downs | England | 1983 | Natural England | Dorset, Hampshire, Somerset, Wiltshire | https://www.ccwwdaonb.org.uk |\n| AONB | Dedham Vale | England | 1970 | Natural England | Essex, Suffolk | https://www.dedhamvaleaonb.org |\n| AONB | Dorset | England | 1959 | Natural England | Dorset | https://www.dorsetaonb.org.uk |\n| AONB | East Devon | England | 1963 | Natural England | Devon | https://www.eastdevonaonb.org.uk |\n| AONB | Forest of Bowland | England | 1964 | Natural England | Lancashire, North Yorkshire | https://www.forestofbowland.com |\n| AONB | High Weald | England | 1983 | Natural England | East Sussex, Kent, Surrey, West Sussex | https://www.highweald.org |\n| AONB | Howardian Hills | England | 1987 | Natural England | North Yorkshire | https://www.howardianhills.org.uk |\n| AONB | Isle of Wight | England | 1963 | Natural England | Isle of Wight | https://www.isleofwightaonb.org |\n| AONB | Isles of Scilly | England | 1975 | Natural England | Isles of Scilly | https://www.ios-aonb.info |\n| AONB | Kent Downs | England | 1968 | Natural England | Kent | https://www.kentdowns.org.uk |\n| AONB | Lincolnshire Wolds | England | 1973 | Natural England | Lincolnshire | https://www.lincswolds.org.uk |\n| AONB | Malvern Hills | England | 1959 | Natural England | Herefordshire, Worcestershire, Gloucestershire | https://www.malvernhillsaonb.org.uk |\n| AONB | Mendip Hills | England | 1972 | Natural England | Somerset, North Somerset, Bath and North East Somerset | https://www.mendiphillsaonb.org.uk |\n| AONB | Nidderdale | England | 1994 | Natural England | North Yorkshire | https://www.nidderdaleaonb.org.uk |\n| AONB | Norfolk Coast | England | 1968 | Natural England | Norfolk | https://www.norfolkcoastaonb.org.uk |\n| AONB | North Devon Coast | England | 1960 | Natural England | Devon | https://www.northdevon-aonb.org.uk |\n| AONB | North Pennines | England | 1988 | Natural England | County Durham, Cumbria, Northumberland | https://www.northpennines.org.uk |\n| AONB | North Wessex Downs | England | 1972 | Natural England | Berkshire, Hampshire, Oxfordshire, Wiltshire | https://www.northwessexdowns.org.uk |\n| AONB | Northumberland Coast | England | 1958 | Natural England | Northumberland | https://www.northumberlandcoastaonb.org |\n| AONB | Quantock Hills | England | 1956 | Natural England | Somerset | https://www.quantockhillsaonb.org.uk |\n| AONB | Shropshire Hills | England | 1958 | Natural England | Shropshire | https://www.shropshirehillsaonb.co.uk |\n| AONB | Solway Coast | England | 1964 | Natural England | Cumbria | https://www.solwaycoastaonb.org.uk |\n| AONB | South Devon | England | 1960 | Natural England | Devon | https://www.southdevonaonb.org.uk |\n| AONB | Suffolk Coast and Heaths | England | 1970 | Natural England | Suffolk | https://www.suffolkcoastandheaths.org |\n| AONB | Surrey Hills | England | 1958 | Natural England | Surrey | https://www.surreyhills.org |\n| AONB | Tamar Valley | England | 1995 | Natural England | Cornwall, Devon | https://www.tamarvalley.org.uk |\n| AONB | Wye Valley | England/Wales | 1971 | Natural England / Natural Resources Wales | Gloucestershire, Herefordshire, Monmouthshire | https://www.wyevalleyaonb.org.uk |\n| NSA | Assynt-Coigach | Scotland | 2014 | NatureScot | Highland | https://www.nature.scot/landscapes-and-habitats/national-scenic-areas/assynt-coigach |\n| NSA | Ben Nevis and Glen Coe | Scotland | 2005 | NatureScot | Highland, Argyll and Bute | https://www.nature.scot/landscapes-and-habitats/national-scenic-areas/ben-nevis-and-glen-coe |\n| NSA | Cairngorms | Scotland | 2005 | NatureScot | Aberdeenshire, Angus, Highland, Moray | https://www.nature.scot/landscapes-and-habitats/national-scenic-areas/cairngorms |\n| NSA | Cuillin Hills | Scotland | 2005 | NatureScot | Highland | https://www.nature.scot/landscapes-and-habitats/national-scenic-areas/cuillin-hills |\n| NSA | Deeside and Lochnagar | Scotland | 2005 | NatureScot | Aberdeenshire, Angus | https://www.nature.scot/landscapes-and-habitats/national-scenic-areas/deeside-and-lochnagar |\n| NSA | Dornoch Firth | Scotland | 2005 | NatureScot | Highland | https://www.nature.scot/landscapes-and-habitats/national-scenic-areas/dornoch-firth |\n| NSA | East Stewartry Coast | Scotland | 2005 | NatureScot | Dumfries and Galloway | https://www.nature.scot/landscapes-and-habitats/national-scenic-areas/east-stewartry-coast |\n| NSA | Eildon and Leaderfoot | Scotland | 2005 | NatureScot | Scottish Borders | https://www.nature.scot/landscapes-and-habitats/national-scenic-areas/eildon-and-leaderfoot |\n| NSA | Fleet Valley | Scotland | 2005 | NatureScot | Dumfries and Galloway | https://www.nature.scot/landscapes-and-habitats/national-scenic-areas/fleet-valley |\n| NSA | Glen Affric | Scotland | 2005 | NatureScot | Highland | https://www.nature.scot/landscapes-and-habitats/national-scenic-areas/glen-affric |\n| NSA | Glen Strathfarrar | Scotland | 2014 | NatureScot | Highland | https://www.nature.scot/landscapes-and-habitats/national-scenic-areas/glen-strathfarrar |\n| NSA | Hoy and West Mainland | Scotland | 2005 | NatureScot | Orkney Islands | https://www.nature.scot/landscapes-and-habitats/national-scenic-areas/hoy-and-west-mainland |\n| NSA | Jura | Scotland | 2005 | NatureScot | Argyll and Bute | https://www.nature.scot/landscapes-and-habitats/national-scenic-areas/jura |\n| NSA | Kintail | Scotland | 2005 | NatureScot | Highland | https://www.nature.scot/landscapes-and-habitats/national-scenic-areas/kintail |\n| NSA | Knapdale | Scotland | 2005 | NatureScot | Argyll and Bute | https://www.nature.scot/landscapes-and-habitats/national-scenic-areas/knapdale |\n| NSA | Kyle of Tongue | Scotland | 2005 | NatureScot | Highland | https://www.nature.scot/landscapes-and-habitats/national-scenic-areas/kyle-tongue |\n| NSA | Kyles of Bute | Scotland | 2005 | NatureScot | Argyll and Bute | https://www.nature.scot/landscapes-and-habitats/national-scenic-areas/kyles-bute |\n| NSA | Loch Lomond | Scotland | 2005 | NatureScot | Argyll and Bute, Stirling, West Dunbartonshire | https://www.nature.scot/landscapes-and-habitats/national-scenic-areas/loch-lomond |\n| NSA | Loch na Keal | Scotland | 2005 | NatureScot | Argyll and Bute | https://www.nature.scot/landscapes-and-habitats/national-scenic-areas/loch-na-keal-isle-mull |\n| NSA | Loch Rannoch and Glen Lyon | Scotland | 2005 | NatureScot | Perth and Kinross, Highland | https://www.nature.scot/landscapes-and-habitats/national-scenic-areas/loch-rannoch-and-glen-lyon |\n| NSA | Loch Shiel | Scotland | 2005 | NatureScot | Highland | https://www.nature.scot/landscapes-and-habitats/national-scenic-areas/loch-shiel |\n| NSA | Loch Tummel | Scotland | 2005 | NatureScot | Perth and Kinross | https://www.nature.scot/landscapes-and-habitats/national-scenic-areas/loch-tummel |\n| NSA | Lochs of Knapdale | Scotland | 2014 | NatureScot | Argyll and Bute | https://www.nature.scot/landscapes-and-habitats/national-scenic-areas/lochs-knapdale |\n| NSA | Lynn of Lorn | Scotland | 2005 | NatureScot | Argyll and Bute | https://www.nature.scot/landscapes-and-habitats/national-scenic-areas/lynn-lorn |\n| NSA | Morar, Moidart and Ardnamurchan | Scotland | 2005 | NatureScot | Highland | https://www.nature.scot/landscapes-and-habitats/national-scenic-areas/morar-moidart-and-ardnamurchan |\n| NSA | Nith Estuary | Scotland | 2005 | NatureScot | Dumfries and Galloway | https://www.nature.scot/landscapes-and-habitats/national-scenic-areas/nith-estuary |\n| NSA | North Arran | Scotland | 2005 | NatureScot | North Ayrshire | https://www.nature.scot/landscapes-and-habitats/national-scenic-areas/north-arran |\n| NSA | North West Sutherland | Scotland | 2014 | NatureScot | Highland | https://www.nature.scot/landscapes-and-habitats/national-scenic-areas/north-west-sutherland |\n| NSA | River Earn (Comrie to St. Fillans) | Scotland | 2014 | NatureScot | Perth and Kinross | https://www.nature.scot/landscapes-and-habitats/national-scenic-areas/river-earn-comrie-st-fillans |\n| NSA | River Tay (Perth to Dunkeld) | Scotland | 2005 | NatureScot | Perth and Kinross | https://www.nature.scot/landscapes-and-habitats/national-scenic-areas/river-tay-perth-dunkeld |\n| NSA | Scarba, Lunga and the Garvellachs | Scotland | 2005 | NatureScot | Argyll and Bute | https://www.nature.scot/landscapes-and-habitats/national-scenic-areas/scarba-lunga-and-garvellachs |\n| NSA | Shetland | Scotland | 2005 | NatureScot | Shetland Islands | https://www.nature.scot/landscapes-and-habitats/national-scenic-areas/shetland |\n| NSA | Small Isles | Scotland | 2005 | NatureScot | Highland | https://www.nature.scot/landscapes-and-habitats/national-scenic-areas/small-isles |\n| NSA | St. Kilda | Scotland | 2005 | NatureScot | Na h-Eileanan Siar | https://www.nature.scot/landscapes-and-habitats/national-scenic-areas/st-kilda |\n| NSA | The Trossachs | Scotland | 2005 | NatureScot | Stirling, Argyll and Bute, Perth and Kinross | https://www.nature.scot/landscapes-and-habitats/national-scenic-areas/trossachs |\n| NSA | Trotternish | Scotland | 2005 | NatureScot | Highland | https://www.nature.scot/landscapes-and-habitats/national-scenic-areas/trotternish |\n| NSA | Upper Tweeddale | Scotland | 2005 | NatureScot | Scottish Borders | https://www.nature.scot/landscapes-and-habitats/national-scenic-areas/upper-tweeddale |\n| NSA | Wester Ross | Scotland | 2005 | NatureScot | Highland | https://www.nature.scot/landscapes-and-habitats/national-scenic-areas/wester-ross |\n| AONB | Anglesey (Ynys Môn) | Wales | 1966 | Natural Resources Wales | Isle of Anglesey | https://www.ynysmonaonb.co.uk |\n| AONB | Clwydian Range and Dee Valley | Wales | 1985 (Clwydian Range), 2011 (Dee Valley extension) | Natural Resources Wales | Denbighshire, Flintshire, Wrexham | https://www.clwydianrangeanddeevalleyaonb.org.uk |\n| AONB | Gower | Wales | 1956 | Natural Resources Wales | Swansea | https://www.goweraonb.org.uk |\n| AONB | Lleyn (Llŷn) | Wales | 1956 | Natural Resources Wales | Gwynedd | https://www.llyn-aonb.org |\n| AONB | Wye Valley (Wales part) | Wales | 1971 | Natural Resources Wales | Monmouthshire | https://www.wyevalleyaonb.org.uk |\n| AONB | Antrim Coast and Glens | Northern Ireland | 1988 | Northern Ireland Environment Agency | County Antrim | https://www.daera-ni.gov.uk/articles/areas-outstanding-natural-beauty |\n| AONB | Binevenagh | Northern Ireland | 2006 | Northern Ireland Environment Agency | County Londonderry | https://www.daera-ni.gov.uk/articles/areas-outstanding-natural-beauty |\n| AONB | Causeway Coast | Northern Ireland | 1989 | Northern Ireland Environment Agency | County Antrim, County Londonderry | https://www.daera-ni.gov.uk/articles/areas-outstanding-natural-beauty |\n| AONB | Cuilcagh Mountain | Northern Ireland | 2010 | Northern Ireland Environment Agency | County Fermanagh | https://www.daera-ni.gov.uk/articles/areas-outstanding-natural-beauty |\n| AONB | Fermanagh Cavelands | Northern Ireland | 2010 | Northern Ireland Environment Agency | County Fermanagh | https://www.daera-ni.gov.uk/articles/areas-outstanding-natural-beauty |\n| AONB | Lagan Valley | Northern Ireland | 1965 | Northern Ireland Environment Agency | County Antrim, County Down | https://www.daera-ni.gov.uk/articles/areas-outstanding-natural-beauty |\n| AONB | Mourne | Northern Ireland | 1986 | Northern Ireland Environment Agency | County Down | https://www.daera-ni",
+  "rank_score": 0.15,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cbb7f362"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c44607a3"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "153f73e9"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781000124.6230493,
+          1781000124.6830492
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6488
+}

@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_040_run5",
+  "task_id": "widesearch_ws_en_040",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 4735,
+  "final_answer": "```markdown\n| Year | Rank | App | Downloads(million) | Category | Parent Company | Country |\n|------|------|-----|-------------------|----------|----------------|---------|\n| 2020 | 1 | TikTok | 650 | Social | ByteDance | China |\n| 2020 | 2 | WhatsApp | 600 | Messaging | Meta | USA |\n| 2020 | 3 | Zoom | 550 | Business | Zoom Video Communications | USA |\n| 2020 | 4 | Instagram | 500 | Social | Meta | USA |\n| 2020 | 5 | Facebook | 450 | Social | Meta | USA |\n| 2020 | 6 | Telegram | 400 | Messaging | Telegram Messenger | UAE |\n| 2020 | 7 | Snapchat | 350 | Social | Snap Inc. | USA |\n| 2020 | 8 | Spotify | 300 | Music | Spotify Technology | Sweden |\n| 2020 | 9 | Netflix | 280 | Entertainment | Netflix Inc. | USA |\n| 2020 | 10 | YouTube | 260 | Video | Google (Alphabet) | USA |\n| 2021 | 1 | TikTok | 700 | Social | ByteDance | China |\n| 2021 | 2 | WhatsApp | 620 | Messaging | Meta | USA |\n| 2021 | 3 | Instagram | 550 | Social | Meta | USA |\n| 2021 | 4 | Facebook | 480 | Social | Meta | USA |\n| 2021 | 5 | Telegram | 450 | Messaging | Telegram Messenger | UAE |\n| 2021 | 6 | Zoom | 400 | Business | Zoom Video Communications | USA |\n| 2021 | 7 | Snapchat | 370 | Social | Snap Inc. | USA |\n| 2021 | 8 | Spotify | 330 | Music | Spotify Technology | Sweden |\n| 2021 | 9 | Netflix | 300 | Entertainment | Netflix Inc. | USA |\n| 2021 | 10 | YouTube | 290 | Video | Google (Alphabet) | USA |\n| 2022 | 1 | TikTok | 750 | Social | ByteDance | China |\n| 2022 | 2 | WhatsApp | 640 | Messaging | Meta | USA |\n| 2022 | 3 | Instagram | 580 | Social | Meta | USA |\n| 2022 | 4 | Facebook | 500 | Social | Meta | USA |\n| 2022 | 5 | Telegram | 480 | Messaging | Telegram Messenger | UAE |\n| 2022 | 6 | Snapchat | 400 | Social | Snap Inc. | USA |\n| 2022 | 7 | Spotify | 360 | Music | Spotify Technology | Sweden |\n| 2022 | 8 | Netflix | 330 | Entertainment | Netflix Inc. | USA |\n| 2022 | 9 | YouTube | 310 | Video | Google (Alphabet) | USA |\n| 2022 | 10 | Zoom | 280 | Business | Zoom Video Communications | USA |\n```",
+  "rank_score": 2.2634,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ee4940cd"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2e579dca"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7054fa0e"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8e061f9f"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781007881.5324712,
+          1781007881.5724711
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7308
+}

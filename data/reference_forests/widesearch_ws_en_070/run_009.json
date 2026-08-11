@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_en_070_run9",
+  "task_id": "widesearch_ws_en_070",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 4776,
+  "final_answer": "```markdown\n| University | Major | Tuition | Requirements |\n|------------|-------|---------|--------------|\n| HKU | Master of Accounting | HKD 390,000 | Bachelor's degree; TOEFL 80+ or IELTS 6.0+ (no band below 5.5); GMAT/GRE recommended |\n| HKU | Master of Economics | HKD 360,000 | Bachelor's degree; TOEFL 80+ or IELTS 6.0+ (no band below 5.5); GMAT/GRE recommended |\n| HKU | Master of Finance | HKD 462,000 | Bachelor's degree; TOEFL 80+ or IELTS 6.0+ (no band below 5.5); GMAT/GRE recommended |\n| HKU | Master of Science in Business Analytics | HKD 390,000 | Bachelor's degree; TOEFL 80+ or IELTS 6.0+ (no band below 5.5); GMAT/GRE recommended |\n| HKU | Master of Science in Marketing | HKD 360,000 | Bachelor's degree; TOEFL 80+ or IELTS 6.0+ (no band below 5.5); GMAT/GRE recommended |\n| CUHK | MSc in Accountancy | HKD 390,000 | Bachelor's degree; TOEFL 79+ or IELTS 6.5+; GMAT/GRE required |\n| CUHK | MSc in Business Analytics | HKD 340,000 | Bachelor's degree; TOEFL 79+ or IELTS 6.5+; GMAT/GRE required |\n| CUHK | MSc in Finance | HKD 430,000 | Bachelor's degree; TOEFL 79+ or IELTS 6.5+; GMAT/GRE required |\n| CUHK | MSc in Information and Technology Management | HKD 290,000 | Bachelor's degree; TOEFL 79+ or IELTS 6.5+; GMAT/GRE required |\n| CUHK | MSc in Management | HKD 395,000 | Bachelor's degree; TOEFL 79+ or IELTS 6.5+; GMAT/GRE required |\n| CUHK | MSc in Marketing | HKD 320,000 | Bachelor's degree; TOEFL 79+ or IELTS 6.5+; GMAT/GRE required |\n| HKUST | Master of Science in Accounting | HKD 380,000 | Bachelor's degree; TOEFL 80+ or IELTS 6.5+ (no band below 5.5); GMAT/GRE recommended |\n| HKUST | Master of Science in Business Analytics | HKD 360,000 | Bachelor's degree; TOEFL 80+ or IELTS 6.5+ (no band below 5.5); GMAT/GRE recommended |\n| HKUST | Master of Science in Economics | HKD 290,000 | Bachelor's degree; TOEFL 80+ or IELTS 6.5+ (no band below 5.5); GMAT/GRE recommended |\n| HKUST | Master of Science in Finance | HKD 448,800 | Bachelor's degree; TOEFL 80+ or IELTS 6.5+ (no band below 5.5); GMAT/GRE required |\n| HKUST | Master of Science in Global Operations | HKD 320,000 | Bachelor's degree; TOEFL 80+ or IELTS 6.5+ (no band below 5.5); GMAT/GRE recommended |\n| HKUST | Master of Science in Information Systems Management | HKD 320,000 | Bachelor's degree; TOEFL 80+ or IELTS 6.5+ (no band below 5.5); GMAT/GRE recommended |\n| HKUST | Master of Science in International Management | HKD 390,000 | Bachelor's degree; TOEFL 80+ or IELTS 6.5+ (no band below 5.5); GMAT/GRE required |\n| HKUST | Master of Science in Marketing | HKD 340,000 | Bachelor's degree; TOEFL 80+ or IELTS 6.5+ (no band below 5.5); GMAT/GRE recommended |\n```",
+  "rank_score": 0.2322,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "ScEnsemble",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fc4bf28f"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "595c6e1b"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "595c6e1b"
+    },
+    {
+      "src": "Programmer_0",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "170ed1f2"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "ScEnsemble",
+      "edge_type": "message",
+      "weight": 2.0,
+      "content_hash": "109ba082"
+    },
+    {
+      "src": "Programmer_1",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "61a9c31a"
+    },
+    {
+      "src": "ScEnsemble",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "098c9790"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781015126.707368,
+          1781015126.7773678
+        ],
+        "agents": [
+          "Custom",
+          "Programmer_0",
+          "Programmer_1",
+          "Reviewer",
+          "ScEnsemble",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.1666666666666667,
+    "fan_in": 1.1666666666666667,
+    "fan_out": 1.1666666666666667,
+    "redundancy": 0.6127016653792583,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7104
+}

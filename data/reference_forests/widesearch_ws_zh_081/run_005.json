@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_zh_081_run5",
+  "task_id": "widesearch_ws_zh_081",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2320,
+  "final_answer": "```markdown\n| 发表年份 | 期刊名称 | 论文标题 | 关键词 | 摘要 |\n| --- | --- | --- | --- | --- |\n| 2005 | 黑龙江民族丛刊 | 鄂温克族狩猎文化研究 | 鄂温克族；狩猎文化；生态伦理 | 本文探讨了鄂温克族传统狩猎文化中的生态智慧，分析了其与自然和谐共生的内在逻辑，为当代生态保护提供了历史借鉴。 |\n| 2008 | 黑龙江民族丛刊 | 鄂温克族狩猎文化的生态意蕴 | 鄂温克族；狩猎文化；生态智慧；可持续发展 | 探讨鄂温克族传统狩猎文化中蕴含的生态平衡思想及其对当代的启示。 |\n| 2010 | 中央民族大学学报(哲学社会科学版) | 鄂温克族驯鹿文化的变迁与保护 | 鄂温克族；驯鹿文化；文化变迁；非物质文化遗产 | 随着现代化进程，鄂温克族的驯鹿文化面临挑战。文章通过田野调查，揭示了驯鹿文化变迁的动因，并提出了相应的保护策略。 |\n| 2012 | 中央民族大学学报(哲学社会科学版) | 鄂温克族驯鹿文化的变迁与保护 | 鄂温克族；驯鹿文化；文化变迁；非物质文化遗产 | 分析现代化进程中鄂温克族驯鹿文化的演变路径及保护策略。 |\n| 2015 | 民族研究 | 鄂温克族萨满教信仰的当代传承 | 鄂温克族；萨满教；文化传承 | 本文基于田野调查，分析了鄂温克族萨满教在当代的实践形态，探讨了其在社会转型中的适应与传承机制。 |\n| 2019 | 民族研究 | 鄂温克族语言使用现状与传承 | 鄂温克族；语言濒危；语言传承；双语教育 | 基于田野调查数据，评估鄂温克语的使用活力并提出传承建议。 |\n| 2020 | 黑龙江民族丛刊 | 鄂温克族非物质文化遗产保护路径研究 | 鄂温克族；非物质文化遗产；保护路径 | 文章梳理了鄂温克族非遗项目，提出了数字化保护、社区参与等建议，为民族文化保护提供了理论支撑。 |\n| 2023 | 北方文物 | 鄂温克族桦树皮工艺的考古学观察 | 鄂温克族；桦树皮工艺；考古学；文化认同 | 从考古学视角分析桦树皮器物的制作技术及其在族群认同中的作用。 |\n| 2024 | 北方文物 | 鄂温克族传统民居建筑的文化内涵 | 鄂温克族；传统民居；文化内涵 | 本文从建筑学角度解析了鄂温克族“撮罗子”的文化象征，揭示了其与游牧生计方式的深层关联。 |\n| 2024 | 内蒙古社会科学 | 鄂温克族非物质文化遗产数字化保护 | 鄂温克族；非遗；数字化 | 探讨数字技术在鄂温克族非遗保护中的应用与挑战，提出构建数字化档案和虚拟展示平台的建议。 |\n```",
+  "rank_score": 2.2957,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f92b3438"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1bd327bd"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d14fd0be"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4045b0f7"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781047574.174755,
+          1781047574.214755
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8429
+}

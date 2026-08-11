@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_092_run5",
+  "task_id": "widesearch_ws_en_092",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 7488,
+  "final_answer": "```markdown\n| Company Name | Debut Year | Official Group Name (English) | First Win Date | First Win Song |\n|--------------|------------|-------------------------------|----------------|----------------|\n| SM | 2003 | TVXQ | 2004-02-06 | Hug |\n| SM | 2005 | Super Junior | 2006-06-25 | U |\n| SM | 2007 | Girls' Generation | 2007-08-05 | Into the New World |\n| SM | 2008 | SHINee | 2008-06-22 | Replay |\n| SM | 2009 | f(x) | 2010-07-17 | Nu ABO |\n| SM | 2012 | EXO | 2013-06-14 | Wolf |\n| SM | 2014 | Red Velvet | 2015-03-27 | Ice Cream Cake |\n| SM | 2016 | NCT 127 | 2017-01-05 | Limitless |\n| SM | 2016 | NCT Dream | 2017-02-09 | My First and Last |\n| SM | 2020 | aespa | 2021-01-31 | Black Mamba |\n| SM | 2023 | RIIZE | 2023-09-07 | Get A Guitar |\n| SM | 2024 | NCT Wish | 2024-07-11 | Songbird |\n| JYP | 2007 | Wonder Girls | 2007-10-12 | Tell Me |\n| JYP | 2008 | 2PM | 2009-07-11 | Again & Again |\n| JYP | 2008 | 2AM | 2010-02-07 | Can't Let You Go Even If I Die |\n| JYP | 2010 | miss A | 2010-07-08 | Bad Girl Good Girl |\n| JYP | 2014 | GOT7 | 2015-03-12 | Stop Stop It |\n| JYP | 2015 | TWICE | 2016-04-28 | Cheer Up |\n| JYP | 2018 | Stray Kids | 2019-03-07 | Miroh |\n| JYP | 2019 | ITZY | 2019-02-21 | Dalla Dalla |\n| JYP | 2022 | NMIXX | 2022-04-01 | O.O |\n| JYP | 2024 | VCHA | - | - |\n| YG | 2006 | BIGBANG | 2007-09-16 | Lies |\n| YG | 2009 | 2NE1 | 2009-05-17 | Fire |\n| YG | 2014 | WINNER | 2014-08-21 | Empty |\n| YG | 2015 | iKON | 2015-10-08 | My Type |\n| YG | 2016 | BLACKPINK | 2016-08-14 | Whistle |\n| YG | 2020 | TREASURE | 2020-09-18 | I Love You |\n| YG | 2024 | BABYMONSTER | 2024-04-07 | Sheesh |\n```",
+  "rank_score": 0.1533,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "01a96828"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "be966d87"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3f339c4a"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e045f0af"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781020977.8716822,
+          1781020977.9116821
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6477
+}

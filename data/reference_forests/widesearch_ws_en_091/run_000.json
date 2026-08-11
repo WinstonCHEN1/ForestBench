@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_091_run0",
+  "task_id": "widesearch_ws_en_091",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1540,
+  "final_answer": "```markdown\n| Time | Product Series | Processor Model | Core Architecture | Manufacturing Process (nm) | Cores | Threads | Core Frequency (GHz) | L2 Cache (MB) | L3 Cache (MB) | Graphics Model | Number of Graphics Cores |\n|------|---------------|----------------|------------------|---------------------------|-------|---------|----------------------|---------------|---------------|---------------|--------------------------|\n| 2017 Q1 | Ryzen 1000 Series | Ryzen 7 1800X | Zen 1 | 14 | 8 | 16 | 3.6 | 4 | 16 | NA | NA |\n| 2018 Q2 | Ryzen 2000 Series | Ryzen 7 2700X | Zen+ | 12 | 8 | 16 | 3.7 | 4 | 16 | NA | NA |\n| 2019 Q3 | Ryzen 3000 Series | Ryzen 9 3900X | Zen 2 | 7 | 12 | 24 | 3.8 | 6 | 64 | NA | NA |\n| 2020 Q4 | Ryzen 5000 Series | Ryzen 7 5800X | Zen 3 | 7 | 8 | 16 | 3.8 | 4 | 32 | NA | NA |\n| 2021 Q2 | Ryzen 5000 G-Series | Ryzen 7 5700G | Zen 3 | 7 | 8 | 16 | 3.8 | 4 | 16 | Radeon Graphics (Vega 8) | 8 |\n| 2022 Q3 | Ryzen 7000 Series | Ryzen 9 7950X | Zen 4 | 5 | 16 | 32 | 4.5 | 16 | 64 | Radeon Graphics (RDNA2) | 2 |\n| 2023 Q1 | Ryzen 7000X3D Series | Ryzen 7 7800X3D | Zen 4 (3D V-Cache) | 5 | 8 | 16 | 4.2 | 8 | 96 | Radeon Graphics (RDNA2) | 2 |\n| 2022 Q1 | Ryzen 6000 U-Series | Ryzen 7 6800U | Zen 3+ | 6 | 8 | 16 | 2.7 | 4 | 16 | Radeon 680M (RDNA2) | 12 |\n```",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 6,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781020135.7834723,
+          1781020135.8334723
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_en_094_run6",
+  "task_id": "widesearch_ws_en_094",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 4354,
+  "final_answer": "```markdown\n| Release Year | Title | Genre | Director | Lead Actor/Actress | Total Box Office (billions of KRW) | Total Admissions |\n|---|---|---|---|---|---|---|\n| 2010 | The Man from Nowhere | Action, Thriller | Lee Jeong-beom | Won Bin | 62 | 6,282,774 |\n| 2010 | Moss | Drama, Mystery | Kang Woo-suk | Park Hae-il | 33 | 3,355,000 |\n| 2010 | The Unjust | Crime, Drama | Ryoo Seung-wan | Hwang Jung-min | 27 | 2,750,000 |\n| 2011 | Sunny | Drama, Comedy | Kang Hyung-chul | Yoo Ho-jeong | 74 | 7,362,000 |\n| 2011 | Silenced | Drama | Hwang Dong-hyuk | Gong Yoo | 46 | 4,662,000 |\n| 2011 | Detective K: Secret of Virtuous Widow | Comedy, Mystery | Kim Seok-yoon | Kim Myung-min | 40 | 4,726,000 |\n| 2012 | The Thieves | Action, Crime | Choi Dong-hoon | Kim Yoon-seok | 93 | 12,983,000 |\n| 2012 | Masquerade | Drama, History | Choo Chang-min | Lee Byung-hun | 88 | 12,319,000 |\n| 2012 | A Werewolf Boy | Romance, Fantasy | Jo Sung-hee | Song Joong-ki | 46 | 6,654,",
+  "rank_score": 0.4133,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3c909438"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "caa26447"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "19cdb89e"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7d03edac"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "96c9d44b"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781021375.382319,
+          1781021375.432319
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7887
+}

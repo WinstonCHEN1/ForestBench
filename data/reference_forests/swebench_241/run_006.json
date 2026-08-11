@@ -1,0 +1,117 @@
+{
+  "graph_id": "swebench_241_run6",
+  "task_id": "swebench_241",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2320,
+  "final_answer": "The minimal code change is to modify `django/db/models/fields/files.py`:\n\n1. In `contribute_to_class`, change the condition from `if not cls._meta.abstract:` to `if not cls._meta.abstract and (self.width_field or self.height_field):` so the `post_init` signal is only connected when dimension fields are specified.\n2. In `update_dimension_fields`, remove the `has_dimension_fields` check and the early return for it, since the signal is now only connected when dimension fields exist.\n\n```diff\n--- a/django/db/models/fields/files.py\n+++ b/django/db/models/fields/files.py\n@@ -441,7 +441,8 @@ def contribute_to_class(self, cls, name, **kwargs):\n         # after their corresponding image field don't stay cleared by\n         # Model.__init__, see bug #11196.\n         # Only run post-initialization dimension update on non-abstract models\n-        if not cls._meta.abstract:\n+        # with width_field/height_field.\n+        if not cls._meta.abstract and (self.width_field or self.height_field):\n             signals.post_init.connect(self.update_dimension_fields, sender=cls)\n \n     def update_dimension_fields(self, instance, force=False, *args, **kwargs):\n@@ -457,10 +458,8 @@ def update_dimension_fields(self, instance, force=False, *args, **kwargs):\n         Dimensions can be forced to update with force=True, which is how\n         ImageFileDescriptor.__set__ calls this method.\n         \"\"\"\n-        # Nothing to update if the field doesn't have dimension fields or if\n-        # the field is deferred.\n-        has_dimension_fields = self.width_field or self.height_field\n-        if not has_dimension_fields or self.attname not in instance.__dict__:\n+        # Nothing to update if the field is deferred.\n+        if self.attname not in instance.__dict__:\n             return\n \n         # getattr will call the ImageFileDescriptor's __get__ method, which\n```\n\nThis eliminates the 30-40% overhead on model initialization when `ImageField` is used without dimension tracking, while preserving all existing behavior when `width_field`/`height_field` are actually used.",
+  "rank_score": 2.3331,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "23bba131"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "881e5289"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7f12c213"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d9eef043"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ae60a710"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780985473.7208636,
+          1780985473.7708635
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6106
+}

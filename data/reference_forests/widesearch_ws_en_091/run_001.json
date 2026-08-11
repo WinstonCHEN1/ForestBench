@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_091_run1",
+  "task_id": "widesearch_ws_en_091",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 8556,
+  "final_answer": "```markdown\n| Time | Product Series | Processor Model | Core Architecture | Manufacturing Process (nm) | Cores | Threads | Core Frequency (GHz) | L2 Cache (MB) | L3 Cache (MB) | Graphics Model | Number of Graphics Cores |\n|------|----------------|-----------------|-------------------|----------------------------|-------|---------|----------------------|---------------|---------------|----------------|--------------------------|\n| 2017 | Ryzen 7 1000 | Ryzen 7 1800X | Zen | 14 | 8 | 16 | 3.6 | 4 | 16 | NA | NA |\n| 2017 | Ryzen 7 1000 | Ryzen 7 1700X | Zen | 14 | 8 | 16 | 3.4 | 4 | 16 | NA | NA |\n| 2017 | Ryzen 7 1000 | Ryzen 7 1700 | Zen | 14 | 8 | 16 | 3.0 | 4 | 16 | NA | NA |\n| 2017 | Ryzen 5 1000 | Ryzen 5 1600X | Zen | 14 | 6 | 12 | 3.6 | 3 | 16 | NA | NA |\n| 2017 | Ryzen 5 1000 | Ryzen 5 1600 | Zen | 14 | 6 | 12 | 3.2 | 3 | 16 | NA | NA |\n| 2017 | Ryzen 5 1000 | Ryzen 5 1500X | Zen | 14 | 4 | 8 | 3.5 | 2 | 16 | NA | NA |\n| 2017 | Ryzen 5 1000 | Ryzen 5 1400 | Zen | 14 | 4 | 8 | 3.2 | 2 | 8 | NA | NA |\n| 2017 | Ryzen 3 1000 | Ryzen 3 1300X | Zen | 14 | 4 | 4 | 3.5 | 2 | 8 | NA | NA |\n| 2017 | Ryzen 3 1000 | Ryzen 3 1200 | Zen | 14 | 4 | 4 | 3.1 | 2 | 8 | NA | NA |\n| 2018 | Ryzen 7 2000 | Ryzen 7 2700X | Zen+ | 12 | 8 | 16 | 3.7 | 4 | 16 | NA | NA |\n| 2018 | Ryzen 7 2000 | Ryzen 7 2700 | Zen+ | 12 | 8 | 16 | 3.2 | 4 | 16 | NA | NA |\n| 2018 | Ryzen 5 2000 | Ryzen 5 2600X | Zen+ | 12 | 6 | 12 | 3.6 | 3 | 16 | NA | NA |\n| 2018 | Ryzen 5 2000 | Ryzen 5 2600 | Zen+ | 12 | 6 | 12 | 3.4 | 3 | 16 | NA | NA |\n| 2018 | Ryzen 3 2000 | Ryzen 3 2200G | Zen+ | 14 | 4 | 4 | 3.5 | 2 | 4 | Radeon Vega 8 | 8 |\n| 2018 | Ryzen 5 2000 | Ryzen 5 2400G | Zen+ | 14 | 4 | 8 | 3.6 | 2 | 4 | Radeon Vega 11 | 11 |\n| 2019 | Ryzen 9 3000 | Ryzen 9 3950X | Zen 2 | 7 | 16 | 32 | 3.5 | 8 | 64 | NA | NA |\n| 2019 | Ryzen 9 3000 | Ryzen 9 3900X | Zen 2 | 7 | 12 | 24 | 3.8 | 6 | 64 | NA | NA |\n| 2019 | Ryzen 7 3000 | Ryzen 7 3800X | Zen 2 | 7 | 8 | 16 | 3.9 | 4 | 32 | NA | NA |\n| 2019 | Ryzen 7 3000 | Ryzen 7 3700X | Zen 2 | 7 | 8 | 16 | 3.6 | 4 | 32 | NA | NA |\n| 2019 | Ryzen 5 3000 | Ryzen 5 3600X | Zen 2 | 7 | 6 | 12 | 3.8 | 3 | 32 | NA | NA |\n| 2019 | Ryzen 5 3000 | Ryzen 5 3600 | Zen 2 | 7 | 6 | 12 | 3.6 | 3 | 32 | NA | NA |\n| 2020 | Ryzen 9 5000 | Ryzen 9 5950X | Zen 3 | 7 | 16 | 32 | 3.4 | 8 | 64 | NA | NA |\n| 2020 | Ryzen 9 5000 | Ryzen 9 5900X | Zen 3 | 7 | 12 | 24 | 3.7 | 6 | 64 | NA | NA |\n| 2020 | Ryzen 7 5000 | Ryzen 7 5800X | Zen 3 | 7 | 8 | 16 | 3.8 | 4 | 32 | NA | NA |\n| 2020 | Ryzen 5 5000 | Ryzen 5 5600X | Zen 3 | 7 | 6 | 12 | 3.7 | 3 | 32 | NA | NA |\n| 2022 | Ryzen 9 7000 | Ryzen 9 7950X | Zen 4 | 5 | 16 | 32 | 4.5 | 16 | 64 | Radeon Graphics (2 CU) | 2 |\n| 2022 | Ryzen 9 7000 | Ryzen 9 7900X | Zen 4 | 5 | 12 | 24 | 4.7 | 12 | 64 | Radeon Graphics (2 CU) | 2 |\n| 2022 | Ryzen 7 7000 | Ryzen 7 7700X | Zen 4 | 5 | 8 | 16 | 4.5 | 8 | 32 | Radeon Graphics (2 CU) | 2 |\n| 2022 | Ryzen 5 7000 | Ryzen 5 7600X | Zen 4 | 5 | 6 | 12 | 4.7 | 6 | 32 | Radeon Graphics (2 CU) | 2 |\n| 2023 | Ryzen 9 7000 | Ryzen 9 7950X3D | Zen 4 | 5 | 16 | 32 | 4.2 | 16 | 128 | Radeon Graphics (2 CU) | 2 |\n| 2023 | Ryzen 9 7000 | Ryzen 9 7900X3D | Zen 4 | 5 | 12 | 24 | 4.4 | 12 | 128 | Radeon Graphics (2 CU) | 2 |\n| 2023 | Ryzen 7 7000 | Ryzen 7 7800X3D | Zen 4 | 5 | 8 | 16 | 4.2 | 8 | 96 | Radeon Graphics (2 CU) | 2 |\n| 2023 | Ryzen 5 7000 | Ryzen 5 7600 | Zen 4 | 5 | 6 | 12 | 3.8 | 6 | 32 | Radeon Graphics (2 CU) | 2 |\n| 2023 | Ryzen 7 7000 | Ryzen 7 7700 | Zen 4 | 5 | 8 | 16 | 3.8 | 8 | 32 | Radeon Graphics (2 CU) | 2 |\n```",
+  "rank_score": 0.15,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "19eb82a4"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "33436801"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8ac17cae"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781020144.9967995,
+          1781020145.0567994
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7116
+}

@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_en_089_run9",
+  "task_id": "widesearch_ws_en_089",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 11805,
+  "final_answer": "```markdown\n| Product | Launch Year | Capacity | Launch Price (USD) | Core New Technologies/Features |\n|---------|-------------|----------|--------------------|--------------------------------|\n| iPhone | 2007 | 4GB/8GB | $499/$599 | Multi-touch interface |\n| iPhone 3G | 2008 | 8GB/16GB | $199/$299 | 3G connectivity and App Store |\n| iPhone 3GS | 2009 | 8GB/16GB/32GB | $199/$299/$299 | Video recording and voice control |\n| iPhone 4 | 2010 | 16GB/32GB | $199/$299 | Retina display |\n| iPhone 4S | 2011 | 16GB/32GB/64GB | $199/$299/$399 | Siri voice assistant |\n| iPhone 5 | 2012 | 16GB/32GB/64GB | $199/$299/$399 | 4-inch display and Lightning connector |\n| iPhone 5S | 2013 | 16GB/32GB/64GB | $199/$299/$399 | Touch ID fingerprint sensor |\n| iPhone 6 | 2014 | 16GB/64GB/128GB | $199/$299/$399 | Larger 4.7-inch display |\n| iPhone 6 Plus | 2014 | 16GB/64GB/128GB | $299/$399/$499 | 5.5-inch display and optical image stabilization |\n| iPhone 6S | 2015 | 16GB/64GB/128GB | $199/$299/$399 | 3D Touch |\n| iPhone 6S Plus | 2015 | 16GB/64GB/128GB | $299/$399/$499 | 3D Touch and larger display |\n| iPhone 7 | 2016 | 32GB/128GB/256GB | $199/$299/$399 | Water resistance |\n| iPhone 7 Plus | 2016 | 32GB/128GB/256GB | $269/$369/$469 | Dual-lens camera with Portrait mode |\n| iPhone 8 | 2017 | 64GB/256GB | $199/$299 | Wireless charging |\n| iPhone 8 Plus | 2017 | 64GB/256GB | $299/$399 | Wireless charging and Portrait Lighting |\n| iPhone X | 2017 | 64GB/256GB | $999/$1,149 | Face ID and Super Retina OLED display |\n| iPhone XS | 2018 | 64GB/256GB/512GB | $999/$1,149/$1,349 | A12 Bionic chip |\n| iPhone XS Max | 2018 | 64GB/256GB/512GB | $1,099/$1,249/$1,449 | 6.5-inch Super Retina OLED display |\n| iPhone 11 | 2019 | 64GB/128GB/256GB | $699/$749/$849 | Night mode |\n| iPhone 11 Pro | 2019 | 64GB/256GB/512GB | $999/$1,149/$1,349 | Triple-lens camera system |\n| iPhone 11 Pro Max | 2019 | 64GB/256GB/512GB | $1,099/$1,249/$1,449 | Triple-lens camera system and largest display |\n| iPhone 12 | 2020 | 64GB/128GB/256GB | $799/$849/$949 | 5G connectivity and MagSafe |\n| iPhone 12 Pro | 2020 | 128GB/256GB/512GB | $999/$1,099/$1,299 | LiDAR scanner |\n| iPhone 12 Pro Max | 2020 | 128GB/256GB/512GB | $1,099/$1,199/$1,399 | LiDAR scanner and sensor-shift OIS |\n| iPhone 13 | 2021 | 128GB/256GB/512GB | $799/$899/$1,099 | Cinematic mode |\n| iPhone 13 Pro | 2021 | 128GB/256GB/512GB/1TB | $999/$1,099/$1,299/$1,499 | ProMotion 120Hz display |\n| iPhone 13 Pro Max | 2021 | 128GB/256GB/512GB/1TB | $1,099/$1,199/$1,399/$1,599 | ProMotion 120Hz display and largest battery |\n| iPhone 14 | 2022 | 128GB/256GB/512GB | $799/$899/$1,099 | Emergency SOS via satellite |\n| iPhone 14 Plus | 2022 | 128GB/256GB/512GB | $899/$999/$1,199 | 6.7-inch display |\n| iPhone 14 Pro | 2022 | 128GB/256GB/512GB/1TB | $999/$1,099/$1,299/$1,499 | Dynamic Island and Always-On display |\n| iPhone 14 Pro Max | 2022 | 128GB/256GB/512GB/1TB | $1,099/$1,199/$1,399/$1,599 | Dynamic Island and Always-On display |\n| iPhone 15 | 2023 | 128GB/256GB/512GB | $799/$899/$1,099 | USB-C port |\n| iPhone 15 Plus | 2023 | 128GB/256GB/512GB | $899/$999/$1,199 | USB-C port and larger display |\n| iPhone 15 Pro | 2023 | 128GB/256GB/512GB/1TB | $999/$1,099/$1,299/$1,499 | Titanium frame and Action button |\n| iPhone 15 Pro Max | 2023 | 256GB/512GB/1TB | $1,199/$1,399/$1,599 | Tetraprism 5x optical zoom |\n| iPhone 16 | 2024 | 128GB/256GB/512GB | $799/$899/$1,099 | Camera Control button and A18 chip |\n| iPhone 16 Plus | 2024 | 128GB/256GB/512GB | $899/$999/$1,199 | Camera Control button and larger display |\n| iPhone 16 Pro | 2024 | 128GB/256GB/512GB/1TB | $999/$1,099/$1,299/$1,499 | A18 Pro chip and 48MP Ultra Wide camera |\n| iPhone 16 Pro Max | 2024 | 256GB/512GB/1TB | $1,199/$1,399/$1,599 | A18 Pro chip and 48MP Ultra Wide camera |\n```",
+  "rank_score": 0.0959,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "ScEnsemble",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "475d1023"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8f773cbf"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8f773cbf"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_2",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8f773cbf"
+    },
+    {
+      "src": "Programmer_0",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "80d26150"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "ScEnsemble",
+      "edge_type": "message",
+      "weight": 3.0,
+      "content_hash": "a6e995fc"
+    },
+    {
+      "src": "Programmer_1",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a08f8cca"
+    },
+    {
+      "src": "Programmer_2",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "51cff230"
+    },
+    {
+      "src": "ScEnsemble",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4990b71c"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781023977.3823745,
+          1781023977.4823744
+        ],
+        "agents": [
+          "Custom",
+          "Programmer_0",
+          "Programmer_1",
+          "Programmer_2",
+          "Reviewer",
+          "ScEnsemble",
+          "User"
+        ],
+        "events": 7
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.2857142857142858,
+    "fan_in": 1.2857142857142858,
+    "fan_out": 1.2857142857142858,
+    "redundancy": 0.3789726808509334,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7519
+}

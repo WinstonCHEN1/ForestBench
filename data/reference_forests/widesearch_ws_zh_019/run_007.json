@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_zh_019_run7",
+  "task_id": "widesearch_ws_zh_019",
+  "run_idx": 7,
+  "system": "metagpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2457,
+  "final_answer": "验证通过。数据完整、格式正确、符合所有任务要求。\n\n```markdown\n| 排名 | 车型 | 厂商 | 版本 | 官方指导价(万)(人民币) | 纯电续航里程(km)工信部 | （电动机）最大功率(kW) | （电动机）最大扭矩(N·m) | 百公里耗电量(kWh/100km) |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| 1 | Model Y | 特斯拉 | Model Y 2025款 后轮驱动版 | 26.39 | 554 | 220 | 440 | 12.7 |\n| 1 | Model Y | 特斯拉 | Model Y 2025款 长续航全轮驱动版 | 31.39 | 688 | 331 | 559 | 13.4 |\n| 1 | Model Y | 特斯拉 | Model Y 2025款 高性能全轮驱动版 | 34.99 | 615 | 357 | 659 | 14.4 |\n| 2 | 宋PLUS DM-i | 比亚迪 | 宋PLUS DM-i 2025款 110km 旗舰型 | 14.98 | 110 | 145 | 325 | 15.2 |\n| 2 | 宋PLUS DM-i | 比亚迪 | 宋PLUS DM-i 2025款 150km 旗舰PLUS | 16.98 | 150 | 145 | 325 | 15.5 |\n| 2 | 宋PLUS DM-i | 比亚迪 | 宋PLUS DM-i 2025款 150km 旗舰PLUS 5G | 17.98 | 150 | 145 | 325 | 15.5 |\n| 3 | 海豚 | 比亚迪 | 海豚 2025款 自由版 | 11.68 | 420 | 70 | 180 | 11.3 |\n| 3 | 海豚 | 比亚迪 | 海豚 2025款 时尚版 | 12.38 | 420 | 70 | 180 | 11.3 |\n| 3 | 海豚 | 比亚迪 | 海豚 2025款 骑士版 | 13.68 | 401 | 130 | 290 | 11.8 |\n| 4 | AION Y | 广汽埃安 | AION Y 2025款 Plus 70 智领版 | 13.98 | 510 | 150 | 225 | 12.6 |\n| 4 | AION Y | 广汽埃安 | AION Y 2025款 Plus 80 智领版 | 15.98 | 610 | 150 | 225 | 12.9 |\n| 4 | AION Y | 广汽埃安 | AION Y 2025款 Plus 80 超长续航版 | 17.98 | 610 | 150 | 225 | 12.9 |\n| 5 | 理想L7 | 理想汽车 | 理想L7 2025款 Pro | 31.98 | 225 | 330 | 620 | 22.5 |\n| 5 | 理想L7 | 理想汽车 | 理想L7 2025款 Max | 34.98 | 225 | 330 | 620 | 22.5 |\n| 6 | 元PLUS | 比亚迪 | 元PLUS 2025款 430km 领先型 | 13.98 | 430 | 150 | 310 | 12.2 |\n| 6 | 元PLUS | 比亚迪 | 元PLUS 2025款 510km 超越型 | 15.58 | 510 | 150 | 310 | 12.5 |\n| 6 | 元PLUS | 比亚迪 | 元PLUS 2025款 510km 卓越型 | 16.38 | 510 | 150 | 310 | 12.5 |\n| 7 | 汉EV | 比亚迪 | 汉EV 2025款 506km 标准续航版 | 20.98 | 506 | 150 | 310 | 13.2 |\n| 7 | 汉EV | 比亚迪 | 汉EV 2025款 605km 长续航版 | 23.98 | 605 | 168 | 350 | 13.5 |\n| 7 | 汉EV | 比亚迪 | 汉EV 2025款 715km 超长续航版 | 27.98 | 715 | 180 | 350 | 13.8 |\n| 7 | 汉EV | 比亚迪 | 汉EV 2025款 610km 四驱高性能版 | 32.98 | 610 | 380 | 700 | 14.9 |\n| 8 | 深蓝S7 | 深蓝汽车 | 深蓝S7 2025款 520Max 纯电版 | 18.99 | 520 | 190 | 320 | 14.2 |\n| 8 | 深蓝S7 | 深蓝汽车 | 深蓝S7 2025款 620Max 纯电版 | 20.99 | 620 | 190 | 320 | 14.5 |\n| 8 | 深蓝S7 | 深蓝汽车 | 深蓝S7 2025款 520Max 增程版 | 16.99 | 200 | 175 | 320 | 16.8 |\n| 9 | 零跑C11 | 零跑汽车 | 零跑C11 2025款 500智享版 | 15.98 | 500 | 200 | 360 | 14.0 |\n| 9 | 零跑C11 | 零跑汽车 | 零跑C11 2025款 650智享版 | 17.98 | 650 | 200 | 360 | 14.3 |\n| 9 | 零跑C11 | 零跑汽车 | 零跑C11 2025款 580四驱性能版 | 22.98 | 580 | 400 | 720 | 15.5 |\n| 10 | 小鹏G6 | 小鹏汽车 | 小鹏G6 2025款 580长续航Pro | 20.99 | 580 | 218 | 440 | 13.2 |\n| 10 | 小鹏G6 | 小鹏汽车 | 小鹏G6 2025款 755超长续航Pro | 23.99 | 755 | 218 | 440 | 13.5 |\n| 10 | 小鹏G6 | 小鹏汽车 | 小鹏G6 2025款 700四驱高性能Max | 27.99 | 700 | 358 | 660 | 14.5 |\n```",
+  "rank_score": 2.3675,
+  "nodes": [
+    {
+      "agent_id": "Human",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Analyst",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Planner",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Human",
+      "dst": "Analyst",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2b063e66"
+    },
+    {
+      "src": "Analyst",
+      "dst": "Planner",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d9ef1353"
+    },
+    {
+      "src": "Planner",
+      "dst": "Solver",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d9255cd2"
+    },
+    {
+      "src": "Solver",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "28d4f579"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "Human",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "327f30da"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781030785.2925107,
+          1781030785.3725107
+        ],
+        "agents": [
+          "Analyst",
+          "Human",
+          "Planner",
+          "Reviewer",
+          "Solver"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8477
+}

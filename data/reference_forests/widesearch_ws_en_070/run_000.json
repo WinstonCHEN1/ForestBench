@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_070_run0",
+  "task_id": "widesearch_ws_en_070",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1919,
+  "final_answer": "```markdown\n| University | Major | Tuition | Requirements |\n|------------|-------|---------|--------------|\n| The University of Hong Kong (HKU) | Master of Finance | HKD 420,000 | Bachelor's degree; TOEFL/IELTS; GMAT/GRE recommended |\n| The University of Hong Kong (HKU) | Master of Economics | HKD 320,000 | Bachelor's degree; TOEFL/IELTS; GMAT/GRE recommended |\n| The University of Hong Kong (HKU) | Master of Business Analytics | HKD 330,000 | Bachelor's degree; TOEFL/IELTS; GMAT/GRE recommended |\n| The University of Hong Kong (HKU) | Master of Accounting | HKD 360,000 | Bachelor's degree; TOEFL/IELTS; GMAT/GRE recommended |\n| The University of Hong Kong (HKU) | Master of Marketing | HKD 300,000 | Bachelor's degree; TOEFL/IELTS; GMAT/GRE recommended |\n| The Chinese University of Hong Kong (CUHK) | Master of Accountancy | HKD 395,000 | Bachelor's degree; TOEFL/IELTS; GMAT/GRE |\n| The Chinese University of Hong Kong (CUHK) | Master of Finance | HKD 395,000 | Bachelor's degree; TOEFL/IELTS; GMAT/GRE |\n| The Chinese University of Hong Kong (CUHK) | Master of Management | HKD 365,000 | Bachelor's degree; TOEFL/IELTS; GMAT/GRE |\n| The Chinese University of Hong Kong (CUHK) | Master of Business Analytics | HKD 315,000 | Bachelor's degree; TOEFL/IELTS; GMAT/GRE |\n| The Chinese University of Hong Kong (CUHK) | Master of Marketing | HKD 260,000 | Bachelor's degree; TOEFL/IELTS; GMAT/GRE |\n| The Hong Kong University of Science and Technology (HKUST) | MSc in Accounting | HKD 380,000 | Bachelor's degree; TOEFL/IELTS; GMAT/GRE |\n| The Hong Kong University of Science and Technology (HKUST) | MSc in Economics | HKD 295,000 | Bachelor's degree; TOEFL/IELTS; GMAT/GRE |\n| The Hong Kong University of Science and Technology (HKUST) | MSc in Finance | HKD 408,000 | Bachelor's degree; TOEFL/IELTS; GMAT/GRE |\n| The Hong Kong University of Science and Technology (HKUST) | MSc in Business Analytics | HKD 335,000 | Bachelor's degree; TOEFL/IELTS; GMAT/GRE |\n| The Hong Kong University of Science and Technology (HKUST) | MSc in Global Management | HKD 365,000 | Bachelor's degree; TOEFL/IELTS; GMAT/GRE |\n```",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781014972.1825745,
+          1781014972.1825745
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

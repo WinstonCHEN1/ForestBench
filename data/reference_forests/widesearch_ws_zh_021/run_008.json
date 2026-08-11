@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_zh_021_run8",
+  "task_id": "widesearch_ws_zh_021",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3727,
+  "final_answer": "```markdown\n| 年份 | 国家 | 全球排名 | 军费支出 | 当年GDP | 总统 | 国防部长 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| 2019 | 美国 | 1 | 7320 | 21.43 | 唐纳德·特朗普 | 马克·埃斯珀 |\n| 2019 | 俄罗斯 | 4 | 651 | 1.69 | 弗拉基米尔·普京 | 谢尔盖·绍伊古 |\n| 2019 | 德国 | 9 | 493 | 3.89 | 安格拉·默克尔 | 安妮格雷特·克兰普-卡伦鲍尔 |\n| 2019 | 印度 | 3 | 711 | 2.84 | 拉姆·纳特·科温德 | 拉杰纳特·辛格 |\n| 2019 | 日本 | 10 | 476 | 5.12 | 安倍晋三 | 河野太郎 |\n| 2020 | 美国 | 1 | 7666 | 20.95 | 唐纳德·特朗普 | 马克·埃斯珀 |\n| 2020 | 俄罗斯 | 4 | 617 | 1.49 | 弗拉基米尔·普京 | 谢尔盖·绍伊古 |\n| 2020 | 德国 | 9 | 528 | 3.85 | 安格拉·默克尔 | 安妮格雷特·克兰普-卡伦鲍尔 |\n| 2020 | 印度 | 3 | 729 | 2.67 | 拉姆·纳特·科温德 | 拉杰纳特·辛格 |\n| 2020 | 日本 | 10 | 491 | 5.06 | 安倍晋三 | 河野太郎 |\n| 2021 | 美国 | 1 | 8006 | 23.32 | 乔·拜登 | 劳埃德·奥斯汀 |\n| 2021 | 俄罗斯 | 5 | 659 | 1.84 | 弗拉基米尔·普京 | 谢尔盖·绍伊古 |\n| 2021 | 德国 | 9 | 560 | 4.26 | 安格拉·默克尔 | 安妮格雷特·克兰普-卡伦鲍尔 |\n| 2021 | 印度 | 3 | 734 | 3.15 | 拉姆·纳特·科温德 | 拉杰纳特·辛格 |\n| 2021 | 日本 | 10 | 541 | 5.03 | 菅义伟 | 岸信夫 |\n| 2022 | 美国 | 1 | 8768 | 25.46 | 乔·拜登 | 劳埃德·奥斯汀 |\n| 2022 | 俄罗斯 | 3 | 864 | 2.24 | 弗拉基米尔·普京 | 谢尔盖·绍伊古 |\n| 2022 | 德国 | 7 | 577 | 4.08 | 奥拉夫·朔尔茨 | 鲍里斯·皮斯托留斯 |\n| 2022 | 印度 | 4 | 814 | 3.47 | 拉姆·纳特·科温德 | 拉杰纳特·辛格 |\n| 2022 | 日本 | 10 | 460 | 4.23 | 岸田文雄 | 岸信夫 |\n| 2023 | 美国 | 1 | 9160 | 27.36 | 乔·拜登 | 劳埃德·奥斯汀 |\n| 2023 | 俄罗斯 | 3 | 1090 | 2.02 | 弗拉基米尔·普京 | 谢尔盖·绍伊古 |\n| 2023 | 德国 | 7 | 668 | 4.46 | 奥拉夫·朔尔茨 | 鲍里斯·皮斯托留斯 |\n| 2023 | 印度 | 4 | 836 | 3.73 | 德劳帕迪·穆尔穆 | 拉杰纳特·辛格 |\n| 2023 | 日本 | 10 | 502 | 4.21 | 岸田文雄 | 木原稔 |\n| 2024 | 美国 | 1 | 9670 | 29.17 | 乔·拜登 | 劳埃德·奥斯汀 |\n| 2024 | 俄罗斯 | 3 | 1200 | 2.18 | 弗拉基米尔·普京 | 安德烈·别洛乌索夫 |\n| 2024 | 德国 | 7 | 735 | 4.59 | 奥拉夫·朔尔茨 | 鲍里斯·皮斯托留斯 |\n| 2024 | 印度 | 4 | 900 | 4.27 | 德劳帕迪·穆尔穆 | 拉杰纳特·辛格 |\n| 2024 | 日本 | 10 | 530 | 4.07 | 岸田文雄 | 木原稔 |\n```",
+  "rank_score": 2.3632,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 6,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "355979b1"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e3bafb1b"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1f47a8b3"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b35c79fa"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fb675d48"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "87ec1bfe"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b751f1d9"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_D",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a0c3e131"
+    },
+    {
+      "src": "Expert_D",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4d3c2850"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "230931ee"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781031143.7574341,
+          1781031143.857434
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "Expert_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6666666666666667,
+    "fan_in": 1.6666666666666667,
+    "fan_out": 1.6666666666666667,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.9038
+}

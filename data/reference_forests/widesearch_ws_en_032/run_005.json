@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_en_032_run5",
+  "task_id": "widesearch_ws_en_032",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 6465,
+  "final_answer": "```markdown\n| Line Number | Line Name                              | Total Stations | Termini                          |\n|-------------|----------------------------------------|----------------|----------------------------------|\n| T1          | North Shore & Western Line             | 38             | Berowra / Emu Plains             |\n| T2          | Inner West & Leppington Line           | 30             | City Circle / Leppington         |\n| T3          | Bankstown Line                         | 22             | City Circle / Liverpool          |\n| T4          | Eastern Suburbs & Illawarra Line       | 31             | Bondi Junction / Waterfall       |\n| T5          | Cumberland Line                        | 13             | Schofields / Leppington          |\n| T6          | Lidcombe & Bankstown Line              | 10             | Lidcombe / Bankstown             |\n| T7          | Olympic Park Line                      | 2              | Lidcombe / Olympic Park          |\n| T8          | Airport & South Line                   | 16             | City Circle / Macarthur          |\n| T9          | Northern Line                          | 20             | Gordon / Hornsby                 |\n| M1          | Metro North West & Bankstown Line      | 21             | Tallawong / Bankstown            |\n```",
+  "rank_score": 0.1115,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "09474ba0"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6db3f6cb"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "17ec474e"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0119e99a"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4a733bb2"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781005849.2535121,
+          1781005849.303512
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6784
+}

@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_zh_038_run5",
+  "task_id": "widesearch_ws_zh_038",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 5283,
+  "final_answer": "区 | 贵州省 | 2023年 |\n| 云南省迪庆州香格里拉旅游度假区 | 云南省 | 2023年 |\n| 西藏自治区山南市羊卓雍措旅游度假区 | 西藏自治区 | 2023年 |\n| 陕西省渭南市华山旅游度假区 | 陕西省 | 2023年 |\n| 甘肃省酒泉市敦煌雅丹旅游度假区 | 甘肃省 | 2023年 |\n| 青海省海北州金银滩草原旅游度假区 | 青海省 | 2023年 |\n| 宁夏回族自治区石嘴山市沙湖旅游度假区 | 宁夏回族自治区 | 2023年 |\n| 新疆维吾尔自治区阿勒泰地区可可托海旅游度假区 | 新疆维吾尔自治区 | 2023年 |\n| 北京市延庆区八达岭旅游度假区 | 北京市 | 2024年 |\n| 天津市滨海新区航母主题旅游度假区 | 天津市 | 2024年 |\n| 河北省保定市野三坡旅游度假区 | 河北省 | 2024年 |\n| 山西省晋城市皇城相府旅游度假区 | 山西省 | 2024年 |\n| 内蒙古自治区呼伦贝尔市草原旅游度假区 | 内蒙古自治区 | 2024年 |\n| 辽宁省沈阳市棋盘山旅游度假区 | 辽宁省 | 2024年 |\n| 吉林省延边州防川旅游度假",
+  "rank_score": 0.2867,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "365d4721"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "db64e031"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ad14f97a"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781035635.062088,
+          1781035635.092088
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8639
+}

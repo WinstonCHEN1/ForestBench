@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_en_068_run2",
+  "task_id": "widesearch_ws_en_068",
+  "run_idx": 2,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 5753,
+  "final_answer": "```markdown\n| Year | Book Title | Author | First Publisher | First Publication Time |\n|------|------------|--------|----------------|------------------------|\n| 2022 | The Candy House | Jennifer Egan | Scribner | 2022-04-05 |\n| 2022 | Checkout 19 | Claire-Louise Bennett | Riverhead Books | 2022-03-01 |\n| 2022 | Demon Copperhead | Barbara Kingsolver | Harper | 2022-10-18 |\n| 2022 | The Furrows | Namwali Serpell | Hogarth | 2022-09-27 |\n| 2022 | The Books of Jacob | Olga Tokarczuk | Riverhead Books | 2022-02-01 |\n| 2022 | The Colony | Audrey Magee | Farrar, Straus and Giroux | 2022-02-01 |\n| 2022 | The Rabbit Hutch | Tess Gunty | Knopf | 2022-08-02 |\n| 2022 | The Seven Moons of Maali Almeida | Shehan Karunatilaka | W. W. Norton & Company | 2022-08-02 |\n| 2022 | The Trees | Percival Everett | Graywolf Press | 2022-09-06 |\n| 2022 | Trust | Hernan Diaz | Riverhead Books | 2022-05-03 |\n| 2023 | The Bee Sting | Paul Murray | Farrar, Straus and Giroux | 2023-08-15 |\n| 2023 | Chain-Gang All-Stars | Nana Kwame Adjei-Brenyah | Pantheon | 2023-05-02 |\n| 2023 | Eastbound | Maylis de Kerangal | Archipelago | 2023-06-06 |\n| 2023 | The Fraud | Zadie Smith | Penguin Press | 2023-09-05 |\n| 2023 | The Heaven & Earth Grocery Store | James McBride | Riverhead Books | 2023-08-08 |\n| 2023 | The House of Doors | Tan Twan Eng | Bloomsbury Publishing | 2023-10-10 |\n| 2023 | North Woods | Daniel Mason | Random House | 2023-09-19 |\n| 2023 | The Vaster Wilds | Lauren Groff | Riverhead Books | 2023-09-12 |\n| 2023 | The Wren, The Wren | Anne Enright | W. W. Norton & Company | 2023-09-05 |\n| 2023 | The Covenant of Water | Abraham Verghese | Grove Press | 2023-05-02 |\n| 2024 | All Fours | Miranda July | Riverhead Books | 2024-05-14 |\n| 2024 | The God of the Woods | Liz Moore | Riverhead Books | 2024-07-09 |\n| 2024 | Good Material | Dolly Alderton | Knopf | 2024-01-30 |\n| 2024 | James | Percival Everett | Doubleday | 2024-03-19 |\n| 2024 | Martyr! | Kaveh Akbar | Knopf | 2024-01-23 |\n| 2024 | The Ministry of Time | Kaliane Bradley | Avid Reader Press | 2024-05-07 |\n| 2024 | The Mighty Red | Louise Erdrich | Harper | 2024-10-01 |\n| 2024 | The Safekeep | Yael van der Wouden | Avid Reader Press | 2024-05-07 |\n| 2024 | The Sequel | Jean Hanff Korelitz | Celadon Books | 2024-10-01 |\n| 2024 | The Women | Kristin Hannah | St. Martin's Press | 2024-02-06 |\n```",
+  "rank_score": 0.3567,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 6,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "63b13726"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "64c6f320"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c45067f6"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7c2615a8"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_D",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "505c51a5"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "66b8d01d"
+    },
+    {
+      "src": "Worker_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a374e24d"
+    },
+    {
+      "src": "Worker_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "31f61966"
+    },
+    {
+      "src": "Worker_D",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5d5d499e"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "de8fdde5"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781014500.8823204,
+          1781014500.9823203
+        ],
+        "agents": [
+          "Coordinator",
+          "User",
+          "Worker_A",
+          "Worker_B",
+          "Worker_C",
+          "Worker_D"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6666666666666667,
+    "fan_in": 1.6666666666666667,
+    "fan_out": 1.6666666666666667,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.941
+}

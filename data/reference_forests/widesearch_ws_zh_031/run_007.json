@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_zh_031_run7",
+  "task_id": "widesearch_ws_zh_031",
+  "run_idx": 7,
+  "system": "metagpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2636,
+  "final_answer": "```markdown\n| 奥运会名称 | 国家 | 金牌数量 | 夺冠项目 |\n| :--- | :--- | :--- | :--- |\n| 2024年巴黎奥运会 | 巴西 | 3 | 柔道、田径、冲浪 |\n| 2024年巴黎奥运会 | 阿根廷 | 1 | 足球 |\n| 2024年巴黎奥运会 | 哥伦比亚 | 0 | 无 |\n| 2024年巴黎奥运会 | 厄瓜多尔 | 1 | 田径 |\n| 2024年巴黎奥运会 | 秘鲁 | 0 | 无 |\n| 2024年巴黎奥运会 | 委内瑞拉 | 0 | 无 |\n| 2024年巴黎奥运会 | 智利 | 0 | 无 |\n| 2024年巴黎奥运会 | 乌拉圭 | 0 | 无 |\n| 2024年巴黎奥运会 | 巴拉圭 | 0 | 无 |\n| 2024年巴黎奥运会 | 玻利维亚 | 0 | 无 |\n| 2024年巴黎奥运会 | 哥斯达黎加 | 0 | 无 |\n| 2024年巴黎奥运会 | 巴拿马 | 0 | 无 |\n| 2024年巴黎奥运会 | 危地马拉 | 1 | 射击 |\n| 2024年巴黎奥运会 | 洪都拉斯 | 0 | 无 |\n| 2024年巴黎奥运会 | 尼加拉瓜 | 0 | 无 |\n| 2024年巴黎奥运会 | 萨尔瓦多 | 0 | 无 |\n| 2024年巴黎奥运会 | 伯利兹 | 0 | 无 |\n| 2020年东京奥运会 | 巴西 | 7 | 冲浪、滑板、游泳、体操、田径、拳击、沙滩排球 |\n| 2020年东京奥运会 | 阿根廷 | 0 | 无 |\n| 2020年东京奥运会 | 哥伦比亚 | 0 | 无 |\n| 2020年东京奥运会 | 厄瓜多尔 | 2 | 举重、自行车 |\n| 2020年东京奥运会 | 秘鲁 | 0 | 无 |\n| 2020年东京奥运会 | 委内瑞拉 | 1 | 田径 |\n| 2020年东京奥运会 | 智利 | 0 | 无 |\n| 2020年东京奥运会 | 乌拉圭 | 0 | 无 |\n| 2020年东京奥运会 | 巴拉圭 | 0 | 无 |\n| 2020年东京奥运会 | 玻利维亚 | 0 | 无 |\n| 2020年东京奥运会 | 哥斯达黎加 | 0 | 无 |\n| 2020年东京奥运会 | 巴拿马 | 0 | 无 |\n| 2020年东京奥运会 | 危地马拉 | 0 | 无 |\n| 2020年东京奥运会 | 洪都拉斯 | 0 | 无 |\n| 2020年东京奥运会 | 尼加拉瓜 | 0 | 无 |\n| 2020年东京奥运会 | 萨尔瓦多 | 0 | 无 |\n| 2020年东京奥运会 | 伯利兹 | 0 | 无 |\n| 2016年里约奥运会 | 巴西 | 7 | 足球（2）、游泳、田径、射击、柔道、沙滩排球 |\n| 2016年里约奥运会 | 阿根廷 | 3 | 柔道、曲棍球、帆船 |\n| 2016年里约奥运会 | 哥伦比亚 | 3 | 举重、柔道、田径 |\n| 2016年里约奥运会 | 厄瓜多尔 | 0 | 无 |\n| 2016年里约奥运会 | 秘鲁 | 0 | 无 |\n| 2016年里约奥运会 | 委内瑞拉 | 0 | 无 |\n| 2016年里约奥运会 | 智利 | 0 | 无 |\n| 2016年里约奥运会 | 乌拉圭 | 0 | 无 |\n| 2016年里约奥运会 | 巴拉圭 | 0 | 无 |\n| 2016年里约奥运会 | 玻利维亚 | 0 | 无 |\n| 2016年里约奥运会 | 哥斯达黎加 | 0 | 无 |\n| 2016年里约奥运会 | 巴拿马 | 0 | 无 |\n| 2016年里约奥运会 | 危地马拉 | 0 | 无 |\n| 2016年里约奥运会 | 洪都拉斯 | 0 | 无 |\n| 2016年里约奥运会 | 尼加拉瓜 | 0 | 无 |\n| 2016年里约奥运会 | 萨尔瓦多 | 0 | 无 |\n| 2016年里约奥运会 | 伯利兹 | 0 | 无 |\n```",
+  "rank_score": 2.3241,
+  "nodes": [
+    {
+      "agent_id": "Human",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Analyst",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Planner",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Human",
+      "dst": "Analyst",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "dc3441c6"
+    },
+    {
+      "src": "Analyst",
+      "dst": "Planner",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "faf0e6ea"
+    },
+    {
+      "src": "Planner",
+      "dst": "Solver",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d281bd9b"
+    },
+    {
+      "src": "Solver",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3660ceea"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "Human",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1aadbce2"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781033955.381607,
+          1781033955.461607
+        ],
+        "agents": [
+          "Analyst",
+          "Human",
+          "Planner",
+          "Reviewer",
+          "Solver"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7734
+}

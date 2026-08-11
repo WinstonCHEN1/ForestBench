@@ -1,0 +1,55 @@
+{
+  "graph_id": "widesearch_ws_zh_082_run0",
+  "task_id": "widesearch_ws_zh_082",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1706,
+  "final_answer": "```markdown\n| 相机名称 | 有效像素 | 重量 | 最高每秒拍摄幅数 | 快门速度范围 | 最高对焦点数目 | 数码影像处理器 | ISO范围 | 相机内减震技术 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Z30 | 约2088万 | 约405g | 约11幅/秒 | 1/4000至30秒 | 209个 | EXPEED 6 | 100-51200 | 无 |\n| Z50 | 约2088万 | 约450g | 约11幅/秒 | 1/4000至30秒 | 209个 | EXPEED 6 | 100-51200 | 无 |\n| Zfc | 约2088万 | 约445g | 约11幅/秒 | 1/4000至30秒 | 209个 | EXPEED 6 | 100-51200 | 无 |\n| Zf | 约2450万 | 约710g | 约14幅/秒 | 1/8000至30秒 | 273个 | EXPEED 7 | 100-64000 | 5轴机身防抖 |\n| Z5 | 约2432万 | 约675g | 约4.5幅/秒 | 1/8000至30秒 | 273个 | EXPEED 6 | 100-51200 | 5轴机身防抖 |\n| Z6 | 约2450万 | 约675g | 约12幅/秒 | 1/8000至30秒 | 273个 | EXPEED 6 | 100-51200 | 5轴机身防抖 |\n| Z6Ⅱ | 约2450万 | 约705g | 约14幅/秒 | 1/8000至30秒 | 273个 | 双EXPEED 6 | 100-51200 | 5轴机身防抖 |\n| Z6Ⅲ | 约2450万 | 约760g | 约14幅/秒 | 1/8000至30秒 | 273个 | EXPEED 7 | 100-64000 | 5轴机身防抖 |\n| Z7 | 约4575万 | 约675g | 约9幅/秒 | 1/8000至30秒 | 493个 | EXPEED 6 | 64-25600 | 5轴机身防抖 |\n| Z7Ⅱ | 约4575万 | 约705g | 约10幅/秒 | 1/8000至30秒 | 493个 | 双EXPEED 6 | 64-25600 | 5轴机身防抖 |\n| Z8 | 约4571万 | 约910g | 约20幅/秒 | 1/32000至30秒 | 493个 | EXPEED 7 | 64-25600 | 5轴机身防抖 |\n| Z9 | 约4571万 | 约1340g | 约20幅/秒 | 1/32000至30秒 | 493个 | EXPEED 7 | 64-25600 | 5轴机身防抖 |\n```",
+  "rank_score": 2.2684,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 13,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781047675.2717786,
+          1781047675.3817785
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781047675.3817785,
+          1781047675.3917785
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 2,
+    "parallelism_factor": 0.5
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 0.5,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

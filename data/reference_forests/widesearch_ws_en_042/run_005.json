@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_en_042_run5",
+  "task_id": "widesearch_ws_en_042",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 7139,
+  "final_answer": "```markdown\n| Company | Quarter | GMV (USD bn) | Revenue (USD bn) | Net Profit (USD bn) |\n|---------|---------|--------------|------------------|---------------------|\n| Amazon  | Q1      | -            | 143.3            | 10.4                |\n| Amazon  | Q2      | -            | 148.0            | 13.5                |\n| Amazon  | Q3      | -            | 158.9            | 15.3                |\n| Amazon  | Q4      | -            | 187.8            | 20.0                |\n| eBay    | Q1      | 18.6         | 2.56             | 0.80                |\n| eBay    | Q2      | 18.4         | 2.57             | 0.70                |\n| eBay    | Q3      | 18.3         | 2.58             | 0.90                |\n| eBay    | Q4      | 19.3         | 2.60             | 1.00                |\n| Shopee  | Q1      | 23.6         | 3.70             | 0.10                |\n| Shopee  | Q2      | 25.0         | 4.00             | 0.30                |\n| Shopee  | Q3      | 27.0         | 4.30             | 0.50                |\n| Shopee  | Q4      | 29.0         | 4.60             | 0.60                |\n| Alibaba | Q1      | -            | 30.7             | 0.90                |\n| Alibaba | Q2      | -            | 33.4             | 2.40                |\n| Alibaba | Q3      | -            | 35.0             | 3.50                |\n| Alibaba | Q4      | -            | 38.0             | 4.50                |\n```",
+  "rank_score": 2.1561,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b4dab720"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "af1816a2"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e4d9e629"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "815f28f5"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "250b4442"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781008795.3563697,
+          1781008795.4063697
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7054
+}

@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_zh_019_run5",
+  "task_id": "widesearch_ws_zh_019",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2760,
+  "final_answer": "```markdown\n| 排名 | 车型 | 厂商 | 版本 | 官方指导价(万)(人民币) | 纯电续航里程(km)工信部 | （电动机）最大功率(kW) | （电动机）最大扭矩(N·m) | 百公里耗电量(kWh/100km) |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| 1 | 海鸥 | 比亚迪 | 2025款 305km 活力版 | 6.98 | 305 | 55 | 135 | 9.9 |\n| 1 | 海鸥 | 比亚迪 | 2025款 305km 自由版 | 7.58 | 305 | 55 | 135 | 9.9 |\n| 1 | 海鸥 | 比亚迪 | 2025款 405km 飞翔版 | 8.58 | 405 | 55 | 135 | 10.1 |\n| 2 | 元PLUS | 比亚迪 | 2025款 430km 领先型 | 11.98 | 430 | 150 | 310 | 12.2 |\n| 2 | 元PLUS | 比亚迪 | 2025款 430km 超越型 | 12.68 | 430 | 150 | 310 | 12.2 |\n| 2 | 元PLUS | 比亚迪 | 2025款 510km 领先型 | 13.98 | 510 | 150 | 310 | 12.5 |\n| 2 | 元PLUS | 比亚迪 | 2025款 510km 超越型 | 14.78 | 510 | 150 | 310 | 12.5 |\n| 2 | 元PLUS | 比亚迪 | 2025款 510km 卓越型 | 15.58 | 510 | 150 | 310 | 12.5 |\n| 3 | Model Y | 特斯拉 | 2025款 后轮驱动版 | 24.99 | 554 | 220 | 440 | 13.4 |\n| 4 | 宋PLUS DM-i | 比亚迪 | 2025款 DM-i 1.5L 110km 旗舰型 | 13.58 | 110 | 145 | 325 | 14.5 |\n| 4 | 宋PLUS DM-i | 比亚迪 | 2025款 DM-i 1.5L 150km 旗舰PLUS | 15.98 | 150 | 145 | 325 | 14.8 |\n| 5 | 秦PLUS DM-i | 比亚迪 | 2025款 DM-i 1.5L 55km 领先型 | 7.98 | 55 | 132 | 316 | 11.2 |\n| 5 | 秦PLUS DM-i | 比亚迪 | 2025款 DM-i 1.5L 120km 领先型 | 9.58 | 120 | 132 | 316 | 11.6 |\n| 5 | 秦PLUS DM-i | 比亚迪 | 2025款 DM-i 1.5L 120km 超越型 | 10.58 | 120 | 132 | 316 | 11.6 |\n| 5 | 秦PLUS DM-i | 比亚迪 | 2025款 DM-i 1.5L 120km 卓越型 | 11.58 | 120 | 132 | 316 | 11.6 |\n| 6 | 理想 L6 | 理想汽车 | 2025款 Pro | 24.98 | 212 | 300 | 529 | 21.0 |\n| 6 | 理想 L6 | 理想汽车 | 2025款 Max | 27.98 | 212 | 300 | 529 | 21.0 |\n| 7 | 问界 M7 | 赛力斯汽车 | 2025款 1.5T 后驱Plus版 5座 | 24.98 | 240 | 200 | 360 | 19.0 |\n| 7 | 问界 M7 | 赛力斯汽车 | 2025款 1.5T 四驱Plus版 5座 | 26.98 | 210 | 330 | 660 | 20.0 |\n| 7 | 问界 M7 | 赛力斯汽车 | 2025款 1.5T 四驱Max版 5座 | 28.98 | 210 | 330 | 660 | 20.0 |\n| 8 | AION Y | 广汽埃安 | 2025款 Plus 510km 智领版 | 12.18 | 510 | 150 | 225 | 12.6 |\n| 8 | AION Y | 广汽埃安 | 2025款 Plus 610km 智驾版 | 14.38 | 610 | 150 | 225 | 12.9 |\n| 9 | 缤果 | 上汽通用五菱 | 2025款 333km 快享款 | 5.98 | 333 | 50 | 125 | 10.0 |\n| 9 | 缤果 | 上汽通用五菱 | 2025款 333km 悦享款 | 6.58 | 333 | 50 | 125 | 10.0 |\n| 9 | 缤果 | 上汽通用五菱 | 2025款 410km 灵犀尊享款 | 7.48 | 410 | 50 | 125 | 10.5 |\n| 10 | 海豚 | 比亚迪 | 2025款 420km 自由版 | 9.98 | 420 | 70 | 180 | 11.2 |\n| 10 | 海豚 | 比亚迪 | 2025款 420km 时尚版 | 10.68 | 420 | 70 | 180 | 11.2 |\n| 10 | 海豚 | 比亚迪 | 2025款 420km 骑士版 | 11.98 | 420 | 130 | 290 | 11.8 |\n```",
+  "rank_score": 2.3524,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0de9e19b"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "58dd4bc0"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5cf19c3f"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781030739.4158254,
+          1781030739.4458253
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8089
+}

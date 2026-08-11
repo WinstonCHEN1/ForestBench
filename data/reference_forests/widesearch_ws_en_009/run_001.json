@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_009_run1",
+  "task_id": "widesearch_ws_en_009",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 6990,
+  "final_answer": "```markdown\n| Program Name | Length | Annual International Tuition Fees | IELTS Score Requirement | Compulsory Module Titles | Credits |\n|---|---|---|---|---|---|\n| MA Media & Communications | 1 year full-time | £20,500 | 6.5 (with 6.0 in writing) | Media, Culture and Society; Research Methods in Media and Communications | 180 |\n| MA Digital Media | 1 year full-time | £20,500 | 6.5 (with 6.0 in writing) | Digital Media: Theory and Practice; Critical Issues in Digital Media | 180 |\n| MA Cultural Studies | 1 year full-time | £20,500 | 6.5 (with 6.0 in writing) | Cultural Studies: Theories and Methods; Contemporary Cultural Analysis | 180 |\n| MA Film and Screen Studies | 1 year full-time | £20,500 | 6.5 (with 6.0 in writing) | Film and Screen Histories; Film and Screen Theories | 180 |\n| MA Journalism | 1 year full-time | £20,500 | 7.0 (with 6.5 in writing) | Journalism: Principles and Practice; Multimedia Journalism | 180 |\n| MA Promotional Media | 1 year full-time | £20,500 | 6.5 (with 6.0 in writing) | Promotional Culture; Branding and Communication | 180 |\n| MA Race, Media and Social Justice | 1 year full-time | £20,500 | 6.5 (with 6.0 in writing) | Race, Media and Social Justice; Researching Race and Media | 180 |\n| MA Transnational Media and Globalisation | 1 year full-time | £20,500 | 6.5 (with 6.0 in writing) | Global Media and Communication; Transnational Media Cultures | 180 |\n| MA Brands, Communication & Culture | 1 year full-time | £20,500 | 6.5 (with 6.0 in writing) | Brands, Communication & Culture: Key Concepts; Research Methods | 180 |\n| MA Political Communications | 1 year full-time | £20,500 | 6.5 (with 6.0 in writing) | Political Communication: Theories and Cases; Research Methods | 180 |\n| MA Television Journalism | 1 year full-time | £20,500 | 7.0 (with 6.5 in writing) | Television Journalism: Production and Practice; Journalism Research Methods | 180 |\n```",
+  "rank_score": 0.1501,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cb25d94f"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fdc58ec9"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2fd96496"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781000597.6133869,
+          1781000597.6733868
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6849
+}

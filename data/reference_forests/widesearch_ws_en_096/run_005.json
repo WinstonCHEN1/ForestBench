@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_096_run5",
+  "task_id": "widesearch_ws_en_096",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 7525,
+  "final_answer": "```markdown\n| Camera Model | Effective Pixels | Weight | Maximum Frames per Second | Shutter Speed Range | Highest Number of Focus Points | Digital Image Processor | ISO Range | In-camera Vibration Reduction Technology |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Nikon Z30 | 20.9 MP | 405 g | 11 fps | 1/4000 to 30 s | 209 | EXPEED 6 | 100-51200 | None |\n| Nikon Z50 | 20.9 MP | 450 g | 11 fps | 1/4000 to 30 s | 209 | EXPEED 6 | 100-51200 | None |\n| Nikon Z5 | 24.3 MP | 675 g | 4.5 fps | 1/8000 to 30 s | 273 | EXPEED 6 | 100-51200 | 5-axis sensor-shift IBIS |\n| Nikon Z6 | 24.5 MP | 675 g | 12 fps | 1/8000 to 30 s | 273 | EXPEED 6 | 100-51200 | 5-axis sensor-shift IBIS |\n| Nikon Z6 II | 24.5 MP | 705 g | 14 fps | 1/8000 to 30 s | 273 | Dual EXPEED 6 | 100-51200 | 5-axis sensor-shift IBIS |\n| Nikon Z6 III | 24.5 MP | 760 g | 20 fps | 1/8000 to 30 s | 273 | EXPEED 7 | 100-64000 | 5-axis sensor-shift IBIS |\n| Nikon Z7 | 45.7 MP | 675 g | 9 fps | 1/8000 to 30 s | 493 | EXPEED 6 | 64-25600 | 5-axis sensor-shift IBIS |\n| Nikon Z7 II | 45.7 MP | 705 g | 10 fps | 1/8000 to 30 s | 493 | Dual EXPEED 6 | 64-25600 | 5-axis sensor-shift IBIS |\n| Nikon Z8 | 45.7 MP | 910 g | 30 fps | 1/32000 to 30 s | 493 | EXPEED 7 | 32-102400 | 5-axis sensor-shift IBIS |\n| Nikon Z9 | 45.7 MP | 1340 g | 30 fps | 1/32000 to 30 s | 493 | EXPEED 7 | 32-102400 | 5-axis sensor-shift IBIS |\n| Nikon Z fc | 20.9 MP | 445 g | 11 fps | 1/4000 to 30 s | 209 | EXPEED 6 | 100-51200 | None |\n| Nikon Zf | 24.5 MP | 710 g | 14 fps | 1/8000 to 30 s | 273 | EXPEED 7 | 100-64000 | 5-axis sensor-shift IBIS |\n```",
+  "rank_score": 0.2507,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "99f67b41"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7fb84f7f"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ff634f98"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1cb339ac"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781021701.1896124,
+          1781021701.2296124
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6454
+}

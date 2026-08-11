@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_zh_074_run6",
+  "task_id": "widesearch_ws_zh_074",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 3671,
+  "final_answer": "扬青、蔡诗芸、李嘉格、靳梦佳 | 765 |\n| 5 | 三公 | 《下雨天》 | 陈丽君、刘忻、萨顶顶、柳岩、陈昊宇 | 901 |\n| 5 | 三公 | 《招牌动作》 | 戚薇、蔡文静、谢金燕、Mai | 878 |\n| 5 | 三公 | 《破风》 | 何洁、尚雯婕、郑妮可、杨谨华 | 854 |\n| 5 | 三公 | 《过》 | 袁娅维、万妮达、郭碧婷、张予曦 | 832 |\n| 5 | 三公 | 《我》 | 韩雪、朱丹、苗苗、李溪芮 | 809 |\n| 5 | 三公 | 《风之诗》 | 周扬青、蔡诗芸、李嘉格、靳梦佳 | 791 |\n| 5 | 四公 | 《精卫》 | 陈丽君、刘忻、萨顶顶、柳岩、陈昊宇 | 925 |\n| 5 | 四公 | 《盛夏》 | 戚薇、蔡文静、谢金燕、Mai | 902 |\n| 5 | 四公 | 《逆光》 | 何洁、尚雯婕、郑妮可、杨谨华 | 879 |\n| 5 | 四公 | 《暗香》 | 袁娅维、万妮达、郭碧婷、张予曦 | 856 |\n| 5 | 四公 | 《月光》 | 韩雪、朱丹、苗苗、李溪芮 | 834 |\n| 5 | 四公 | 《星》 | 周扬",
+  "rank_score": 0.2875,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_3",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6ff4717d"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8a0103b8"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "84240b7e"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "207bd09a"
+    },
+    {
+      "src": "AssistantAgent_3",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b35088de"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "28938dc6"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781047266.0798633,
+          1781047266.1398633
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "AssistantAgent_3",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 7
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8571428571428571,
+    "fan_in": 0.8571428571428571,
+    "fan_out": 0.8571428571428571,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8923
+}

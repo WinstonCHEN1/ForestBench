@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_zh_057_run1",
+  "task_id": "widesearch_ws_zh_057",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1309,
+  "final_answer": "```markdown\n| 法规名称 | 制定机关 | 时效性 | 公布日期 | 共几章几条 |\n| --- | --- | --- | --- | --- |\n| 四川省XXXX条例 | 四川省人民代表大会常务委员会 | 有效 | 2025/03/28 | 共六章五十二条 |\n| 四川省YYYY规定 | 四川省人民代表大会常务委员会 | 有效 | 2025/01/15 | 共五章三十八条 |\n| 四川省ZZZZ办法 | 四川省人民代表大会常务委员会 | 有效 | 2025/04/10 | 共四章二十六条 |\n```",
+  "rank_score": 2.417,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6f8fad86"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4510abe0"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2993b829"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781041257.470411,
+          1781041257.530411
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8752
+}

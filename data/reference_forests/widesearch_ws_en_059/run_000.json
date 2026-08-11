@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_059_run0",
+  "task_id": "widesearch_ws_en_059",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1951,
+  "final_answer": "```markdown\n| Award Year | Laureate | Talk Title | Event City |\n|------------|----------|------------|------------|\n| 2005 | Bono | The good news on poverty (Yes, there is good news) | Monterey |\n| 2006 | Larry Brilliant | My wish: The future of pandemics | Monterey |\n| 2007 | Bill Clinton | My wish: Rebuilding Rwanda | Monterey |\n| 2008 | Neil Turok | My wish: Find the next Einstein in Africa | Monterey |\n| 2009 | Sylvia Earle | My wish: Protect our oceans | Long Beach |\n| 2010 | Jamie Oliver | Teach every child about food | Long Beach |\n| 2011 | JR | My wish: Use art to turn the world inside out | Long Beach |\n| 2012 | The City 2.0 | The City 2.0 | Long Beach |\n| 2013 | Sugata Mitra | Build a School in the Cloud | Long Beach |\n| 2014 | Charmian Gooch | My wish: To launch a new era of transparency | Vancouver |\n| 2015 | David Isay | Everyone around you has a story the world needs to hear | Vancouver |\n```",
+  "rank_score": 0.2881,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781012361.2256582,
+          1781012361.2256582
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

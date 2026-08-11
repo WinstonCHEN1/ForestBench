@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_026_run0",
+  "task_id": "widesearch_ws_en_026",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 3244,
+  "final_answer": "```markdown\n| State | Number of Congressional Districts | Number of Electors | Governor (Party) | Senator 1 (Party) & Senator 2 (Party) |\n|-------|-----------------------------------|--------------------|------------------|----------------------------------------|\n| Alabama | 7 | 9 | Kay Ivey (R) | Tommy Tuberville (R) & Katie Britt (R) |\n| Alaska | 1 | 3 | Mike Dunleavy (R) | Lisa Murkowski (R) & Dan Sullivan (R) |\n| Arizona | 9 | 11 | Katie Hobbs (D) | Kyrsten Sinema (I) & Mark Kelly (D) |\n| Arkansas | 4 | 6 | Sarah Huckabee Sanders (R) | John Boozman (R) & Tom Cotton (R) |\n| California | 52 | 54 | Gavin Newsom (D) | Laphonza Butler (D) & Alex Padilla (D) |\n| Colorado | 8 | 10 | Jared Polis (D) | Michael Bennet (D) & John Hickenlooper (D) |\n| Connecticut | 5 | 7 | Ned Lamont (D) | Richard Blumenthal (D) & Chris Murphy (D) |\n| Delaware | 1 | 3 | John Carney (D) | Tom Carper (D) & Chris Coons (D) |\n| Florida | 28 | 30 | Ron DeSantis (R) | Marco Rubio (R) & Rick Scott (R) |\n| Georgia | 14 | 16 | Brian Kemp (R) | Jon Ossoff (D) & Raphael Warnock (D) |\n| Hawaii | 2 | 4 | Josh Green (D) | Brian Schatz (D) & Mazie Hirono (D) |\n| Idaho | 2 | 4 | Brad Little (R) | Mike Crapo (R) & Jim Risch (R) |\n| Illinois | 17 | 19 | J.B. Pritzker (D) | Dick Durbin (D) & Tammy Duckworth (D) |\n| Indiana | 9 | 11 | Eric Holcomb (R) | Todd Young (R) & Mike Braun (R) |\n| Iowa | 4 | 6 | Kim Reynolds (R) | Chuck Grassley (R) & Joni Ernst (R) |\n| Kansas | 4 | 6 | Laura Kelly (D) | Jerry Moran (R) & Roger Marshall (R) |\n| Kentucky | 6 | 8 | Andy Beshear (D) | Mitch McConnell (R) & Rand Paul (R) |\n| Louisiana | 6 | 8 | Jeff Landry (R) | Bill Cassidy (R) & John Kennedy (R) |\n| Maine | 2 | 4 | Janet Mills (D) | Susan Collins (R) & Angus King (I)",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 5,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781004220.7105408,
+          1781004220.7505407
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

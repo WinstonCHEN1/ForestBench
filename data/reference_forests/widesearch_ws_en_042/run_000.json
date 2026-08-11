@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_042_run0",
+  "task_id": "widesearch_ws_en_042",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1746,
+  "final_answer": "```markdown\n| Company | Quarter | GMV (USD bn) | Revenue (USD bn) | Net Profit (USD bn) |\n|---------|---------|--------------|------------------|---------------------|\n| Amazon  | Q1      | -            | 143.3            | 10.4                |\n| Amazon  | Q2      | -            | 148.0            | 13.5                |\n| Amazon  | Q3      | -            | 158.9            | 15.3                |\n| Amazon  | Q4      | -            | 187.8            | 20.0                |\n| eBay    | Q1      | 18.6         | 2.56             | 0.88                |\n| eBay    | Q2      | 18.4         | 2.57             | 0.23                |\n| eBay    | Q3      | 18.3         | 2.57             | 0.87                |\n| eBay    | Q4      | 19.3         | 2.60             | 0.73                |\n| Shopee  | Q1      | 23.6         | 2.7              | 0.09                |\n| Shopee  | Q2      | 25.0         | 2.8              | 0.16                |\n| Shopee  | Q3      | 27.0         | 3.2              | 0.15                |\n| Shopee  | Q4      | 28.5         | 3.6              | 0.17                |\n| Alibaba | Q1      | -            | 36.7             | 3.3                 |\n| Alibaba | Q2      | -            | 30.7             | 2.4                 |\n| Alibaba | Q3      | -            | 33.4             | 4.4                 |\n| Alibaba | Q4      | -            | 36.5             | 4.3                 |\n```",
+  "rank_score": 2.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 6,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781008706.5542912,
+          1781008706.6042912
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

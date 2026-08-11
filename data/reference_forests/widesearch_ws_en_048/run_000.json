@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_048_run0",
+  "task_id": "widesearch_ws_en_048",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1793,
+  "final_answer": "```markdown\n| City | FY 2024 Police Budget (USD bn) | Sworn Officers | 2023 Violent-Crime Rate | 2023 Homicides | 2024 Mayor | Party | Population (2020 Census) |\n|------|--------------------------------|----------------|------------------------|----------------|------------|-------|--------------------------|\n| New York | 5.8 | 33000 | 509 | 4 | Eric Adams | Democrat | 8,804,190 |\n| Los Angeles | 1.8 | 8900 | 660 | 7 | Karen Bass | Democrat | 3,898,747 |\n| Chicago | 2.0 | 11700 | 915 | 21 | Brandon Johnson | Democrat | 2,746,388 |\n| Houston | 1.0 | 5200 | 1000 | 15 | John Whitmire | Democrat | 2,304,580 |\n| Phoenix | 0.8 | 2800 | 590 | 10 | Kate Gallego | Democrat | 1,608,139 |\n| Philadelphia | 0.9 | 6200 | 960 | 23 | Cherelle Parker | Democrat | 1,603,797 |\n| San Antonio | 0.5 | 2500 | 720 | 11 | Ron Nirenberg | Independent | 1,434,625 |\n| San Diego | 0.6 | 2000 | 550 | 5 | Todd Gloria | Democrat | 1,386,932 |\n| Dallas | 0.6 | 3100 | 760 | 16 | Eric Johnson | Republican | 1,304,379 |\n| San Jose | 0.5 | 1100 | 400 | 5 | Matt Mahan | Democrat | 1,013,240 |\n```",
+  "rank_score": 2.2929,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 11,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781009131.5614846,
+          1781009131.6614845
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

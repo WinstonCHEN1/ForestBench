@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_en_067_run7",
+  "task_id": "widesearch_ws_en_067",
+  "run_idx": 7,
+  "system": "metagpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2632,
+  "final_answer": "```markdown\n| School | Year Founded | Public/Private | Total Students |\n|--------|--------------|----------------|----------------|\n| Sookmyung Girls' High School | 1906 | Private | 820 |\n| Ewha Girls' High School | 1886 | Private | 950 |\n| Seoul Girls' High School | 1970 | Public | 610 |\n| Hanyang Girls' High School | 1972 | Private | 780 |\n| Kyunggi Girls' High School | 1965 | Public | 540 |\n| Dongduk Girls' High School | 1908 | Private | 890 |\n| Sehwa Girls' High School | 1967 | Private | 720 |\n| Myungduk Girls' High School | 1905 | Private | 850 |\n| Changduk Girls' High School | 1975 | Public | 670 |\n| Soongui Girls' High School | 1903 | Private | 910 |\n```",
+  "rank_score": 2.3597,
+  "nodes": [
+    {
+      "agent_id": "Human",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Analyst",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Planner",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Human",
+      "dst": "Analyst",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4fa689f6"
+    },
+    {
+      "src": "Analyst",
+      "dst": "Planner",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "61250ec6"
+    },
+    {
+      "src": "Planner",
+      "dst": "Solver",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "458f5be2"
+    },
+    {
+      "src": "Solver",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0a3dbb02"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "Human",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "acd15c42"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781014432.4045036,
+          1781014432.4845035
+        ],
+        "agents": [
+          "Analyst",
+          "Human",
+          "Planner",
+          "Reviewer",
+          "Solver"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7725
+}

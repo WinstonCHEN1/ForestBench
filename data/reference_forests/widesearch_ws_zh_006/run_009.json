@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_zh_006_run9",
+  "task_id": "widesearch_ws_zh_006",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3825,
+  "final_answer": "```markdown\n| 品牌 | 产品系列 | 产品名称 | 香型 | 规格(/瓶) | 酒精度 |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| 贵州茅台 | 飞天茅台 | 飞天茅台酒 | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 飞天茅台 | 飞天茅台酒(43度) | 酱香型 | 500ml | 43%vol |\n| 贵州茅台 | 飞天茅台 | 飞天茅台酒(375ml) | 酱香型 | 375ml | 53%vol |\n| 贵州茅台 | 茅台1935 | 茅台1935 | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 生肖纪念酒 | 贵州茅台酒(甲辰龙年) | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 生肖纪念酒 | 贵州茅台酒(癸卯兔年) | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 生肖纪念酒 | 贵州茅台酒(壬寅虎年) | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 年份酒 | 贵州茅台酒(15年) | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 年份酒 | 贵州茅台酒(30年) | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 年份酒 | 贵州茅台酒(50年) | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 精品茅台 | 精品茅台酒 | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 茅台王子酒 | 茅台王子酒(酱香经典) | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 茅台王子酒 | 茅台王子酒(金王子) | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 迎宾酒 | 茅台迎宾酒(紫) | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 汉酱 | 汉酱酒(3.0) | 酱香型 | 500ml | 51%vol |\n| 五粮液 | 第八代五粮液 | 第八代五粮液 | 浓香型 | 500ml | 52%vol |\n| 五粮液 | 第八代五粮液 | 第八代五粮液(1618) | 浓香型 | 500ml | 52%vol |\n| 五粮液 | 经典五粮液 | 经典五粮液(10) | 浓香型 | 500ml | 52%vol |\n| 五粮液 | 经典五粮液 | 经典五粮液(20) | 浓香型 | 500ml | 52%vol |\n| 五粮液 | 经典五粮液 | 经典五粮液(30) | 浓香型 | 500ml | 52%vol |\n| 五粮液 | 五粮液·九龙坛 | 五粮液·九龙坛(龙年纪念) | 浓香型 | 1.5L | 52%vol |\n| 五粮液 | 五粮春 | 五粮春(第二代) | 浓香型 | 500ml | 45%vol |\n| 五粮液 | 五粮春 | 五粮春(二代·菁萃) | 浓香型 | 500ml | 52%vol |\n| 五粮液 | 五粮特曲 | 五粮特曲(精品) | 浓香型 | 500ml | 52%vol |\n| 五粮液 | 五粮醇 | 五粮醇(红装) | 浓香型 | 500ml | 50%vol |\n| 五粮液 | 尖庄 | 尖庄(大光) | 浓香型 | 500ml | 50%vol |\n| 五粮液 | 尖庄 | 尖庄(高光) | 浓香型 | 500ml | 50%vol |\n| 泸州老窖 | 国窖1573 | 国窖1573(经典装) | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 国窖1573 | 国窖1573(中国品味) | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 国窖1573 | 国窖1573(红釉礼盒) | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 泸州老窖特曲 | 泸州老窖特曲(第十代) | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 泸州老窖特曲 | 泸州老窖特曲(60版) | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 泸州老窖特曲 | 泸州老窖特曲(晶彩) | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 窖龄酒 | 泸州老窖窖龄酒30年 | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 窖龄酒 | 泸州老窖窖龄酒60年 | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 窖龄酒 | 泸州老窖窖龄酒90年 | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 头曲 | 泸州老窖头曲(六年窖) | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 头曲 | 泸州老窖头曲(精品) | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 泸州老窖黑盖 | 泸州老窖黑盖 | 浓香型 | 500ml | 42%vol |\n| 泸州老窖 | 泸州老窖·高光 | 泸州老窖·高光(G3) | 浓香型 | 500ml | 52%vol |\n```",
+  "rank_score": 2.1587,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "ScEnsemble",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e8c05753"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c6ae5c31"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c6ae5c31"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_2",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c6ae5c31"
+    },
+    {
+      "src": "Programmer_0",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "901810b8"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "ScEnsemble",
+      "edge_type": "message",
+      "weight": 3.0,
+      "content_hash": "5ff2c188"
+    },
+    {
+      "src": "Programmer_1",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f15bb6ac"
+    },
+    {
+      "src": "Programmer_2",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c41f7444"
+    },
+    {
+      "src": "ScEnsemble",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7ee510c1"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781025115.818789,
+          1781025115.918789
+        ],
+        "agents": [
+          "Custom",
+          "Programmer_0",
+          "Programmer_1",
+          "Programmer_2",
+          "Reviewer",
+          "ScEnsemble",
+          "User"
+        ],
+        "events": 7
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.2857142857142858,
+    "fan_in": 1.2857142857142858,
+    "fan_out": 1.2857142857142858,
+    "redundancy": 0.3789726808509334,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7591
+}

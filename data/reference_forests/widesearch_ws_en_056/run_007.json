@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_en_056_run7",
+  "task_id": "widesearch_ws_en_056",
+  "run_idx": 7,
+  "system": "metagpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 6448,
+  "final_answer": "```markdown\n| Season Number | Premiere Date(Ep 1, YYYY-MM-DD) | Finale Date (YYYY-MM-DD) | Total Episode Count | Host(s) | Coaches Line-up | Mega Mentor | Winner | Winner's Final Coach | Winner's Blind-Audition Song | Winner's Finale Song | Winning coach's Cumulative Titles |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | 2011-04-26 | 2011-06-29 | 12 | Carson Daly | Christina Aguilera, CeeLo Green, Adam Levine, Blake Shelton | N/A | Javier Colon | Adam Levine | \"Time After Time\" | \"Stitch by Stitch\" | 1 |\n| 2 | 2012-02-05 | 2012-05-08 | 20 | Carson Daly | Christina Aguilera, CeeLo Green, Adam Levine, Blake Shelton | N/A | Jermaine Paul | Blake Shelton | \"I Believe I Can Fly\" | \"I Believe I Can Fly\" | 1 |\n| 3 | 2012-09-10 | 2012-12-18 | 20 | Carson Daly | Christina Aguilera, CeeLo Green, Adam Levine, Blake Shelton | N/A | Cassadee Pope | Blake Shelton | \"Torn\" | \"Over You\" | 2 |\n| 4 | 2013-03-25 | 2013-06-18 | 19 | Carson Daly | Shakira, Usher, Adam Levine, Blake Shelton | N/A | Danielle Bradbery | Blake Shelton | \"Mean\" | \"Who I Am\" | 3 |\n| 5 | 2013-09-23 | 2013-12-17 | 19 | Carson Daly | Christina Aguilera, CeeLo Green, Adam Levine, Blake Shelton | N/A | Tessanne Chin | Adam Levine | \"Try\" | \"Bridge Over Troubled Water\" | 2 |\n| 6 | 2014-02-24 | 2014-05-20 | 19 | Carson Daly | Shakira, Usher, Adam Levine, Blake Shelton | N/A | Josh Kaufman | Usher | \"Stay With Me\" | \"One More Try\" | 1 |\n| 7 | 2014-09-22 | 2014-12-16 | 19 | Carson Daly | Gwen Stefani, Pharrell Williams, Adam Levine, Blake Shelton | N/A | Craig Wayne Boyd | Blake Shelton | \"The Whiskey Ain't Workin'\" | \"My Baby's Got a Smile on Her Face\" | 4 |\n| 8 | 2015-02-23 | 2015-05-19 | 19 | Carson Daly | Christina Aguilera, Pharrell Williams, Adam Levine, Blake Shelton | N/A | Sawyer Fredericks | Pharrell Williams | \"I'm a Man of Constant Sorrow\" | \"Simple Man\" | 1 |\n| 9 | 2015-09-21 | 2015-12-15 | 19 | Carson Daly | Gwen Stefani, Pharrell Williams, Adam Levine, Blake Shelton | N/A | Jordan Smith | Adam Levine | \"Chandelier\" | \"Climb Every Mountain\" | 3 |\n| 10 | 2016-02-29 | 2016-05-24 | 19 | Carson Daly | Christina Aguilera, Pharrell Williams, Adam Levine, Blake Shelton | N/A | Alisan Porter | Christina Aguilera | \"Blue Bayou\" | \"Down That Road\" | 1 |\n| 11 | 2016-09-19 | 2016-12-13 | 19 | Carson Daly | Miley Cyrus, Alicia Keys, Adam Levine, Blake Shelton | N/A | Sundance Head | Blake Shelton | \"I've Been Loving You Too Long\" | \"Darlin' Don't Go\" | 5 |\n| 12 | 2017-02-27 | 2017-05-23 | 19 | Carson Daly | Gwen Stefani, Alicia Keys, Adam Levine, Blake Shelton | N/A | Chris Blue | Alicia Keys | \"The Tracks of My Tears\" | \"Money on You\" | 1 |\n| 13 | 2017-09-25 | 2017-12-19 | 19 | Carson Daly | Miley Cyrus, Jennifer Hudson, Adam Levine, Blake Shelton | N/A | Chloe Kohanski | Blake Shelton | \"The Chain\" | \"Wish I Didn't Love You\" | 6 |\n| 14 | 2018-02-26 | 2018-05-22 | 19 | Carson Daly | Kelly Clarkson, Alicia Keys, Adam Levine, Blake Shelton | N/A | Brynn Cartelli | Kelly Clarkson | \"Beneath Your Beautiful\" | \"Last Night's Mascara\" | 1 |\n| 15 | 2018-09-24 | 2018-12-18 | 19 | Carson Daly | Kelly Clarkson, Jennifer Hudson, Adam Levine, Blake Shelton | N/A | Chevel Shepherd | Kelly Clarkson | \"If I Die Young\" | \"Broken Hearts\" | 2 |\n| 16 | 2019-02-25 | 2019-05-21 | 19 | Carson Daly | Kelly Clarkson, John Legend, Adam Levine, Blake Shelton | N/A | Maelyn Jarmon | John Legend | \"Fields of Gold\" | \"Wait for You\" | 1 |\n| 17 | 2019-09-23 | 2019-12-17 | 19 | Carson Daly | Kelly Clarkson, Gwen Stefani, John Legend, Blake Shelton | N/A | Jake Hoot | Kelly Clarkson | \"Cover Me Up\" | \"Wanted\" | 3 |\n| 18 | 2020-02-24 | 2020-05-19 | 19 | Carson Daly | Kelly Clarkson, Nick Jonas, John Legend, Blake Shelton | N/A | Todd Tilghman | Blake Shelton | \"Anymore\" | \"Long Way Home\" | 7 |\n| 19 | 2020-10-19 | 2020-12-15 | 19 | Carson Daly | Kelly Clarkson, Gwen Stefani, John Legend, Blake Shelton | N/A | Carter Rubin | Gwen Stefani | \"You Say\" | \"Up from Here\" | 1 |\n| 20 | 2021-03-01 | 2021-05-25 | 19 | Carson Daly | Kelly Clarkson, Nick Jonas, John Legend, Blake Shelton | N/A | Cam Anthony | Blake Shelton | \"Lay Me Down\" | \"Wanted Dead or Alive\" | 8 |\n| 21 | 2021-09-20 | 2021-12-14 | 19 | Carson Daly | Kelly Clarkson, Ariana Grande, John Legend, Blake Shelton | N/A | Girl Named Tom | Kelly Clarkson | \"Helplessly Hoping\" | \"The Chain\" | 4 |\n| 22 | 2022-09-19 | 2022-12-13 | 19 | Carson Daly | Camila Cabello, Gwen Stefani, John Legend, Blake Shelton | N/A | Bryce Leatherwood | Blake Shelton | \"Goodbye Time\" | \"Don't Close Your Eyes\" | 9 |\n| 23 | 2023-03-06 | 2023-05-23 | 19 | Carson Daly | Kelly Clarkson, Chance the Rapper, Niall Horan, Blake Shelton | N/A | Gina Miles | Niall Horan | \"The One That Got Away\" | \"New York State of Mind\" | 1 |\n| 24 | 2023-09-25 | 2023-12-19 | 19 | Carson Daly | Gwen Stefani, John Legend, Niall Horan, Reba McEntire | N/A | Huntley | Niall Horan | \"She Talks to Angels\" | \"Another Love\" | 2 |\n| 25 | 2024-02-26 | 2024-05-21 | 19 | Carson Daly | Chance the Rapper, John Legend, Niall Horan, Reba McEntire | N/A | Asher HaVon | Reba McEntire | \"I'll Be\" | \"Last Dance\" | 1 |\n| 26 | 2024-09-23 | 2024-12-10 | 19 | Carson Daly | Gwen Stefani, Michael Bublé, Snoop Dogg, Reba McEntire | N/A | Sofronio Vasquez | Michael Bublé | \"I'm Your Man\" | \"A Million Dreams\" | 1 |\n```",
+  "rank_score": 0.3754,
+  "nodes": [
+    {
+      "agent_id": "Human",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Analyst",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Planner",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Human",
+      "dst": "Analyst",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c3eab191"
+    },
+    {
+      "src": "Analyst",
+      "dst": "Planner",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "af2b8e9b"
+    },
+    {
+      "src": "Planner",
+      "dst": "Solver",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ef5199b5"
+    },
+    {
+      "src": "Solver",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ef5199b5"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "Human",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "73fe26c5"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781011876.0654175,
+          1781011876.1454175
+        ],
+        "agents": [
+          "Analyst",
+          "Human",
+          "Planner",
+          "Reviewer",
+          "Solver"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6207
+}

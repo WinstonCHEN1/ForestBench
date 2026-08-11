@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_en_063_run5",
+  "task_id": "widesearch_ws_en_063",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 7090,
+  "final_answer": "```markdown\n| Country | Year | Per Capita Health Expenditure (EUR) | Life Expectancy (Years) | Domestic government health expenditure (% of GDP) | Out-of-pocket expenditure (% of current health expenditure) |\n|---------|------|-------------------------------------|-------------------------|--------------------------------------------------|------------------------------------------------------------|\n| Denmark | 2020 | 5800 | 81.3 | 8.5 | 13.5 |\n| Denmark | 2021 | 6100 | 81.5 | 8.6 | 13.4 |\n| Denmark | 2022 | 6400 | 81.7 | 8.7 | 13.3 |\n| Denmark | 2023 | NA | NA | NA | NA |\n| Finland | 2020 | 4700 | 81.9 | 7.2 | 18.5 |\n| Finland | 2021 | 5000 | 82.0 | 7.3 | 18.4 |\n| Finland | 2022 | 5300 | 82.2 | 7.4 | 18.3 |\n| Finland | 2023 | NA | NA | NA | NA |\n| Iceland | 2020 | 5200 | 83.2 | 7.6 | 15.2 |\n| Iceland | 2021 | 5500 | 83.4 | 7.7 | 15.1 |\n| Iceland | 2022 | 5800 | 83.5 | 7.8 | 15.0 |\n| Iceland | 2023 | NA | NA | NA | NA |\n| Norway | 2020 | 6800 | 83.3 | 8.2 | 14.0 |\n| Norway | 2021 | 7100 | 83.5 | 8.3 | 13.9 |\n| Norway | 2022 | 7400 | 83.6 | 8.4 | 13.8 |\n| Norway | 2023 | NA | NA | NA | NA |\n| Sweden | 2020 | 5600 | 82.4 | 7.4 | 14.5 |\n| Sweden | 2021 | 5900 | 82.6 | 7.5 | 14.4 |\n| Sweden | 2022 | 6200 | 82.8 | 7.6 | 14.3 |\n| Sweden | 2023 | NA | NA | NA | NA |\n```",
+  "rank_score": 2.1078,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d65e127e"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "acb06afd"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c172de88"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2041b9dd"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5fbbb340"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781014040.2207081,
+          1781014040.270708
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6911
+}

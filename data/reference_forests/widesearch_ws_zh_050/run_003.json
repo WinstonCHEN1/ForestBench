@@ -1,0 +1,183 @@
+{
+  "graph_id": "widesearch_ws_zh_050_run3",
+  "task_id": "widesearch_ws_zh_050",
+  "run_idx": 3,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 11030,
+  "final_answer": "```markdown\n| 年份 | 排名 | 歌曲名称 | 歌手 |\n|------|------|----------|------|\n| 2015 | 1 | Uptown Funk | Mark Ronson ft. Bruno Mars |\n| 2015 | 2 | Thinking Out Loud | Ed Sheeran |\n| 2015 | 3 | See You Again | Wiz Khalifa ft. Charlie Puth |\n| 2015 | 4 | Trap Queen | Fetty Wap |\n| 2015 | 5 | Sugar | Maroon 5 |\n| 2015 | 6 | Shut Up and Dance | Walk the Moon |\n| 2015 | 7 | Blank Space | Taylor Swift |\n| 2015 | 8 | Watch Me (Whip/Nae Nae) | Silentó |\n| 2015 | 9 | Earned It | The Weeknd |\n| 2015 | 10 | The Hills | The Weeknd |\n| 2016 | 1 | Love Yourself | Justin Bieber |\n| 2016 | 2 | Sorry | Justin Bieber |\n| 2016 | 3 | One Dance | Drake ft. Wizkid & Kyla |\n| 2016 | 4 | Work | Rihanna ft. Drake |\n| 2016 | 5 | Stressed Out | Twenty One Pilots |\n| 2016 | 6 | Panda | Desiigner |\n| 2016 | 7 | Hello | Adele |\n| 2016 | 8 | Don't Let Me Down | The Chainsmokers ft. Daya |\n| 2016 | 9 | Can't Stop the Feeling! | Justin Timberlake |\n| 2016 | 10 | Closer | The Chainsmokers ft. Halsey |\n| 2017 | 1 | Shape of You | Ed Sheeran |\n| 2017 | 2 | Despacito | Luis Fonsi & Daddy Yankee ft. Justin Bieber |\n| 2017 | 3 | That's What I Like | Bruno Mars |\n| 2017 | 4 | Humble | Kendrick Lamar |\n| 2017 | 5 | Something Just Like This | The Chainsmokers & Coldplay |\n| 2017 | 6 | Bad and Boujee | Migos ft. Lil Uzi Vert |\n| 2017 | 7 | Closer | The Chainsmokers ft. Halsey |\n| 2017 | 8 | Body Like a Back Road | Sam Hunt |\n| 2017 | 9 | Believer | Imagine Dragons |\n| 2017 | 10 | Congratulations | Post Malone ft. Quavo |\n| 2018 | 1 | God's Plan | Drake |\n| 2018 | 2 | Perfect | Ed Sheeran |\n| 2018 | 3 | Meant to Be | Bebe Rexha & Florida Georgia Line |\n| 2018 | 4 | Havana | Camila Cabello ft. Young Thug |\n| 2018 | 5 | Rockstar | Post Malone ft. 21 Savage |\n| 2018 | 6 | Psycho | Post Malone ft. Ty Dolla $ign |\n| 2018 | 7 | I Like It | Cardi B, Bad Bunny & J Balvin |\n| 2018 | 8 | The Middle | Zedd, Maren Morris & Grey |\n| 2018 | 9 | In My Feelings | Drake |\n| 2018 | 10 | Girls Like You | Maroon 5 ft. Cardi B |\n| 2019 | 1 | Old Town Road | Lil Nas X ft. Billy Ray Cyrus |\n| 2019 | 2 | Sunflower | Post Malone & Swae Lee |\n| 2019 | 3 | Without Me | Halsey |\n| 2019 | 4 | Bad Guy | Billie Eilish |\n| 2019 | 5 | Wow | Post Malone |\n| 2019 | 6 | Happier | Marshmello & Bastille |\n| 2019 | 7 | 7 Rings | Ariana Grande |\n| 2019 | 8 | Talk | Khalid |\n| 2019 | 9 | Sucker | Jonas Brothers |\n| 2019 | 10 | Shallow | Lady Gaga & Bradley Cooper |\n| 2020 | 1 | Blinding Lights | The Weeknd |\n| 2020 | 2 | Circles | Post Malone |\n| 2020 | 3 | The Box | Roddy Ricch |\n| 2020 | 4 | Don't Start Now | Dua Lipa |\n| 2020 | 5 | Rockstar | DaBaby ft. Roddy Ricch |\n| 2020 | 6 | Watermelon Sugar | Harry Styles |\n| 2020 | 7 | Savage | Megan Thee Stallion |\n| 2020 | 8 | Mood | 24kGoldn ft. Iann Dior |\n| 2020 | 9 | Say So | Doja Cat |\n| 2020 | 10 | I Hope | Gabby Barrett ft. Charlie Puth |\n| 2021 | 1 | Levitating | Dua Lipa ft. DaBaby |\n| 2021 | 2 | Save Your Tears | The Weeknd & Ariana Grande |\n| 2021 | 3 | Blinding Lights | The Weeknd |\n| 2021 | 4 | Mood | 24kGoldn ft. Iann Dior |\n| 2021 | 5 | Good 4 U | Olivia Rodrigo |\n| 2021 | 6 | Kiss Me More | Doja Cat ft. SZA |\n| 2021 | 7 | Leave the Door Open | Silk Sonic (Bruno Mars & Anderson .Paak) |\n| 2021 | 8 | Drivers License | Olivia Rodrigo |\n| 2021 | 9 | Montero (Call Me by Your Name) | Lil Nas X |\n| 2021 | 10 | Peaches | Justin Bieber ft. Daniel Caesar & Giveon |\n| 2022 | 1 | Heat Waves | Glass Animals |\n| 2022 | 2 | As It Was | Harry Styles |\n| 2022 | 3 | Stay | The Kid LAROI & Justin Bieber |\n| 2022 | 4 | Easy on Me | Adele |\n| 2022 | 5 | Shivers | Ed Sheeran |\n| 2022 | 6 | First Class | Jack Harlow |\n| 2022 | 7 | Big Energy | Latto |\n| 2022 | 8 | Ghost | Justin Bieber |\n| 2022 | 9 | Super Gremlin | Kodak Black |\n| 2022 | 10 | Cold Heart (PNAU Remix) | Elton John & Dua Lipa |\n| 2023 | 1 | Last Night | Morgan Wallen |\n| 2023 | 2 | Flowers | Miley Cyrus |\n| 2023 | 3 | Kill Bill | SZA |\n| 2023 | 4 | Anti-Hero | Taylor Swift |\n| 2023 | 5 | Creepin' | Metro Boomin, The Weeknd & 21 Savage |\n| 2023 | 6 | Calm Down | Rema & Selena Gomez |\n| 2023 | 7 | Die for You | The Weeknd & Ariana Grande |\n| 2023 | 8 | Unholy | Sam Smith & Kim Petras |\n| 2023 | 9 | I'm Good (Blue) | David Guetta & Bebe Rexha |\n| 2023 | 10 | Rich Flex | Drake & 21 Savage |\n| 2024 | 1 | Lose Control | Teddy Swims |\n| 2024 | 2 | A Bar Song (Tipsy) | Shaboozey |\n| 2024 | 3 | Beautiful Things | Benson Boone |\n| 2024 | 4 | I Had Some Help | Post Malone ft. Morgan Wallen |\n| 2024 | 5 | Too Sweet | Hozier |\n| 2024 | 6 | Espresso | Sabrina Carpenter |\n| 2024 | 7 | Stick Season | Noah Kahan |\n| 2024 | 8 | Please Please Please | Sabrina Carpenter |\n| 2024 | 9 | Good Luck, Babe! | Chappell Roan |\n| 2024 | 10 | Million Dollar Baby | Tommy Richman |\n```",
+  "rank_score": 2.2899,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_A",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Workers",
+      "role": "unknown",
+      "msg_count": 0,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_B",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9786d575"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "873519bf"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3c8876d0"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "873519bf"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c6e90f26"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c6e90f26"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "53e6d45c"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "732e0b1c"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Worker_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "53e6d45c"
+    },
+    {
+      "src": "Worker_B",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c6e90f26"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c6e90f26"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c6e90f26"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781038628.0078766,
+          1781038628.1178765
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_A",
+          "TeamLead_B",
+          "User",
+          "Worker_A",
+          "Worker_B"
+        ],
+        "events": 6
+      },
+      {
+        "time_window": [
+          1781038628.1178765,
+          1781038628.1278768
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_B"
+        ],
+        "events": 2
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.7142857142857142,
+    "fan_in": 1.7142857142857142,
+    "fan_out": 1.7142857142857142,
+    "redundancy": 0.21177301800310777,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.4612
+}

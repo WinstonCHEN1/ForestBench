@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_016_run0",
+  "task_id": "widesearch_ws_en_016",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 3047,
+  "final_answer": "96 | 1 | Michael Phelps | Park Tae-hwan | Peter Vanderkaay |\n| 08-02-12 | London, United Kingdom | Olympic Games | 200m individual medley | 1:54.27 | 1 | Michael Phelps | Ryan Lochte | László Cseh |\n| 08-03-12 | London, United Kingdom | Olympic Games | 100m butterfly | 51.21 | 1 | Michael Phelps | Chad le Clos, Evgeny Korotyshkin | - |\n| 07-31-12 | London, United Kingdom | Olympic Games | 200m butterfly | 1:53.01 | 2 | Chad le Clos | Michael Phelps | Takeshi Matsuda |\n| 08-09-16 | Rio de Janeiro",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781002402.9671602,
+          1781002402.9671602
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

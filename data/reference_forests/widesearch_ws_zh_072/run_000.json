@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_zh_072_run0",
+  "task_id": "widesearch_ws_zh_072",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1014,
+  "final_answer": "```markdown\n| 平台名 | 恋综名称 | 节目牵手嘉宾 | 仍未分手cp |\n| :--- | :--- | :--- | :--- |\n| 爱奇艺 | 喜欢你我也是第三季 | 蒋林伶&陈孝良、李俊良&张慧贤 | 蒋林伶&陈孝良 |\n| 爱奇艺 | 我们恋爱吧第四季 | 梁潇&朱芳颉、徐璐&王皓 | 无 |\n| 腾讯视频 | 心动的信号第五季 | 张根源&李聂霜玉、薛喆阳&王秋怡 | 张根源&李聂霜玉 |\n| 腾讯视频 | 半熟恋人第一季 | 王能能&罗拉、黄瑞恩&罗颖 | 王能能&罗拉 |\n| 芒果TV | 女儿们的恋爱第四季 | 张雨绮&李柄熹、周扬青&罗昊 | 无 |\n| 芒果TV | 相遇的夏天 | 王新迪&林茂峰、曾华铭&吴俊铭 | 王新迪&林茂峰、曾华铭&吴俊铭 |\n| 优酷 | 怦然心动20岁第二季 | 夏英歌&蔡林新、李志豪&曾晨 | 夏英歌&蔡林新、李志豪&曾晨 |\n| 优酷 | 我们恋爱吧第五季 | 孙靖钧&汪靖宗、陈如意&李晋希 | 无 |\n```",
+  "rank_score": 2.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781044734.088879,
+          1781044734.118879
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

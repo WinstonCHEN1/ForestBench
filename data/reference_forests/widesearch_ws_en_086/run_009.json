@@ -1,0 +1,96 @@
+{
+  "graph_id": "widesearch_ws_en_086_run9",
+  "task_id": "widesearch_ws_en_086",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 3420,
+  "final_answer": "```markdown\n| Entertainment Company | Girl Group | Debut Date | Album | Release Date | Included Songs |\n|-----------------------|------------|------------|-------|--------------|----------------|\n| SM Entertainment | aespa | 2020-11-17 | Savage | 2021-10-05 | aenergy, Savage, I'll Make You Cry, YEPPI YEPPI, ICU, Next Level (bonus track) |\n| SM Entertainment | aespa | 2020-11-17 | Girls | 2022-07-08 | Girls, Illusion, Lingo, Life's Too Short, ICU (Japanese ver.), Black Mamba (Japanese ver.) |\n| SM Entertainment | aespa | 2020-11-17 | My World | 2023-05-08 | Welcome To My World, Spicy, Salty & Sweet, Thirsty, I'm Unhappy, 'Til We Meet Again |\n| SM Entertainment | aespa | 2020-11-17 | Drama | 2023-11-10 | Drama, Trick or Trick, Don't Blink, Hot Air Balloon, YOLO, You |\n| SM Entertainment | aespa | 2020-11-17 | Armageddon | 2024-05-27 | Supernova, Armageddon, Set The Tone, Mine, Licorice, BAHAMA, Long Chat (#♥), Prologue, Live My Life, Melody |\n| YG Entertainment | BLACKPINK | 2016-08-08 | Square Up | 2018-06-15 | DDU-DU DDU-DU, Forever Young, Really, See U Later |\n| YG Entertainment | BLACKPINK | 2016-08-08 | Kill This Love | 2019-04-05 | Kill This Love, Don't Know What To Do, Kick It, Hope Not, DDU-DU DDU-DU (Remix) |\n| YG Entertainment | BLACKPINK | 2016-08-08 | The Album | 2020-10-02 | How You Like That, Ice Cream (with Selena Gomez), Pretty Savage, Bet You Wanna (feat. Cardi B), Lovesick Girls, Crazy Over You, Love To Hate Me, You Never Know |\n| YG Entertainment | BLACKPINK | 2016-08-08 | Born Pink | 2022-09-16 | Pink Venom, Shut Down, Typa Girl, Yeah Yeah Yeah, Hard to Love, The Happiest Girl, Tally, Ready For Love |\n| YG Entertainment | BABYMONSTER | 2023-11-27 | BABYMONS7ER | 2024-04-01 | MONSTERS (Intro), Sheesh, Like That, Stuck In The Middle (Korean ver.), Batter Up, Dream, Stuck In The Middle (English ver.) |\n| YG Entertainment | BABYMONSTER | 2023-11-27 | DRIP | 2024-11-01 | DRIP, CLIK CLAK, Woke Up In Tokyo (feat. G-Dragon), Really Like You, Love In My Heart, Billionaire, Love, Maybe |\n```",
+  "rank_score": 0.4383,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "457881ce"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5e2b6a55"
+    },
+    {
+      "src": "Programmer",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1c33dce7"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2de82af3"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781019025.2137573,
+          1781019025.2437572
+        ],
+        "agents": [
+          "Custom",
+          "Programmer",
+          "Reviewer",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7382
+}

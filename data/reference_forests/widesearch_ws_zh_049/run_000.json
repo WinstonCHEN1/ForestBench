@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_zh_049_run0",
+  "task_id": "widesearch_ws_zh_049",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": null,
+  "token_cost": 1533,
+  "final_answer": "\n| 2024 | 当当网畅销书 | 7 | 小王子 | 圣埃克苏佩里 |\n| 2024 | 当当网畅销书 | 8 | 红楼梦 | 曹雪芹 |\n| 2024 | 当当网畅销书 | 9 | 围城 | 钱钟书 |\n| 2024 | 当当网畅销书 | 10 | 杀死一只知更鸟 | 哈珀·李 |\n| 2024 | 当当网好评书 | 1 | 活着 | 余华 |\n| 2024 | 当当网好评书 | 2 | 百年孤独 | 加西亚·马尔克斯 |\n| 2024 | 当当网好评书 | 3 | 三体 | 刘慈欣 |\n| 2024 | 当当网好评书 | 4 | 平凡的世界 | 路遥 |\n| 2024 | 当当网好评书 | 5 | 我与地坛 | 史铁生 |\n| 2024 | 当当网好评书 | 6 | 红楼梦 | 曹雪芹 |\n| 2024 | 当当网好评书 | 7 | 围城 | 钱钟书 |\n| 2024 | 当当网好评书 | 8 | 小王子 | 圣埃克苏佩里 |\n| 2024 | 当当网好评书 | 9 | 白夜行 | 东野圭吾 |\n| 2024 | 当当网好评书 | 10 | 解忧杂货店 | 东野圭吾 |\n```",
+  "rank_score": 1.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781039167.247575,
+          1781039167.277575
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

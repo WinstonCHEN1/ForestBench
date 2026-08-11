@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_017_run1",
+  "task_id": "widesearch_ws_en_017",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 10876,
+  "final_answer": "```markdown\n| National Park Name | State(s) | 2023 Total Visitor Spending(million dollars) | 2023 Visitors Number(million) | Superintendent | Mailing Address | Hunting Regulations |\n|---|---|---|---|---|---|---|\n| Pearl Harbor National Memorial | Hawaii | 0 | 1.75 | Jacqueline Ashwell | 1 Arizona Memorial Place, Honolulu, HI 96818 | Not allowed; prohibited by federal regulation |\n| Muir Woods National Monument | California | 0 | 1.02 | Michael Reynolds | 1 Muir Woods Rd, Mill Valley, CA 94941 | Not allowed; prohibited by federal regulation |\n| Mount Rushmore National Memorial | South Dakota | 0 | 2.06 | Michelle Wheatley | 13000 Highway 244, Building 31, Suite 1, Keystone, SD 57751 | Not allowed; prohibited by federal regulation |\n| Arches National Park | Utah | 0.516 | 1.48 | James Ireland | P.O. Box 907, Moab, UT 84532 | Hunting prohibited within park boundaries |\n| White Sands National Park | New Mexico | 0.031 | 0.88 | Marie Sauter | P.O. Box 1086, Holloman AFB, NM 88330 | Hunting prohibited within park boundaries |\n| Zion National Park | Utah | 0.790 | 4.62 | Jeffrey Bradybaugh | 1 Zion Park Blvd, Springdale, UT 84767 | Hunting prohibited within park boundaries |\n| Yellowstone National Park | Wyoming, Montana, Idaho | 0.828 | 4.50 | Cameron Sholly | P.O. Box 168, Yellowstone National Park, WY 82190 | Hunting prohibited; limited sport fishing allowed |\n| Acadia National Park | Maine | 0.538 | 3.97 | Kevin Schneider | P.O. Box 177, Bar Harbor, ME 04609 | Hunting prohibited within park boundaries |\n| Crater Lake National Park | Oregon | 0.067 | 0.70 | Craig Ackerman | P.O. Box 7, Crater Lake, OR 97604 | Hunting prohibited within park boundaries |\n| Haleakala National Park | Hawaii | 0.064 | 1.05 | Natalie Gates | P.O. Box 369, Makawao, HI 96768 | Hunting prohibited within park boundaries |\n| Great Smoky Mountains National Park | North Carolina, Tennessee | 1.200 | 12.90 | Cassius Cash | 107 Park Headquarters Rd, Gatlinburg, TN 37738 | Hunting regulated by state laws; permitted in designated areas with license |\n| Redwood National and State Parks | California | 0.098 | 0.54 | Steve Mietz | 1111 Second St, Crescent City, CA 95531 | Hunting prohibited in national park portion; allowed in state park areas with license |\n| Canyonlands National Park | Utah | 0.247 | 0.81 | James Ireland | 2282 S West Resource Blvd, Moab, UT 84532 | Hunting prohibited within park boundaries |\n```",
+  "rank_score": 0.144,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "466343f4"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3bc7055b"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0659ee03"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f74184d1"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781002044.1240919,
+          1781002044.2040918
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.5826
+}

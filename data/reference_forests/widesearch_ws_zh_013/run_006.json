@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_zh_013_run6",
+  "task_id": "widesearch_ws_zh_013",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 5689,
+  "final_answer": "```markdown\n| 届数 | 奖项名称 | 获奖歌曲/专辑 | 演唱者 |\n| :--- | :--- | :--- | :--- |\n| 第38届 | Best Rap Solo Performance | Gangsta's Paradise | Coolio |\n| 第38届 | Best Rap Performance by a Duo or Group | 1st of Tha Month | Bone Thugs-N-Harmony |\n| 第38届 | Best Rap Album | Poverty's Paradise | Naughty by Nature |\n| 第39届 | Best Rap Solo Performance | Hey Lover | LL Cool J |\n| 第39届 | Best Rap Performance by a Duo or Group | Tha Crossroads | Bone Thugs-N-Harmony |\n| 第39届 | Best Rap Album | The Score | Fugees |\n| 第40届 | Best Rap Solo Performance | Men in Black | Will Smith |\n| 第40届 | Best Rap Performance by a Duo or Group | I'll Be Missing You | Puff Daddy & Faith Evans (feat. 112) |\n| 第40届 | Best Rap Album | No Way Out | Puff Daddy & The Family |\n| 第41届 | Best Rap Solo Performance | Gettin' Jiggy wit It | Will Smith |\n| 第41届 | Best Rap Performance by a Duo or Group | Money Ain't a Thang | Jay-Z (feat. Jermaine Dupri) |\n| 第41届 | Best Rap Album | Vol. 2... Hard Knock Life | Jay-Z |\n| 第42届 | Best Rap Solo Performance | My Name Is | Eminem |\n| 第42届 | Best Rap Performance by a Duo or Group | You Got Me | The Roots (feat. Erykah Badu) |\n| 第42届 | Best Rap Album | The Slim Shady LP | Eminem |\n| 第43届 | Best Rap Solo Performance | The Real Slim Shady | Eminem |\n| 第43届 | Best Rap Performance by a Duo or Group | Let Me Blow Ya Mind | Eve (feat. Gwen Stefani) |\n| 第43届 | Best Rap Album | The Marshall Mathers LP | Eminem |\n| 第44届 | Best Rap Solo Performance | Get Ur Freak On | Missy Elliott |\n| 第44届 | Best Rap Performance by a Duo or Group | Ms. Jackson | OutKast |\n| 第44届 | Best Rap Album | Stankonia | OutKast |\n| 第44届 | Best Rap/Sung Collaboration | Let Me Blow Ya Mind | Eve (feat. Gwen Stefani) |\n| 第45届 | Best Rap Solo Performance | Without Me | Eminem |\n| 第45届 | Best Rap Performance by",
+  "rank_score": 2.3543,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5cce3ca3"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "93deee86"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f6182144"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2d25d8f6"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ba55f136"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781027987.1521614,
+          1781027987.2021613
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8728
+}

@@ -1,0 +1,135 @@
+{
+  "graph_id": "widesearch_ws_zh_050_run0",
+  "task_id": "widesearch_ws_zh_050",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2802,
+  "final_answer": "```markdown\n| 年份 | 排名 | 歌曲名称 | 歌手 |\n|------|------|----------|------|\n| 2015 | 1 | Uptown Funk! | Mark Ronson ft. Bruno Mars |\n| 2015 | 2 | Thinking Out Loud | Ed Sheeran |\n| 2015 | 3 | See You Again | Wiz Khalifa ft. Charlie Puth |\n| 2015 | 4 | Trap Queen | Fetty Wap |\n| 2015 | 5 | Sugar | Maroon 5 |\n| 2015 | 6 | Shut Up and Dance | Walk the Moon |\n| 2015 | 7 | Blank Space | Taylor Swift |\n| 2015 | 8 | Watch Me (Whip/Nae Nae) | Silentó |\n| 2015 | 9 | Earned It | The Weeknd |\n| 2015 | 10 | The Hills | The Weeknd |\n| 2016 | 1 | Love Yourself | Justin Bieber |\n| 2016 | 2 | Sorry | Justin Bieber |\n| 2016 | 3 | One Dance | Drake ft. Wizkid & Kyla |\n| 2016 | 4 | Work | Rihanna ft. Drake |\n| 2016 | 5 | Stressed Out | Twenty One Pilots |\n| 2016 | 6 | Panda | Desiigner |\n| 2016 | 7 | Hello | Adele |\n| 2016 | 8 | Don't Let Me Down | The Chainsmokers ft. Daya |\n| 2016 | 9 | Can't Stop the Feeling! | Justin Timberlake |\n| 2016 | 10 | Closer | The Chainsmokers ft. Halsey |\n| 2017 | 1 | Shape of You | Ed Sheeran |\n| 2017 | 2 | Despacito | Luis Fonsi & Daddy Yankee ft. Justin Bieber |\n| 2017 | 3 | That's What I Like | Bruno Mars |\n| 2017 | 4 | Humble. | Kendrick Lamar |\n| 2017 | 5 | Something Just Like This | The Chainsmokers & Coldplay |\n| 2017 | 6 | Bad and Boujee | Migos ft. Lil Uzi Vert |\n| 2017 | 7 | Closer | The Chainsmokers ft. Halsey |\n| 2017 | 8 | Body Like a Back Road | Sam Hunt |\n| 2017 | 9 | Believer | Imagine Dragons |\n| 2017 | 10 | Congratulations | Post Malone ft. Quavo |\n| 2018 | 1 | God's Plan | Drake |\n| 2018 | 2 | Perfect | Ed Sheeran |\n| 2018 | 3 | Meant to Be | Bebe Rexha & Florida Georgia Line |\n| 2018 | 4 | Havana | Camila Cabello ft. Young Thug |\n| 2018 | 5 | Rockstar | Post Malone ft",
+  "rank_score": 2.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 101,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781038521.8682976,
+          1781038521.9782975
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781038521.9782975,
+          1781038522.0782976
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781038522.0782976,
+          1781038522.1882975
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781038522.1882975,
+          1781038522.2882977
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781038522.2882977,
+          1781038522.3982975
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781038522.3982975,
+          1781038522.4982977
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781038522.4982977,
+          1781038522.6082976
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781038522.6082976,
+          1781038522.7182975
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781038522.7182975,
+          1781038522.8182976
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781038522.8182976,
+          1781038522.8682976
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 10,
+    "parallelism_factor": 0.1
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 0.1,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_en_049_run9",
+  "task_id": "widesearch_ws_en_049",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 5156,
+  "final_answer": "```markdown\n| Model Name | Price (USD) | Dimensions L/W/H (mm) | Wheelbase (mm) | Max Torque (N·m) | Front Suspension | Rear Suspension | Advanced-Driver-Assist Systems (ADAS²) | Intelligent Parking Assist |\n|------------|-------------|------------------------|----------------|------------------|------------------|-----------------|----------------------------------------|----------------------------|\n| Ford Bronco (2021) | 28500 | 4411/1928/1826 | 2550 | 420 | Independent MacPherson strut | Multi-link | Pre-Collision Assist, Lane-Keeping System, Auto High-Beam, BLIS | - |\n| Ford Bronco Sport (2021) | 26660 | 4387/2088/1814 | 2670 | 248 | Independent MacPherson strut | Multi-link | Pre-Collision Assist, Lane-Keeping System, Auto High-Beam, BLIS | - |\n| Ford Maverick (2022) | 19995 | 5072/1844/1745 | 3076 | 210 | Independent MacPherson strut | Torsion beam | Pre-Collision Assist, Lane-Keeping System, Auto High-Beam | - |\n| Ford Mustang Mach-E (2021) | 42895 | 4713/1881/1624 | 2972 | 430 | Independent MacPherson strut | Independent multi-link | Pre-Collision Assist, Lane-Keeping System, Adaptive Cruise Control, BLIS | Active Park Assist 2.0 |\n| Ford Ranger (2019) | 24280 | 5359/1867/1814 | 3226 | 420 | Independent double-wishbone | Leaf spring | Pre-Collision Assist, Lane-Keeping System, BLIS | - |\n```",
+  "rank_score": 0.2787,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "ScEnsemble",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5c4dc580"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cfe58e4e"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cfe58e4e"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_2",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cfe58e4e"
+    },
+    {
+      "src": "Programmer_0",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8a45dc22"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "ScEnsemble",
+      "edge_type": "message",
+      "weight": 3.0,
+      "content_hash": "f4185c37"
+    },
+    {
+      "src": "Programmer_1",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8a45dc22"
+    },
+    {
+      "src": "Programmer_2",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8a45dc22"
+    },
+    {
+      "src": "ScEnsemble",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fd294507"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781009553.645722,
+          1781009553.7457218
+        ],
+        "agents": [
+          "Custom",
+          "Programmer_0",
+          "Programmer_1",
+          "Programmer_2",
+          "Reviewer",
+          "ScEnsemble",
+          "User"
+        ],
+        "events": 7
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.2857142857142858,
+    "fan_in": 1.2857142857142858,
+    "fan_out": 1.2857142857142858,
+    "redundancy": 0.3789726808509334,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6705
+}

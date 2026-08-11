@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_zh_006_run2",
+  "task_id": "widesearch_ws_zh_006",
+  "run_idx": 2,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2348,
+  "final_answer": "```markdown\n| 品牌 | 产品系列 | 产品名称 | 香型 | 规格(/瓶) | 酒精度 |\n|------|----------|----------|------|-----------|--------|\n| 贵州茅台 | 飞天茅台 | 飞天茅台酒 | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 茅台1935 | 茅台1935 | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 生肖茅台 | 甲辰龙年生肖酒 | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 精品茅台 | 精品茅台酒 | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 茅台王子酒 | 茅台王子酒（酱香经典） | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 茅台迎宾酒 | 茅台迎宾酒（紫迎宾） | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 赖茅 | 赖茅（传承蓝） | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 汉酱 | 汉酱酒（铂金蓝） | 酱香型 | 500ml | 51%vol |\n| 贵州茅台 | 贵州大曲 | 贵州大曲（80年代） | 酱香型 | 500ml | 53%vol |\n| 五粮液 | 第八代五粮液 | 第八代五粮液 | 浓香型 | 500ml | 52%vol |\n| 五粮液 | 五粮液1618 | 五粮液1618 | 浓香型 | 500ml | 52%vol |\n| 五粮液 | 经典五粮液 | 经典五粮液 | 浓香型 | 500ml | 52%vol |\n| 五粮液 | 五粮春 | 五粮春（二代） | 浓香型 | 500ml | 50%vol |\n| 五粮液 | 五粮特曲 | 五粮特曲（精品） | 浓香型 | 500ml | 52%vol |\n| 五粮液 | 五粮醇 | 五粮醇（红装） | 浓香型 | 500ml | 50%vol |\n| 五粮液 | 尖庄 | 尖庄（大光） | 浓香型 | 500ml | 50%vol |\n| 泸州老窖 | 国窖1573 | 国窖1573（经典装） | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 泸州老窖特曲 | 泸州老窖特曲（第十代） | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 泸州老窖窖龄酒 | 泸州老窖窖龄60年 | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 泸州老窖窖龄酒 | 泸州老窖窖龄30年 | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 泸州老窖头曲 | 泸州老窖头曲（六年陈） | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 泸州老窖二曲 | 泸州老窖二曲（蓝瓶） | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 泸州老窖黑盖 | 泸州老窖黑盖 | 浓香型 | 500ml | 42%vol |\n```",
+  "rank_score": 2.3499,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 6,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8b3c1a8e"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e988cdab"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3cc8e73e"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "afe27e43"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_D",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a20ab76b"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "aae8dfe2"
+    },
+    {
+      "src": "Worker_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b4da25bd"
+    },
+    {
+      "src": "Worker_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fa6c204e"
+    },
+    {
+      "src": "Worker_D",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f61806ce"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "38ac6d3a"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781024923.5890234,
+          1781024923.6890233
+        ],
+        "agents": [
+          "Coordinator",
+          "User",
+          "Worker_A",
+          "Worker_B",
+          "Worker_C",
+          "Worker_D"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6666666666666667,
+    "fan_in": 1.6666666666666667,
+    "fan_out": 1.6666666666666667,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.5954
+}

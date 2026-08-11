@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_007_run1",
+  "task_id": "widesearch_ws_en_007",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 15892,
+  "final_answer": "```markdown\n| Mission Name | Mission Type | Crew Names | Backup Crew Names | Launch Date | Launch Pad | Landing Date | Landing Location | Vehicle | Orbit Duration | Mission Status |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Mercury-Redstone 3 (Freedom 7) | Suborbital | Alan Shepard | John Glenn | 1961-05-05 | LC-5, Cape Canaveral | 1961-05-05 | Atlantic Ocean | Mercury spacecraft #7 | 0 days 0 hours 15 minutes | Success |\n| Mercury-Redstone 4 (Liberty Bell 7) | Suborbital | Virgil \"Gus\" Grissom | John Glenn | 1961-07-21 | LC-5, Cape Canaveral | 1961-07-21 | Atlantic Ocean | Mercury spacecraft #11 | 0 days 0 hours 15 minutes | Success |\n| Mercury-Atlas 6 (Friendship 7) | Orbital | John Glenn | M. Scott Carpenter | 1962-02-20 | LC-14, Cape Canaveral | 1962-02-20 | Atlantic Ocean | Mercury spacecraft #13 | 0 days 4 hours 55 minutes | Success |\n| Mercury-Atlas 7 (Aurora 7) | Orbital | M. Scott Carpenter | Walter Schirra | 1962-05-24 | LC-14, Cape Canaveral | 1962-05-24 | Atlantic Ocean | Mercury spacecraft #18 | 0 days 4 hours 56 minutes | Success |\n| Mercury-Atlas 8 (Sigma 7) | Orbital | Walter Schirra | Gordon Cooper | 1962-10-03 | LC-14, Cape Canaveral | 1962-10-03 | Pacific Ocean | Mercury spacecraft #16 | 0 days 9 hours 13 minutes | Success |\n| Mercury-Atlas 9 (Faith 7) | Orbital | Gordon Cooper | Alan Shepard | 1963-05-15 | LC-14, Cape Canaveral | 1963-05-16 | Pacific Ocean | Mercury spacecraft #20 | 1 day 10 hours 19 minutes | Success |\n| Gemini 3 | Test flight | Virgil \"Gus\" Grissom, John Young | Walter Schirra, Thomas Stafford | 1965-03-23 | LC-19, Cape Canaveral | 1965-03-23 | Atlantic Ocean | Gemini spacecraft #3 | 0 days 4 hours 53 minutes | Success |\n| Gemini 4 | Extravehicular Activity (EVA) | James McDivitt, Edward White | Frank Borman, James Lovell | 1965-06-03 | LC-19, Cape Canaveral | 1965-06-07 | Atlantic Ocean | Gemini spacecraft #4 | 4 days 1 hour 56 minutes | Success |\n| Gemini 5 | Long-duration | Gordon Cooper, Charles Conrad | Neil Armstrong, Elliot See | 1965-08-21 | LC-19, Cape Canaveral | 1965-08-29 | Atlantic Ocean | Gemini spacecraft #5 | 7 days 22 hours 56 minutes | Success |\n| Gemini 7 | Long-duration | Frank Borman, James Lovell | Edward White, Michael Collins | 1965-12-04 | LC-19, Cape Canaveral | 1965-12-18 | Atlantic Ocean | Gemini spacecraft #7 | 13 days 18 hours 35 minutes | Success |\n| Gemini 6A | Rendezvous | Walter Schirra, Thomas Stafford | Virgil Grissom, John Young | 1965-12-15 | LC-19, Cape Canaveral | 1965-12-16 | Atlantic Ocean | Gemini spacecraft #6 | 1 day 1 hour 51 minutes | Success |\n| Gemini 8 | Docking | Neil Armstrong, David Scott | Charles Conrad, Richard Gordon | 1966-03-16 | LC-19, Cape Canaveral | 1966-03-16 | Pacific Ocean | Gemini spacecraft #8 | 0 days 10 hours 41 minutes | Success (aborted) |\n| Gemini 9A | Rendezvous | Thomas Stafford, Eugene Cernan | James Lovell, Buzz Aldrin | 1966-06-03 | LC-19, Cape Canaveral | 1966-06-06 | Atlantic Ocean | Gemini spacecraft #9 | 3 days 0 hours 20 minutes | Success |\n| Gemini 10 | Rendezvous | John Young, Michael Collins | Alan Bean, Clifton Williams | 1966-07-18 | LC-19, Cape Canaveral | 1966-07-21 | Atlantic Ocean | Gemini spacecraft #10 | 2 days 22 hours 46 minutes | Success |\n| Gemini 11 | Rendezvous | Charles Conrad, Richard Gordon | Neil Armstrong, William Anders | 1966-09-12 | LC-19, Cape Canaveral | 1966-09-15 | Atlantic Ocean | Gemini spacecraft #11 | 2 days 23 hours 17 minutes | Success |\n| Gemini 12 | Rendezvous/EVA | James Lovell, Buzz Aldrin | Gordon Cooper, Eugene Cernan | 1966-11-11 | LC-19, Cape Canaveral | 1966-11-15 | Atlantic Ocean | Gemini spacecraft #12 | 3 days 22 hours 34 minutes | Success |\n| Apollo 7 | Earth orbit test | Walter Schirra, Donn Eisele, Walter Cunningham | Thomas Stafford, John Young, Eugene Cernan | 1968-10-11 | LC-34, Cape Canaveral | 1968-10-22 | Atlantic Ocean | Apollo CSM-101 | 10 days 20 hours 9 minutes | Success |\n| Apollo 8 | Lunar orbit | Frank Borman, James Lovell, William Anders | Neil Armstrong, Buzz Aldrin, Fred Haise | 1968-12-21 | LC-39A, Kennedy Space Center | 1968-12-27 | Pacific Ocean | Apollo CSM-103 | 6 days 3 hours 0 minutes | Success |\n| Apollo 9 | Earth orbit (LM test) | James McDivitt, David Scott",
+  "rank_score": 0.15,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "78167f88"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f3050a00"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5572231b"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780999382.8128567,
+          1780999382.8728566
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6829
+}

@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_en_081_run7",
+  "task_id": "widesearch_ws_en_081",
+  "run_idx": 7,
+  "system": "metagpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 3556,
+  "final_answer": "```markdown\n| 2024 Steam Best-Selling Games | Publisher | Award-Winning Games |\n| :--- | :--- | :--- |\n| Counter-Strike 2 | Valve | None |\n| Dota 2 | Valve | None |\n| PUBG: BATTLEGROUNDS | KRAFTON, Inc. | None |\n| Apex Legends | Electronic Arts | None |\n| Baldur's Gate 3 | Larian Studios | None |\n| Elden Ring | Bandai Namco Entertainment | Elden Ring, Armored Core VI |\n| Call of Duty: Modern Warfare III | Activision | Sekiro: Shadows Die Twice |\n| Helldivers 2 | Sony Interactive Entertainment | Returnal, God of War, The Last of Us Part II, Astro Bot |\n| Palworld | Pocketpair | None |\n| Black Myth: Wukong | Game Science | None |\n| Warframe | Digital Extremes | None |\n| Destiny 2 | Bungie | None |\n```",
+  "rank_score": 0.3567,
+  "nodes": [
+    {
+      "agent_id": "Human",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Analyst",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Planner",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Human",
+      "dst": "Analyst",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fd4fbc5a"
+    },
+    {
+      "src": "Analyst",
+      "dst": "Planner",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "67e81f62"
+    },
+    {
+      "src": "Planner",
+      "dst": "Solver",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5bc3f391"
+    },
+    {
+      "src": "Solver",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8d40331f"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "Human",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7e82b092"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781017579.085779,
+          1781017579.1657789
+        ],
+        "agents": [
+          "Analyst",
+          "Human",
+          "Planner",
+          "Reviewer",
+          "Solver"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.849
+}

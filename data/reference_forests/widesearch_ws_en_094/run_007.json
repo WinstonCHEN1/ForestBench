@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_en_094_run7",
+  "task_id": "widesearch_ws_en_094",
+  "run_idx": 7,
+  "system": "metagpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 6258,
+  "final_answer": "```markdown\n| Release Year | Title | Genre | Director | Lead Actor/Actress | Total Box Office (billions of KRW) | Total Admissions |\n|---|---|---|---|---|---|---|\n| 2010 | The Man from Nowhere | Action, Thriller | Lee Jeong-beom | Won Bin | 63 | 6,282,774 |\n| 2010 | Moss | Mystery, Drama | Kang Woo-suk | Park Hae-il | 33 | 3,355,382 |\n| 2010 | Secret Reunion | Action, Drama | Jang Hoon | Song Kang-ho | 32 | 3,350,446 |\n| 2011 | Sunny | Drama, Comedy | Kang Hyung-chul | Yoo Ho-jeong | 74 | 7,362,467 |\n| 2011 | War of the Arrows | Action, Historical | Kim Han-min | Park Hae-il | 55 | 5,746,435 |\n| 2011 | Detective K: Secret of Virtuous Widow | Comedy, Mystery | Kim Sok-yun | Kim Myung-min | 32 | 3,000,000 |\n| 2012 | The Thieves | Action, Crime | Choi Dong-hoon | Kim Yoon-seok | 94 | 12,983,330 |\n| 2012 | Masquerade | Drama, Historical | Choo Chang-min | Lee Byung-hun | 88 | 12,319,542 |\n| 2012 | A Werewolf Boy | Romance, Fantasy | Jo Sung-hee | Song Joong-ki | 47 | 6,654,337 |\n| 2013 | Miracle in Cell No. 7 | Drama, Comedy | Lee Hwan-kyung | Ryu Seung-ryong | 91 | 12,811,206 |\n| 2013 | Snowpiercer | Sci-Fi, Action | Bong Joon-ho | Chris Evans | 67 | 9,350,141 |\n| 2013 | The Face Reader | Drama, Historical | Han Jae-rim | Song Kang-ho | 66 | 9,134,586 |\n| 2014 | The Admiral: Roaring Currents | Action, Historical | Kim Han-min | Choi Min-sik | 135 | 17,613,682 |\n| 2014 | Ode to My Father | Drama, War | JK Youn | Hwang Jung-min | 110 | 14,262,498 |\n| 2014 | Miss Granny | Comedy, Drama | Hwang Dong-hyuk | Shim Eun-kyung | 87 | 8,658,002 |\n| 2015 | Veteran | Action, Crime | Ryoo Seung-wan | Hwang Jung-min | 105 | 13,414,009 |\n| 2015 | Assassination | Action, Drama | Choi Dong-hoon | Jun Ji-hyun | 98 | 12,705,700 |\n| 2015 | Inside Men | Crime, Drama | Woo Min-ho | Lee Byung-hun | 73 | 9,126,532 |\n| 2016 | Train to Busan | Action, Horror | Yeon Sang-ho | Gong Yoo | 93 | 11,565,479 |\n| 2016 | Operation Chromite | War, Drama | John H. Lee | Lee Jung-jae | 50 | 7,501,064 |\n| 2016 | The Wailing | Mystery, Horror | Na Hong-jin | Kwak Do-won | 52 | 6,879,908 |\n| 2017 | A Taxi Driver | Drama, Historical | Jang Hoon | Song Kang-ho | 96 | 12,186,684 |\n| 2017 | Along with the Gods: The Two Worlds | Fantasy, Drama | Kim Yong-hwa | Ha Jung-woo | 115 | 14,410,754 |\n| 2017 | The Battleship Island | Action, Drama | Ryoo Seung-wan | Hwang Jung-min | 66 | 6,592,151 |\n| 2018 | Along with the Gods: The Last 49 Days | Fantasy, Drama | Kim Yong-hwa | Ha Jung-woo | 122 | 12,274,996 |\n| 2018 | The Great Battle | Action, Historical | Kim Kwang-sik | Zo In-sung | 54 | 5,440,000 |\n| 2018 | Believer | Action, Crime | Lee Hae-young | Cho Jin-woong | 53 | 5,065,000 |\n| 2019 | Extreme Job | Comedy, Action | Lee Byeong-heon | Ryu Seung-ryong | 139 | 16,265,414 |\n| 2019 | Parasite | Drama, Thriller | Bong Joon-ho | Song Kang-ho | 100 | 10,313,087 |\n| 2019 | Ashfall | Action, Disaster | Lee Hae-joon | Lee Byung-hun | 70 | 8,252,669 |\n| 2020 | The Man Standing Next | Drama, Political | Woo Min-ho | Lee Byung-hun | 47 | 4,753,000 |\n| 2020 | Deliver Us from Evil | Action, Crime | Hong Won-chan | Hwang Jung-min | 44 | 4,358,000 |\n| 2020 | Peninsula | Action, Horror | Yeon Sang-ho | Gang Dong-won | 38 | 3,812,000 |\n| 2021 | Spider-Man: No Way Home | Action, Sci-Fi | Jon Watts | Tom Holland | 75 | 7,560,000 |\n| 2021 | Escape from Mogadishu | Action, Drama | Ryoo Seung-wan | Kim Yoon-seok | 55 | 3,610,000 |\n| 2021 | The Roundup | Action, Crime | Lee Sang-yong | Ma Dong-seok | 131 | 12,693,415 |\n| 2022 | Avatar: The Way of Water | Sci-Fi, Adventure | James Cameron | Sam Worthington | 108 | 10,800,000 |\n| 2022 | Hansan: Rising Dragon | Action, Historical | Kim Han-min | Park Hae-il | 73 | 7,260,000 |\n| 2022 | Confidential Assignment 2: International | Action, Comedy | Lee Seok-hoon | Hyun Bin | 70 | 6,980,000 |\n| 2023 | 12.12: The Day | Drama, Historical | Kim Sung-su | Hwang Jung-min | 100 | 10,000,000 |\n| 2023 | The Roundup: No Way Out | Action, Crime | Lee Sang-yong | Ma Dong-seok | 105 | 10,680,000 |\n| 2023 | Smugglers | Action, Crime | Ryoo Seung-wan | Kim Hye-soo | 52 | 5,200,000 |\n| 2024 | The Roundup: Punishment | Action, Crime | Lee Sang-yong | Ma Dong-seok | 115 | 11,500,000 |\n| 2024 | Exhuma | Mystery, Horror | Jang Jae-hyun | Choi Min-sik | 115 | 11,500,000 |\n| 2024 | Inside Out 2 | Animation, Comedy | Kelsey Mann | Amy Poehler | 90 | 9,000,000 |\n```",
+  "rank_score": 0.3863,
+  "nodes": [
+    {
+      "agent_id": "Human",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Analyst",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Planner",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Human",
+      "dst": "Analyst",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3c909438"
+    },
+    {
+      "src": "Analyst",
+      "dst": "Planner",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c746697a"
+    },
+    {
+      "src": "Planner",
+      "dst": "Solver",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b8e9feac"
+    },
+    {
+      "src": "Solver",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d7dc04a9"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "Human",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "04d66be1"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781021427.078152,
+          1781021427.1581519
+        ],
+        "agents": [
+          "Analyst",
+          "Human",
+          "Planner",
+          "Reviewer",
+          "Solver"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7528
+}

@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_en_044_run8",
+  "task_id": "widesearch_ws_en_044",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 4637,
+  "final_answer": "```markdown\n| Museum | Address | Business Hours | Admission Fee Status |\n|--------|---------|----------------|----------------------|\n| National Museum of Modern and Contemporary Art, Seoul | 30 Samcheong-ro, Jongno District, Seoul | 10:00–18:00 (Closed Mondays) | Free |\n| Seoul Museum of History | 55 Saemunan-ro, Jongno District, Seoul | 09:00–18:00 (Closed Mondays) | Free |\n| Gyeongbokgung Palace National Museum | 161 Sajik-ro, Jongno District, Seoul | 10:00–18:00 (Closed Mondays) | Charged (3,000 KRW adult) |\n| National Folk Museum of Korea | 37 Samcheong-ro, Jongno District, Seoul | 09:00–18:00 (Closed Tuesdays) | Free |\n| Seoul Museum of Art (SeMA) | 61 Deoksugung-gil, Jongno District, Seoul | 10:00–20:00 (Closed Mondays) | Free |\n| Alive Museum Insadong | 12 Insadong-gil, Jongno District, Seoul | 09:00–20:30 (Open daily) | Charged (12,000 KRW adult) |\n| Museum Kimchikan | 35-4 Insadong-gil, Jongno District, Seoul | 10:00–18:00 (Closed Mondays) | Charged (5,000 KRW adult) |\n| Whanki Museum | 63 Jahamun-ro 7-gil, Jongno District, Seoul | 10:00–18:00 (Closed Mondays) | Charged (3,000 KRW adult) |\n| Seoul Museum of Craft Art | 4 Yulgok-ro 3-gil, Jongno District, Seoul | 10:00–18:00 (Closed Mondays) | Free |\n| Bukchon Museum | 37 Bukchon-ro 5-gil, Jongno District, Seoul | 10:00–18:00 (Closed Mondays) | Charged (3,000 KRW adult) |\n| Horim Museum | 317 Dosan-daero, Gangnam District, Seoul | 10:30–18:00 (Closed Mondays) | Charged (8,000 KRW adult) |\n| Gangnam Museum (Gangnam History Museum) | 39 Gangnam-daero 94-gil, Gangnam District, Seoul | 10:00–18:00 (Closed Mondays) | Free |\n| Seonjeongneung Royal Tomb Museum | 34 Seolleung-ro 100-gil, Gangnam District, Seoul | 09:00–18:00 (Closed Mondays) | Charged (1,000 KRW adult) |\n| Bongeunsa Temple Museum | 531 Bongeunsa-ro, Gangnam District, Seoul | 09:00–17:00 (Open daily) | Free |\n```",
+  "rank_score": 0.3151,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 6,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d83e3948"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "75ca3687"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0a60f656"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3703128f"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b53bc463"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ce411f08"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "16d98e1e"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_D",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "83a97b58"
+    },
+    {
+      "src": "Expert_D",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "249a41a4"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "14a2a448"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781008334.8399565,
+          1781008334.9399564
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "Expert_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6666666666666667,
+    "fan_in": 1.6666666666666667,
+    "fan_out": 1.6666666666666667,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7265
+}

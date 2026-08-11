@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_049_run0",
+  "task_id": "widesearch_ws_en_049",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2097,
+  "final_answer": "```markdown\n| Model Name | Price (USD, launch MSRPs) | Dimensions L/W/H (mm) | Wheelbase (mm) | Max Torque (N·m) | Front Suspension | Rear Suspension | Advanced-Driver-Assist Systems (ADAS²) | Intelligent Parking Assist |\n|---|---|---|---|---|---|---|---|---|\n| Ford Focus (2012) | 16500 | 4358/1823/1484 | 2649 | 198 | MacPherson strut | Control blade multi-link | BLIS, cross-traffic alert, lane-keeping (optional) | Active Park Assist (optional) |\n| Ford C-Max (2013) | 24995 | 4419/1829/1626 | 2649 | 175 | MacPherson strut | Multi-link | BLIS, cross-traffic alert (optional) | Active Park Assist (optional) |\n| Ford Fiesta (2011) | 13200 | 4069/1694/1473 | 2489 | 152 | MacPherson strut | Twist beam | - | - |\n| Ford Transit Connect (2010) | 21705 | 4588/1796/1814 | 2911 | 209 | MacPherson strut | Leaf spring | - | - |\n| Ford Transit (2015) | 29875 | 5532/2057/2068 | 3302 | 312 | MacPherson strut | Leaf spring | - | - |\n| Ford EcoSport (2018) | 19995 | 4325/1765/1675 | 2519 | 167 | MacPherson strut | Twist beam | - | - |\n| Ford Bronco (2021) | 29995 | 4413/1928/1826 | 2550 | 420 | Independent HOSS | Solid axle with coil springs | - | - |\n| Ford Maverick (2022) | 19995 | 5072/1844/1745 | 3076 | 210 | MacPherson strut | Twist beam (hybrid) / Multi-link (EcoBoost) | Pre-collision assist, lane-keeping (standard); BLIS (optional) | - |\n| Ford Mustang Mach-E (2021) | 43895 | 4724/1881/1600 | 2984 | 430 | MacPherson strut | Multi-link | Co-Pilot360 (ACC, lane centering, evasive steering) | Active Park Assist (optional) |\n| Ford F-150 Lightning (2022) | 39974 | 5911/2032/1989 | 3696 | 1051 | Independent double wishbone | Independent multi-link | Co-Pilot360 2.0 (standard) | Active Park Assist 2.0 (optional) |\n```",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 11,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781009291.9434261,
+          1781009292.043426
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

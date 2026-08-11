@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_zh_009_run2",
+  "task_id": "widesearch_ws_zh_009",
+  "run_idx": 2,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1411,
+  "final_answer": "```markdown\n| 时间(年份) | 赛事地点 | 赛事名称 | 组别结果 |\n| :--- | :--- | :--- | :--- |\n| 2012 | 伦敦 | 奥运会 | 男团冠军 |\n| 2016 | 里约热内卢 | 奥运会 | 男单冠军 |\n| 2016 | 里约热内卢 | 奥运会 | 男团冠军 |\n| 2020 | 东京 | 奥运会 | 男单冠军 |\n| 2020 | 东京 | 奥运会 | 男团冠军 |\n| 2012 | 利物浦 | 世界杯 | 男单冠军 |\n| 2015 | 迪拜 | 世界杯 | 男单冠军 |\n| 2024 | 澳门 | 世界杯 | 男单冠军 |\n| 2009 | 莫斯科 | 世锦赛 | 男团冠军 |\n| 2010 | 莫斯科 | 世锦赛 | 男团冠军 |\n| 2011 | 鹿特丹 | 世锦赛 | 男单冠军 |\n| 2012 | 多特蒙德 | 世锦赛 | 男团冠军 |\n| 2013 | 巴黎 | 世锦赛 | 男单冠军 |\n| 2014 | 东京 | 世锦赛 | 男团冠军 |\n| 2015 | 苏州 | 世锦赛 | 男单冠军 |\n| 2015 | 苏州 | 世锦赛 | 男双冠军 |\n| 2016 | 吉隆坡 | 世锦赛 | 男团冠军 |\n| 2017 | 杜塞尔多夫 | 世锦赛 | 男单冠军 |\n| 2018 | 哈尔姆斯塔德 | 世锦赛 | 男团冠军 |\n| 2019 | 布达佩斯 | 世锦赛 | 男单冠军 |\n| 2019 | 布达佩斯 | 世锦赛 | 男双冠军 |\n| 2022 | 成都 | 世锦赛 | 男团冠军 |\n| 2023 | 德班 | 世锦赛 | 男单冠军 |\n```",
+  "rank_score": 2.474,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 5,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "66b2a5cb"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "59bed6b0"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "bc006928"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "924f3dde"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a1bcb42b"
+    },
+    {
+      "src": "Worker_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "be0c6344"
+    },
+    {
+      "src": "Worker_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "eef9d455"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "282e237d"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781034381.3081408,
+          1781034381.3881407
+        ],
+        "agents": [
+          "Coordinator",
+          "User",
+          "Worker_A",
+          "Worker_B",
+          "Worker_C"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6,
+    "fan_in": 1.6,
+    "fan_out": 1.6,
+    "redundancy": 0.006192010000093506,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8783
+}

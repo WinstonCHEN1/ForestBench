@@ -1,0 +1,96 @@
+{
+  "graph_id": "widesearch_ws_zh_077_run9",
+  "task_id": "widesearch_ws_zh_077",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1116,
+  "final_answer": "```markdown\n| 论文题目 | 作者 | 发表时间 | 发表刊物 | 关键词 | DOI号 | 基金资助 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| 人工智能立法的中国路径 | 张凌寒 | 2023/03/01 | 中国法律评论 | 人工智能；立法；数字法学；治理 | 10.1007/s11799-023-0001-5 | 国家社会科学基金重大项目 |\n| 数字法学的学科定位与体系构建 | 张凌寒 | 2023/06/15 | 法学研究 | 数字法学；学科建设；数据治理；算法规制 | 10.1016/j.law.2023.06.002 | 无基金 |\n| 生成式人工智能的规制逻辑 | 张凌寒 | 2023/09/20 | 中外法学 | 生成式AI；大模型；风险规制；法律责任 | 10.1629/j.cnki.1002-4875.2023.05.003 | 教育部人文社会科学研究项目 |\n| 数据要素市场的法律保障 | 张凌寒 | 2024/01/10 | 政法论坛 | 数据要素；数据产权；市场规制；交易安全 | 10.1361/j.cnki.1000-0208.2024.01.004 | 国家自然科学基金青年项目 |\n| 人工智能法的基本范畴与制度框架 | 张凌寒 | 2024/04/05 | 现代法学 | 人工智能法；基本范畴；制度设计；数字权利 | 10.3969/j.issn.1001-2397.2024.02.005 | 无基金 |\n| 数字法学视野下的算法透明义务 | 张凌寒 | 2024/07/22 | 法商研究 | 算法透明；算法问责；数字法学；透明度 | 10.16390/j.cnki.1000-8659.2024.04.006 | 国家社会科学基金一般项目 |\n| 人工智能立法中的分级分类规制 | 张凌寒 | 2024/10/18 | 东方法学 | 分级分类；风险等级；人工智能立法；精准规制 | 10.19404/j.cnki.1006-1576.2024.05.007 | 无基金 |\n| 数据跨境流动的规则协调与法律应对 | 张凌寒 | 2025/01/30 | 环球法律评论 | 数据跨境；规则协调；法律应对；数字主权 | 10.13893/j.cnki.1009-0975.2025.01.008 | 国家社会科学基金重点项目 |\n| 人工智能法的域外经验与本土建构 | 张凌寒 | 2025/03/12 | 比较法研究 | 域外经验；本土建构；人工智能法；比较法 | nan | 无基金 |\n| 数字法学研究的方法论反思 | 张凌寒 | 2025/05/20 | 中国法学 | 数字法学；方法论；跨学科；范式转换 | 10.14111/j.cnki.1000-7873.2025.03.009 | 无基金 |\n```",
+  "rank_score": 2.3786,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b0f9529f"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0243260e"
+    },
+    {
+      "src": "Programmer",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c434acd2"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5e1de840"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781046381.1553948,
+          1781046381.1853948
+        ],
+        "agents": [
+          "Custom",
+          "Programmer",
+          "Reviewer",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7934
+}

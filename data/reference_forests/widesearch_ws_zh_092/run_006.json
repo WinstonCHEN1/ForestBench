@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_zh_092_run6",
+  "task_id": "widesearch_ws_zh_092",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1772,
+  "final_answer": "```markdown\n| 电视剧名称 | 首播时间 | 导演 | 集数 |\n| :--- | :--- | :--- | :--- |\n| 觉醒年代 | 2021年2月1日 | 张永新 | 43 |\n| 山海情 | 2021年1月12日 | 孔笙、孙墨龙 | 23 |\n| 人世间 | 2022年1月28日 | 李路 | 58 |\n| 漫长的季节 | 2023年4月22日 | 辛爽 | 12 |\n| 繁花 | 2023年12月27日 | 王家卫 | 30 |\n| 大江大河 | 2018年12月10日 | 孔笙、黄伟 | 47 |\n| 父母爱情 | 2014年2月2日 | 孔笙 | 44 |\n| 琅琊榜 | 2015年9月19日 | 孔笙、李雪 | 54 |\n| 平凡的世界 | 2015年2月26日 | 毛卫宁 | 56 |\n| 白鹿原 | 2017年4月16日 | 刘进 | 77 |\n| 都挺好 | 2019年3月1日 | 简川訸 | 46 |\n| 三十而已 | 2020年7月17日 | 张晓波 | 43 |\n| 跨过鸭绿江 | 2020年12月27日 | 董亚春 | 40 |\n| 功勋 | 2021年9月26日 | 郑晓龙、沈严、林楠、杨文军、毛卫宁、康洪雷、阎建钢、杨阳 | 48 |\n| 警察荣誉 | 2022年5月28日 | 丁黑、鲍成志、符策欣 | 38 |\n| 狂飙 | 2023年1月14日 | 徐纪周 | 39 |\n```",
+  "rank_score": 2.2408,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_3",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6ac502b6"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "08b8b7ba"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c31b653b"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "efec52fe"
+    },
+    {
+      "src": "AssistantAgent_3",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0c007e7a"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c430ba2b"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781050010.26493,
+          1781050010.32493
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "AssistantAgent_3",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 7
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8571428571428571,
+    "fan_in": 0.8571428571428571,
+    "fan_out": 0.8571428571428571,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.923
+}

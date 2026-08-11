@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_en_017_run6",
+  "task_id": "widesearch_ws_en_017",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 4172,
+  "final_answer": "```markdown\n| National Park Name | State(s) | 2023 Total Visitor Spending (million dollars) | 2023 Visitors Number (million) | Superintendent (as of May 2025) | Mailing Address | Hunting Regulations |\n|---|---|---|---|---|---|---|\n| Pearl Harbor National Memorial | Hawaii | 140.0 | 1.80 | Jacqueline Ashwell | 1 Arizona Memorial Place, Honolulu, HI 96818 | Prohibited |\n| Muir Woods National Monument | California | 42.0 | 0.55 | Mia Monroe (Acting) | 1 Muir Woods Rd., Mill Valley, CA 94941 | Prohibited |\n| Mount Rushmore National Memorial | South Dakota | 167.0 | 2.03 | Michelle Wheatley | 13000 Highway 244, Building 31, Suite 1, Keystone, SD 57751 | Prohibited |\n| Arches National Park | Utah | 112.3 | 1.48 | Michelle Kerns | P.O. Box 907, Moab, UT 84532 | Prohibited |\n| White Sands National Park | New Mexico | 51.0 | 0.73 | Marie Sauter | P.O. Box 1086, Holloman AFB, NM 88330 | Prohibited (except special permits for certain species) |\n| Zion National Park | Utah | 487.0 | 4.62 | Jeff Bradybaugh | 1 Zion Park Blvd., Springdale, UT 84767 | Prohibited |\n| Yellowstone National Park | Wyoming, Montana, Idaho | 642.0 | 4.50 | Cam Sholly | P.O. Box 168, Yellowstone National Park, WY 82190 | Regulated (allowed with license in certain zones) |\n| Acadia National Park | Maine | 532.0 | 3.87 | Kevin Schneider | P.O. Box 177, Bar Harbor, ME 04609 | Prohibited |\n| Crater Lake National Park | Oregon | 62.0 | 0.67 | Craig Ackerman | P.O. Box 7, Crater Lake, OR 97604 | Prohibited |\n| Haleakala National Park | Hawaii | 113.0 | 1.14 | Natalie Gates | P.O. Box 369, Makawao, HI 96768 | Prohibited (except for feral animals with permit) |\n| Great Smoky Mountains National Park | Tennessee, North Carolina | 2000.0 | 12.94 | Cassius Cash | 107 Park Headquarters Rd., Gatlinburg, TN 37738 | Prohibited (except special managed hunts) |\n| Redwood National and State Parks | California | 37.0 | 0.44 | Steve Mietz | 1111 Second St., Crescent City, CA 95531 | Prohibited (state park portions may allow hunting with state license) |\n| Canyonlands National Park | Utah | 55.0 | 0.81 | Kate Cannon | 2282 SW Resource Blvd., Moab, UT 84532 | Prohibited |\n```",
+  "rank_score": 0.3733,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6b24e640"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c2cf0697"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "204cf883"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "02bd7665"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b7a8b12a"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781002160.9243686,
+          1781002160.9743686
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7774
+}

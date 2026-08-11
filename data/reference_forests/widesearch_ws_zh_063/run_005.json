@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_zh_063_run5",
+  "task_id": "widesearch_ws_zh_063",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 6462,
+  "final_answer": "```markdown\n| 公司名称 | 出道年份 | 团体英文名 | 初一位时间 | 初一位歌曲名称 |\n| --- | --- | --- | --- | --- |\n| SM | 2003 | TVXQ | 2004 | Hug |\n| SM | 2005 | The Grace |  |  |\n| SM | 2005 | Super Junior | 2006 | U |\n| SM | 2007 | Girls' Generation | 2007 | Girls' Generation |\n| SM | 2008 | SHINee | 2008 | Replay |\n| SM | 2009 | f(x) | 2010 | NU ABO |\n| SM | 2012 | EXO | 2013 | Growl |\n| SM | 2014 | Red Velvet | 2015 | Ice Cream Cake |\n| SM | 2020 | aespa | 2021 | Next Level |\n| SM | 2023 | RIIZE | 2024 | Love 119 |\n| JYP | 2008 | 2PM | 2009 | Again & Again |\n| JYP | 2008 | 2AM | 2010 | Can't Let You Go Even If I Die |\n| JYP | 2010 | miss A | 2010 | Bad Girl Good Girl |\n| JYP | 2012 | 15& |  |  |\n| JYP | 2014 | GOT7 | 2015 | Just Right |\n| JYP | 2015 | TWICE | 2016 | Cheer Up |\n| JYP | 2018 | Stray Kids | 2019 | MIROH |\n| JYP | 2019 | ITZY | 2019 | DALLA DALLA |\n| JYP | 2020 | NiziU |  |  |\n| JYP | 2021 | Xdinary Heroes | 2022 | Test Me |\n| JYP | 2022 | NMIXX | 2023 | Love Me Like This |\n| JYP | 2024 | VCHA |  |  |\n```",
+  "rank_score": 2.0801,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ffc16b1c"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d29cbe76"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1c6d8958"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "51ac0ea6"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0373c3ff"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781042398.4345562,
+          1781042398.4845562
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8376
+}

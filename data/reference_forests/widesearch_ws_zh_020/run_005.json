@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_zh_020_run5",
+  "task_id": "widesearch_ws_zh_020",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 6623,
+  "final_answer": "的勇气让所有人胆寒。 |\n| 2009年 | 陈玉蓉 | 这是一场命运的马拉松。她忍住饥饿和疲倦，不敢停住脚步。上苍用疾病考验人类的亲情，她就舍出血肉，付出艰辛，守住信心。 |\n| 2009年 | 朱邦月 | 这个奇特的家庭，集中了世界上最多的苦难，也凝聚了人间最真的情感。头发花白，面带微笑，这个温和而坚定的老人，胸中盛满四十年的艰难。 |\n| 2009年 | 阿里帕·阿力马洪 | 不是骨肉，但都是她的孩子，她展开羽翼，撑起他们的天空。风霜饥寒，全都挡住，清贫劳累，一肩担当。 |\n| 2009年 | 沈浩 | 两任村官，六载离家，总是和农民面对面，肩并肩。他走得匆忙，放不下村里道路工厂和农田，对不住家中娇妻幼女和高堂。 |\n| 2009年 | 李灵 | 一切从零开始，从乡村开始，从识字和算术开始。别人离开的时候，她留下来；别人收获的时候，她还在耕作。 |\n| 2009年 | 翟墨 | 一个人，一张帆，他向着西方出发，向着东方归来。他告诉我们，中国人走向世界的脚步，不仅坚实，而且浪漫。 |\n| 2009年 | 宋文骢 | 五十载春秋风华，二十年丹心铸剑，他的心血和灵魂全部默默倾注给了共和",
+  "rank_score": 0.2334,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "04de4868"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "497c4a4e"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "00fb817a"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b03c2ccb"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781030149.6910102,
+          1781030149.7310102
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8245
+}

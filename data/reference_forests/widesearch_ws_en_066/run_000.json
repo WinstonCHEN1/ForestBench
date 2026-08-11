@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_066_run0",
+  "task_id": "widesearch_ws_en_066",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2829,
+  "final_answer": "```markdown\n| Region | Model Code | First Retail Availability Date | Launch MSRP | Number of Included Attachments | Warranty(yrs) |\n|--------|------------|-------------------------------|-------------|-------------------------------|---------------|\n| U.S.   | HD01       | 2016-09                       | $399        | 3                             | 2             |\n| U.S.   | HD03       | 2018-10                       | $399        | 4                             | 2             |\n| U.S.   | HD08       | 2021-06                       | $399        | 5                             | 2             |\n| U.S.   | HD15       | 2022-03                       | $429        | 5                             | 2             |\n| China  | HD01       | 2016-12                       | ¥2,990      | 3                             | 2             |\n| China  | HD03       | 2019-01                       | ¥2,990      | 4                             | 2             |\n| China  | HD08       | 2021-07                       | ¥3,199      | 5                             | 2             |\n| China  | HD15       | 2022-04                       | ¥3,299      | 5                             | 2             |\n| Japan  | HD01       | 2016-12                       | ¥48,600     | 3                             | 2             |\n| Japan  | HD03       | 2019-02                       | ¥48,600     | 4                             | 2             |\n| Japan  | HD08       | 2021-08                       | ¥49,800     | 5                             | 2             |\n| Japan  | HD15       | 2022-05                       | ¥52,800     | 5                             | 2             |\n```",
+  "rank_score": 0.2544,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781013750.5163026,
+          1781013750.5463026
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

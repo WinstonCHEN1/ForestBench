@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_027_run1",
+  "task_id": "widesearch_ws_en_027",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 16727,
+  "final_answer": "```markdown\n| Museum | Last Entry Time | Ticket Price (Pounds) | Address |\n|--------|----------------|----------------------|---------|\n| Tower of London | 4:30 pm | £34.80 | St Katharine's & Wapping, London EC3N 4AB |\n| Westminster Abbey | 3:30 pm | £27.00 | 20 Deans Yd, London SW1P 3PA |\n| St. Paul's Cathedral | 4:00 pm | £25.00 | St. Paul's Churchyard, London EC4M 8AD |\n| Hampton Court Palace | 4:30 pm | £26.00 | East Molesey, Surrey KT8 9AU |\n| Kensington Palace | 4:00 pm | £25.00 | Kensington Gardens, London W8 4PX |\n| The View from The Shard | Not applicable | £34.00 | 32 London Bridge St, London SE1 9SG |\n| London Zoo | 4:00 pm | £31.00 | Outer Cir, London NW1 4RY |\n| Shakespeare's Globe | 4:30 pm | £24.00 | 21 New Globe Walk, London SE1 9DT |\n| Cutty Sark | 5:00 pm | £18.00 | King William Walk, London SE10 9HT |\n| Royal Museums Greenwich (including National Maritime Museum) | 5:00 pm | Free (special exhibitions extra) | Romney Rd, London SE10 9NF |\n| London Transport Museum | 5:30 pm | £21.00 | 39 Wellington St, London WC2E 7BB |\n| Churchill War Rooms | 5:30 pm | £29.00 | Clive Steps, King Charles St, London SW1A 2AQ |\n| HMS Belfast | 5:00 pm | £27.00 | The Queen's Walk, London SE1 2JH |\n| The Monument | 5:00 pm | £6.00 | Monument, London EC3R 8AH |\n| Tower Bridge Exhibition | 5:00 pm | £13.40 | Tower Bridge Rd, London SE1 2UP |\n| The London Dungeon | 5:00 pm | £33.00 | Riverside Building, County Hall, Westminster Bridge Rd, London SE1 7PB |\n| SEA LIFE London Aquarium | 5:00 pm | £34.00 | Riverside Building, County Hall, Westminster Bridge Rd, London SE1 7PB |\n| Madame Tussauds London | 5:00 pm | £38.00 | Marylebone Rd, London NW1 5LR |\n| The Household Cavalry Museum | 4:00 pm | £10.00 | Horse Guards, Whitehall, London SW1A 2AX |\n| The Royal Mews | 4:00 pm | £13.00 | Buckingham Palace Rd, London SW1W 0QH |\n| Jewel Tower | 4:00 pm | £7.90 | Abingdon St, London SW1P 3JY |\n| Wellington Arch | 4:30 pm | £6.00 | Hyde Park Corner, London W1J 7JZ |\n| Eltham Palace | 4:00 pm | £16.00 | Court Yard, Eltham, London SE9 5QE |\n| Chiswick House | 3:30 pm | £10.50 | Burlington Ln, London W4 2RP |\n| The Fan Museum | 4:00 pm | £5.00 | 12 Crooms Hill, London SE10 8ER |\n| Garden Museum | 4:30 pm | £12.00 | 5 Lambeth Palace Rd, London SE1 7LB |\n| Freud Museum | 5:00 pm | £14.00 | 20 Maresfield Gardens, London NW3 5SX |\n| The Postal Museum | 5:00 pm | £16.00 | 15-20 Phoenix Pl, London WC1X 0DA |\n| Museum of London Docklands | 5:00 pm | Free | No.1 Warehouse, West India Quay, London E14 4AL |\n| Bank of England Museum | 5:00 pm | Free | Bartholomew Ln, London EC2R 8AH |\n| The Royal Institution | 5:00 pm | £15.00 | 21 Albemarle St, London W1S 4BS |\n| Apsley House | 4:30 pm | £12.00 | 149 Piccadilly, Hyde Park Corner, London W1J 7NT |\n| Marble Hill House | 4:00 pm | Free | Marble Hill Park, 150 Richmond Rd, Twickenham TW1 2NL |\n| Boston Manor House | 4:00 pm | Free | Boston Manor Rd, Brentford TW8 9JX |\n| 575 Wandsworth Road | 4:00 pm | £10.00 | 575 Wandsworth Rd, London SW8 3JD |\n| Carlyle's House | 4:30 pm | £9.50 | 24 Cheyne Row, London SW3 5HL |\n| Down House | 4:30 pm | £16.00 | Luxted Rd, Downe, Orpington BR6 7JT |\n| Eastbury Manor House | 4:00 pm | £7.50 | Eastbury Square, Barking IG11 9SN |\n| Fenton House | 4:30 pm | £9.50 | Windmill Hill, London NW3 6RT |\n| Ham House | 4:30 pm | £14.00 | Ham St, Ham, Richmond TW10 7RS |\n| Hogarth's House | 4:00 pm | Free | Hogarth Ln, London W4 2QN |\n| Keats House | 4:30 pm | £10.00 | 10 Keats Grove, London NW3 2RR |\n| Kenwood House | 4:30 pm | Free | Hampstead Ln, London NW3 7JR |\n| London Museum of Water & Steam | 4:00 pm | £16.50 | Green Dragon Ln, Brentford TW8 0EN |\n| Morden Hall Park | 4:30 pm | Free | Morden Hall Rd, London SM4 5JD |\n| Osterley Park | 4:30 pm | Free | Jersey Rd, Isleworth TW7 4RB |\n| Pitzhanger Manor | 4:00 pm | £12.00 | Mattock Ln, London W5 5EQ |\n| Rainham Hall | 4:00 pm | £7.00 | The Broadway, Rainham RM13 9YN |\n| Ranger's House | 4:00 pm | £10.00 | Chesterfield Walk, London SE10 8QX |\n| Red House | 4:00 pm | £12.00 | Red House Ln, Bexleyheath DA6 8JF |\n| Royal Albert Hall (tour) | 4:30 pm | £16.00 | Kensington Gore, London SW7 2AP |\n| Sutton House | 4:00 pm | Free | 2 & 4 Homerton High St, London E9 6JQ |\n| Syon Park | 4:30 pm | £12.50 | Syon Park, Brentford TW8 8JF |\n| The Chocolate Museum | 5:00 pm | £7.50 | 187 Ferndale Rd, London SW9 8BA |\n| The Cinema Museum | 4:00 pm | £12.00 | 2 Dugard Way, London SE11 4TH |\n| The Estorick Collection | 5:00 pm | £10.00 | 39a Canonbury Square, London N1 2AN |\n| The Foundling Museum | 5:00 pm | £11.00 | 40 Brunswick Square, London WC1N 1AZ |\n| The Grant Museum of Zoology | 5:00 pm | Free | Rockefeller Building, 21 University St, London WC1E 6DE |\n| The Horniman Museum | 5:00 pm | Free | 100 London Rd, London SE23 3PQ |\n| The Jewish Museum London | 5:00 pm | £9.50 | Raymond Burton House, 129-131 Albert St, London NW1 7NB |\n| The Museum of Brands | 5:00 pm | £9.00 | 111-117 Lancaster Rd, London W11 1QT |\n| The Museum of Freemasonry | 5:00 pm | Free | 60 Great Queen St, London WC2B 5AZ |\n| The Museum of London | 5:00 pm | Free | 150 London Wall, London EC2Y 5HN |\n| The National Army Museum | 5:00 pm | Free | Royal Hospital Rd, London SW3 4HT |\n| The Petrie Museum of Egyptian Archaeology | 5:00 pm | Free | Malet Pl, London WC1E 6BT |\n| The Royal Academy of Arts | 5:00 pm | £20.00 | Burlington House, Piccadilly, London W1J 0BD |\n| The Royal Air Force Museum London | 5:00 pm | Free | Grahame Park Way, London NW9 5LL |\n| The Science Museum | 6:00 pm | Free | Exhibition Rd, South Kensington, London SW7 2DD |\n| The Sir John Soane's Museum | 5:00 pm | Free | 13 Lincoln's Inn Fields, London WC2A 3BP |\n| The Victoria and Albert Museum | 5:45 pm | Free | Cromwell Rd, London SW7 2RL |\n| The Wallace Collection | 5:00 pm | Free | Hertford House, Manchester Square, London W1U 3BN |\n| The Wellcome Collection | 6:00 pm | Free | 183 Euston Rd, London NW1 2BE |\n| The William Morris Gallery | 5:00 pm | Free | Lloyd Park, Forest Rd, London E17 4PP |\n| Two Temple Place | 4:30 pm | £8.00 | 2 Temple Pl, London WC2R 3BD |\n| V&A Museum of Childhood | 5:00 pm | Free | Cambridge Heath Rd, London E2 9PA |\n| Wandsworth Museum | 4:00 pm | Free | 38 West Hill, London SW18 1RZ |\n| Whitechapel Gallery | 5:00 pm | Free | 77-82 Whitechapel High St, London E1 7QX |\n```",
+  "rank_score": 0.144,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fd64e161"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e03c1639"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4ccbb8e9"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a40aa910"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781004739.74088,
+          1781004739.82088
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7012
+}

@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_093_run6",
+  "task_id": "widesearch_ws_en_093",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2116,
+  "final_answer": "```markdown\n| Company Name | Publication Date | Paper Title | Authors |\n|---|---|---|---|\n| Doubao Seed Team | 2024-05-01 | Seed-TTS: A Family of High-Quality Versatile Speech Generation Models | Seed Team |\n| Doubao Seed Team | 2024-09-01 | Seed-ASR: A Large-Scale End-to-End Speech Recognition Model | Seed Team |\n| Doubao Seed Team | 2025-01-15 | Seed-LLaMA: A Large Language Model for Seed Generation | Seed Team |\n| DeepSeek | 2023-11-29 | DeepSeek LLM: Scaling Open-Source Language Models with Longtermism | DeepSeek-AI |\n| DeepSeek | 2024-01-05 | DeepSeek-Coder: When the Large Language Model Meets Programming – The Rise of Code Intelligence | DeepSeek-AI |\n| DeepSeek | 2024-02-05 | DeepSeek-Math: Pushing the Limits of Mathematical Reasoning | DeepSeek-AI |\n| DeepSeek | 2024-05-07 | DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model | DeepSeek-AI |\n| DeepSeek | 2024-05-20 | DeepSeek-Prover: Advancing Theorem Proving in LLMs | DeepSeek-AI |\n| DeepSeek | 2024-12-26 | DeepSeek-V3: A Strong, Economical, and Efficient Mixture-of-Experts Language Model | DeepSeek-AI |\n| DeepSeek | 2025-01-20 | DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning | DeepSeek-AI |\n```",
+  "rank_score": 0.4269,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b2dfc888"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d0638d6e"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5c32a6d6"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c6e4616e"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781035137.9554858,
+          1781035137.9954858
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7724
+}

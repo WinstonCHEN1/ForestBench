@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_zh_007_run0",
+  "task_id": "widesearch_ws_zh_007",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 763,
+  "final_answer": "{\"unique_columns\": [\"产品名称\", \"芯片名称\", \"显存容量\", \"显存位宽\"], \"required\": [\"产品系列\", \"产品名称\", \"芯片名称\", \"发布日期\", \"总线接口\", \"显存容量\", \"显存类型\", \"显存位宽\", \"核心频率(基础频率)\", \"显存频率\"], \"eval_pipeline\": {\"产品系列\": {\"preprocess\": [\"norm_str\"], \"metric\": [\"llm_judge\"], \"criterion\": \"和参考答案语义相同大致、或者指向的实体一致即可，不需要字字对应。\"}, \"发布日期\": {\"preprocess\": [\"norm_str\"], \"metric\": [\"llm_judge\"], \"criterion\": \"和参考答案语义相同大致、或者指向的实体一致即可，不需要字字对应。\"}, \"总线接口\": {\"preprocess\": [\"norm_str\"], \"metric\": [\"llm_judge\"], \"criterion\": \"和参考答案语义相同大致、或者指向的实体一致即可，不需要字字对应。\"}, \"显存类型\": {\"preprocess\": [\"norm_str\"], \"metric\": [\"llm_judge\"], \"criterion\": \"和参考答案语义相同大致、或者指向的实体一致即可，不需要字字对应。\"}, \"核心频率(基础频率)\": {\"preprocess\": [\"norm_str\"], \"metric\": [\"llm_judge\"], \"criterion\": \"和参考答案语义相同大致、或者指向的实体一致即可，不需要字字对应。\"}, \"显存频率\": {\"preprocess\": [\"norm_str\"], \"metric\": [\"llm_judge\"], \"criterion\": \"和参考答案语义相同大致、或者指向的实体一致即可，不需要字字对应。\"}, \"产品名称\": {\"preprocess\": [\"norm_str\"], \"metric\": [\"exact_match\"]}, \"芯片名称\": {\"preprocess\": [\"norm_str\"], \"metric\": [\"exact_match\"]}, \"显存容量\": {\"preprocess\": [\"norm_str\"], \"metric\": [\"exact_match\"]}, \"显存位宽\": {\"preprocess\": [\"norm_str\"], \"metric\": [\"exact_match\"]}}}",
+  "rank_score": 2.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781025120.0523498,
+          1781025120.0823498
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

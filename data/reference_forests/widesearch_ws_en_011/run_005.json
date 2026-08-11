@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_en_011_run5",
+  "task_id": "widesearch_ws_en_011",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 5097,
+  "final_answer": "```markdown\n| Award Type | Vehicle Make | Year | Model | Major Trims | Body style | Fuel type(s) | Drivetrain(s) | Passengers | Doors | Overall Ratings 2025 | Quality & Reliability Score 2025 | Driving Experience Score 2025 | Resale Value Score 2025 |\n|------------|--------------|------|-------|-------------|------------|--------------|---------------|------------|-------|----------------------|--------------------------------|------------------------------|--------------------------|\n| Compact Car | Toyota | 2025 | Corolla | L, LE, SE, XLE, XSE | Sedan | Gasoline, Hybrid | FWD | 5 | 4 | 82 | 84 | 80 | 83 |\n| Compact Premium Car | Lexus | 2025 | IS | IS 300, IS 350, IS 500 F Sport | Sedan | Gasoline | RWD, AWD | 5 | 4 | 85 | 87 | 84 | 82 |\n| Compact Premium SUV | Lexus | 2025 | NX | NX 250, NX 350, NX 350h, NX 450h+ | SUV | Gasoline, Hybrid, Plug-in Hybrid | FWD, AWD | 5 | 4 | 84 | 86 | 82 | 83 |\n| Compact SUV | Toyota | 2025 | RAV4 | LE, XLE, XLE Premium, Adventure, TRD Off-Road, Limited | SUV | Gasoline, Hybrid | FWD, AWD | 5 | 4 | 83 | 85 | 81 | 84 |\n```",
+  "rank_score": 0.1484,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ca6ee25b"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0ae8dc77"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2242db54"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "af6696b2"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c8d0b8d0"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781001141.577778,
+          1781001141.627778
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.614
+}

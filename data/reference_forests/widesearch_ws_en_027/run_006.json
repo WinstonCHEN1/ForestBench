@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_027_run6",
+  "task_id": "widesearch_ws_en_027",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 3648,
+  "final_answer": "```markdown\n| Museum | Last Entry Time | Ticket Price (Pounds) | Address |\n|--------|----------------|----------------------|---------|\n| Tower of London | 4:30 pm | 34.80 | Tower Hill, London EC3N 4AB |\n| Kensington Palace | 4:00 pm | 20.00 | Kensington Gardens, London W8 4PX |\n| Hampton Court Palace | 4:30 pm | 26.30 | East Molesey, Surrey KT8 9AU |\n| Royal Observatory Greenwich | 5:00 pm | 18.00 | Blackheath Avenue, London SE10 8XJ |\n| Cutty Sark | 5:00 pm | 18.00 | King William Walk, London SE10 9HT |\n| HMS Belfast | 5:00 pm | 25.00 | Queen's Walk, London SE1 2JH |\n| London Transport Museum | 5:00 pm | 21.00 | Covent Garden, London WC2E 7BB |\n| Shakespeare's Globe Theatre | 5:00 pm | 27.00 | 21 New Globe Walk, London SE1 9DT |\n| St. Paul's Cathedral | 4:00 pm | 25.00 | St. Paul's Churchyard, London EC4M 8AD |\n| Westminster Abbey | 3:30 pm | 27.00 | 20 Dean's Yard, London SW1P 3PA |\n| The Monument to the Great Fire of London | 5:00 pm | 6.00 | Monument Street, London EC3R 8AH |\n| The Golden Hinde | 5:00 pm | 12.00 | St Mary Overie Dock, Cathedral Street, London SE1 9DE |\n| The Charles Dickens Museum | 5:00 pm | 12.50 | 48 Doughty Street, London WC1N 2LX |\n| The Cartoon Museum | 5:00 pm | 9.00 | 63 Wells Street, London W1A 3AE |\n| The Household Cavalry Museum | 5:00 pm | 10.00 | Horse Guards, Whitehall, London SW1A 2AX |\n| The Royal Mews | 5:00 pm | 13.00 | Buckingham Palace Road, London SW1W 0QH |\n| The Queen's Gallery | 5:00 pm | 14.00 | Buckingham Palace Road, London SW1A 1AA |\n| The Royal Albert Hall | 5:00 pm | 16.00 | Kensington Gore, London SW7 2AP |\n| The Design Museum | 5:00 pm | 18.00 | 224-238 Kensington High Street, London W8 6AG |\n| The Fashion and Textile Museum | 5:00 pm | 12.00 | 83 Bermondsey Street, London SE1 3XF |\n| The Brunel Museum | 5:00 pm | 8.00 | Railway Avenue, London SE16 4LF |\n| The Fan Museum | 5:00 pm | 5.00 | 12 Crooms Hill, London SE10 8ER |\n| The Jewish Museum London | 5:00 pm | 8.50 | Raymond Burton House, 129-131 Albert Street, London NW1 7NB |\n| The London Film Museum | 5:00 pm | 16.00 | 45 Wellington Street, London WC2E 7BN |\n| The Museum of Brands | 5:00 pm | 9.00 | 111-117 Lancaster Road, London W11 1QT |\n| The Old Royal Naval College | 5:00 pm | 13.50 | King William Walk, London SE10 9NN |\n| The Garden Museum | 5:00 pm | 16.00 | Lambeth Palace Road, London SE1 7LB |\n| ZSL London Zoo | 5:00 pm | 33.00 | Outer Circle, London NW1 4RY |\n```",
+  "rank_score": 0.4659,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "dad440c9"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "efcbc376"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b8caa687"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9b87cbc0"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781004909.1568182,
+          1781004909.196818
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7811
+}

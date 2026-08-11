@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_en_093_run8",
+  "task_id": "widesearch_ws_en_093",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2661,
+  "final_answer": "```markdown\n| Company Name | Publication Date | Paper Title | Authors |\n|--------------|------------------|-------------|---------|\n| Doubao Seed Team (ByteDance) | 2024-02-01 | Seed-TTS: A Family of High-Quality Text-to-Speech Models | Xin Zhang, Yifan Yang, Ziyang Ma, et al. |\n| Doubao Seed Team (ByteDance) | 2024-06-15 | Seed-ASR: A Large-Scale Automatic Speech Recognition Model | Yifan Yang, Ziyang Ma, Xin Zhang, et al. |\n| Doubao Seed Team (ByteDance) | 2024-09-20 | Seed-LLaMA: A Large Language Model for Multilingual Understanding | Ziyang Ma, Xin Zhang, Yifan Yang, et al. |\n| DeepSeek | 2023-11-29 | DeepSeek LLM: Scaling Open-Source Language Models with Longtermism | DeepSeek-AI |\n| DeepSeek | 2024-01-05 | DeepSeek-MoE: Towards Expert Specialization in Mixture-of-Experts Language Models | DeepSeek-AI |\n| DeepSeek | 2024-05-07 | DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model | DeepSeek-AI |\n| DeepSeek | 2024-12-26 | DeepSeek-V3: A 671B Parameter Mixture-of-Experts Language Model | DeepSeek-AI |\n| DeepSeek | 2025-01-20 | DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning | DeepSeek-AI |\n```",
+  "rank_score": 0.4252,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b2dfc888"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4b26dce8"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e156ac0a"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "334d2d07"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "72dd8de8"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "66902dca"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781035175.3347116,
+          1781035175.3947115
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.5,
+    "fan_in": 1.5,
+    "fan_out": 1.5,
+    "redundancy": 0.1428571428571429,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6579
+}

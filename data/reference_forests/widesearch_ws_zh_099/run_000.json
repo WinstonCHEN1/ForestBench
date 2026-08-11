@@ -1,0 +1,55 @@
+{
+  "graph_id": "widesearch_ws_zh_099_run0",
+  "task_id": "widesearch_ws_zh_099",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 973,
+  "final_answer": "```markdown\n| 景区名称 | 所在城市 | 旺季成人全价门票价格 | 是否属于世界文化和自然遗产 |\n| --- | --- | --- | --- |\n| 天津古文化街旅游区（津门故里） | 天津市 | 0 | 否 |\n| 盘山风景名胜区 | 天津市 | 100 | 否 |\n| 白洋淀景区 | 保定市 | 40 | 否 |\n| 野三坡景区 | 保定市 | 100 | 否 |\n| 白石山景区 | 保定市 | 135 | 否 |\n| 清西陵景区 | 保定市 | 120 | 是 |\n| 西柏坡景区 | 石家庄市 | 0 | 否 |\n| 清东陵景区 | 唐山市 | 120 | 是 |\n| 天下第一泉风景区（趵突泉景区） | 济南市 | 40 | 否 |\n| 山海关景区 | 秦皇岛市 | 50 | 是 |\n| 避暑山庄及周围寺庙 | 承德市 | 130 | 是 |\n| 云冈石窟 | 大同市 | 120 | 是 |\n```",
+  "rank_score": 2.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 13,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781052190.041491,
+          1781052190.151491
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781052190.151491,
+          1781052190.161491
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 2,
+    "parallelism_factor": 0.5
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 0.5,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

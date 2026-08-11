@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_zh_028_run7",
+  "task_id": "widesearch_ws_zh_028",
+  "run_idx": 7,
+  "system": "metagpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2319,
+  "final_answer": "```markdown\n| 景区名称 | 所在省份 | 所在省份旅游接待人次（亿） | 所在的省份的旅游综合收入（亿） |\n| :--- | :--- | :--- | :--- |\n| 九寨沟 | 四川 | 6.9 | 740.0 |\n| 黄龙 | 四川 | 6.9 | 740.0 |\n| 峨眉山 | 四川 | 6.9 | 740.0 |\n| 青城山-都江堰 | 四川 | 6.9 | 740.0 |\n| 泸沽湖 | 四川 | 6.9 | 740.0 |\n| 稻城亚丁 | 四川 | 6.9 | 740.0 |\n| 海螺沟 | 四川 | 6.9 | 740.0 |\n| 四姑娘山 | 四川 | 6.9 | 740.0 |\n| 蜀南竹海 | 四川 | 6.9 | 740.0 |\n| 碧峰峡 | 四川 | 6.9 | 740.0 |\n| 张家界国家森林公园 | 湖南 | 6.6 | 780.0 |\n| 天门山 | 湖南 | 6.6 | 780.0 |\n| 橘子洲 | 湖南 | 6.6 | 780.0 |\n| 岳麓山 | 湖南 | 6.6 | 780.0 |\n| 东江湖 | 湖南 | 6.6 | 780.0 |\n| 崀山 | 湖南 | 6.6 | 780.0 |\n| 洞庭湖 | 湖南 | 6.6 | 780.0 |\n| 猛洞河 | 湖南 | 6.6 | 780.0 |\n| 宝峰湖 | 湖南 | 6.6 | 780.0 |\n| 紫鹊界梯田 | 湖南 | 6.6 | 780.0 |\n| 漓江 | 广西 | 8.5 | 920.0 |\n| 阳朔遇龙河 | 广西 | 8.5 | 920.0 |\n| 德天瀑布 | 广西 | 8.5 | 920.0 |\n| 北海银滩 | 广西 | 8.5 | 920.0 |\n| 乐业天坑 | 广西 | 8.5 | 920.0 |\n| 龙脊梯田 | 广西 | 8.5 | 920.0 |\n| 黄果树瀑布 | 贵州 | 6.4 | 730.0 |\n| 荔波小七孔 | 贵州 | 6.4 | 730.0 |\n| 梵净山 | 贵州 | 6.4 | 730.0 |\n| 万峰林 | 贵州 | 6.4 | 730.0 |\n| 马岭河峡谷 | 贵州 | 6.4 | 730.0 |\n| 赤水丹霞 | 贵州 | 6.4 | 730.0 |\n| 西湖 | 浙江 | 7.6 | 910.0 |\n| 千岛湖 | 浙江 | 7.6 | 910.0 |\n| 雁荡山 | 浙江 | 7.6 | 910.0 |\n| 普陀山 | 浙江 | 7.6 | 910.0 |\n| 莫干山 | 浙江 | 7.6 | 910.0 |\n| 天目山 | 浙江 | 7.6 | 910.0 |\n| 黄山 | 安徽 | 6.2 | 700.0 |\n| 九华山 | 安徽 | 6.2 | 700.0 |\n| 太平湖 | 安徽 | 6.2 | 700.0 |\n| 新安江山水画廊 | 安徽 | 6.2 | 700.0 |\n| 天柱山 | 安徽 | 6.2 | 700.0 |\n| 庐山 | 江西 | 5.8 | 660.0 |\n| 三清山 | 江西 | 5.8 | 660.0 |\n| 龙虎山 | 江西 | 5.8 | 660.0 |\n| 鄱阳湖 | 江西 | 5.8 | 660.0 |\n| 仙女湖 | 江西 | 5.8 | 660.0 |\n| 长白山天池 | 吉林 | 2.5 | 320.0 |\n| 净月潭 | 吉林 | 2.5 | 320.0 |\n```",
+  "rank_score": 2.3331,
+  "nodes": [
+    {
+      "agent_id": "Human",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Analyst",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Planner",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Human",
+      "dst": "Analyst",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "df69dd38"
+    },
+    {
+      "src": "Analyst",
+      "dst": "Planner",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6cfc127b"
+    },
+    {
+      "src": "Planner",
+      "dst": "Solver",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e114af0a"
+    },
+    {
+      "src": "Solver",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "72da5dc7"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "Human",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "dfed93f3"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781033103.3457005,
+          1781033103.4257004
+        ],
+        "agents": [
+          "Analyst",
+          "Human",
+          "Planner",
+          "Reviewer",
+          "Solver"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7117
+}

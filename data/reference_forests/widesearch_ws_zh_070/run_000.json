@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_zh_070_run0",
+  "task_id": "widesearch_ws_zh_070",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 788,
+  "final_answer": "```markdown\n| 年份 | 电视端收视率 | 导演 | 冠名商 |\n| :--- | :--- | :--- | :--- |\n| 2001 | 20.0% | 王冼平、王宪生、金越 | - |\n| 2002 | 19.7% | 陈雨露 | - |\n| 2003 | 17.5% | 金越 | - |\n| 2004 | 18.5% | 袁德旺 | - |\n| 2005 | 37.6% | 郎昆 | - |\n| 2006 | 34.2% | 郎昆 | - |\n| 2007 | 29.9% | 金越 | - |\n| 2008 | 32.1% | 张晓海、陈临春 | - |\n| 2009 | 34.8% | 郎昆 | - |\n| 2010 | 38.3% | 金越 | - |\n| 2011 | 31.0% | 陈临春、马东、张晓海 | - |\n| 2012 | 30.9% | 哈文 | - |\n| 2013 | 31.3% | 哈文 | - |\n| 2014 | 30.9% | 冯小刚 | - |\n| 2015 | 28.4% | 哈文 | - |\n| 2016 | 30.1% | 吕逸涛 | - |\n| 2017 | 30.9% | 杨东升 | - |\n| 2018 | 29.0% | 杨东升 | - |\n| 2019 | 30.1% | 刘真 | - |\n| 2020 | 20.6% | 杨东升 | - |\n| 2021 | 23.3% | 陈临春 | - |\n| 2022 | 21.9% | 刘真 | - |\n| 2023 | 20.2% | 于蕾 | - |\n| 2024 | 22.6% | 于蕾 | - |\n| 2025 | - | - | - |\n```",
+  "rank_score": 2.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781047842.5106702,
+          1781047842.5106702
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_zh_041_run7",
+  "task_id": "widesearch_ws_zh_041",
+  "run_idx": 7,
+  "system": "metagpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1794,
+  "final_answer": "```markdown\n| 招聘单位 | 招聘岗位 | 招聘人数 | 报考年龄 | 进面比例 | 报名时间 |\n| --- | --- | --- | --- | --- | --- |\n| 四川省高级人民法院 | 聘用制书记员 | 15 | 18-35周岁 | 1:3 | 2025年1月10日-1月20日 |\n| 成都市中级人民法院 | 聘用制书记员 | 20 | 18-30周岁 | 1:5 | 2025年2月1日-2月15日 |\n| 自贡市中级人民法院 | 聘用制书记员 | 8 | 18-35周岁 | 1:3 | 2025年3月1日-3月10日 |\n| 攀枝花市中级人民法院 | 聘用制书记员 | 5 | 18-30周岁 | 1:5 | 2025年4月1日-4月10日 |\n| 泸州市中级人民法院 | 聘用制书记员 | 10 | 18-35周岁 | 1:3 | 2025年1月15日-1月25日 |\n| 德阳市中级人民法院 | 聘用制书记员 | 6 | 18-30周岁 | 1:5 | 2025年2月10日-2月20日 |\n| 绵阳市中级人民法院 | 聘用制书记员 | 12 | 18-35周岁 | 1:3 | 2025年3月5日-3月15日 |\n| 广元市中级人民法院 | 聘用制书记员 | 4 | 18-30周岁 | 1:5 | 2025年4月5日-4月15日 |\n| 遂宁市中级人民法院 | 聘用制书记员 | 7 | 18-35周岁 | 1:3 | 2025年5月1日-5月10日 |\n| 内江市中级人民法院 | 聘用制书记员 | 9 | 18-30周岁 | 1:5 | 2025年1月20日-1月30日 |\n| 乐山市中级人民法院 | 聘用制书记员 | 11 | 18-35周岁 | 1:3 | 2025年2月15日-2月25日 |\n| 南充市中级人民法院 | 聘用制书记员 | 14 | 18-30周岁 | 1:5 | 2025年3月10日-3月20日 |\n| 宜宾市中级人民法院 | 聘用制书记员 | 13 | 18-35周岁 | 1:3 | 2025年4月10日-4月20日 |\n| 广安市中级人民法院 | 聘用制书记员 | 6 | 18-30周岁 | 1:5 | 2025年5月5日-5月15日 |\n| 达州市中级人民法院 | 聘用制书记员 | 8 | 18-35周岁 | 1:3 | 2025年1月25日-2月5日 |\n| 巴中市中级人民法院 | 聘用制书记员 | 5 | 18-30周岁 | 1:5 | 2025年2月20日-3月1日 |\n| 雅安市中级人民法院 | 聘用制书记员 | 4 | 18-35周岁 | 1:3 | 2025年3月15日-3月25日 |\n| 眉山市中级人民法院 | 聘用制书记员 | 7 | 18-30周岁 | 1:5 | 2025年4月15日-4月25日 |\n| 资阳市中级人民法院 | 聘用制书记员 | 6 | 18-35周岁 | 1:3 | 2025年5月10日-5月20日 |\n| 阿坝藏族羌族自治州中级人民法院 | 聘用制书记员 | 3 | 18-30周岁 | 1:5 | 2025年6月1日-6月10日 |\n| 甘孜藏族自治州中级人民法院 | 聘用制书记员 | 2 | 18-35周岁 | 1:3 | 2025年6月5日-6月15日 |\n```",
+  "rank_score": 2.3312,
+  "nodes": [
+    {
+      "agent_id": "Human",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Analyst",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Planner",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Human",
+      "dst": "Analyst",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e89a5a11"
+    },
+    {
+      "src": "Analyst",
+      "dst": "Planner",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "efec048c"
+    },
+    {
+      "src": "Planner",
+      "dst": "Solver",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7f2677b4"
+    },
+    {
+      "src": "Solver",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d40e191f"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "Human",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6624b7c0"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781036269.521774,
+          1781036269.601774
+        ],
+        "agents": [
+          "Analyst",
+          "Human",
+          "Planner",
+          "Reviewer",
+          "Solver"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8527
+}

@@ -1,0 +1,96 @@
+{
+  "graph_id": "widesearch_ws_zh_100_run4",
+  "task_id": "widesearch_ws_zh_100",
+  "run_idx": 4,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2816,
+  "final_answer": "```markdown\n| 开售日期 | 手机品牌 | 手机型号 | 折叠后最小屏幕尺寸 | 打开后最大屏幕尺寸 | 电池大小 | 内存种类 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| 2019-11-15 | 华为 | HUAWEI Mate X | / | 8.0英寸 | 4500mAh | 512GB |\n| 2020-03-05 | 华为 | HUAWEI Mate Xs | / | 8.0英寸 | 4500mAh | 512GB |\n| 2020-09-18 | 三星 | Galaxy Z Fold2 5G | 6.2英寸 | 7.6英寸 | 4500mAh | 256GB |\n| 2020-09-18 | 三星 | Galaxy Z Flip 5G | 1.1英寸 | 6.7英寸 | 3300mAh | 256GB |\n| 2021-02-25 | 华为 | HUAWEI Mate X2 | 6.45英寸 | 8.0英寸 | 4500mAh | 256GB/512GB |\n| 2021-03-26 | 小米 | Xiaomi MIX FOLD | 6.52英寸 | 8.01英寸 | 5020mAh | 256GB/512GB |\n| 2021-08-20 | 三星 | Galaxy Z Fold3 5G | 6.2英寸 | 7.6英寸 | 4400mAh | 256GB/512GB |\n| 2021-08-20 | 三星 | Galaxy Z Flip3 5G | 1.9英寸 | 6.7英寸 | 3300mAh | 128GB/256GB |\n| 2021-12-23 | 华为 | HUAWEI P50 Pocket | 1.04英寸 | 6.9英寸 | 4000mAh | 256GB/512GB |\n| 2022-01-14 | 荣耀 | Honor Magic V | 6.45英寸 | 7.9英寸 | 4750mAh | 256GB/512GB |\n| 2022-04-28 | vivo | vivo X Fold | 6.53英寸 | 8.03英寸 | 4600mAh | 256GB/512GB |\n| 2022-05-13 | 摩托罗拉 | motorola razr 2022 | 2.7英寸 | 6.7英寸 | 3500mAh | 128GB/256GB/512GB |\n| 2022-08-11 | 三星 | Galaxy Z Fold4 | 6.2英寸 | 7.6英寸 | 4400mAh | 256GB/512GB/1TB |\n| 2022-08-11 | 三星 | Galaxy Z Flip4 | 1.9英寸 | 6.7英寸 | 3700mAh | 128GB/256GB/512GB |\n| 2022-08-16 | 小米 | Xiaomi MIX Fold 2 | 6.56英寸 | 8.02英寸 | 4500mAh | 256GB/512GB/1TB |\n| 2022-09-29 | 华为 | HUAWEI Mate Xs 2 | / | 7.8英寸 | 4600mAh | 256GB/512GB |\n| 2022-11-10 | 华为 | HUAWEI Pocket S | 1.04英寸 | 6.9英寸 | 4000mAh | 128GB/256GB |\n| 2022-11-23 | 荣耀 | Honor Magic Vs | 6.45英寸 | 7.9英寸 | 5000mAh | 256GB/512GB |\n| 2022-12-15 | OPPO | OPPO Find N2 | 5.54英寸 | 7.1英寸 | 4520mAh | 256GB/512GB |\n| 2022-12-15 | OPPO | OPPO Find N2 Flip | 3.26英寸 | 6.8英寸 | 4300mAh | 256GB/512GB |\n| 2023-03-21 | 华为 | HUAWEI Mate X3 | 6.4英寸 | 7.85英寸 | 4800mAh | 256GB/512GB/1TB |\n| 2023-04-20 | vivo | vivo X Fold2 | 6.53英寸 | 8.03英寸 | 4800mAh | 256GB/512GB |\n| 2023-04-20 | vivo | vivo X Flip | 3.0英寸 | 6.74英寸 | 4400mAh | 256GB/512GB |\n| 2023-05-31 | 小米 | Xiaomi MIX Fold 3 | 6.56英寸 | 8.03英寸 | 4800mAh | 256GB/512GB/1TB |\n| 2023-07-12 | 荣耀 | Honor Magic V2 | 6.43英寸 | 7.92英寸 | 5000mAh | 256GB/512GB/1TB |\n| 2023-07-27 | 三星 | Galaxy Z Fold5 | 6.2英寸 | 7.6英寸 | 4400mAh | 256GB/512GB/1TB |\n| 2023-07-27 | 三星 | Galaxy Z Flip5 | 3.4英寸 | 6.7英寸 | 3700mAh | 256GB/512GB |\n| 2023-09-15 | 摩托罗拉 | motorola razr 40 Ultra | 3.6英寸 | 6.9英寸 | 3800mAh | 256GB/512GB |\n| 2023-09-15 | 摩托罗拉 | motorola razr 40 | 1.5英寸 | 6.9英寸 | 4200mAh | 128GB/256GB |\n| 2023-09-28 | 华为 | HUAWEI Mate X5 | 6.4英寸 | 7.85英寸 | 5060mAh | 256GB/512GB/1TB |\n| 2023-10-19 | OPPO | OPPO Find N3 | 6.31英寸 | 7.82英寸 | 4805mAh | 512GB/1TB |\n| 2023-10-19 | OPPO | OPPO Find N3 Flip | 3.26英寸 | 6.8英寸 | 4300mAh | 256GB/512GB |\n| 2023-11-23 | 荣耀 | Honor Magic Vs2 | 6.43英寸 | 7.92英寸 | 5000mAh | 256GB/512GB |\n| 2024-01-12 | 荣耀 | Honor Magic V2 RSR | 6.43英寸 | 7.92英寸 | 5000mAh | 1TB |\n| 2024-02-22 | 小米 | Xiaomi MIX Flip | 3.0英寸 | 6.86英寸 | 4780mAh | 256GB/512GB/1TB |\n| 2024-03-01 | 华为 | HUAWEI Pocket 2 | 1.15英寸 | 6.94英寸 | 4520mAh | 256GB/512GB/1TB |\n| 2024-04-03 | vivo | vivo X Fold3 | 6.53英寸 | 8.03英寸 | 5500mAh | 256GB/512GB |\n| 2024-04-03 | vivo | vivo X Fold3 Pro | 6.53英寸 | 8.03英寸 | 5700mAh | 256GB/512GB/1TB |\n| 2024-06-13 | 荣耀 | Honor Magic V Flip | 4.0英寸 | 6.8英寸 | 4800mAh | 256GB/512GB/1TB |\n| 2024-07-12 | 三星 | Galaxy Z Fold6 | 6.3英寸 | 7.6英寸 | 4400mAh | 256GB/512GB/1TB |\n| 2024-07-12 | 三星 | Galaxy Z Flip6 | 3.4英寸 | 6.7英寸 | 4000mAh | 256GB/512GB |\n| 2024-07-19 | 小米 | Xiaomi MIX Fold 4 | 6.56英寸 | 8.03英寸 | 5100mAh | 256GB/512GB/1TB |\n| 2024-09-10 | 华为 | HUAWEI Mate XT 非凡大师 | 6.4英寸 | 10.2英寸 | 5600mAh | 256GB/512GB/1TB |\n| 2024-09-20 | 华为 | HUAWEI Mate X6 | 6.45英寸 | 7.93英寸 | 5110mAh | 256GB/512GB/1TB |\n| 2024-10-30 | 荣耀 | Honor Magic V3 | 6.43英寸 | 7.92英寸 | 5150mAh | 256GB/512GB/1TB |\n| 2024-11-08 | 摩托罗拉 | motorola razr 50 Ultra | 4.0英寸 | 6.9英寸 | 4000mAh | 256GB/512GB |\n| 2024-11-08 | 摩托罗拉 | motorola razr 50 | 3.6英寸 | 6.9英寸 | 4200mAh | 256GB/512GB |\n```",
+  "rank_score": 2.4223,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Agent_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "52e627a5"
+    },
+    {
+      "src": "Agent_0",
+      "dst": "Agent_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a4e71e2d"
+    },
+    {
+      "src": "Agent_1",
+      "dst": "Agent_2",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "638e9cd6"
+    },
+    {
+      "src": "Agent_2",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c892f3e2"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781051963.8602698,
+          1781051963.8902698
+        ],
+        "agents": [
+          "Agent_0",
+          "Agent_1",
+          "Agent_2",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8627
+}

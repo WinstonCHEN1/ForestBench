@@ -1,0 +1,96 @@
+{
+  "graph_id": "widesearch_ws_zh_018_run4",
+  "task_id": "widesearch_ws_zh_018",
+  "run_idx": 4,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2378,
+  "final_answer": "92020 | 夫精人工授精技术 |\n| 北京市平谷区医院 | 北京市平谷区新平北路59号 | 三级 | 010-89992020 | 常规体外受精-胚胎移植技术 |\n| 北京市平谷区医院 | 北京市平谷区新平北路59号 | 三级 | 010-89992020 | 卵胞浆内单精子显微注射技术 |\n| 北京市怀柔区医院 | 北京市怀柔区永泰北街9号院 | 三级 | 010-69644822 | 夫精人工授精技术 |\n| 北京市怀柔区医院 | 北京市怀柔区永泰北街9号院 | 三级 | 010-69644822 | 常规体外受精-胚胎移植技术 |\n| 北京市怀柔区医院 | 北京市怀柔区永泰北街9号院 | 三级 | 010-69644822 | 卵胞浆内单精子显微注射技术 |\n| 北京市密云区医院 | 北京市密云区阳光街383号院 | 三级 | 010-69056789 | 夫精人工授精技术 |\n| 北京市密云区医院 | 北京市密云区阳光街383号院 | 三级 | 010-69056789 | 常规体外受精-胚胎移植技术 |\n| 北京市密云区医院 | 北京市密云区阳光街383号院 | 三级 |",
+  "rank_score": 0.4021,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Agent_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2915a4f9"
+    },
+    {
+      "src": "Agent_0",
+      "dst": "Agent_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b004b45b"
+    },
+    {
+      "src": "Agent_1",
+      "dst": "Agent_2",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "31311a37"
+    },
+    {
+      "src": "Agent_2",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "77e0d80d"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781029570.145362,
+          1781029570.1753619
+        ],
+        "agents": [
+          "Agent_0",
+          "Agent_1",
+          "Agent_2",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.9443
+}

@@ -1,0 +1,103 @@
+{
+  "graph_id": "swebench_065_run6",
+  "task_id": "swebench_065",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2736,
+  "final_answer": "The minimal fix is in `django/db/models/deletion.py`. Add `from functools import reduce` and `from collections import defaultdict` to imports, then modify the `sort()` method to group fast-delete querysets by model and combine them with OR before yielding:\n\n```diff\n--- a/django/db/models/deletion.py\n+++ b/django/db/models/deletion.py\n@@ -1,5 +1,6 @@\n from collections import Counter\n from itertools import chain\n+from collections import defaultdict\n+from functools import reduce\n from operator import attrgetter\n \n from django.db import IntegrityError, connections, transaction\n@@ -255,6 +256,16 @@ def sort(self):\n                     for new_objs in self.sort():\n                         pass\n         # Fast deletes\n+        # Combine fast delete queries for the same model\n+        combined = defaultdict(list)\n+        for qs in self.fast_deletes:\n+            combined[qs.model].append(qs)\n+        self.fast_deletes = []\n+        for model, qs_list in combined.items():\n+            if len(qs_list) > 1:\n+                self.fast_deletes.append(reduce(lambda a, b: a | b, qs_list))\n+            else:\n+                self.fast_deletes.append(qs_list[0])\n         for qs in self.fast_deletes:\n             yield qs\n```",
+  "rank_score": 0.4701,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e08ad041"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "da42d681"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c59b795d"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1b60ea1a"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780978704.1264145,
+          1780978704.1664145
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7741
+}

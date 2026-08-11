@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_zh_096_run5",
+  "task_id": "widesearch_ws_zh_096",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3671,
+  "final_answer": "```markdown\n| 电影名称 | 导演 | 上映年份 | 梁朝伟通过该电影所获奖项 |\n| :--- | :--- | :--- | :--- |\n| 东京攻略 | 马楚成 | 2000 | - |\n| 花样年华 | 王家卫 | 2000 | 戛纳电影节最佳男演员 |\n| 侠骨仁心 | 邓特希 | 2000 | - |\n| 同居蜜友 | 马伟豪 | 2001 | - |\n| 有情饮水饱 | 王晶 | 2001 | - |\n| 天下无双 | 刘镇伟 | 2002 | - |\n| 无间道 | 刘伟强、麦兆辉 | 2002 | 香港电影金像奖最佳男主角、金马奖最佳男主角 |\n| 英雄 | 张艺谋 | 2002 | - |\n| 行运超人 | 谷德昭 | 2003 | - |\n| 无间道III：终极无间 | 刘伟强、麦兆辉 | 2003 | 金马奖最佳男主角 |\n| 2046 | 王家卫 | 2004 | 香港电影金像奖最佳男主角 |\n| 韩城攻略 | 马楚成 | 2005 | - |\n| 伤城 | 刘伟强、麦兆辉 | 2006 | - |\n| 色，戒 | 李安 | 2007 | 金马奖最佳男主角 |\n| 赤壁 | 吴宇森 | 2008 | - |\n| 赤壁（下） | 吴宇森 | 2009 | - |\n| 大魔术师 | 尔冬升 | 2011 | - |\n| 听风者 | 麦兆辉、庄文强 | 2012 | - |\n| 一代宗师 | 王家卫 | 2013 | 香港电影金像奖最佳男主角 |\n| 摆渡人 | 张嘉佳 | 2016 | - |\n| 嘿玛嘿玛 | 宗萨钦哲仁波切 | 2016 | - |\n| 捉妖记2 | 许诚毅 | 2018 | - |\n| 欧洲攻略 | 马楚成 | 2018 | - |\n| 风再起时 | 翁子光 | 2023 | 亚洲电影大奖最佳男主角 |\n| 无名 | 程耳 | 2023 | 金鸡奖最佳男主角 |\n| 金手指 | 庄文强 | 2023 | - |\n```",
+  "rank_score": 2.0968,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ca9ec95e"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "434c096e"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "de9cce3e"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9fd83568"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "929e3229"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781050903.6890073,
+          1781050903.7390072
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8269
+}

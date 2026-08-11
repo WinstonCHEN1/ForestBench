@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_zh_095_run9",
+  "task_id": "widesearch_ws_zh_095",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 4627,
+  "final_answer": "```markdown\n| 年份 | 赛事名称 | 上场中国女排队员 | 赛事最终结果/名次 |\n| :--- | :--- | :--- | :--- |\n| 2013 | 2013年世界女排大奖赛 | 朱婷、惠若琪、徐云丽、杨珺菁、曾春蕾、张磊、沈静思、王娜、单丹娜、陈展、王一梅、刘聪聪、刘晓彤、姚迪 | 亚军 |\n| 2013 | 2013年亚洲排球锦标赛 | 朱婷、惠若琪、徐云丽、杨珺菁、曾春蕾、张磊、沈静思、王娜、单丹娜、陈展、王一梅、刘聪聪、刘晓彤、姚迪 | 第四名 |\n| 2014 | 2014年世界女排锦标赛 | 朱婷、惠若琪、张常宁、刘晓彤、徐云丽、杨珺菁、袁心玥、曾春蕾、杨方旭、魏秋月、沈静思、王娜、陈展、单丹娜 | 亚军 |\n| 2014 | 2014年世界女排大奖赛 | 朱婷、惠若琪、张常宁、刘晓彤、徐云丽、杨珺菁、袁心玥、曾春蕾、杨方旭、魏秋月、沈静思、王娜、陈展、单丹娜 | 第五名 |\n| 2014 | 2014年亚洲杯排球赛 | 朱婷、惠若琪、张常宁、刘晓彤、徐云丽、杨珺菁、袁心玥、曾春蕾、杨方旭、魏秋月、沈静思、王娜、陈展、单丹娜 | 冠军 |\n| 2014 | 2014年亚运会 | 朱婷、惠若琪、张常宁、刘晓彤、徐云丽、杨珺菁、袁心玥、曾春蕾、杨方旭、魏秋月、沈静思、王娜、陈展、单丹娜 | 亚军 |\n| 2015 | 2015年女排世界杯 | 朱婷、惠若琪、张常宁、刘晓彤、徐云丽、杨珺菁、袁心玥、曾春蕾、杨方旭、魏秋月、沈静思、丁霞、林莉、王梦洁 | 冠军 |\n| 2015 | 2015年世界女排大奖赛 | 朱婷、惠若琪、张常宁、刘晓彤、徐云丽、杨珺菁、袁心玥、曾春蕾、杨方旭、魏秋月、沈静思、丁霞、林莉、王梦洁 | 第四名 |\n| 2015 | 2015年亚洲排球锦标赛 | 朱婷、惠若琪、张常宁、刘晓彤、徐云丽、杨珺菁、袁心玥、曾春蕾、杨方旭、魏秋月、沈静思、丁霞、林莉、王梦洁 | 冠军 |\n| 2016 | 2016年里约热内卢奥运会女排比赛 | 朱婷、惠若琪、张常宁、刘晓彤、徐云丽、杨珺菁、袁心玥、颜妮、龚翔宇、魏秋月、丁霞、林莉 | 冠军 |\n| 2016 | 2016年世界女排大奖赛 | 朱婷、惠若琪、张常宁、刘晓彤、徐云丽、杨珺菁、袁心玥、颜妮、龚翔宇、魏秋月、丁霞、林莉 | 第五名 |\n| 2017 | 2017年世界女排大奖赛 | 朱婷、张常宁、刘晓彤、袁心玥、颜妮、龚翔宇、丁霞、林莉、王梦洁、钱靖雯、王辰玥、刁琳宇 | 第四名 |\n| 2017 | 2017年瑞士女排精英赛 | 刘晓彤、龚翔宇、姚迪、王媛媛、郑益昕、高意、王辰玥、刁琳宇、林莉、王梦洁、钱靖雯、汪慧敏 | 第三名 |\n| 2017 | 2017年亚洲排球锦标赛 | 张常宁、刘晓彤、袁心玥、颜妮、龚翔宇、丁霞、林莉、王梦洁、钱靖雯、王辰玥、刁琳宇、郑益昕 | 冠军 |\n| 2017 | 2017年大冠军杯 | 朱婷、张常宁、刘晓彤、袁心玥、颜妮、龚翔宇、曾春蕾、丁霞、林莉、王梦洁、姚迪、郑益昕 | 冠军 |\n| 2018 | 2018年世界女排联赛 | 朱婷、张常宁、刘晓彤、袁心玥、颜妮、龚翔宇、曾春蕾、丁霞、林莉、王梦洁、姚迪、李盈莹、胡铭媛、杨涵玉 | 第三名 |\n| 2018 | 2018年世界女排锦标赛 | 朱婷、张常宁、刘晓彤、袁心玥、颜妮、龚翔宇、曾春蕾、丁霞、林莉、王梦洁、姚迪、李盈莹、胡铭媛、杨涵玉 | 第三名 |\n| 2018 | 2018年亚洲杯排球赛 | 刘晏含、段放、张轶婵、杨涵玉、高意、郑益昕、孙海平、陈馨彤、孟子旋、王梦洁、任凯懿、王美懿 | 冠军 |\n| 2018 | 2018年亚运会 | 朱婷、张常宁、刘晓彤、袁心玥、颜妮、龚翔宇、曾春蕾、丁霞、林莉、王梦洁、姚迪、李盈莹、胡铭媛、杨涵玉 | 冠军 |\n| 2019 | 2019年女排世界杯 | 朱婷、张常宁、刘晓彤、袁心玥、颜妮、龚翔宇、曾春蕾、丁霞、林莉、王梦洁、姚迪、李盈莹、杨涵玉、王媛媛 | 冠军 |\n| 2019 | 2019年世界女排联赛 | 朱婷、张常宁、刘晓彤、袁心玥、颜妮、龚翔宇、曾春蕾、丁霞、林莉、王梦洁、姚迪、李盈莹、胡铭媛、杨涵玉 | 第三名 |\n| 2019 | 2019年亚洲排球锦标赛 | 刘晏含、段放、张轶婵、杨涵玉、高意、郑益昕、孙海平、刁琳宇、倪非凡、王梦洁、杜清清、王艺竹 | 第四名 |\n| 2021 | 2020年东京奥运会女排比赛 | 朱婷、张常宁、刘晓彤、袁心玥、颜妮、龚翔宇、丁霞、林莉、王梦洁、姚迪、李盈莹、王媛媛 | 第九名 |\n```",
+  "rank_score": 2.2088,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "ScEnsemble",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "042bff7d"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b29daa6d"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b29daa6d"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_2",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b29daa6d"
+    },
+    {
+      "src": "Programmer_0",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a1086a74"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "ScEnsemble",
+      "edge_type": "message",
+      "weight": 3.0,
+      "content_hash": "088ef65f"
+    },
+    {
+      "src": "Programmer_1",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8f5b8f81"
+    },
+    {
+      "src": "Programmer_2",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d5ab9c62"
+    },
+    {
+      "src": "ScEnsemble",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f31ea842"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781051592.7793126,
+          1781051592.8793125
+        ],
+        "agents": [
+          "Custom",
+          "Programmer_0",
+          "Programmer_1",
+          "Programmer_2",
+          "Reviewer",
+          "ScEnsemble",
+          "User"
+        ],
+        "events": 7
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.2857142857142858,
+    "fan_in": 1.2857142857142858,
+    "fan_out": 1.2857142857142858,
+    "redundancy": 0.3789726808509334,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6813
+}

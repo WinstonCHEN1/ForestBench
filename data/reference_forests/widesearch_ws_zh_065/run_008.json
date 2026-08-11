@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_zh_065_run8",
+  "task_id": "widesearch_ws_zh_065",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2370,
+  "final_answer": "```markdown\n| 车型名称 | 排量[L] | 供油方式 | 发动机最大功率[kW] | 发动机最大扭矩[N·m] | 发动机最大马力[Ps] | 发动机进气方式 | 发动机气缸数 | 电池类型 | 电芯品牌 | 电动机总功率[kW] | 电动机总马力[Ps] | 电动机总扭矩[N·m] | 电池容量 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| 秦PLUS DM-i 智驾版 | 1.5 | 多点电喷 | 81 | 135 | 110 | 自然吸气 | 4 | 磷酸铁锂电池 | 弗迪动力 | 132 | 179 | 316 | 8.3kWh |\n| 秦PLUS EV 智驾版 | - | - | - | - | - | - | - | 磷酸铁锂电池 | 弗迪动力 | 100 | 136 | 180 | 47.5kWh |\n| 秦L DM-i 智驾版 | 1.5 | 多点电喷 | 81 | 135 | 110 | 自然吸气 | 4 | 磷酸铁锂电池 | 弗迪动力 | 160 | 218 | 260 | 10.1kWh |\n| 宋Pro DM-i 智驾版 | 1.5 | 多点电喷 | 81 | 135 | 110 | 自然吸气 | 4 | 磷酸铁锂电池 | 弗迪动力 | 145 | 197 | 325 | 18.3kWh |\n| 宋L DM-i 智驾版 | 1.5 | 多点电喷 | 81 | 135 | 110 | 自然吸气 | 4 | 磷酸铁锂电池 | 弗迪动力 | 160 | 218 | 260 | 18.3kWh |\n| 宋L EV 智驾版 | - | - | - | - | - | - | - | 磷酸铁锂电池 | 弗迪动力 | 150 | 204 | 310 | 71.8kWh |\n| 元UP 智驾版 | - | - | - | - | - | - | - | 磷酸铁锂电池 | 弗迪动力 | 70 | 95 | 180 | 32.0kWh |\n| 元PLUS 智驾版 | - | - | - | - | - | - | - | 磷酸铁锂电池 | 弗迪动力 | 150 | 204 | 310 | 49.9kWh |\n| 汉 DM-i 智驾版 | 1.5 | 多点电喷 | 102 | 231 | 139 | 涡轮增压 | 4 | 磷酸铁锂电池 | 弗迪动力 | 160 | 218 | 260 | 18.3kWh |\n| 汉 EV 智驾版 | - | - | - | - | - | - | - | 磷酸铁锂电池 | 弗迪动力 | 180 | 245 | 350 | 72.0kWh |\n| 唐 DM-i 智驾版 | 1.5 | 多点电喷 | 102 | 231 | 139 | 涡轮增压 | 4 | 磷酸铁锂电池 | 弗迪动力 | 160 | 218 | 260 | 21.5kWh |\n| 唐 EV 智驾版 | - | - | - | - | - | - | - | 磷酸铁锂电池 | 弗迪动力 | 180 | 245 | 350 | 90.3kWh |\n```",
+  "rank_score": 2.3277,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 6,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "55dec4db"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a1e362f3"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c8d9bca0"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c4533dc5"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d700dd2e"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2f476228"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "23608145"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_D",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a361518f"
+    },
+    {
+      "src": "Expert_D",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8cd075e5"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "53695bc1"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781043351.7641387,
+          1781043351.8641386
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "Expert_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6666666666666667,
+    "fan_in": 1.6666666666666667,
+    "fan_out": 1.6666666666666667,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.9089
+}

@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_zh_053_run7",
+  "task_id": "widesearch_ws_zh_053",
+  "run_idx": 7,
+  "system": "metagpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 7088,
+  "final_answer": "8 | 31201742 | 4147089 | 2650432 |\n| 第六次人口普查 | 西藏自治区 | 3002166 | 731683 | 1991868 | 278615 | 165332 |\n| 第六次人口普查 | 陕西省 | 37327378 | 5748844 | 26836385 | 4742149 | 3341267 |\n| 第六次人口普查 | 甘肃省 | 25575254 | 4643822 | 18425279 | 2506153 | 1923327 |\n| 第六次人口普查 | 青海省 | 5626722 | 1177107 | 3971376 | 478239 | 488975 |\n| 第六次人口普查 | 宁夏回族自治区 | 6301350 | 1347900 | 4412534 | 540916 | 582358 |\n| 第六次人口普查 | 新疆维吾尔自治区 | 21813334 | 4530648 | 15167558 | 2115128 | 2315350 |\n| 第七次人口普查 | 北京市 | 21893095 | 2591235 | 15002876",
+  "rank_score": 0.3581,
+  "nodes": [
+    {
+      "agent_id": "Human",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Analyst",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Planner",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Human",
+      "dst": "Analyst",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c766a837"
+    },
+    {
+      "src": "Analyst",
+      "dst": "Planner",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "06b17f41"
+    },
+    {
+      "src": "Planner",
+      "dst": "Solver",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c58af830"
+    },
+    {
+      "src": "Solver",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ab2f3e75"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "Human",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f7b975bd"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781040616.6111486,
+          1781040616.6911485
+        ],
+        "agents": [
+          "Analyst",
+          "Human",
+          "Planner",
+          "Reviewer",
+          "Solver"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8573
+}

@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_012_run0",
+  "task_id": "widesearch_ws_en_012",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 3711,
+  "final_answer": "chool in Nepal |\n| 2015 | Mona Hanna-Attisha | Female | -, 1976 | United States | Michigan State University | United States | Pediatrician | Exposing Flint water crisis |\n| 2016 | Jeison Aristizábal | Male | -, 1983 | Colombia | NA | Colombia | Disability rights activist | Providing therapy and education for disabled children |\n| 2017 | Amy Wright | Female | -, 1972 | United States | NA | United States | Disability advocate | Employing people with disabilities |\n| 2018 | Ricardo Pun-Chong | Male",
+  "rank_score": 0.2966,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781001388.961875,
+          1781001388.961875
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

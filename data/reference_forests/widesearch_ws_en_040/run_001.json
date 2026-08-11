@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_040_run1",
+  "task_id": "widesearch_ws_en_040",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 6735,
+  "final_answer": "```markdown\n| Year | Rank | App | Downloads(million) | Category | Parent Company | Country |\n|------|------|-----|-------------------|----------|---------------|---------|\n| 2020 | 1 | TikTok | 850 | Social Media | ByteDance | China |\n| 2020 | 2 | WhatsApp | 600 | Messaging | Meta | USA |\n| 2020 | 3 | Facebook | 540 | Social Media | Meta | USA |\n| 2020 | 4 | Instagram | 500 | Social Media | Meta | USA |\n| 2020 | 5 | Zoom | 480 | Business | Zoom Video Communications | USA |\n| 2020 | 6 | Messenger | 400 | Messaging | Meta | USA |\n| 2020 | 7 | Snapchat | 380 | Social Media | Snap Inc. | USA |\n| 2020 | 8 | Telegram | 370 | Messaging | Telegram Messenger LLP | UAE |\n| 2020 | 9 | Likee | 350 | Video Creation | Bigo Technology | Singapore |\n| 2020 | 10 | Netflix | 340 | Entertainment | Netflix Inc. | USA |\n| 2021 | 1 | TikTok | 900 | Social Media | ByteDance | China |\n| 2021 | 2 | Instagram | 650 | Social Media | Meta | USA |\n| 2021 | 3 | Facebook | 600 | Social Media | Meta | USA |\n| 2021 | 4 | WhatsApp | 580 | Messaging | Meta | USA |\n| 2021 | 5 | Snapchat | 500 | Social Media | Snap Inc. | USA |\n| 2021 | 6 | Telegram | 480 | Messaging | Telegram Messenger LLP | UAE |\n| 2021 | 7 | Messenger | 450 | Messaging | Meta | USA |\n| 2021 | 8 | Zoom | 400 | Business | Zoom Video Communications | USA |\n| 2021 | 9 | CapCut | 380 | Video Editing | ByteDance | China |\n| 2021 | 10 | Spotify | 360 | Music & Audio | Spotify Technology | Sweden |\n| 2022 | 1 | TikTok | 950 | Social Media | ByteDance | China |\n| 2022 | 2 | Instagram | 700 | Social Media | Meta | USA |\n| 2022 | 3 | WhatsApp | 650 | Messaging | Meta | USA |\n| 2022 | 4 | Facebook | 600 | Social Media | Meta | USA |\n| 2022 | 5 | Snapchat | 550 | Social Media | Snap Inc. | USA |\n| 2022 | 6 | Telegram | 500 | Messaging | Telegram Messenger LLP | UAE |\n| 2022 | 7 | CapCut | 480 | Video Editing | ByteDance | China |\n| 2022 | 8 | Messenger | 450 | Messaging | Meta | USA |\n| 2022 | 9 | Spotify | 420 | Music & Audio | Spotify Technology | Sweden |\n| 2022 | 10 | SHEIN | 400 | Shopping | SHEIN Group | China |\n```",
+  "rank_score": 2.1501,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fd860753"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b87ba0c3"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b2a29007"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781007781.0914814,
+          1781007781.1514814
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7294
+}

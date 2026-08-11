@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_zh_066_run5",
+  "task_id": "widesearch_ws_zh_066",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3122,
+  "final_answer": "```markdown\n| 电商平台 | 年份 | 618 GMV | 618成交破亿的品牌数量 | 双11 GMV | 双11成交破亿的品牌数量 |\n|----------|------|---------|----------------------|----------|----------------------|\n| 拼多多 | 2020 | 官方未公布 | 官方未公布 | 官方未公布 | 官方未公布 |\n| 拼多多 | 2021 | 官方未公布 | 官方未公布 | 官方未公布 | 官方未公布 |\n| 拼多多 | 2022 | 官方未公布 | 官方未公布 | 官方未公布 | 官方未公布 |\n| 拼多多 | 2023 | 官方未公布 | 官方未公布 | 官方未公布 | 官方未公布 |\n| 拼多多 | 2024 | 官方未公布 | 官方未公布 | 官方未公布 | 官方未公布 |\n| 淘宝天猫 | 2020 | 官方未公布 | 官方未公布 | 4982亿 | 474 |\n| 淘宝天猫 | 2021 | 官方未公布 | 官方未公布 | 5403亿 | 382 |\n| 淘宝天猫 | 2022 | 官方未公布 | 官方未公布 | 官方未公布 | 官方未公布 |\n| 淘宝天猫 | 2023 | 官方未公布 | 官方未公布 | 官方未公布 | 官方未公布 |\n| 淘宝天猫 | 2024 | 官方未公布 | 官方未公布 | 官方未公布 | 官方未公布 |\n| 京东 | 2020 | 2692亿 | 官方未公布 | 2715亿 | 264 |\n| 京东 | 2021 | 3438亿 | 官方未公布 | 3491亿 | 349 |\n| 京东 | 2022 | 3793亿 | 官方未公布 | 官方未公布 | 官方未公布 |\n| 京东 | 2023 | 官方未公布 | 官方未公布 | 官方未公布 | 官方未公布 |\n| 京东 | 2024 | 官方未公布 | 官方未公布 | 官方未公布 | 官方未公布 |\n```",
+  "rank_score": 2.0801,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0c4b1492"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "827c70b2"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9065df3e"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0fb364d5"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "efb0431e"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781043469.565419,
+          1781043469.615419
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8473
+}

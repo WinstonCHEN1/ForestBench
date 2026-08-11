@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_032_run6",
+  "task_id": "widesearch_ws_en_032",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1857,
+  "final_answer": "```markdown\n| Line Number | Line Name | Total Stations | Termini |\n|-------------|-----------|----------------|---------|\n| T1 | North Shore & Western Line | 36 | Berowra / Hornsby ↔ Emu Plains / Richmond |\n| T2 | Inner West & Leppington Line | 28 | City Circle ↔ Leppington / Parramatta |\n| T3 | Bankstown Line | 20 | City Circle ↔ Liverpool / Lidcombe |\n| T4 | Eastern Suburbs & Illawarra Line | 30 | Bondi Junction ↔ Cronulla / Waterfall |\n| T5 | Cumberland Line | 13 | Schofields ↔ Leppington |\n| T6 | Lidcombe & Bankstown Line | 11 | Lidcombe ↔ Bankstown |\n| T7 | Olympic Park Line | 2 | Lidcombe ↔ Olympic Park |\n| T8 | Airport & South Line | 33 | City Circle ↔ Macarthur / Revesby |\n| T9 | Northern Line | 22 | Gordon ↔ Hornsby via Strathfield |\n```",
+  "rank_score": 0.4785,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9b6737c0"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "75c4bb4f"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a22cd27d"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b495a478"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781005852.3621912,
+          1781005852.4021912
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7698
+}

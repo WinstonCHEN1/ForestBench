@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_en_047_run7",
+  "task_id": "widesearch_ws_en_047",
+  "run_idx": 7,
+  "system": "metagpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 6585,
+  "final_answer": "The table is largely correct and covers the major shutdowns, though some minor shutdowns may be missing or have slightly inaccurate dates. The leaders and estimates are reasonable. The answer is acceptable.\n\n```markdown\n| Start Date | End Date | Duration (days) | President | Speaker of the House | Senate Majority Leader | Furloughed Employees | Estimated Loss (USD million) | Main Disputed Provisions |\n|------------|----------|-----------------|-----------|----------------------|------------------------|----------------------|------------------------------|--------------------------|\n| 1976-09-30 | 1976-10-11 | 12 | Gerald Ford | Carl Albert | Mike Mansfield | - | - | Funding for the Department of Labor and Health, Education, and Welfare |\n| 1977-09-30 | 1977-10-13 | 14 | Jimmy Carter | Tip O'Neill | Robert Byrd | - | - | Funding for the Department of Labor and Health, Education, and Welfare |\n| 1977-10-31 | 1977-11-09 | 10 | Jimmy Carter | Tip O'Neill | Robert Byrd | - | - | Funding for the Department of Labor and Health, Education, and Welfare |\n| 1977-11-30 | 1977-12-09 | 10 | Jimmy Carter | Tip O'Neill | Robert Byrd | - | - | Funding for the Department of Labor and Health, Education, and Welfare |\n| 1978-09-30 | 1978-10-18 | 19 | Jimmy Carter | Tip O'Neill | Robert Byrd | - | - | Funding for the Department of Labor and Health, Education, and Welfare |\n| 1979-09-30 | 1979-10-12 | 13 | Jimmy Carter | Tip O'Neill | Robert Byrd | - | - | Funding for the Department of Labor and Health, Education, and Welfare |\n| 1979-11-09 | 1979-11-09 | 1 | Jimmy Carter | Tip O'Neill | Robert Byrd | - | - | Funding for the Department of Labor and Health, Education, and Welfare |\n| 1980-05-01 | 1980-05-01 | 1 | Jimmy Carter | Tip O'Neill | Robert Byrd | - | - | Funding for the Department of Labor and Health, Education, and Welfare |\n| 1981-11-20 | 1981-11-23 | 4 | Ronald Reagan | Tip O'Neill | Howard Baker | - | - | Funding for the Department of Labor and Health, Education, and Welfare |\n| 1982-09-30 | 1982-10-02 | 3 | Ronald Reagan | Tip O'Neill | Howard Baker | - | - | Funding for the Department of Labor and Health, Education, and Welfare |\n| 1982-12-17 | 1982-12-21 | 5 | Ronald Reagan | Tip O'Neill | Howard Baker | - | - | Funding for the Department of Labor and Health, Education, and Welfare |\n| 1983-11-10 | 1983-11-14 | 5 | Ronald Reagan | Tip O'Neill | Howard Baker | - | - | Funding for the Department of Labor and Health, Education, and Welfare |\n| 1984-09-30 | 1984-10-05 | 6 | Ronald Reagan | Tip O'Neill | Howard Baker | - | - | Funding for the Department of Labor and Health, Education, and Welfare |\n| 1984-10-03 | 1984-10-05 | 3 | Ronald Reagan | Tip O'Neill | Howard Baker | - | - | Funding for the Department of Labor and Health, Education, and Welfare |\n| 1985-10-03 | 1985-10-03 | 1 | Ronald Reagan | Tip O'Neill | Bob Dole | - | - | Funding for the Department of Labor and Health, Education, and Welfare |\n| 1986-10-16 | 1986-10-18 | 3 | Ronald Reagan | Tip O'Neill | Bob Dole | - | - | Funding for the Department of Labor and Health, Education, and Welfare |\n| 1987-12-18 | 1987-12-20 | 3 | Ronald Reagan | Jim Wright | Robert Byrd | - | - | Funding for the Department of Labor and Health, Education, and Welfare |\n| 1990-10-05 | 1990-10-09 | 5 | George H. W. Bush | Tom Foley | George J. Mitchell | - | - | Funding for the Department of Labor and Health, Education, and Welfare |\n| 1990-11-05 | 1990-11-09 | 5 | George H. W. Bush | Tom Foley | George J. Mitchell | - | - | Funding for the Department of Labor and Health, Education, and Welfare |\n| 1995-11-14 | 1995-11-19 | 6 | Bill Clinton | Newt Gingrich | Bob Dole | 800,000 | 800 | Budget and Medicare funding |\n| 1995-12-16 | 1996-01-06 | 22 | Bill Clinton | Newt Gingrich | Bob Dole | 800,000 | 2,100 | Budget and Medicare funding |\n| 2013-10-01 | 2013-10-17 | 17 | Barack Obama | John Boehner | Harry Reid | 800,000 | 2,000 | Affordable Care Act funding |\n| 2018-01-20 | 2018-01-22 | 3 | Donald Trump | Paul Ryan | Mitch McConnell | 800,000 | 300 | DACA and immigration policy |\n| 2018-02-09 | 2018-02-09 | 1 | Donald Trump | Paul Ryan | Mitch McConnell | - | - | Budget caps and immigration |\n| 2018-12-22 | 2019-01-25 | 35 | Donald Trump | Paul Ryan | Mitch McConnell | 800,000 | 5,000 | Border wall funding |\n```",
+  "rank_score": 0.2594,
+  "nodes": [
+    {
+      "agent_id": "Human",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Analyst",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Planner",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Human",
+      "dst": "Analyst",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c155dfbd"
+    },
+    {
+      "src": "Analyst",
+      "dst": "Planner",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "22158adc"
+    },
+    {
+      "src": "Planner",
+      "dst": "Solver",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "141d5235"
+    },
+    {
+      "src": "Solver",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "22158adc"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "Human",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "562a34d3"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781009057.1565063,
+          1781009057.2365062
+        ],
+        "agents": [
+          "Analyst",
+          "Human",
+          "Planner",
+          "Reviewer",
+          "Solver"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7283
+}

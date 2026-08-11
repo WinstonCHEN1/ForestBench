@@ -1,0 +1,110 @@
+{
+  "graph_id": "swebench_280_run2",
+  "task_id": "swebench_280",
+  "run_idx": 2,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1618,
+  "final_answer": "**File 1: `lib/matplotlib/text.py`**  \n- In `__init__`, add `antialiased=None` parameter and store `self._antialiased = antialiased`.  \n- In `_reset_visual_defaults`, add `self._antialiased = None`.  \n- Add methods:  \n  ```python\n  def set_antialiased(self, antialiased):\n      if antialiased is not None and antialiased not in [True, False]:\n          raise ValueError(...)\n      self._antialiased = antialiased\n      self.stale = True\n\n  def get_antialiased(self):\n      return self._antialiased\n  ```\n\n**File 2: `lib/matplotlib/backends/backend_agg.py`**  \n- Replace `if rcParams['text.antialiased']:` with `if gc.get_antialiased():` (the graphics context already reflects the per-artist setting).  \n\nNo other files need changes; the backend already propagates antialiasing through the GraphicsContext, so only the lookup point needs updating.",
+  "rank_score": 0.54,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9f234172"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d46cdb04"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b7b1d391"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2fd796de"
+    },
+    {
+      "src": "Worker_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f5a81395"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8b50b723"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780986879.9774556,
+          1780986880.0374556
+        ],
+        "agents": [
+          "Coordinator",
+          "User",
+          "Worker_A",
+          "Worker_B"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.5,
+    "fan_in": 1.5,
+    "fan_out": 1.5,
+    "redundancy": 0.1428571428571429,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8533
+}

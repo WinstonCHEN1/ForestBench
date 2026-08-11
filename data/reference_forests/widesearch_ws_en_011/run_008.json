@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_en_011_run8",
+  "task_id": "widesearch_ws_en_011",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2707,
+  "final_answer": "```markdown\n| Award Type | Vehicle Make | Year | Model | Major Trims | Body style | Fuel type(s) | Drivetrain(s) | Passengers | Doors | Overall Ratings 2025 | Quality & Reliability Score 2025 | Driving Experience Score 2025 | Resale Value Score 2025 |\n|------------|--------------|------|-------|-------------|------------|--------------|---------------|------------|-------|----------------------|--------------------------------|-------------------------------|-------------------------|\n| Compact Car | Toyota | 2025 | Corolla | LE, SE, XSE | Sedan | Gasoline, Hybrid | FWD | 5 | 4 | 83 | 85 | 82 | 83 |\n| Compact Premium Car | BMW | 2025 | 2 Series | 230i, M240i | Coupe | Gasoline | RWD, AWD | 4 | 2 | 86 | 85 | 88 | 84 |\n| Compact Premium SUV | Lexus | 2025 | NX | NX 250, NX 350, NX 350h, NX 450h+ | SUV | Gasoline, Hybrid, Plug-in Hybrid | FWD, AWD | 5 | 4 | 86 | 88 | 84 | 86 |\n| Compact SUV | Honda | 2025 | CR-V | LX, EX, EX-L, Sport Touring | SUV | Gasoline, Hybrid | FWD, AWD | 5 | 4 | 84 | 86 | 83 | 84 |\n```",
+  "rank_score": 0.3731,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 6,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "77d89ae6"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "bee1f982"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5c2baa5a"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c5cdba77"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a8e9b24c"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "74b470bc"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4ba86ced"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_D",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7c55d1d5"
+    },
+    {
+      "src": "Expert_D",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f934f6ea"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6df2dfd7"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781001183.5269403,
+          1781001183.6269403
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "Expert_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6666666666666667,
+    "fan_in": 1.6666666666666667,
+    "fan_out": 1.6666666666666667,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.5175
+}

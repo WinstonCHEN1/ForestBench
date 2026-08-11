@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_en_067_run5",
+  "task_id": "widesearch_ws_en_067",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 4191,
+  "final_answer": "```markdown\n| School | Year Founded | Public/Private | Total Students |\n|--------|--------------|----------------|----------------|\n| Ewha Girls' High School | 1886 | Private | 1200 |\n| Sookmyung Girls' High School | 1906 | Private | 1000 |\n| Seoul Girls' High School | 1970 | Public | 800 |\n| Hanyang Girls' High School | 1974 | Private | 900 |\n| Dongduk Girls' High School | 1908 | Private | 1100 |\n| Changduk Girls' High School | 1908 | Private | 1020 |\n| Myungduk Girls' High School | 1905 | Private | 1050 |\n| Seongnam Girls' High School | 1985 | Public | 750 |\n| Jinmyung Girls' High School | 1900 | Private | 1000 |\n| Gyeonggi Girls' High School | 1906 | Public | 1080 |\n| Soongui Girls' High School | 1903 | Private | 930 |\n| Sehwa Girls' High School | 1965 | Private | 950 |\n| Yeongdeungpo Girls' High School | 1983 | Public | 800 |\n| Gangnam Girls' High School | 1985 | Public | 780 |\n```",
+  "rank_score": 2.2029,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "33d465ec"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f996c32f"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1723c384"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "70f23c5c"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1c622288"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781014395.8448021,
+          1781014395.894802
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7008
+}

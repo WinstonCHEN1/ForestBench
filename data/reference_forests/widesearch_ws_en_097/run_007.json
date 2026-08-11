@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_en_097_run7",
+  "task_id": "widesearch_ws_en_097",
+  "run_idx": 7,
+  "system": "metagpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 5677,
+  "final_answer": "```markdown\n| Movie Title | Director | Leading Actress | Year of Premiere | Distributor | Awards |\n| --- | --- | --- | --- | --- | --- |\n| In the Mood for Love | Wong Kar-wai | Maggie Cheung | 2000 | Jet Tone Films | Hong Kong Film Award for Best Actor |\n| Hero | Zhang Yimou | Zhang Ziyi | 2002 | Beijing New Picture Film Co. | - |\n| Infernal Affairs | Andrew Lau, Alan Mak | Kelly Chen | 2002 | Media Asia Films | Hong Kong Film Award for Best Actor |\n| Infernal Affairs II | Andrew Lau, Alan Mak | Carina Lau | 2003 | Media Asia Films | - |\n| Infernal Affairs III | Andrew Lau, Alan Mak | Kelly Chen | 2003 | Media Asia Films | - |\n| 2046 | Wong Kar-wai | Zhang Ziyi | 2004 | Jet Tone Films | Hong Kong Film Award for Best Actor |\n| The Banquet | Feng Xiaogang | Zhang Ziyi | 2006 | Huayi Brothers | - |\n| Lust, Caution | Ang Lee | Tang Wei | 2007 | Focus Features | - |\n| Red Cliff | John Woo | Zhao Wei | 2008 | China Film Group | - |\n| Red Cliff II | John Woo | Zhao Wei | 2009 | China Film Group | - |\n| The Great Magician | Derek Yee | Zhou Xun | 2012 | Bona Film Group | - |\n| The Silent War | Alan Mak, Felix Chong | Zhou Xun | 2012 | Media Asia Films | - |\n| The Grandmaster | Wong Kar-wai | Zhang Ziyi | 2013 | Sil-Metropole Organisation | Hong Kong Film Award for Best Actor |\n| The Taking of Tiger Mountain | Tsui Hark | - | 2014 | Bona Film Group | - |\n| Three | Johnnie To | Zhao Wei | 2016 | Media Asia Films | - |\n| Shang-Chi and the Legend of the Ten Rings | Destin Daniel Cretton | Awkwafina | 2021 | Marvel Studios | - |\n```",
+  "rank_score": 0.3067,
+  "nodes": [
+    {
+      "agent_id": "Human",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Analyst",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Planner",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Human",
+      "dst": "Analyst",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3acd6452"
+    },
+    {
+      "src": "Analyst",
+      "dst": "Planner",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "68d6567c"
+    },
+    {
+      "src": "Planner",
+      "dst": "Solver",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3fc671a4"
+    },
+    {
+      "src": "Solver",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "81443d2c"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "Human",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c410ce6b"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781022062.7414398,
+          1781022062.8214397
+        ],
+        "agents": [
+          "Analyst",
+          "Human",
+          "Planner",
+          "Reviewer",
+          "Solver"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7401
+}

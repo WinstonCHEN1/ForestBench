@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_072_run1",
+  "task_id": "widesearch_ws_en_072",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 17119,
+  "final_answer": "```markdown\n| Year | President | Vice President | Party | Popular Vote Count | Electoral Vote Count |\n|------|-----------|----------------|-------|--------------------|----------------------|\n| 1788–1789 | George Washington | John Adams | Independent | - | 69 |\n| 1792 | George Washington | John Adams | Independent | - | 132 |\n| 1796 | John Adams | Thomas Jefferson | Federalist | - | 71 |\n| 1800 | Thomas Jefferson | Aaron Burr | Democratic-Republican | - | 73 |\n| 1804 | Thomas Jefferson | George Clinton | Democratic-Republican | - | 162 |\n| 1808 | James Madison | George Clinton | Democratic-Republican | - | 122 |\n| 1812 | James Madison | Elbridge Gerry | Democratic-Republican | - | 128 |\n| 1816 | James Monroe | Daniel D. Tompkins | Democratic-Republican | - | 183 |\n| 1820 | James Monroe | Daniel D. Tompkins | Democratic-Republican | - | 231 |\n| 1824 | John Quincy Adams | John C. Calhoun | Democratic-Republican | - | 84 |\n| 1828 | Andrew Jackson | John C. Calhoun | Democratic | - | 178 |\n| 1832 | Andrew Jackson | Martin Van Buren | Democratic | - | 219 |\n| 1836 | Martin Van Buren | Richard M. Johnson | Democratic | - | 170 |\n| 1840 | William Henry Harrison | John Tyler | Whig | - | 234 |\n| 1844 | James K. Polk | George M. Dallas | Democratic | - | 170 |\n| 1848 | Zachary Taylor | Millard Fillmore | Whig | - | 163 |\n| 1852 | Franklin Pierce | William R. King | Democratic | - | 254 |\n| 1856 | James Buchanan | John C. Breckinridge | Democratic | - | 174 |\n| 1860 | Abraham Lincoln | Hannibal Hamlin | Republican | - | 180 |\n| 1864 | Abraham Lincoln | Andrew Johnson | National Union | - | 212 |\n| 1868 | Ulysses S. Grant | Schuyler Colfax | Republican | - | 214 |\n| 1872 | Ulysses S. Grant | Henry Wilson | Republican | - | 286 |\n| 1876 | Rutherford B. Hayes | William A. Wheeler | Republican | - | 185 |\n| 1880 | James A. Garfield | Chester A. Arthur | Republican | - | 214 |\n| 1884 | Grover Cleveland | Thomas A. Hendricks | Democratic | - | 219 |\n| 1888 | Benjamin Harrison | Levi P. Morton | Republican | - | 233 |\n| 1892 | Grover Cleveland | Adlai E. Stevenson | Democratic | - | 277 |\n| 1896 | William McKinley | Garret Hobart | Republican | - | 271 |\n| 1900 | William McKinley | Theodore Roosevelt | Republican | - | 292 |\n| 1904 | Theodore Roosevelt | Charles W. Fairbanks | Republican | - | 336 |\n| 1908 | William Howard Taft | James S. Sherman | Republican | - | 321 |\n| 1912 | Woodrow Wilson | Thomas R. Marshall | Democratic | - | 435 |\n| 1916 | Woodrow Wilson | Thomas R. Marshall | Democratic | - | 277 |\n| 1920 | Warren G. Harding | Calvin Coolidge | Republican | - | 404 |\n| 1924 | Calvin Coolidge | Charles G. Dawes | Republican | - | 382 |\n| 1928 | Herbert Hoover | Charles Curtis | Republican | - | 444 |\n| 1932 | Franklin D. Roosevelt | John Nance Garner | Democratic | - | 472 |\n| 1936 | Franklin D. Roosevelt | John Nance Garner | Democratic | - | 523 |\n| 1940 | Franklin D. Roosevelt | Henry A. Wallace | Democratic | - | 449 |\n| 1944 | Franklin D. Roosevelt | Harry S. Truman | Democratic | - | 432 |\n| 1948 | Harry S. Truman | Alben W. Barkley | Democratic | - | 303 |\n| 1952 | Dwight D. Eisenhower | Richard Nixon | Republican | - | 442 |\n| 1956 | Dwight D. Eisenhower | Richard Nixon | Republican | - | 457 |\n| 1960 | John F. Kennedy | Lyndon B. Johnson | Democratic | 34,220,984 | 303 |\n| 1964 | Lyndon B. Johnson | Hubert Humphrey | Democratic | 43,127,041 | 486 |\n| 1968 | Richard Nixon | Spiro Agnew | Republican | 31,783,783 | 301 |\n| 1972 | Richard Nixon | Spiro Agnew | Republican | 47,168,710 | 520 |\n| 1976 | Jimmy Carter | Walter Mondale | Democratic | 40,831,881 | 297 |\n| 1980 | Ronald Reagan | George H. W. Bush | Republican | 43,903,230 | 489 |\n| 1984 | Ronald Reagan | George H. W. Bush | Republican | 54,455,472 | 525 |\n| 1988 | George H. W. Bush | Dan Quayle | Republican | 48,886,597 | 426 |\n| 1992 | Bill Clinton | Al Gore | Democratic | 44,909,806 | 370 |\n| 1996 | Bill Clinton | Al Gore | Democratic | 47,401,185 | 379 |\n| 2000 | George W. Bush | Dick Cheney | Republican | 50,456,002 | 271 |\n| 2004 | George W. Bush | Dick Cheney | Republican | 62,040,610 | 286 |\n| 2008 | Barack Obama | Joe Biden | Democratic | 69,498,516 | 365 |\n| 2012 | Barack Obama | Joe Biden | Democratic | 65,915,795 | 332 |\n| 2016 | Donald Trump | Mike Pence | Republican | 62,984,828 | 304 |\n| 2020 | Joe Biden | Kamala Harris | Democratic | 81,268,867 | 306 |\n| 2024 | Donald Trump | JD Vance | Republican | 77,303,573 | 312 |\n```",
+  "rank_score": 0.144,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "903c2226"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d8f33721"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f1096c59"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "994c63f3"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781016896.977707,
+          1781016897.0577068
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6261
+}

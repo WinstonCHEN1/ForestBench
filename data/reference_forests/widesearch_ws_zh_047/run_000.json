@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_zh_047_run0",
+  "task_id": "widesearch_ws_zh_047",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1339,
+  "final_answer": "维多利亚 | 455 | 215 | 11 | 101.2 |\n| 塞拉利昂 | 弗里敦 | 72180 | 115 | 880 | 41.7 |\n| 索马里 | 摩加迪沙 | 627340 | 29 | 1810 | 56.3 |\n| 南非 | 比勒陀利亚 | 1213090 | 50 | 6070 | 59.8 |\n| 南苏丹 | 朱巴 | 610952 | 18 | 1120 | 41.2 |\n| 苏丹 | 喀土穆 | 1731671 | 27 | 4860 | 28.9 |\n| 坦桑尼亚 | 多多马 | 885800 | 73 | 6770 | 38.8 |\n| 多哥 | 洛美 | 54390 | 156 | 910 | 72.5 |\n| 突尼斯 | 突尼斯市 | 155360 | 77 | 1250 | 91.3 |\n| 乌干达 | 坎帕拉 | 199810 | 243 | 4930 | 37.5 |\n| 赞比亚 | 卢萨卡 | 743398 | 26 | 2060 | 63.9 |\n| 津巴布韦 | 哈拉雷 | 386850 | 44 | 1660 | 53.7 |\n```",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781037910.0454137,
+          1781037910.0754137
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_zh_065_run2",
+  "task_id": "widesearch_ws_zh_065",
+  "run_idx": 2,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2802,
+  "final_answer": "```markdown\n| 车型名称 | 排量[L] | 供油方式 | 发动机最大功率[kW] | 发动机最大扭矩[N·m] | 发动机最大马力[Ps] | 发动机进气方式 | 发动机气缸数 | 电池类型 | 电芯品牌 | 电动机总功率[kW] | 电动机总马力[Ps] | 电动机总扭矩[N·m] | 电池容量 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 秦PLUS DM-i 智驾版 55km 领先型 | 1.5 | 多点电喷 | 81 | 135 | 110 | 自然吸气 | 4 | 磷酸铁锂电池 | 比亚迪 | 132 | 180 | 316 | 8.32 |\n| 宋Pro DM-i 智驾版 71km 领先型 | 1.5 | - | - | - | 110 | 自然吸气 | - | 磷酸铁锂电池 | 比亚迪 | - | - | - | - |\n| 元UP 智驾版 301km 领先型 | - | - | - | - | - | - | - | 磷酸铁锂电池 | 比亚迪 | 70 | - | - | - |\n| 汉 DM-i 智驾版 120km 尊贵型 | 1.5 | - | - | - | 156 | 涡轮增压 | - | 磷酸铁锂电池 | 比亚迪 | - | - | - | - |\n| 唐 DM-i 智驾版 112km 尊贵型 | 1.5 | - | - | - | 156 | 涡轮增压 | - | 磷酸铁锂电池 | 比亚迪 | - | - | - | - |\n```",
+  "rank_score": 2.3557,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 5,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "55dec4db"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5b893027"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3cab59e3"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7249167e"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a866b3d8"
+    },
+    {
+      "src": "Worker_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "57e27e6d"
+    },
+    {
+      "src": "Worker_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d4035de0"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a8dd4031"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781043245.4308786,
+          1781043245.5108786
+        ],
+        "agents": [
+          "Coordinator",
+          "User",
+          "Worker_A",
+          "Worker_B",
+          "Worker_C"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6,
+    "fan_in": 1.6,
+    "fan_out": 1.6,
+    "redundancy": 0.006192010000093506,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8724
+}

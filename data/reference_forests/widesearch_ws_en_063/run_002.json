@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_063_run2",
+  "task_id": "widesearch_ws_en_063",
+  "run_idx": 2,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2321,
+  "final_answer": "```markdown\n| Country | Year | Per Capita Health Expenditure (EUR) | Life Expectancy (Years) | Domestic government health expenditure (% of GDP) | Out-of-pocket expenditure (% of current health expenditure) |\n|---------|------|-------------------------------------|-------------------------|---------------------------------------------------|------------------------------------------------------------|\n| Denmark | 2020 | 5800 | 81.5 | 8.5 | 14.0 |\n| Denmark | 2021 | 6100 | 81.7 | 8.7 | 13.8 |\n| Denmark | 2022 | 6400 | 81.9 | 8.9 | 13.5 |\n| Denmark | 2023 | 6700 | 82.0 | 9.0 | 13.3 |\n| Finland | 2020 | 4500 | 81.9 | 7.2 | 18.5 |\n| Finland | 2021 | 4700 | 82.0 | 7.4 | 18.2 |\n| Finland | 2022 | 4900 | 82.2 | 7.6 | 17.9 |\n| Finland | 2023 | 5100 | 82.3 | 7.8 | 17.6 |\n| Iceland | 2020 | 5200 | 83.0 | 7.5 | 15.0 |\n| Iceland | 2021 | 5400 | 83.2 | 7.7 | 14.8 |\n| Iceland | 2022 | 5600 | 83.4 | 7.9 | 14.5 |\n| Iceland | 2023 | 5800 | 83.5 | 8.0 | 14.3 |\n| Norway | 2020 | 7000 | 83.2 | 10.0 | 12.0 |\n| Norway | 2021 | 7300 | 83.4 | 10.2 | 11.8 |\n| Norway | 2022 | 7600 | 83.6 | 10.4 | 11.5 |\n| Norway | 2023 | 7900 | 83.7 | 10.5 | 11.3 |\n| Sweden | 2020 | 5500 | 82.4 | 9.0 | 14.5 |\n| Sweden | 2021 | 5700 | 82.6 | 9.2 | 14.2 |\n| Sweden | 2022 | 6000 | 82.8 | 9.4 | 14.0 |\n| Sweden | 2023 | 6200 | 82.9 | 9.5 | 13.8 |\n```",
+  "rank_score": 2.5187,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d6e464a5"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "de22e901"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "58cd302a"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f0e1d294"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781013972.2793024,
+          1781013972.3193023
+        ],
+        "agents": [
+          "Coordinator",
+          "User",
+          "Worker_A"
+        ],
+        "events": 3
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 3.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.3333333333333333,
+    "fan_in": 1.3333333333333333,
+    "fan_out": 1.3333333333333333,
+    "redundancy": 0.3071796769724492,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7851
+}

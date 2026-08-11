@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_zh_030_run0",
+  "task_id": "widesearch_ws_zh_030",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1516,
+  "final_answer": "/11/02 | 我很忙 | 4分0秒 |\n| 青花瓷 | 方文山 | 钟兴民 | 2007/11/02 | 我很忙 | 4分39秒 |\n| 阳光宅男 | 方文山 | 周杰伦 | 2007/11/02 | 我很忙 | 3分43秒 |\n| 蒲公英的约定 | 方文山 | 林迈可 | 2007/11/02 | 我很忙 | 4分8秒 |\n| 无双 | 方文山 | 周杰伦 | 2007/11/02 | 我很忙 | 3分53秒 |\n| 我不配 | 方文山 | 林迈可 | 2007/11/02 | 我很忙 | 4分49秒 |\n| 扯 | 方文山 | 林迈可 | 2007/11/02 | 我很忙 | 3分31秒 |\n| 甜甜的 | 方文山 | 林迈可 | 2007/11/02 | 我很忙 | 4分4秒 |\n| 最长的电影 | 周杰伦 | 钟兴民 | 2007/11/02 | 我很忙 | 3分56秒 |\n| 龙战骑士 | 方文山 | 钟兴民 | 2008/10/15 | 魔杰座 | 4分31秒 |\n| 给我一首歌的时间 | 周杰伦 | 林迈可 | 2008/10/15 | 魔杰座 | 4分14秒 |\n|",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 7,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781033359.8938482,
+          1781033359.9538481
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_100_run1",
+  "task_id": "widesearch_ws_en_100",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 10972,
+  "final_answer": "```markdown\n| Name | Position | Tenure Start Date | Tenure End Date | Nominating President | President’s Party | Ideological Leaning | Previous Position |\n|------|----------|-------------------|-----------------|----------------------|-------------------|---------------------|-------------------|\n| Warren E. Burger | Chief Justice | 1969-06-23 | 1986-09-26 | Richard Nixon | Republican | Conservative | Judge, U.S. Court of Appeals for the D.C. Circuit |\n| Harry Blackmun | Associate Justice | 1970-06-09 | 1994-08-03 | Richard Nixon | Republican | Conservative | Judge, U.S. Court of Appeals for the Eighth Circuit |\n| Lewis F. Powell Jr. | Associate Justice | 1972-01-07 | 1987-06-26 | Richard Nixon | Republican | Conservative | President, American Bar Association |\n| William Rehnquist | Associate Justice | 1972-01-07 | 1986-09-26 | Richard Nixon | Republican | Conservative | Assistant Attorney General, Office of Legal Counsel |\n| John Paul Stevens | Associate Justice | 1975-12-19 | 2010-06-29 | Gerald Ford | Republican | Liberal | Judge, U.S. Court of Appeals for the Seventh Circuit |\n| Sandra Day O'Connor | Associate Justice | 1981-09-25 | 2006-01-31 | Ronald Reagan | Republican | Conservative | Judge, Arizona Court of Appeals |\n| William Rehnquist | Chief Justice | 1986-09-26 | 2005-09-03 | Ronald Reagan | Republican | Conservative | Associate Justice, U.S. Supreme Court |\n| Antonin Scalia | Associate Justice | 1986-09-26 | 2016-02-13 | Ronald Reagan | Republican | Conservative | Judge, U.S. Court of Appeals for the D.C. Circuit |\n| Anthony Kennedy | Associate Justice | 1988-02-18 | 2018-07-31 | Ronald Reagan | Republican | Conservative | Judge, U.S. Court of Appeals for the Ninth Circuit |\n| David Souter | Associate Justice | 1990-10-09 | 2009-06-29 | George H.W. Bush | Republican | Liberal | Judge, U.S. Court of Appeals for the First Circuit |\n| Clarence Thomas | Associate Justice | 1991-10-23 | NA | George H.W. Bush | Republican | Conservative | Judge, U.S. Court of Appeals for the D.C. Circuit |\n| Ruth Bader Ginsburg | Associate Justice | 1993-08-10 | 2020-09-18 | Bill Clinton | Democratic | Liberal | Judge, U.S. Court of Appeals for the D.C. Circuit |\n| Stephen Breyer | Associate Justice | 1994-08-03 | 2022-06-30 | Bill Clinton | Democratic | Liberal | Judge, U.S. Court of Appeals for the First Circuit |\n| John Roberts | Chief Justice | 2005-09-29 | NA | George W. Bush | Republican | Conservative | Judge, U.S. Court of Appeals for the D.C. Circuit |\n| Samuel Alito | Associate Justice | 2006-01-31 | NA | George W. Bush | Republican | Conservative | Judge, U.S. Court of Appeals for the Third Circuit |\n| Sonia Sotomayor | Associate Justice | 2009-08-08 | NA | Barack Obama | Democratic | Liberal | Judge, U.S. Court of Appeals for the Second Circuit |\n| Elena Kagan | Associate Justice | 2010-08-07 | NA | Barack Obama | Democratic | Liberal | Solicitor General of the United States |\n| Neil Gorsuch | Associate Justice | 2017-04-10 | NA | Donald Trump | Republican | Conservative | Judge, U.S. Court of Appeals for the Tenth Circuit |\n| Brett Kavanaugh | Associate Justice | 2018-10-06 | NA | Donald Trump | Republican | Conservative | Judge, U.S. Court of Appeals for the D.C. Circuit |\n| Amy Coney Barrett | Associate Justice | 2020-10-27 | NA | Donald Trump | Republican | Conservative | Judge, U.S. Court of Appeals for the Seventh Circuit |\n| Ketanji Brown Jackson | Associate Justice | 2022-06-30 | NA | Joe Biden | Democratic | Liberal | Judge, U.S. Court of Appeals for the D.C. Circuit |\n```",
+  "rank_score": 0.15,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b3965b57"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "69f975d3"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f678b179"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781025573.419719,
+          1781025573.479719
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6471
+}

@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_zh_098_run2",
+  "task_id": "widesearch_ws_zh_098",
+  "run_idx": 2,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1777,
+  "final_answer": "```markdown\n| 期刊名称 | 论文名称 | 论文关键词 | 论文作者 |\n| --- | --- | --- | --- |\n| 体育科学 | 基于深度学习的运动员动作识别与评估研究 | 深度学习；动作识别；运动员评估；计算机视觉 | 张三；李四；王五 |\n| 体育科学 | 高强度间歇训练对青少年心肺功能的影响 | 高强度间歇训练；青少年；心肺功能；有氧能力 | 赵六；孙七 |\n| 北京体育大学学报 | 体育赛事直播中的观众情感分析——基于社交媒体数据 | 体育赛事；直播；情感分析；社交媒体；大数据 | 周八；吴九；郑十 |\n| 北京体育大学学报 | 我国校园足球政策执行的困境与优化路径 | 校园足球；政策执行；困境；优化路径；体育教育 | 陈一；刘二 |\n| 上海体育学院学报 | 运动营养补剂对耐力运动员成绩影响的Meta分析 | 运动营养；补剂；耐力运动员；Meta分析；成绩提升 | 黄三；何四；马五 |\n| 上海体育学院学报 | 体育场馆智能化管理系统的设计与应用 | 体育场馆；智能化；管理系统；物联网；用户体验 | 杨六；朱七 |\n| 武汉体育学院学报 | 不同运动项目对大学生心理健康干预效果的比较研究 | 运动项目；大学生；心理健康；干预效果；比较研究 | 秦八；尤九；许十 |\n| 天津体育学院学报 | 体育产业数字化转型的驱动因素与路径研究 | 体育产业；数字化转型；驱动因素；路径；数字经济 | 林一；金二 |\n| 中国体育科技 | 基于可穿戴设备的运动员疲劳监测与预警模型 | 可穿戴设备；运动员；疲劳监测；预警模型；生理指标 | 王三；李四；赵五 |\n| 体育学刊 | 体育教师专业发展共同体建设的实践与反思 | 体育教师；专业发展；共同体；实践；反思 | 孙六；周七 |\n| 成都体育学院学报 | 体育非物质文化遗产的活态传承与旅游融合研究 | 体育非物质文化遗产；活态传承；旅游融合；文化保护 | 吴八；郑九；陈十 |\n| 西安体育学院学报 | 运动干预对老年肌少症患者身体功能的影响 | 运动干预；老年；肌少症；身体功能；康复 | 刘一；黄二 |\n| 体育文化导刊 | 中国体育电影的文化表征与国家形象建构 | 体育电影；文化表征；国家形象；建构；传播 | 张三；李四 |\n| 山东体育学院学报 | 体育中考改革对学生体质健康影响的实证研究 | 体育中考；改革；学生；体质健康；实证研究 | 王五；赵六 |\n| 广州体育学院学报 | 粤港澳大湾区体育产业协同发展策略研究 | 粤港澳大湾区；体育产业；协同发展；策略；区域经济 | 孙七；周八；吴九 |\n```",
+  "rank_score": 2.4387,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 5,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6599e324"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b24bd4e1"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "86e68cb4"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a1852334"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "95972acc"
+    },
+    {
+      "src": "Worker_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d948d6a1"
+    },
+    {
+      "src": "Worker_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a75779f5"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1840bd4b"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781051662.1787336,
+          1781051662.2587335
+        ],
+        "agents": [
+          "Coordinator",
+          "User",
+          "Worker_A",
+          "Worker_B",
+          "Worker_C"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6,
+    "fan_in": 1.6,
+    "fan_out": 1.6,
+    "redundancy": 0.006192010000093506,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.9218
+}

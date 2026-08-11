@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_en_093_run9",
+  "task_id": "widesearch_ws_en_093",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 4872,
+  "final_answer": "```markdown\n| Company Name | Publication Date | Paper Title | Authors |\n|--------------|------------------|-------------|---------|\n| DeepSeek | 2024-01-11 | DeepSeek LLM: Scaling Open-Source Language Models with Longtermism | DeepSeek-AI |\n| DeepSeek | 2024-02-05 | DeepSeekMath: Pushing the Limits of Mathematical Reasoning | DeepSeek-AI |\n| DeepSeek | 2024-03-11 | DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model | DeepSeek-AI |\n| DeepSeek | 2024-05-07 | DeepSeek-Prover: Advancing Theorem Proving through Retrieval-Augmented Generation | DeepSeek-AI |\n| DeepSeek | 2024-07-19 | DeepSeek-Coder-V2: Breaking the Barrier of Closed-Source Models in Code Intelligence | DeepSeek-AI |\n| DeepSeek | 2024-09-05 | DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning | DeepSeek-AI |\n| DeepSeek | 2024-12-26 | DeepSeek-V3: A 671B Parameter Mixture-of-Experts Language Model | DeepSeek-AI |\n| DeepSeek | 2025-01-20 | DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning (Updated) | DeepSeek-AI |\n| DeepSeek | 2025-03-24 | DeepSeek-V3: A 671B Parameter Mixture-of-Experts Language Model (Updated) | DeepSeek-AI |\n| DeepSeek | 2025-05-15 | DeepSeek-R2: Advancing Reasoning and Alignment in Large Language Models | DeepSeek-AI |\n| Doubao Seed Team (ByteDance) | 2024-04-16 | Seed-LLM: Large Language Model for Seed Generation | Doubao Seed Team |\n| Doubao Seed Team (ByteDance) | 2024-06-20 | Doubao: A Large Language Model for Conversational AI | Doubao Seed Team |\n| Doubao Seed Team (ByteDance) | 2024-08-12 | Seed-TTS: A Family of High-Quality Text-to-Speech Models | Doubao Seed Team |\n| Doubao Seed Team (ByteDance) | 2024-10-30 | Seed-ASR: A Large Language Model for Automatic Speech Recognition | Doubao Seed Team |\n| Doubao Seed Team (ByteDance) | 2025-01-15 | Seed-LLaVA: A Large Language Model for Visual Understanding | Doubao Seed Team |\n| Doubao Seed Team (ByteDance) | 2025-03-05 | Doubao-2: Scaling Conversational AI with Mixture-of-Experts | Doubao Seed Team |\n| Doubao Seed Team (ByteDance) | 2025-05-10 | Seed-Music: A Large Language Model for Music Generation | Doubao Seed Team |\n```",
+  "rank_score": 0.1199,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "ScEnsemble",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b2dfc888"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3bfe08bc"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3bfe08bc"
+    },
+    {
+      "src": "Programmer_0",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "10aacbcb"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "ScEnsemble",
+      "edge_type": "message",
+      "weight": 2.0,
+      "content_hash": "6a8460b0"
+    },
+    {
+      "src": "Programmer_1",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7ac2fe50"
+    },
+    {
+      "src": "ScEnsemble",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a1dc5a70"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781035178.5801764,
+          1781035178.6501763
+        ],
+        "agents": [
+          "Custom",
+          "Programmer_0",
+          "Programmer_1",
+          "Reviewer",
+          "ScEnsemble",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.1666666666666667,
+    "fan_in": 1.1666666666666667,
+    "fan_out": 1.1666666666666667,
+    "redundancy": 0.6127016653792583,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7729
+}

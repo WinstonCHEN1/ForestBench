@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_085_run5",
+  "task_id": "widesearch_ws_en_085",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 5064,
+  "final_answer": "```markdown\n| Title | Director | Genre | Country/Region of Production | Runtime |\n|-------|----------|-------|------------------------------|---------|\n| Joker | Todd Phillips | Crime, Drama, Thriller | USA, Canada | 122 min |\n| The Laundromat | Steven Soderbergh | Comedy, Crime, Drama | USA | 96 min |\n| Marriage Story | Noah Baumbach | Comedy, Drama, Romance | USA, UK | 136 min |\n| The Perfect Candidate | Haifaa al-Mansour | Drama | Saudi Arabia, Germany | 105 min |\n| Ad Astra | James Gray | Adventure, Drama, Sci-Fi | USA, Brazil, China | 124 min |\n| Martin Eden | Pietro Marcello | Drama, Romance | Italy, France, Germany | 129 min |\n| The Painted Bird | Václav Marhoul | Drama, War | Czech Republic, Ukraine, Slovakia | 169 min |\n| About Endlessness | Roy Andersson | Comedy, Drama | Sweden, Germany, Norway, France | 78 min |\n| Babyteeth | Shannon Murphy | Comedy, Drama, Romance | Australia | 118 min |\n| Ema | Pablo Larraín | Drama, Music | Chile | 107 min |\n| Gloria Mundi | Robert Guédiguian | Drama | France, Italy | 106 min |\n| Guest of Honour | Atom Egoyan | Drama | Canada | 105 min |\n| I Lost My Body | Jérémy Clapin | Animation, Drama, Fantasy | France | 81 min |\n| The Mafia Only Kills in Summer | Pierfrancesco Diliberto | Comedy, Crime, Drama | Italy | 100 min |\n| No. 7 Cherry Lane | Yonfan | Animation, Drama, Romance | Hong Kong, China | 125 min |\n| The Truth | Hirokazu Kore-eda | Drama | France, Japan | 106 min |\n| Waiting for the Barbarians | Ciro Guerra | Drama, Thriller | Italy, USA | 112 min |\n| Wasp Network | Olivier Assayas | Crime, Drama, Thriller | France, Spain, Brazil, Belgium | 127 min |\n| The Burnt Orange Heresy | Giuseppe Capotondi | Crime, Drama, Thriller | Italy, UK, USA | 99 min |\n| The King | David Michôd | Drama, History, War | Australia, USA | 140 min |\n```",
+  "rank_score": 0.3299,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b753f94d"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "dba1f5ac"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d3ee001e"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8aa309d3"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781019364.3615813,
+          1781019364.4015813
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6132
+}

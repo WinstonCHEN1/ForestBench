@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_en_003_run5",
+  "task_id": "widesearch_ws_en_003",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 8247,
+  "final_answer": "```markdown\n| Date | Event Name | Level | Discipline | Result | Top 3 Players |\n|------|------------|-------|------------|--------|---------------|\n| 2020-01 | Winter Youth Olympic Games | Youth Olympic | Women's big air | Gold | Eileen Gu, Kirsty Muir, Jennie-Lee Burmansson |\n| 2020-01 | Winter Youth Olympic Games | Youth Olympic | Women's halfpipe | Gold | Eileen Gu, Li Fanghui, Hanna Faulhaber |\n| 2020-02 | FIS Freestyle Ski World Cup - Calgary | World Cup | Women's halfpipe | Gold | Eileen Gu, Rachael Karker, Cassie Sharpe |\n| 2020-02 | FIS Freestyle Ski World Cup - Calgary | World Cup | Women's slopestyle | Gold | Eileen Gu, Megan Oldham, Marin Hamill |\n| 2021-01 | X Games Aspen | Invitational | Women's superpipe | Gold | Eileen Gu, Cassie Sharpe, Brita Sigourney |\n| 2021-01 | X Games Aspen | Invitational | Women's slopestyle | Gold | Eileen Gu, Megan Oldham, Isabel Atkin |\n| 2021-03 | FIS Freestyle Ski World Championships | World Championship | Women's halfpipe | Gold | Eileen Gu, Rachael Karker, Zoe Atkin |\n| 2021-03 | FIS Freestyle Ski World Championships | World Championship | Women's slopestyle | Gold | Eileen Gu, Mathilde Gremaud, Megan Oldham |\n| 2021-12 | FIS Freestyle Ski World Cup - Steamboat | World Cup | Women's halfpipe | Gold | Eileen Gu, Rachael Karker, Hanna Faulhaber |\n| 2022-01 | X Games Aspen | Invitational | Women's superpipe | Gold | Eileen Gu, Cassie Sharpe, Rachael Karker |\n| 2022-01 | X Games Aspen | Invitational | Women's big air | Gold | Eileen Gu, Megan Oldham, Tess Ledeux |\n| 2022-02 | Winter Olympic Games | Olympic | Women's big air | Gold | Eileen Gu, Tess Ledeux, Mathilde Gremaud |\n| 2022-02 | Winter Olympic Games | Olympic | Women's halfpipe | Gold | Eileen Gu, Cassie Sharpe, Rachael Karker |\n| 2022-02 | Winter Olympic Games | Olympic | Women's slopestyle | Silver | Mathilde Gremaud, Eileen Gu, Kelly Sildaru |\n| 2022-12 | FIS Freestyle Ski World Cup - Copper Mountain | World Cup | Women's halfpipe | Gold | Eileen Gu, Rachael Karker, Hanna Faulhaber |\n| 2023-01 | X Games Aspen | Invitational | Women's superpipe | Gold | Eileen Gu, Cassie Sharpe, Rachael Karker |\n| 2023-01 | X Games Aspen | Invitational | Women's slopestyle | Gold | Eileen Gu, Megan Oldham, Johanne Killi |\n| 2023-12 | FIS Freestyle Ski World Cup - Copper Mountain | World Cup | Women's halfpipe | Gold | Eileen Gu, Rachael Karker, Zoe Atkin |\n| 2024-01 | X Games Aspen | Invitational | Women's superpipe | Gold | Eileen Gu, Cassie Sharpe, Rachael Karker |\n| 2024-01 | X Games Aspen | Invitational | Women's slopestyle | Gold | Eileen Gu, Megan Oldham, Mathilde Gremaud |\n| 2024-12 | FIS Freestyle Ski World Cup - Copper Mountain | World Cup | Women's halfpipe | Gold | Eileen Gu, Rachael Karker, Hanna Faulhaber |\n| 2025-01 | X Games Aspen | Invitational | Women's superpipe | Gold | Eileen Gu, Cassie Sharpe, Rachael Karker |\n| 2025-01 | X Games Aspen | Invitational | Women's slopestyle | Gold | Eileen Gu, Megan Oldham, Mathilde Gremaud |\n```",
+  "rank_score": 0.2501,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e974015f"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "836388a5"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4a07b939"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f4cf2c63"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "966e0aef"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780998776.535434,
+          1780998776.585434
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6957
+}

@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_059_run1",
+  "task_id": "widesearch_ws_en_059",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 5991,
+  "final_answer": "```markdown\n| Award Year | Laureate | Talk Title | Event City |\n|------------|----------|------------|------------|\n| 2005 | Bono | The good news on poverty (Yes, there's good news) | Monterey |\n| 2006 | Larry Brilliant | My wish: To help stop the next pandemic | Monterey |\n| 2007 | Bill Clinton | My wish: Rebuilding Rwanda | Monterey |\n| 2008 | Neil Turok | My wish: The next Einstein | Monterey |\n| 2009 | Sylvia Earle | My wish: Protect our oceans | Long Beach |\n| 2010 | Jamie Oliver | Teach every child about food | Long Beach |\n| 2011 | JR | My wish: Use art to turn the world inside out | Long Beach |\n| 2012 | City2City | The city that is connecting the world | Long Beach |\n| 2013 | Sugata Mitra | Build a School in the Cloud | Long Beach |\n| 2014 | Charmian Gooch | My wish: To launch a new era of openness in the global fight against corruption | Vancouver |\n| 2015 | Dave Isay | Everyone around you has a story the world needs to hear | Vancouver |\n```",
+  "rank_score": 0.1889,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "613fc02a"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "bbd6caa9"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b7962a01"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781012379.490317,
+          1781012379.550317
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6825
+}

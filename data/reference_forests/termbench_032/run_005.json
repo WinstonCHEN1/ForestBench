@@ -1,0 +1,117 @@
+{
+  "graph_id": "termbench_032_run5",
+  "task_id": "termbench_032",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3881,
+  "final_answer": "1. apt-get update && apt-get install -y git nginx openssh-server openssl\n2. mkdir -p /git/project && cd /git/project && git init --bare\n3. mkdir -p /var/www/main /var/www/dev\n4. mkdir -p /etc/nginx/ssl && openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/nginx/ssl/nginx.key -out /etc/nginx/ssl/nginx.crt -subj '/CN=localhost'\n5. cat > /etc/nginx/sites-available/git-multibranch << 'EOF'\nserver {\n    listen 8443 ssl;\n    server_name localhost;\n    ssl_certificate /etc/nginx/ssl/nginx.crt;\n    ssl_certificate_key /etc/nginx/ssl/nginx.key;\n    location / {\n        root /var/www/main;\n        index index.html;\n    }\n    location /dev {\n        alias /var/www/dev;\n        index index.html;\n    }\n}\nEOF\nln -sf /etc/nginx/sites-available/git-multibranch /etc/nginx/sites-enabled/\n6. cat > /git/project/hooks/post-receive << 'HOOK'\n#!/bin/bash\nwhile read oldrev newrev refname\ndo\n    branch=$(git rev-parse --symbolic --abbrev-ref $refname)\n    if [ \"$branch\" = \"main\" ]; then\n        GIT_WORK_TREE=/var/www/main git checkout -f $branch\n    elif [ \"$branch\" = \"dev\" ]; then\n        GIT_WORK_TREE=/var/www/dev git checkout -f $branch\n    fi\ndone\nHOOK\nchmod +x /git/project/hooks/post-receive\n7. mkdir /tmp/git-init && cd /tmp/git-init && git init && git config user.email \"test@test.com\" && git config user.name \"Test\"\necho '<h1>Main Branch</h1>' > index.html\ngit add index.html && git commit -m \"Initial main\"\ngit branch dev\ngit checkout dev\necho '<h1>Dev Branch</h1>' > index.html\ngit add index.html && git commit -m \"Initial dev\"\ngit remote add origin git@localhost:/git/project\ngit push origin main dev\n8. sed -i 's/PasswordAuthentication no/PasswordAuthentication yes/' /etc/ssh/sshd_config\necho 'root:password' | chpasswd\nservice ssh restart\n9. nginx -t && service nginx restart",
+  "rank_score": 2.1601,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3eeb0e99"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8e323313"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ba07ffca"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a58eacf0"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1dfcb292"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780995570.0031447,
+          1780995570.0531447
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7825
+}

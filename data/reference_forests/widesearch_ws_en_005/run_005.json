@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_en_005_run5",
+  "task_id": "widesearch_ws_en_005",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 7526,
+  "final_answer": "```markdown\n| Country   | University                     | Alliance       | Minimum GPA Requirement       |\n|-----------|--------------------------------|----------------|-------------------------------|\n| US        | Harvard University             | Ivy League     | no minimum GPA specified      |\n| US        | Yale University                | Ivy League     | no minimum GPA specified      |\n| US        | Princeton University           | Ivy League     | no minimum GPA specified      |\n| US        | Columbia University            | Ivy League     | no minimum GPA specified      |\n| US        | Brown University               | Ivy League     | no minimum GPA specified      |\n| US        | University of Pennsylvania     | Ivy League     | no minimum GPA specified      |\n| US        | Dartmouth College              | Ivy League     | no minimum GPA specified      |\n| US        | Cornell University             | Ivy League     | no minimum GPA specified      |\n| Australia | University of Melbourne        | Group of Eight | no minimum GPA specified      |\n| Australia | Australian National University | Group of Eight | no minimum GPA specified      |\n| Australia | University of Sydney           | Group of Eight | no minimum GPA specified      |\n| Australia | University of Queensland       | Group of Eight | no minimum GPA specified      |\n| Australia | University of Western Australia| Group of Eight | no minimum GPA specified      |\n| Australia | University of Adelaide         | Group of Eight | no minimum GPA specified      |\n| Australia | Monash University              | Group of Eight | no minimum GPA specified      |\n| Australia | UNSW Sydney                    | Group of Eight | no minimum GPA specified      |\n```",
+  "rank_score": 0.0801,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5d129d2b"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "aec64024"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "81381f2a"
+    },
+    {
+      "src": "Peer_D",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9a53f84f"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b4466c21"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780998968.7137287,
+          1780998968.7637286
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "Peer_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6473
+}

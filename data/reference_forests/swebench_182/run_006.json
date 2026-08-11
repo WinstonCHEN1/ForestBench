@@ -1,0 +1,117 @@
+{
+  "graph_id": "swebench_182_run6",
+  "task_id": "swebench_182",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2630,
+  "final_answer": "The minimal fix is to move `self.recorder.ensure_schema()` in `django/db/migrations/executor.py` to after the migration plan is computed, and only call it when the plan is non-empty. This prevents creating the `django_migrations` table on databases where no migrations are to be applied, respecting `db_router.allow_migrate()` rules. The diff is:\n\n```diff\n--- a/django/db/migrations/executor.py\n+++ b/django/db/migrations/executor.py\n@@ -95,10 +95,6 @@ def migrate(self, targets, plan=None, state=None, fake=False, fake_initial=False\n         # The plan consists of operations that will be (un)applied and in a\n         # second step run all the database operations.\n         \"\"\"\n-        # The django_migrations table must be present to record applied\n-        # migrations.\n-        self.recorder.ensure_schema()\n-\n         if plan is None:\n             plan = self.migration_plan(targets)\n \n@@ -106,6 +102,11 @@ def migrate(self, targets, plan=None, state=None, fake=False, fake_initial=False\n         # applied.\n         migration_state = state.clone()\n \n+        # Only ensure the schema if there are migrations to apply.\n+        # This respects db_router allow_migrate rules by not creating the\n+        # django_migrations table on databases where no migrations are allowed.\n+        if plan:\n+            self.recorder.ensure_schema()\n+\n         # Phase 1: record migrations that will be unapplied/applied\n```",
+  "rank_score": 2.3074,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8fc5810d"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6f5fe2dd"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "21d507bc"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "66662763"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cc96c769"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780983793.3600597,
+          1780983793.4100597
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6737
+}

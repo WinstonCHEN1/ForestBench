@@ -1,0 +1,45 @@
+{
+  "graph_id": "termbench_081_run0",
+  "task_id": "termbench_081",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2519,
+  "final_answer": "en run pMARS to test it.\",\n  \"plan\": \"First, I'll examine the opponent warriors to understand their code. Then I'll write my warrior. The warrior will have: 1) SPL 0 gate for protection against vampires, 2) An imp ring (MOV 0, 1 at multiple positions) for survival against bombing, 3) A clear loop that scans and bombs memory. After writing, I'll run pMARS to test the win rate.\",\n  \"commands\": [\n    {\n      \"keystrokes\": \"ls warriors/\\n\",\n      \"duration\": 0.1\n    }\n  ],\n  \"task_complete\": false\n}",
+  "rank_score": 0.2245,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 11,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780997855.0740674,
+          1780997855.1740673
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

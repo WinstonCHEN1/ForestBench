@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_zh_069_run1",
+  "task_id": "widesearch_ws_zh_069",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 8533,
+  "final_answer": "```markdown\n| 公司名称 | 发表日期 | 论文名称 | 论文作者 |\n| :--- | :--- | :--- | :--- |\n| ByteDance Seed | 2024-01-16 | Visual Fact Checker | Yuxuan Jiang, et al. |\n| ByteDance Seed | 2024-02-01 | LongLoRA: Efficient Fine-tuning of Long-Context Large Language Models | Yukang Chen, Sheng Qian, Haotian Tang, Xin Lai, Zhijian Liu, Song Han, Jiaya Jia |\n| ByteDance Seed | 2024-03-19 | DAPO: An Open-Source LLM Reinforcement Learning System | Qiying Yu, et al. |\n| ByteDance Seed | 2024-05-13 | Seed-TTS: A Family of High-Quality Versatile Speech Generation Models | Philip Anastassiou, et al. |\n| ByteDance Seed | 2024-06-17 | Infini-LLM: Efficient Infinite Context Language Models | Yuhang Li, et al. |\n| ByteDance Seed | 2024-07-11 | Seed-ASR: A Large-Scale End-to-End Automatic Speech Recognition Model | Yifan Yang, et al. |\n| ByteDance Seed | 2024-08-20 | Seed1.5-VL: A Family of Multimodal Large Language Models | Bytedance Seed Team |\n| ByteDance Seed | 2024-09-10 | Seed2: A Scalable and Efficient Large Language Model | Bytedance Seed Team |\n| ByteDance Seed | 2024-10-22 | Seed3: Advancing Large Language Model Reasoning | Bytedance Seed Team |\n| ByteDance Seed | 2024-11-25 | Seed1.5: Scaling Language Models with Data and Compute | Bytedance Seed Team |\n| ByteDance Seed | 2025-01-15 | Doubao-1.5-pro: A Large Language Model with Enhanced Reasoning | Bytedance Seed Team |\n| ByteDance Seed | 2025-03-10 | Seed-TTS 2: High-Fidelity Zero-Shot Voice Cloning | Bytedance Seed Team |\n| DeepSeek | 2023-11-29 | DeepSeek LLM: Scaling Open-Source Language Models with Longtermism | DeepSeek-AI |\n| DeepSeek | 2024-01-11 | DeepSeek-MoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models | DeepSeek-AI |\n| DeepSeek | 2024-02-05 | DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model | DeepSeek-AI |\n| DeepSeek | 2024-03-11 | DeepSeek-Coder: When the Large Language Model Meets Programming – The Rise of Code Intelligence | DeepSeek-AI |\n| DeepSeek | 2024-05-07 | DeepSeek-V2.5: A Strong Mixture-of-Experts Language Model | DeepSeek-AI |\n| DeepSeek | 2024-06-17 | DeepSeek-Prover: Advancing Theorem Proving through Reinforcement Learning | DeepSeek-AI |\n| DeepSeek | 2024-07-22 | DeepSeek-Coder-V2: Open-Source Code-Specialist Models | DeepSeek-AI |\n| DeepSeek | 2024-09-05 | DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning | DeepSeek-AI |\n| DeepSeek | 2024-10-10 | DeepSeek-V3: A Powerful Mixture-of-Experts Language Model | DeepSeek-AI |\n| DeepSeek | 2024-12-26 | DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning (Updated) | DeepSeek-AI |\n| DeepSeek | 2025-01-20 | DeepSeek-R1: A Breakthrough in Open-Source Reasoning | DeepSeek-AI |\n| DeepSeek | 2025-03-24 | DeepSeek-V4: Advancing the Frontier of Open-Source Language Models | DeepSeek-AI |\n| DeepSeek | 2025-05-15 | DeepSeek-Prover-V2: Towards Formal Mathematical Reasoning | DeepSeek-AI |\n```",
+  "rank_score": 2.144,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1e815618"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "950956a4"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ceb27c00"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e663f20c"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781044504.0284991,
+          1781044504.108499
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7441
+}

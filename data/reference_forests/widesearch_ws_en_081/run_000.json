@@ -1,0 +1,55 @@
+{
+  "graph_id": "widesearch_ws_en_081_run0",
+  "task_id": "widesearch_ws_en_081",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2384,
+  "final_answer": "```markdown\n| 2024 Steam Best-Selling Games | Publisher | Award-Winning Games |\n|-------------------------------|-----------|---------------------|\n| Counter-Strike 2 | Valve | None |\n| Dota 2 | Valve | None |\n| PUBG: Battlegrounds | Krafton | None |\n| Apex Legends | Electronic Arts | None |\n| Elden Ring | Bandai Namco Entertainment | Armored Core VI: Fires of Rubicon |\n| Baldur's Gate 3 | Larian Studios | None |\n| Helldivers 2 | Sony Interactive Entertainment | Helldivers 2, Returnal, God of War, The Last of Us Part II, God of War Ragnarök, Astro Bot |\n| Palworld | Pocketpair | None |\n| Call of Duty: Modern Warfare III | Activision | Sekiro: Shadows Die Twice |\n| Destiny 2 | Bungie | None |\n| War Thunder | Gaijin Entertainment | None |\n| Grand Theft Auto V | Rockstar Games | None |\n| Tom Clancy's Rainbow Six Siege | Ubisoft | Far Cry 4 |\n| Dead by Daylight | Behaviour Interactive | None |\n| Stardew Valley | ConcernedApe | None |\n```",
+  "rank_score": 0.2548,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 16,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781017462.3958333,
+          1781017462.5058331
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781017462.5058331,
+          1781017462.5458333
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 2,
+    "parallelism_factor": 0.5
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 0.5,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

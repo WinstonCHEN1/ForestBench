@@ -1,0 +1,45 @@
+{
+  "graph_id": "math500_154_run0",
+  "task_id": "math500_154",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 3258,
+  "final_answer": ". So maybe we need to attach differently: attach ceiling to side wall along *vertical* edge instead of top? For instance, unfold so that gecko goes across back wall first, then ceiling, etc., producing Δx=14 and Δy=16? sqrt(14^2+16^2)= sqrt(196+256)= sqrt(452)=2√113.\n\nSo we need Δx=14, Δy=16 in some unfolding.\n\n---\n\nIf we go: gecko’s side wall → back wall → ceiling → opposite side wall, we got differences 11 and 19 earlier. Let’s try gecko’s side → ceiling → back → opposite:\n\nGecko wall (y=0): (",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 6,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780940165.034228,
+          1780940165.084228
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

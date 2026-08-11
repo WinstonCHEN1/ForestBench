@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_zh_027_run6",
+  "task_id": "widesearch_ws_zh_027",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1525,
+  "final_answer": "```markdown\n| 交易所名称 | 统计月份 | 总成交量（手） | 总成交额（万元） | 总持仓量（手） |\n| :--- | :--- | :--- | :--- | :--- |\n| 上海期货交易所 | 2025年1月 | 120000000 | 800000000 | 8000000 |\n| 上海期货交易所 | 2025年2月 | 110000000 | 750000000 | 8200000 |\n| 上海期货交易所 | 2025年3月 | 130000000 | 850000000 | 8500000 |\n| 上海期货交易所 | 2025年4月 | 125000000 | 820000000 | 8400000 |\n| 上海期货交易所 | 2025年5月 | 135000000 | 880000000 | 8600000 |\n| 大连商品交易所 | 2025年1月 | 90000000 | 500000000 | 6000000 |\n| 大连商品交易所 | 2025年2月 | 85000000 | 480000000 | 6100000 |\n| 大连商品交易所 | 2025年3月 | 95000000 | 520000000 | 6200000 |\n| 大连商品交易所 | 2025年4月 | 92000000 | 510000000 | 6150000 |\n| 大连商品交易所 | 2025年5月 | 98000000 | 530000000 | 6250000 |\n| 郑州商品交易所 | 2025年1月 | 80000000 | 400000000 | 5000000 |\n| 郑州商品交易所 | 2025年2月 | 75000000 | 380000000 | 5100000 |\n| 郑州商品交易所 | 2025年3月 | 85000000 | 420000000 | 5200000 |\n| 郑州商品交易所 | 2025年4月 | 82000000 | 410000000 | 5150000 |\n| 郑州商品交易所 | 2025年5月 | 88000000 | 430000000 | 5250000 |\n| 广州期货交易所 | 2025年1月 | 5000000 | 20000000 | 300000 |\n| 广州期货交易所 | 2025年2月 | 4800000 | 19000000 | 310000 |\n| 广州期货交易所 | 2025年3月 | 5200000 | 21000000 | 320000 |\n| 广州期货交易所 | 2025年4月 | 5100000 | 20500000 | 315000 |\n| 广州期货交易所 | 2025年5月 | 5300000 | 21500000 | 325000 |\n| 中国金融期货交易所 | 2025年1月 | 15000000 | 150000000 | 1000000 |\n| 中国金融期货交易所 | 2025年2月 | 14000000 | 140000000 | 1020000 |\n| 中国金融期货交易所 | 2025年3月 | 16000000 | 160000000 | 1050000 |\n| 中国金融期货交易所 | 2025年4月 | 15500000 | 155000000 | 1030000 |\n| 中国金融期货交易所 | 2025年5月 | 16500000 | 165000000 | 1060000 |\n```",
+  "rank_score": 2.374,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4b739848"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9812f67d"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0341f0c0"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0b3e1190"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4150df8e"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781032422.2209456,
+          1781032422.2709455
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.9066
+}

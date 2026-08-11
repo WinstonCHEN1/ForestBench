@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_en_065_run7",
+  "task_id": "widesearch_ws_en_065",
+  "run_idx": 7,
+  "system": "metagpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2625,
+  "final_answer": "```markdown\n| Year | Total Population(Million) | Male Population(Million) | Female Population(Million) | Birth Rate | Death Rate |\n|------|---------------------------|--------------------------|----------------------------|------------|------------|\n| 2012 | 313.9                     | 154.8                    | 159.1                      | 12.6       | 8.1        |\n| 2013 | 316.1                     | 155.9                    | 160.2                      | 12.4       | 8.2        |\n| 2014 | 318.4                     | 157.0                    | 161.4                      | 12.5       | 8.2        |\n| 2015 | 320.7                     | 158.2                    | 162.5                      | 12.4       | 8.3        |\n| 2016 | 323.1                     | 159.4                    | 163.7                      | 12.2       | 8.3        |\n| 2017 | 325.1                     | 160.4                    | 164.7                      | 11.8       | 8.5        |\n| 2018 | 327.2                     | 161.5                    | 165.7                      | 11.6       | 8.6        |\n| 2019 | 328.2                     | 162.0                    | 166.2                      | 11.4       | 8.7        |\n| 2020 | 329.5                     | 162.7                    | 166.8                      | 11.0       | 10.3       |\n| 2021 | 331.9                     | 164.0                    | 167.9                      | 11.0       | 10.4       |\n| 2022 | 333.3                     | 164.8                    | 168.5                      | 11.1       | 9.8        |\n| 2023 | 335.0                     | 165.7                    | 169.3                      | 11.0       | 9.5        |\n```",
+  "rank_score": 2.3995,
+  "nodes": [
+    {
+      "agent_id": "Human",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Analyst",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Planner",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Human",
+      "dst": "Analyst",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "94113745"
+    },
+    {
+      "src": "Analyst",
+      "dst": "Planner",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3fff4e44"
+    },
+    {
+      "src": "Planner",
+      "dst": "Solver",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "00a813b7"
+    },
+    {
+      "src": "Solver",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4f7faa7f"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "Human",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f9dc1b03"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781014256.6204197,
+          1781014256.7004197
+        ],
+        "agents": [
+          "Analyst",
+          "Human",
+          "Planner",
+          "Reviewer",
+          "Solver"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8371
+}

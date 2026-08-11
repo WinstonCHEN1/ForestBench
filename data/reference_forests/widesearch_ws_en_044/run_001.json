@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_044_run1",
+  "task_id": "widesearch_ws_en_044",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 7166,
+  "final_answer": "```markdown\n| Museum | Address | Business Hours | Admission Fee Status (free or charged) |\n|--------|---------|----------------|----------------------------------------|\n| National Folk Museum of Korea | 37 Samcheong-ro, Jongno District, Seoul | 09:00–18:00 (closed Tuesdays) | Free |\n| Seoul Museum of History | 55 Saemunan-ro, Jongno District, Seoul | 09:00–18:00 (closed Mondays) | Free |\n| Bukchon Museum | 70 Bukchon-ro 5-gil, Jongno District, Seoul | 10:00–17:00 (closed Mondays) | Free |\n| Gahoe Museum | 52 Bukchon-ro 5-gil, Jongno District, Seoul | 10:00–18:00 (closed Mondays) | Free |\n| Kumho Museum of Art | 21 Samcheong-ro 7-gil, Jongno District, Seoul | 10:00–18:00 (closed Mondays) | Charged |\n| Museum of Korean Embroidery | 2-1 Samcheong-ro 10-gil, Jongno District, Seoul | 10:00–17:00 (closed Sundays) | Charged |\n| Museum of Photography | 20 Bukchon-ro 7-gil, Jongno District, Seoul | 10:00–18:00 (closed Mondays) | Charged |\n| Arko Art Center | 3 Daehangno, Jongno District, Seoul | 11:00–19:00 (closed Mondays) | Free |\n| Coreana Museum of Art | 60-8 Samcheong-ro, Jongno District, Seoul | 10:00–18:00 (closed Mondays) | Free |\n| Daelim Museum | 21 Jahamun-ro 4-gil, Jongno District, Seoul | 10:00–18:00 (closed Mondays) | Charged |\n| Whanki Museum | 63 Jahamun-ro 4-gil, Jongno District, Seoul | 10:00–18:00 (closed Mondays) | Charged |\n| Horim Museum (Gangnam) | 317 Dosan-daero, Gangnam District, Seoul | 10:30–18:00 (closed Mondays) | Charged |\n| Bongeunsa Temple Museum | 531 Bongeunsa-ro, Gangnam District, Seoul | 09:00–17:00 (open daily) | Free |\n| Gangnam Museum | 100 Gangnam-daero, Gangnam District, Seoul | 10:00–18:00 (closed Mondays) | Free |\n| National Museum of Modern and Contemporary Art, Seoul | 30 Samcheong-ro, Jongno District, Seoul | 10:00–18:00 (closed Mondays) | Charged |\n```",
+  "rank_score": 0.1894,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2035f70f"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b8b8a4ec"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "63312da6"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781008180.9429688,
+          1781008181.0029688
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7178
+}

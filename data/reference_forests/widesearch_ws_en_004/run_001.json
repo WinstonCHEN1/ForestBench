@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_004_run1",
+  "task_id": "widesearch_ws_en_004",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 11455,
+  "final_answer": "```markdown\n| Model Name | Release Date | Pre-installed OS | Processor Brand | CPU Model | CPU Manufacturing Process | CPU Core Count | Screen Size | Resolution | Battery Capacity | RAM Size | Storage Size | Highest Camera Resolution | Launch Price (USD) |\n|------------|--------------|------------------|----------------|-----------|---------------------------|----------------|-------------|------------|------------------|----------|--------------|---------------------------|-------------------|\n| Galaxy S6 | 2015-04-10 | Android 5 | Samsung | Exynos 7420 | 14nm | 8-core | 5.1 inches | 2560x1440 | 2550mAh | 3GB | 32GB | 16MP | 599 |\n| Galaxy S7 | 2016-03-11 | Android 6 | Qualcomm | Snapdragon 820 | 14nm | 4-core | 5.1 inches | 2560x1440 | 3000mAh | 4GB | 32GB | 12MP | 649 |\n| Galaxy S8 | 2017-04-21 | Android 7 | Qualcomm | Snapdragon 835 | 10nm | 8-core | 5.8 inches | 2960x1440 | 3000mAh | 4GB | 64GB | 12MP | 699 |\n| Galaxy S9 | 2018-03-16 | Android 8 | Qualcomm | Snapdragon 845 | 10nm | 8-core | 5.8 inches | 2960x1440 | 3000mAh | 4GB | 64GB | 12MP | 719 |\n| Galaxy S10 | 2019-03-08 | Android 9 | Qualcomm | Snapdragon 855 | 7nm | 8-core | 6.1 inches | 3040x1440 | 3400mAh | 8GB | 128GB | 12MP | 749 |\n| Galaxy S20 5G | 2020-03-06 | Android 10 | Qualcomm | Snapdragon 865 | 7nm | 8-core | 6.2 inches | 3200x1440 | 4000mAh | 8GB | 128GB | 12MP | 799 |\n| Galaxy S21 5G | 2021-01-29 | Android 11 | Qualcomm | Snapdragon 888 | 5nm | 8-core | 6.2 inches | 2400x1080 | 4000mAh | 8GB | 128GB | 12MP | 799 |\n| Galaxy S22 5G | 2022-02-25 | Android 12 | Qualcomm | Snapdragon 8 Gen 1 | 4nm | 8-core | 6.1 inches | 2340x1080 | 3700mAh | 8GB | 128GB | 50MP | 799 |\n| Galaxy S23 5G | 2023-02-17 | Android 13 | Qualcomm | Snapdragon 8 Gen 2 | 4nm | 8-core | 6.1 inches | 2340x1080 | 3900mAh | 8GB | 128GB | 50MP | 799 |\n| Galaxy S24 5G | 2024-01-31 | Android 14 | Qualcomm | Snapdragon 8 Gen 3 | 4nm | 8-core | 6.2 inches | 2340x1080 | 4000mAh | 8GB | 128GB | 50MP | 799 |\n| Galaxy S25 5G | 2025-01-22 | Android 15 | Qualcomm | Snapdragon 8 Elite | 3nm | 8-core | 6.2 inches | 2340x1080 | 4000mAh | 8GB | 128GB | 50MP | 799 |\n| Galaxy Note 5 | 2015-08-21 | Android 5 | Samsung | Exynos 7420 | 14nm | 8-core | 5.7 inches | 2560x1440 | 3000mAh | 4GB | 32GB | 16MP | 699 |\n| Galaxy Note 7 | 2016-08-19 | Android 6 | Qualcomm | Snapdragon 820 | 14nm | 4-core | 5.7 inches | 2560x1440 | 3500mAh | 4GB | 64GB | 12MP | 849 |\n| Galaxy Note 8 | 2017-09-15 | Android 7 | Qualcomm | Snapdragon 835 | 10nm | 8-core | 6.3 inches | 2960x1440 | 3300mAh | 6GB | 64GB | 12MP | 929 |\n| Galaxy Note 9 | 2018-08-24 | Android 8 | Qualcomm | Snapdragon 845 | 10nm | 8-core | 6.4 inches | 2960x1440 | 4000mAh | 6GB | 128GB | 12MP | 999 |\n| Galaxy Note 10 | 2019-08-23 | Android 9 | Qualcomm | Snapdragon 855 | 7nm | 8-core | 6.3 inches | 2280x1080 | 3500mAh | 8GB | 256GB | 12MP | 949 |\n| Galaxy Note 20 5G | 2020-08-21 | Android 10 | Qualcomm | Snapdragon 865+ | 7nm | 8-core | 6.7 inches | 2400x1080 | 4300mAh | 8GB | 128GB | 12MP | 999 |\n```",
+  "rank_score": 0.15,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b048935c"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "36534884"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "54b7cab6"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780999057.414669,
+          1780999057.474669
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6389
+}

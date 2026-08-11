@@ -1,0 +1,95 @@
+{
+  "graph_id": "widesearch_ws_en_094_run0",
+  "task_id": "widesearch_ws_en_094",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2977,
+  "final_answer": "```markdown\n| Release Year | Title | Genre | Director | Lead Actor/Actress | Total Box Office (billions of KRW) | Total Admissions |\n|-------------|-------|-------|----------|-------------------|-----------------------------------|-----------------|\n| 2010 | The Man from Nowhere | Action | Lee Jeong-beom | Won Bin | 63 | 6,300,000 |\n| 2010 | Inception | Sci-Fi | Christopher Nolan | Leonardo DiCaprio | 57 | 5,900,000 |\n| 2010 | Avatar | Sci-Fi | James Cameron | Sam Worthington | 52 | 5,500,000 |\n| 2011 | War of the Arrows | Historical Action | Kim Han-min |",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 61,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781021125.0230637,
+          1781021125.1330636
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781021125.1330636,
+          1781021125.2330637
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781021125.2330637,
+          1781021125.3430636
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781021125.3430636,
+          1781021125.4430637
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781021125.4430637,
+          1781021125.5530636
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781021125.5530636,
+          1781021125.6230636
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 6,
+    "parallelism_factor": 0.16666666666666666
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 0.16666666666666666,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

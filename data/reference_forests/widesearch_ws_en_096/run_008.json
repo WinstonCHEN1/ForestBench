@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_en_096_run8",
+  "task_id": "widesearch_ws_en_096",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 6034,
+  "final_answer": "```markdown\n| Camera Model | Effective Pixels | Weight | Maximum Frames per Second | Shutter Speed Range | Highest Number of Focus Points | Digital Image Processor | ISO Range | In-camera Vibration Reduction Technology |\n|--------------|------------------|--------|---------------------------|---------------------|-------------------------------|-------------------------|-----------|----------------------------------------|\n| Nikon Z5 | 24.3 MP | 675 g | 4.5 fps | 1/8000 to 30 sec | 273 | EXPEED 6 | 100–51200 (expandable to 50–102400) | 5-axis sensor-shift VR (up to 5 stops) |\n| Nikon Z6 | 24.5 MP | 675 g | 12 fps | 1/8000 to 30 sec | 273 | EXPEED 6 | 100–51200 (expandable to 50–204800) | 5-axis sensor-shift VR (up to 5 stops) |\n| Nikon Z6 II | 24.5 MP | 705 g | 14 fps | 1/8000 to 30 sec | 273 | EXPEED 6 | 100–51200 (expandable to 50–204800) | 5-axis sensor-shift VR (up to 5 stops) |\n| Nikon Z6 III | 24.5 MP | 670 g | 20 fps (electronic), 14 fps (mechanical) | 1/8000 to 30 sec | 273 | EXPEED 7 | 100–64000 (expandable to 50–204800) | 5-axis sensor-shift VR (up to 8 stops) |\n| Nikon Z7 | 45.7 MP | 675 g | 9 fps | 1/8000 to 30 sec | 493 | EXPEED 6 | 64–25600 (expandable to 32–102400) | 5-axis sensor-shift VR (up to 5 stops) |\n| Nikon Z7 II | 45.7 MP | 705 g | 10 fps | 1/8000 to 30 sec | 493 | EXPEED 6 | 64–25600 (expandable to 32–102400) | 5-axis sensor-shift VR (up to 5 stops) |\n| Nikon Z8 | 45.7 MP | 910 g | 30 fps (JPEG), 20 fps (RAW) | 1/32000 to 30 sec | 493 | EXPEED 7 | 64–25600 (expandable to 32–102400) | 5-axis sensor-shift VR (up to 6 stops) |\n| Nikon Z9 | 45.7 MP | 1340 g | 30 fps (JPEG), 20 fps (RAW) | 1/32000 to 30 sec | 493 | EXPEED 7 | 64–25600 (expandable to 32–102400) | 5-axis sensor-shift VR (up to 6 stops) |\n| Nikon Z30 | 20.9 MP | 405 g | 11 fps | 1/4000 to 30 sec | 209 | EXPEED 6 | 100–51200 (expandable to 100–204800) | No in-body VR (uses lens-based VR) |\n| Nikon Z50 | 20.9 MP | 450 g | 11 fps | 1/4000 to 30 sec | 209 | EXPEED 6 | 100–51200 (expandable to 100–204800) | No in-body VR (uses lens-based VR) |\n| Nikon Zf | 24.5 MP | 710 g | 30 fps (electronic), 14 fps (mechanical) | 1/8000 to 30 sec | 273 | EXPEED 7 | 100–64000 (expandable to 50–204800) | 5-axis sensor-shift VR (up to 8 stops) |\n| Nikon Zfc | 20.9 MP | 445 g | 11 fps | 1/4000 to 30 sec | 209 | EXPEED 6 | 100–51200 (expandable to 100–204800) | No in-body VR (uses lens-based VR) |\n```",
+  "rank_score": 0.3177,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 6,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e390e410"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ccaa09ba"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "abf815e3"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "89ded636"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9699635e"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "954a8416"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "356c80b1"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_D",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5ba6cb35"
+    },
+    {
+      "src": "Expert_D",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1396cf6f"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d8503409"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781021793.5382652,
+          1781021793.6382651
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "Expert_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6666666666666667,
+    "fan_in": 1.6666666666666667,
+    "fan_out": 1.6666666666666667,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.4999
+}

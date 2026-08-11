@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_zh_048_run8",
+  "task_id": "widesearch_ws_zh_048",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 3643,
+  "final_answer": "```markdown\n| 演员名称 | 播出年份 | 影视名称 | 角色名 | 搭档演员 | 播放平台 |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| 杨颖 | 2004年 | / | / | / | / |\n| 杨颖 | 2014年 | 黄飞鸿之英雄有梦 | 心兰 | 彭于晏 | / |\n| 杨颖 | 2014年 | 临时同居 | 阿黑 | 张家辉 | / |\n| 杨颖 | 2014年 | 微爱之渐入佳境 | 陈西 | 陈赫 | / |\n| 杨颖 | 2024年 | 相思令 | 君绮罗 / 沈青 | 宋威龙 | 腾讯视频 |\n| 杨颖 | 2024年 | 漫影寻踪 | 露娜 | 王安宇 | 爱奇艺、腾讯视频 |\n| 杨颖 | 2024年 | 灿烂的她 | 李斯然 / 嘉怡 | 刘之冰 | / |\n| 景甜 | 2004年 | / | / | / | / |\n| 景甜 | 2014年 | 澳门风云 | 洛欣 | 周润发 | / |\n| 景甜 | 2024年 | 四海重明 | 南颜 | 张凌赫 | 爱奇艺、芒果TV |\n| 景甜 | 2024年 | 似锦 | 姜似 | 张晚意 | 腾讯视频 |\n| 景甜 | 2024年 | 待我醒来时 | 尤娜 | 檀健次 | / |\n| 刘诗诗 | 2004年 | / | / | / | / |\n| 刘诗诗 | 2014年 | 步步惊情 | 张晓 / 蓝兰 | 吴奇隆 | 浙江卫视、湖南卫视 |\n| 刘诗诗 | 2014年 | 犀利仁师 | 路云霏 | 吴奇隆 | 浙江卫视、东方卫视 |\n| 刘诗诗 | 2014年 | 风中奇缘 | 莘月 | 彭于晏 | 湖南卫视 |\n| 刘诗诗 | 2014年 | 深夜前的五分钟 | 若蓝 / 如玫 | 张孝全 | / |\n| 刘诗诗 | 2024年 | 狐妖小红娘·竹业篇 | 东方淮竹 | 张云龙 | 爱奇艺 |\n| 刘诗诗 | 2024年 | 掌心 | 叶半夏 | 窦骁 | 优酷 |\n| 唐嫣 | 2004年 | / | / | / | / |\n| 唐嫣 | 2014年 | 金玉良缘 | 玉麒麟 | 霍建华 | 深圳卫视、浙江卫视、江苏卫视、东方卫视 |\n| 唐嫣 | 2014年 | 美人制造 | 柳青鸾 | 罗晋 | 湖南卫视 |\n| 唐嫣 | 2014年 | 露水红颜 | 邢露 | 郑智薰 | / |\n| 唐嫣 | 2024年 | 念无双 | 无双（姬谭音） | 刘学义 | 爱奇艺、优酷 |\n| 唐嫣 | 2024年 | 独身女人 | 林展翘 | 赵又廷 | 腾讯视频 |\n| 杨幂 | 2004年 | 神雕侠侣 | 郭襄 | 黄晓明 | 浙江教育科技频道 |\n| 杨幂 | 2014年 | 古剑奇谭 | 风晴雪 | 李易峰 | 湖南卫视 |\n| 杨幂 | 2014年 | 微时代之恋·初恋篇 | 洛依 | 余文乐 | 腾讯视频 |\n| 杨幂 | 2014年 | 分手大师 | 叶小春 | 邓超 | / |\n| 杨幂 | 2024年 | 哈尔滨一九四四 | 关雪 | 秦昊 | 东方卫视、北京卫视、江苏卫视 |\n| 杨幂 | 2024年 | 狐妖小红娘·月红篇 | 涂山红红 | 龚俊 | 爱奇艺 |\n| 刘亦菲 | 2004年 | 神雕侠侣 | 小龙女 | 黄晓明 | 浙江教育科技频道 |\n| 刘亦菲 | 2004年 | 仙剑奇侠传 | 赵灵儿 | 胡歌 | 重庆电视台影视频道 |\n| 刘亦菲 | 2014年 | 露水红颜 | 邢露 | 郑智薰 | / |\n| 刘亦菲 | 2014年 | 四大名捕大结局 | 无情 | 邓超 | / |\n| 刘亦菲 | 2024年 | 玫瑰的故事 | 黄亦玫 | 佟大为 | 央视八套 |\n| 赵丽颖 | 2004年 | / | / | / | / |\n| 赵丽颖 | 2014年 | 杉杉来了 | 薛杉杉 | 张翰 | 江苏卫视 |\n| 赵丽颖 | 2014年 | 宫锁沉香 | 沉香 | 陈晓 | / |\n| 赵丽颖 | 2024年 | 与凤行 | 沈璃 | 林更新 | 湖南卫视 |\n| 赵丽颖 | 2024年 | 浴火之路 | 李红樱 | 肖央 | / |\n```",
+  "rank_score": 2.2679,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 6,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3b49bdff"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "80c8329b"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "844f5833"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3009a111"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3d1cafcd"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "204920d8"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "48d5e9fc"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_D",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "14f9f8bc"
+    },
+    {
+      "src": "Expert_D",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0464b4a2"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8b237cd8"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781038454.4222796,
+          1781038454.5222795
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "Expert_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6666666666666667,
+    "fan_in": 1.6666666666666667,
+    "fan_out": 1.6666666666666667,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.9156
+}

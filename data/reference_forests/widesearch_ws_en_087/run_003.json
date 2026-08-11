@@ -1,0 +1,204 @@
+{
+  "graph_id": "widesearch_ws_en_087_run3",
+  "task_id": "widesearch_ws_en_087",
+  "run_idx": 3,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 8877,
+  "final_answer": "```markdown\n| Country | Capital City | Surface Area (km²) | Population Density (people/km² of land area) | Total Population (thousands) | Merchandise Trade (% of GDP) |\n|---------|--------------|--------------------|---------------------------------------------|-----------------------------|------------------------------|\n| Algeria | Algiers | 2381741 | 19 | 45606 | 42.8 |\n| Angola | Luanda | 1246700 | 27 | 35589 | 53.1 |\n| Benin | Porto-Novo | 112622 | 117 | 13713 | 37.4 |\n| Botswana | Gaborone | 581730 | 4 | 2688 | 66.2 |\n| Burkina Faso | Ouagadougou | 274200 | 79 | 23251 | 39.5 |\n| Burundi | Gitega | 27834 | 475 | 13238 | 22.1 |\n| Cabo Verde | Praia | 4033 | 146 | 598 | 63.8 |\n| Cameroon | Yaoundé | 475442 | 58 | 28648 | 31.2 |\n| Central African Republic | Bangui | 622984 | 8 | 5742 | 29.4 |\n| Chad | N'Djamena | 1284000 | 13 | 18278 | 35.6 |\n| Comoros | Moroni | 1861 | 467 | 852 | 42.3 |\n| Congo (Brazzaville) | Brazzaville | 342000 | 16 | 6167 | 72.1 |\n| Côte d'Ivoire | Yamoussoukro | 322463 | 91 | 28873 | 41.5 |\n| Democratic Republic of the Congo | Kinshasa | 2344858 | 44 | 102263 | 48.9 |\n| Djibouti | Djibouti | 23200 | 48 | 1137 | 155.2 |\n| Egypt | Cairo | 1001450 | 112 | 112717 | 27.3 |\n| Equatorial Guinea | Malabo | 28051 | 50 | 1715 | 55.6 |\n| Eritrea | Asmara | 117600 | 35 | 3748 | 29.8 |\n| Eswatini | Mbabane | 17364 | 67 | 1211 | 85.4 |\n| Ethiopia | Addis Ababa | 1104300 | 115 | 126527 | 28.1 |\n| Gabon | Libreville | 267667 | 9 | 2443 | 52.3 |\n| Gambia | Banjul | 11295 | 254 | 2773 | 39.7 |\n| Ghana | Accra | 238533 | 141 | 34010 | 43.2 |\n| Guinea | Conakry | 245857 | 57 | 14191 | 46.8 |\n| Guinea-Bissau | Bissau | 36125 | 75 | 2151 | 33.4 |\n| Kenya | Nairobi | 580367 | 96 | 55101 | 33.6 |\n| Lesotho | Maseru | 30355 | 71 | 2330 | 78.9 |\n| Liberia | Monrovia | 111369 | 53 | 5418 | 32.1 |\n| Libya | Tripoli | 1759540 | 4 | 6888 | 52.7 |\n| Madagascar | Antananarivo | 587295 | 50 | 30326 | 44.5 |\n| Malawi | Lilongwe | 118484 | 213 | 20931 | 27.8 |\n| Mali | Bamako | 1240192 | 18 | 23294 | 38.2 |\n| Mauritania | Nouakchott | 1030700 | 5 | 4863 | 62.4 |\n| Mauritius | Port Louis | 2040 | 626 | 1300 | 82.1 |\n| Morocco | Rabat | 446550 | 82 | 37840 | 49.3 |\n| Mozambique | Maputo | 786380 | 40 | 34396 | 47.6 |\n| Namibia | Windhoek | 824292 | 3 | 2604 | 66.8 |\n| Niger | Niamey | 1267000 | 20 | 27203 | 28.9 |\n| Nigeria | Abuja | 923768 | 246 | 223805 | 25.4 |\n| Rwanda | Kigali | 26338 | 571 | 14095 | 37.1 |\n| São Tomé and Príncipe | São Tomé | 964 | 237 | 231 | 48.2 |\n| Senegal | Dakar | 196722 | 92 | 17764 | 45.3 |\n| Seychelles | Victoria | 455 | 214 | 108 | 112.4 |\n| Sierra Leone | Freetown | 72300 | 114 | 8791 | 35.8 |\n| Somalia | Mogadishu | 637657 | 27 | 18144 | 42.6 |\n| South Africa | Pretoria | 1213090 | 49 | 60414 | 52.1 |\n| South Sudan | Juba | 619745 | 18 | 11194 | 31.5 |\n| Sudan | Khartoum | 1861484 | 25 | 48109 | 18.9 |\n| Tanzania | Dodoma | 947300 | 70 | 67438 | 33.4 |\n| Togo | Lomé | 56785 | 155 | 9054 | 44.7 |\n| Tunisia | Tunis | 163610 | 77 | 12458 | 57.6 |\n| Uganda | Kampala | 241038 | 243 | 48583 | 28.9 |\n| Zambia | Lusaka | 752612 | 26 | 20570 | 44.2 |\n| Zimbabwe | Harare | 390757 | 43 | 16666 | 38.1 |\n```",
+  "rank_score": 0.11,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_A",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Workers",
+      "role": "unknown",
+      "msg_count": 0,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_B",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "eb5cfbc0"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a5c330f3"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "35c5a379"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d4d99235"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "608be218"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Worker_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6c6b83f8"
+    },
+    {
+      "src": "Worker_B",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5e785b99"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d25daf3c"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cb282282"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c5e133cb"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Worker_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6ad8c25b"
+    },
+    {
+      "src": "Worker_C",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4409d998"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4409d998"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d865823e"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781019903.7557824,
+          1781019903.8657823
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_A",
+          "TeamLead_B",
+          "User",
+          "Worker_A",
+          "Worker_B"
+        ],
+        "events": 6
+      },
+      {
+        "time_window": [
+          1781019903.8657823,
+          1781019903.8957825
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_B",
+          "Worker_C"
+        ],
+        "events": 3
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 8.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.75,
+    "fan_in": 1.75,
+    "fan_out": 1.75,
+    "redundancy": 0.171921328789175,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6195
+}

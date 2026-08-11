@@ -1,0 +1,75 @@
+{
+  "graph_id": "widesearch_ws_en_077_run0",
+  "task_id": "widesearch_ws_en_077",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2992,
+  "final_answer": "```markdown\n| Name | Position | Start Date | End Date | Successor |\n|------|----------|------------|----------|-----------|\n| Rex Tillerson | Secretary of State | 2017-02-01 | 2018-03-31 | Mike Pompeo |\n| James Mattis | Secretary of Defense | 2017-01-20 | 2018-12-31 | Mark Esper |\n| Mark Esper | Secretary of Defense | 2019-07-23 | 2020-11-09 | - |\n| Jeff Sessions | Attorney General | 2017-02-09 | 2018-11-07 | William Barr |\n| Ryan Zinke | Secretary of the Interior | 2017-03-01 | 2019-01-02 | David Bernhardt |\n| Alexander Acosta | Secretary of Labor | 2017-04-28 | 2019-07-19 | Eugene Scalia |\n| Tom Price | Secretary of Health and Human Services | 2017-02-10 | 2017-09-29 | Alex Azar |\n| Rick Perry | Secretary of Energy | 2017-03-02 | 2019-12-01 | Dan Brouillette |\n| David Shulkin | Secretary of Veterans Affairs | 2017-02-14 | 2018-03-28 | Robert Wilkie |\n| John Kelly | Secretary of Homeland Security | 2017-01-20 | 2017-07-31 | Kirstjen Nielsen |\n| Kirstjen Nielsen | Secretary of Homeland Security | 2017-12-06 | 2019-04-07 | - |\n| Reince Priebus | White House Chief of Staff | 2017-01-20 | 2017-07-31 | John Kelly |\n| John Kelly | White House Chief of Staff | 2017-07-31 | 2019-01-02 | Mark Meadows |\n| Scott Pruitt | EPA Administrator | 2017-02-17 | 2018-07-05 | Andrew Wheeler |\n| Mick Mulvaney | OMB Director | 2017-02-16 | 2019-01-02 | Russell Vought |\n| Nikki Haley | U.S. Ambassador to the UN | 2017-01-27 | 2018-12-31 | Kelly Craft |\n| Dan Coats | Director of National Intelligence | 2017-03-16 | 2019-08-15 | John Ratcliffe |\n| Mike Pompeo | CIA Director | 2017-01-23 | 2018-04-26 | Gina Haspel |\n| Linda McMahon | Small Business Administrator | 2017-02-14 | 2019-03-29 | Jovita Carranza |\n```",
+  "rank_score": 0.2768,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 35,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781016298.6539302,
+          1781016298.76393
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781016298.76393,
+          1781016298.8639302
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781016298.8639302,
+          1781016298.9739301
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781016298.9739301,
+          1781016298.99393
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 4,
+    "parallelism_factor": 0.25
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 0.25,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

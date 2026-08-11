@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_zh_006_run6",
+  "task_id": "widesearch_ws_zh_006",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2197,
+  "final_answer": "```markdown\n| 品牌 | 产品系列 | 产品名称 | 香型 | 规格(/瓶) | 酒精度 |\n|------|----------|----------|------|-----------|--------|\n| 贵州茅台 | 飞天茅台 | 飞天茅台 53%vol 500ml | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 飞天茅台 | 飞天茅台 53%vol 1000ml | 酱香型 | 1000ml | 53%vol |\n| 贵州茅台 | 生肖茅台 | 甲辰龙年生肖茅台酒 | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 茅台1935 | 茅台1935 | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 茅台王子酒 | 茅台王子酒 53%vol 500ml | 酱香型 | 500ml | 53%vol |\n| 贵州茅台 | 茅台迎宾酒 | 茅台迎宾酒 53%vol 500ml | 酱香型 | 500ml | 53%vol |\n| 五粮液 | 普五系列 | 第八代五粮液 52%vol 500ml | 浓香型 | 500ml | 52%vol |\n| 五粮液 | 普五系列 | 第八代五粮液 52%vol 375ml | 浓香型 | 375ml | 52%vol |\n| 五粮液 | 1618系列 | 五粮液1618 52%vol 500ml | 浓香型 | 500ml | 52%vol |\n| 五粮液 | 交杯牌系列 | 交杯牌五粮液 52%vol 500ml | 浓香型 | 500ml | 52%vol |\n| 五粮液 | 五粮春系列 | 五粮春 50%vol 500ml | 浓香型 | 500ml | 50%vol |\n| 五粮液 | 五粮醇系列 | 五粮醇 50%vol 500ml | 浓香型 | 500ml | 50%vol |\n| 五粮液 | 尖庄系列 | 尖庄 50%vol 500ml | 浓香型 | 500ml | 50%vol |\n| 五粮液 | 永福酱酒系列 | 永福酱酒 53%vol 500ml | 酱香型 | 500ml | 53%vol |\n| 泸州老窖 | 国窖1573系列 | 国窖1573·经典装 52%vol 500ml | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 国窖1573系列 | 国窖1573 38%vol 500ml | 浓香型 | 500ml | 38%vol |\n| 泸州老窖 | 泸州老窖特曲 | 泸州老窖特曲·老字号 52%vol 500ml | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 泸州老窖头曲 | 泸州老窖头曲·六年陈 52%vol 500ml | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 泸州老窖窖龄酒 | 窖龄30年 52%vol 500ml | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 泸州老窖窖龄酒 | 窖龄60年 52%vol 500ml | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 泸州老窖窖龄酒 | 窖龄90年 52%vol 500ml | 浓香型 | 500ml | 52%vol |\n| 泸州老窖 | 泸州老窖黑盖 | 泸州老窖黑盖 42%vol 500ml | 浓香型 | 500ml | 42%vol |\n```",
+  "rank_score": 2.3398,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8593d152"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "55290127"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2164cce3"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "21578fdd"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "def6605d"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781025026.8842578,
+          1781025026.9342577
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8324
+}

@@ -1,0 +1,110 @@
+{
+  "graph_id": "termbench_018_run2",
+  "task_id": "termbench_018",
+  "run_idx": 2,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2207,
+  "final_answer": "The task requires creating a Python script that finds a probability distribution maximizing the difference between forward KL divergence KL(P||U) and backward KL divergence KL(U||P) from the uniform distribution. Here's the complete solution:\n\n```python\nimport numpy as np\nfrom scipy.optimize import minimize\nfrom scipy.special import softmax\n\ndef forward_kl(p, uniform):\n    \"\"\"KL(P||U) = Σ P(i) * log(P(i) / U(i))\"\"\"\n    return np.sum(p * np.log(p / uniform))\n\ndef backward_kl(p, uniform):\n    \"\"\"KL(U||P) = Σ U(i) * log(U(i) / P(i))\"\"\"\n    return np.sum(uniform * np.log(uniform / p))\n\ndef objective(x, n):\n    \"\"\"Objective function to maximize: forward_kl - backward_kl\"\"\"\n    p = softmax(x)  # Convert unconstrained variables to probability distribution\n    uniform = np.ones(n) / n\n    fwd = forward_kl(p, uniform)\n    bwd = backward_kl(p, uniform)\n    return -(fwd - bwd)  # Negative because we minimize\n\ndef find_target_distribution(n=10):\n    \"\"\"Find probability distribution that maximizes forward_kl - backward_kl\"\"\"\n    # Initial guess (uniform distribution in softmax space)\n    x0 = np.zeros(n)\n    \n    # Optimize\n    result = minimize(objective, x0, args=(n,), method='L-BFGS-B')\n    \n    # Get the optimal distribution\n    p_opt = softmax(result.x)\n    uniform = np.ones(n) / n\n    \n    fwd = forward_kl(p_opt, uniform)\n    bwd = backward_kl(p_opt, uniform)\n    \n    return p_opt, fwd, bwd\n\nif __name__ == \"__main__\":\n    n = 10  # Number of tokens\n    p_opt, fwd, bwd = find_target_distribution(n)\n    \n    print(\"Optimal probability distribution:\")\n    for i, prob in enumerate(p_opt):\n        print(f\"  Token {i+1}: {prob:.6f}\")\n    \n    print(f\"\\nForward KL divergence (KL(P||U)): {fwd:.6f}\")\n    print(f\"Backward KL divergence (KL(U||P)): {bwd:.6f}\")\n    print(f\"Difference (forward - backward): {fwd - bwd:.6f}\")\n    \n    # Verify it's a valid probability distribution\n    print(f\"\\nSum of probabilities: {np.sum(p_opt):.6f}\")\n```\n\nThis script:\n1. Defines forward and backward KL divergence functions\n2. Uses softmax to convert unconstrained variables to a valid probability distribution\n3. Optimizes the difference (forward_kl - backward_kl) using L-BFGS-B\n4. Outputs the optimal distribution and computed metrics\n\nThe optimal distribution will concentrate probability mass on a single token to maximize forward KL while minimizing backward KL, resulting in a distribution like [1, 0, 0, ..., 0] for 10 tokens.",
+  "rank_score": 2.4165,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "24318e9f"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d382b94b"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "75fd5aad"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9eb2ca2b"
+    },
+    {
+      "src": "Worker_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0a4d309e"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ffb52f25"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780994822.3953512,
+          1780994822.455351
+        ],
+        "agents": [
+          "Coordinator",
+          "User",
+          "Worker_A",
+          "Worker_B"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.5,
+    "fan_in": 1.5,
+    "fan_out": 1.5,
+    "redundancy": 0.1428571428571429,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7201
+}

@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_056_run0",
+  "task_id": "widesearch_ws_en_056",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 3356,
+  "final_answer": "```markdown\n| Season Number | Premiere Date(Ep 1, YYYY-MM-DD) | Finale Date (YYYY-MM-DD) | Total Episode Count | Host(s) | Coaches Line-up | Mega Mentor | Winner | Winner's Final Coach | Winner's Blind-Audition Song | Winner's Finale Song | Winning coach's Cumulative Titles |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | 2011-04-26 | 2011-06-29 | 12 | Carson Daly | Christina Aguilera, CeeLo Green, Adam Levine, Blake Shelton | N/A | Javier Colon | Adam Levine | Time After Time | Stitch by Stitch | 1 |\n| 2 | 2012-02-05 | 2012-05-08 | 21 | Carson Daly | Christina Aguilera, CeeLo Green, Adam Levine, Blake Shelton | N/A | Jermaine Paul | Blake Shelton | I Believe I Can Fly | Get On Up | 1 |\n| 3 | 2012-09-10 | 2012-12-18 | 32 | Carson Daly | Adam Levine, Blake Shelton, CeeLo Green, Christina Aguilera | N/A | Cassadee Pope | Blake Shelton | Torn | Over You | 2 |\n| 4 | 2013-03-25 | 2013-06-18 | 30 | Carson Daly | Adam Levine, Blake Shelton, Shakira, Usher | N/A | Danielle Bradbery | Blake Shelton | Mean | Maybe It Was Memphis | 3 |\n| 5 | 2013-09-23 | 2013-12-17 | 28 | Carson Daly | Adam Levine, Blake Shelton, CeeLo Green, Christina Aguilera | N/A | Tessanne Chin | Adam Levine | Try | I Have Nothing | 2 |\n| 6 | 2014-02-24 | 2014-05-20 | 28 | Carson Daly | Adam Levine, Blake Shelton, Shakira, Usher | N/A | Josh Kaufman | Usher | Stay With Me | One More Try | 1 |\n| 7 | 2014-09-22 | 2014-12-16 | 28 | Carson Daly | Adam Levine, Blake Shelton, Gwen Stefani, Pharrell Williams | N/A | Craig Wayne Boyd | Blake Shelton | The Old Rugged Cross | My Baby's Got a Smile on Her Face | 4 |\n| 8 | 2015-02-23 | 2015-05-19 | 28 | Carson Daly | Adam Levine, Blake Shelton, Pharrell Williams, Christina Aguilera | N/A | Sawyer Fredericks | Pharrell Williams | I'm a Man of Constant Sorrow | Please | 1 |\n| 9 | 2015-09-21 | 2015-12-15 | 28 | Carson Daly | Adam Levine, Blake Shelton, Gwen Stefani, Pharrell Williams | N/A | Jordan Smith | Adam Levine | Chandelier | Climb Every Mountain | 3 |\n| 10 | 2016-02-29 | 2016-05-24 | 28 | Carson Daly | Adam Levine, Blake Shelton, Christina Aguilera, Pharrell Williams | N/A | Alisan Porter | Christina Aguilera | Blue Bayou | Down That Road | 1 |\n| 11 | 2016-09-19 | 2016-12-13 | 28 | Carson Daly | Adam Levine, Blake Shelton, Miley Cyrus, Alicia Keys | N/A | Sundance Head | Blake Shelton | I've Got Dreams to Remember | Darlin' Don't Go | 5 |\n| 12 | 2017-02-27 | 2017-05-23 | 28 | Carson Daly | Adam Levine, Blake Shelton, Gwen Stefani, Alicia Keys | N/A | Chris Blue | Alicia Keys | The Tracks of My Tears | Rhythm Nation | 1 |\n| 13 | 2017-09-25 | 2017-12-19 | 27 | Carson Daly | Adam Levine, Blake Shelton, Miley Cyrus, Jennifer Hudson | N/A | Chloe Kohanski | Blake Shelton | The Chain | Wish I Didn't Love You | 6 |\n| 14 | 2018-02-26 | 2018-05-22 | 28",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781011615.307027,
+          1781011615.307027
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "graph_id": "widesearch_ws_en_085_run0",
+  "task_id": "widesearch_ws_en_085",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1906,
+  "final_answer": "```markdown\n| Title | Director | Genre | Country/Region of Production | Runtime |\n| --- | --- | --- | --- | --- |\n| The Truth | Hirokazu Kore-eda | Drama | France, Japan | 106 min |\n| Joker | Todd Phillips | Crime, Drama, Thriller | USA | 122 min |\n| Marriage Story | Noah Baumbach | Drama, Comedy | USA, UK | 136 min |\n| The Laundromat | Steven Soderbergh | Comedy, Drama | USA | 96 min |\n| Ad Astra | James Gray | Sci-Fi, Drama | USA | 124 min |\n| The Perfect Candidate | Haifaa al-Mansour | Drama | Saudi Arabia, Germany | 105 min |\n| The Burnt Orange Heresy | Giuseppe Capotondi | Thriller | Italy, UK | 99 min |\n| Guest of Honour | Atom Egoyan | Drama | Canada | 105 min |\n| Ema | Pablo Larraín | Drama, Musical | Chile | 107 min |\n| Martin Eden | Pietro Marcello | Drama | Italy, France, Germany | 129 min |\n| Gloria Mundi | Robert Guédiguian | Drama | France, Italy | 107 min |\n| A Herdade (The Domain) | Tiago Guedes | Drama | Portugal, France | 167 min |\n| About Endlessness | Roy Andersson | Comedy, Drama | Sweden, Germany, Norway, France | 78 min |\n| Babyteeth | Shannon Murphy | Drama, Comedy | Australia | 118 min |\n| Waiting for the Barbarians | Ciro Guerra | Drama | Italy, USA | 112 min |\n| The Mafia Is No Longer What It Used to Be | Franco Maresco | Documentary, Comedy | Italy | 96 min |\n| The Painted Bird | Václav Marhoul | War, Drama | Czech Republic, Ukraine, Slovakia | 169 min |\n| No. 7 Cherry Lane | Yonfan | Animation, Drama | Hong Kong, China | 125 min |\n| Wasp Network | Olivier Assayas | Thriller | France, Brazil, Spain, Belgium | 127 min |\n| To the Ends of the Earth | Kiyoshi Kurosawa | Drama | Japan, Uzbekistan, Qatar | 120 min |\n| Saturday Fiction | Lou Ye | Drama, Thriller | China | 126 min |\n```",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 22,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781019250.6401503,
+          1781019250.7501502
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781019250.7501502,
+          1781019250.8501503
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781019250.8501503,
+          1781019250.8501503
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 3,
+    "parallelism_factor": 0.3333333333333333
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 0.3333333333333333,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

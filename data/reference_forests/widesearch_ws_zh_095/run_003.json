@@ -1,0 +1,225 @@
+{
+  "graph_id": "widesearch_ws_zh_095_run3",
+  "task_id": "widesearch_ws_zh_095",
+  "run_idx": 3,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 5939,
+  "final_answer": "亚运会 | 朱婷、张常宁、袁心玥、龚翔宇、丁霞、颜妮、林莉、王梦洁、刘晓彤、曾春蕾、杨方旭、姚迪、李静、王辰玥、郑益昕、王云蕗、高意、钱靖雯、杜清清、金烨、王媛媛、杨涵玉、刁琳宇、孙海平、陈馨彤、孟子旋、王宁、刘晏含、段放、张轶婵、卞雨倩、秦思宇、张宇、陈丽怡、殷娜、王茜、米杨、马蕴雯、张磊、楚金玲、王一梅、李慧、杨舟、王显芬、赵燕妮、范琳琳、杨婕、奚希、朱慧菁、陈伊娜、张娴、周苏红 | 冠军 |\n| 2019 | 世界女排联赛 | 朱婷、张常宁、袁心玥、龚翔宇、丁霞、颜妮、林莉、王梦洁、刘晓彤、曾春蕾、杨方旭、姚迪、李静、王辰玥、郑益昕、王云蕗、高意、钱靖雯、杜清清、金烨、王媛媛、杨涵玉、刁琳宇、孙海平、陈馨彤、孟子旋、王宁、刘晏含、段放、张轶婵、卞雨倩、秦思宇、张宇、陈丽怡、殷娜、王茜、米杨、马蕴雯、张磊、楚金玲、王一梅、李慧、杨舟、王显芬、赵燕妮、范琳琳、杨婕、奚希、朱慧菁、陈伊娜、张娴、周苏红 | 第三名 |\n| 2019 | 世界杯 | 朱婷、张常宁、袁心玥、龚翔宇、丁霞、颜妮、林莉、王梦洁、刘晓彤、曾春蕾、杨方旭、姚迪、李静、王辰玥、郑益昕、王云蕗、高意、钱靖雯、杜清清、金",
+  "rank_score": 0.1621,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_A",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Workers",
+      "role": "unknown",
+      "msg_count": 0,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_B",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "042bff7d"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8619bd82"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "06b506fb"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8619bd82"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1340e5b7"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Worker_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8619bd82"
+    },
+    {
+      "src": "Worker_B",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8d08af98"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "18f3da6b"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "265e75f2"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9fc61b37"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Worker_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0e272b0b"
+    },
+    {
+      "src": "Worker_C",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fdf06565"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Worker_D",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ee78bdcf"
+    },
+    {
+      "src": "Worker_D",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "054f4091"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ac6c847c"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ff5a1279"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781051356.8763223,
+          1781051356.9863222
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_A",
+          "TeamLead_B",
+          "User",
+          "Worker_A",
+          "Worker_B"
+        ],
+        "events": 6
+      },
+      {
+        "time_window": [
+          1781051356.9863222,
+          1781051357.0363224
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_B",
+          "Worker_C",
+          "Worker_D"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 9.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.7777777777777777,
+    "fan_in": 1.7777777777777777,
+    "fan_out": 1.7777777777777777,
+    "redundancy": 0.14452708398535363,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7648
+}

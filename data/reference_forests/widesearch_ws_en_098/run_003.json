@@ -1,0 +1,183 @@
+{
+  "graph_id": "widesearch_ws_en_098_run3",
+  "task_id": "widesearch_ws_en_098",
+  "run_idx": 3,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2768,
+  "final_answer": "```markdown\n| Country | 2024 GDP growth (%) | 2023 GDP growth (%) | 2022 GDP growth (%) |\n|---------|---------------------|---------------------|---------------------|\n| Angola | NA | NA | NA |\n| Benin | NA | NA | NA |\n| Botswana | NA | NA | NA |\n| Burkina Faso | NA | NA | NA |\n| Burundi | NA | NA | NA |\n| Cabo Verde | NA | NA | NA |\n| Cameroon | NA | NA | NA |\n| Central African Republic | NA | NA | NA |\n| Chad | NA | NA | NA |\n| Comoros | NA | NA | NA |\n| Congo, Dem. Rep. | NA | NA | NA |\n| Congo, Rep. | NA | NA | NA |\n| Côte d'Ivoire | NA | NA | NA |\n| Djibouti | NA | NA | NA |\n| Equatorial Guinea | NA | NA | NA |\n| Eritrea | NA | NA | NA |\n| Eswatini | NA | NA | NA |\n| Ethiopia | NA | NA | NA |\n| Gabon | NA | NA | NA |\n| Gambia, The | NA | NA | NA |\n| Ghana | NA | NA | NA |\n| Guinea | NA | NA | NA |\n| Guinea-Bissau | NA | NA | NA |\n| Kenya | NA | NA | NA |\n| Lesotho | NA | NA | NA |\n| Liberia | NA | NA | NA |\n| Madagascar | NA | NA | NA |\n| Malawi | NA | NA | NA |\n| Mali | NA | NA | NA |\n| Mauritania | NA | NA | NA |\n| Mauritius | NA | NA | NA |\n| Mozambique | NA | NA | NA |\n| Namibia | NA | NA | NA |\n| Niger | NA | NA | NA |\n| Nigeria | NA | NA | NA |\n| Rwanda | NA | NA | NA |\n| São Tomé and Príncipe | NA | NA | NA |\n| Senegal | NA | NA | NA |\n| Seychelles | NA | NA | NA |\n| Sierra Leone | NA | NA | NA |\n| Somalia | NA | NA | NA |\n| South Africa | NA | NA | NA |\n| South Sudan | NA | NA | NA |\n| Sudan | NA | NA | NA |\n| Tanzania | NA | NA | NA |\n| Togo | NA | NA | NA |\n| Uganda | NA | NA | NA |\n| Zambia | NA | NA | NA |\n| Zimbabwe | NA | NA | NA |\n```",
+  "rank_score": 0.3478,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_A",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Workers",
+      "role": "unknown",
+      "msg_count": 0,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "TeamLead_B",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e66dbd25"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2c9f4ca9"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e71e3008"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2c9f4ca9"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "TeamLead_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "941327d2"
+    },
+    {
+      "src": "TeamLead_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3e9a81a8"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b61ff2dd"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Workers",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a9c9d1e9"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Worker_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b61ff2dd"
+    },
+    {
+      "src": "Worker_B",
+      "dst": "TeamLead_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d9e50e5c"
+    },
+    {
+      "src": "TeamLead_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "df61287e"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9cdaf3ff"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781022508.403224,
+          1781022508.513224
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_A",
+          "TeamLead_B",
+          "User",
+          "Worker_A",
+          "Worker_B"
+        ],
+        "events": 6
+      },
+      {
+        "time_window": [
+          1781022508.513224,
+          1781022508.523224
+        ],
+        "agents": [
+          "Coordinator",
+          "TeamLead_B"
+        ],
+        "events": 2
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.7142857142857142,
+    "fan_in": 1.7142857142857142,
+    "fan_out": 1.7142857142857142,
+    "redundancy": 0.21177301800310777,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8064
+}

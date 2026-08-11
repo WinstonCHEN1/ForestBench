@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_zh_099_run2",
+  "task_id": "widesearch_ws_zh_099",
+  "run_idx": 2,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1343,
+  "final_answer": "```markdown\n| 景区名称 | 所在城市 | 旺季成人全价门票价格 | 是否属于世界文化和自然遗产 |\n| :--- | :--- | :--- | :--- |\n| 天津古文化街旅游区（津门故里） | 天津市 | 0 | 否 |\n| 盘山风景名胜区 | 天津市 | 78 | 否 |\n| 安新白洋淀景区 | 保定市 | 40 | 否 |\n| 野三坡景区 | 保定市 | 100 | 否 |\n| 清西陵 | 保定市 | 80 | 否 |\n| 西柏坡景区 | 石家庄市 | 0 | 否 |\n| 清东陵 | 唐山市 | 108 | 是 |\n| 山海关景区 | 秦皇岛市 | 40 | 是 |\n| 避暑山庄及周围寺庙景区 | 承德市 | 130 | 是 |\n| 天下第一泉景区 | 济南市 | 40 | 否 |\n| 晋祠博物馆 | 太原市 | 80 | 否 |\n```",
+  "rank_score": 2.5048,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 5,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Worker_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4a9c3ded"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3962bb4a"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "741878df"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Worker_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9d77d995"
+    },
+    {
+      "src": "Worker_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4e2952c4"
+    },
+    {
+      "src": "Worker_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5af506d0"
+    },
+    {
+      "src": "Worker_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b4e549e8"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "0224c845"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781052227.302359,
+          1781052227.382359
+        ],
+        "agents": [
+          "Coordinator",
+          "User",
+          "Worker_A",
+          "Worker_B",
+          "Worker_C"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6,
+    "fan_in": 1.6,
+    "fan_out": 1.6,
+    "redundancy": 0.006192010000093506,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.94
+}

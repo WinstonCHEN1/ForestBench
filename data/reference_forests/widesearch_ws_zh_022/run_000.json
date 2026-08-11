@@ -1,0 +1,65 @@
+{
+  "graph_id": "widesearch_ws_zh_022_run0",
+  "task_id": "widesearch_ws_zh_022",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1848,
+  "final_answer": "```markdown\n| 官员名字 | 职位 | 上任日期 | 离任日期 | 继任者 |\n| --- | --- | --- | --- | --- |\n| 迈克尔·弗林/Michael Flynn | 国家安全顾问 | 2017-01-20 | 2017-02-13 | 赫伯特·雷蒙德·麦克马斯特/H.R. McMaster |\n| 雷克斯·蒂勒森/Rex Tillerson | 国务卿 | 2017-02-01 | 2018-03-31 | 迈克·蓬佩奥/Mike Pompeo |\n| 汤姆·普莱斯/Tom Price | 卫生与公众服务部长 | 2017-02-10 | 2017-09-29 | 亚历克斯·阿扎/Alex Azar |\n| 史蒂夫·班农/Steve Bannon | 白宫首席策略师 | 2017-01-20 | 2017-08-18 | - |\n| 肖恩·斯派塞/Sean Spicer | 白宫新闻秘书 | 2017-01-20 | 2017-07-21 | 萨拉·赫卡比·桑德斯/Sarah Huckabee Sanders |\n| 雷恩斯·普里巴斯/Reince Priebus | 白宫办公厅主任 | 2017-01-20 | 2017-07-28 | 约翰·凯利/John Kelly |\n| 安东尼·斯卡拉穆奇/Anthony Scaramucci | 白宫通讯主任 | 2017-07-21 | 2017-07-31 | 霍普·希克斯/Hope Hicks |\n|",
+  "rank_score": 2.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 23,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781031211.6369174,
+          1781031211.7469172
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781031211.7469172,
+          1781031211.8469174
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      },
+      {
+        "time_window": [
+          1781031211.8469174,
+          1781031211.8569174
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 3,
+    "parallelism_factor": 0.3333333333333333
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 0.3333333333333333,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

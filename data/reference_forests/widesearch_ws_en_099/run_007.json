@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_en_099_run7",
+  "task_id": "widesearch_ws_en_099",
+  "run_idx": 7,
+  "system": "metagpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 3945,
+  "final_answer": "```markdown\n| Event | Primary State Affected | Death Toll | Acres Burned | Structure Destroyed | Start Month | Damage(Billion) |\n|-------|------------------------|------------|--------------|---------------------|-------------|-----------------|\n| Cedar Fire | California | 15 | 273,246 | 2,820 | 2003-10 | 1.3 |\n| Yarnell Hill Fire | Arizona | 19 | 8,400 | 127 | 2013-06 | 0.018 |\n| Tubbs Fire | California | 22 | 36,807 | 5,636 | 2017-10 | 1.2 |\n| Camp Fire | California | 85 | 153,336 | 18,804 | 2018-11 | 16.5 |\n| Lahaina Fire | Hawaii | 102 | 6,700 | 2,207 | 2023-08 | 5.5 |\n```",
+  "rank_score": 0.3649,
+  "nodes": [
+    {
+      "agent_id": "Human",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Analyst",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Planner",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Human",
+      "dst": "Analyst",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2eef590d"
+    },
+    {
+      "src": "Analyst",
+      "dst": "Planner",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4e77f685"
+    },
+    {
+      "src": "Planner",
+      "dst": "Solver",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cbe3d04b"
+    },
+    {
+      "src": "Solver",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cbe3d04b"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "Human",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c35fa09e"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781022905.7242048,
+          1781022905.8042047
+        ],
+        "agents": [
+          "Analyst",
+          "Human",
+          "Planner",
+          "Reviewer",
+          "Solver"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7278
+}

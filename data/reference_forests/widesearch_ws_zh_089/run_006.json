@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_zh_089_run6",
+  "task_id": "widesearch_ws_zh_089",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2080,
+  "final_answer": "```markdown\n| 学校名称 | 建校年份 | 主管部门 | 学校官网地址 | 2025中国校友会排行榜名次 | 2026QS世界大学排名名次 |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| 北京大学 | 1898年 | 中华人民共和国教育部 | https://www.pku.edu.cn | 1 | 14 |\n| 清华大学 | 1911年 | 中华人民共和国教育部 | https://www.tsinghua.edu.cn | 2 | 20 |\n| 复旦大学 | 1905年 | 中华人民共和国教育部 | https://www.fudan.edu.cn | 3 | 39 |\n| 浙江大学 | 1897年 | 中华人民共和国教育部 | https://www.zju.edu.cn | 4 | 47 |\n| 上海交通大学 | 1896年 | 中华人民共和国教育部 | https://www.sjtu.edu.cn | 5 | 45 |\n| 南京大学 | 1902年 | 中华人民共和国教育部 | https://www.nju.edu.cn | 6 | 145 |\n| 华中科技大学 | 1952年 | 中华人民共和国教育部 | https://www.hust.edu.cn | 7 | 275 |\n| 中国科学技术大学 | 1958年 | 中国科学院 | https://www.ustc.edu.cn | 8 | 133 |\n| 南开大学 | 1919年 | 中华人民共和国教育部 | https://www.nankai.edu.cn | 9 | 371 |\n| 武汉大学 | 1893年 | 中华人民共和国教育部 | https://www.whu.edu.cn | 10 | 194 |\n| 西安交通大学 | 1896年 | 中华人民共和国教育部 | https://www.xjtu.edu.cn | 11 | 290 |\n| 中山大学 | 1924年 | 中华人民共和国教育部 | https://www.sysu.edu.cn | 12 | 331 |\n| 四川大学 | 1896年 | 中华人民共和国教育部 | https://www.scu.edu.cn | 13 | 336 |\n| 哈尔滨工业大学 | 1920年 | 中华人民共和国工业和信息化部 | https://www.hit.edu.cn | 14 | 252 |\n| 北京航空航天大学 | 1952年 | 中华人民共和国工业和信息化部 | https://www.buaa.edu.cn | 15 | 253 |\n| 东南大学 | 1902年 | 中华人民共和国教育部 | https://www.seu.edu.cn | 16 | 428 |\n| 北京理工大学 | 1940年 | 中华人民共和国工业和信息化部 | https://www.bit.edu.cn | 17 | 302 |\n| 中国人民大学 | 1937年 | 中华人民共和国教育部 | https://www.ruc.edu.cn | 18 | 539 |\n| 吉林大学 | 1946年 | 中华人民共和国教育部 | https://www.jlu.edu.cn | 19 | 497 |\n| 同济大学 | 1907年 | 中华人民共和国教育部 | https://www.tongji.edu.cn | 20 | 292 |\n| 厦门大学 | 1921年 | 中华人民共和国教育部 | https://www.xmu.edu.cn | 21 | 392 |\n| 北京师范大学 | 1902年 | 中华人民共和国教育部 | https://www.bnu.edu.cn | 22 | 271 |\n| 中南大学 | 1952年 | 中华人民共和国教育部 | https://www.csu.edu.cn | 23 | 431 |\n| 大连理工大学 | 1949年 | 中华人民共和国教育部 | https://www.dlut.edu.cn | 24 | 491 |\n| 天津大学 | 1895年 | 中华人民共和国教育部 | https://www.tju.edu.cn | 25 | 285 |\n| 华东师范大学 | 1951年 | 中华人民共和国教育部 | https://www.ecnu.edu.cn | 26 | 501-510 |\n| 中国农业大学 | 1905年 | 中华人民共和国教育部 | https://www.cau.edu.cn | 27 | 484 |\n| 华南理工大学 | 1952年 | 中华人民共和国教育部 | https://www.scut.edu.cn | 28 | 385 |\n| 西北工业大学 | 1938年 | 中华人民共和国工业和信息化部 | https://www.nwpu.edu.cn | 29 | 547 |\n| 兰州大学 | 1909年 | 中华人民共和国教育部 | https://www.lzu.edu.cn | 30 | 601-610 |\n| 电子科技大学 | 1956年 | 中华人民共和国教育部 | https://www.uestc.edu.cn | 31 | 561-570 |\n| 湖南大学 | 1926年 | 中华人民共和国教育部 | https://www.hnu.edu.cn | 32 | 551-560 |\n| 重庆大学 | 1929年 | 中华人民共和国教育部 | https://www.cqu.edu.cn | 33 | 601-610 |\n| 东北大学 | 1923年 | 中华人民共和国教育部 | https://www.neu.edu.cn | 34 | 561-570 |\n| 山东大学 | 1901年 | 中华人民共和国教育部 | https://www.sdu.edu.cn | 35 | 491 |\n| 中国海洋大学 | 1924年 | 中华人民共和国教育部 | https://www.ouc.edu.cn | 36 | 801-1000 |\n| 西北农林科技大学 | 1934年 | 中华人民共和国教育部 | https://www.nwsuaf.edu.cn | 37 | 1201-1400 |\n| 中央民族大学 | 1941年 | 中华人民共和国国家民族事务委员会 | https://www.muc.edu.cn | 38 | 1201-1400 |\n| 国防科技大学 | 1953年 | 中国共产党中央军事委员会 | https://www.nudt.edu.cn | 39 | N/A |\n```",
+  "rank_score": 2.4284,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "01adcef4"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "98e8480f"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "4fce9644"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fa644104"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "08a6daeb"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781050725.9752314,
+          1781050726.0252314
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.9197
+}

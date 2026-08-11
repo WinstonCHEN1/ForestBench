@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_077_run1",
+  "task_id": "widesearch_ws_en_077",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 11502,
+  "final_answer": "```markdown\n| Name | Position | Start Date | End Date | Successor |\n|------|----------|------------|----------|-----------|\n| Tom Price | Secretary of Health and Human Services | 2017-02-10 | 2017-09-29 | Alex Azar |\n| Rex Tillerson | Secretary of State | 2017-02-01 | 2018-03-31 | Mike Pompeo |\n| James Mattis | Secretary of Defense | 2017-01-20 | 2019-01-01 | Mark Esper |\n| John Kelly | Secretary of Homeland Security | 2017-01-20 | 2017-07-28 | Kirstjen Nielsen |\n| Jeff Sessions | Attorney General | 2017-02-09 | 2018-11-07 | William Barr |\n| Ryan Zinke | Secretary of the Interior | 2017-03-01 | 2019-01-02 | David Bernhardt |\n| Scott Pruitt | Administrator of the Environmental Protection Agency | 2017-02-17 | 2018-07-05 | Andrew Wheeler |\n| Rick Perry | Secretary of Energy | 2017-03-02 | 2019-12-01 | Dan Brouillette |\n| Kirstjen Nielsen | Secretary of Homeland Security | 2017-12-06 | 2019-04-07 | - |\n| Dan Coats | Director of National Intelligence | 2017-03-16 | 2019-08-15 | John Ratcliffe |\n| Mike Pompeo | Director of the Central Intelligence Agency | 2017-01-23 | 2018-04-26 | Gina Haspel |\n| Nikki Haley | United States Ambassador to the United Nations | 2017-01-27 | 2018-12-31 | Kelly Craft |\n| Mick Mulvaney | Director of the Office of Management and Budget | 2017-02-16 | 2020-03-31 | Russell Vought |\n| Reince Priebus | White House Chief of Staff | 2017-01-20 | 2017-07-31 | John Kelly |\n| John Kelly | White House Chief of Staff | 2017-07-31 | 2019-01-02 | Mark Meadows |\n| Gary Cohn | Director of the National Economic Council | 2017-01-20 | 2018-04-02 | Larry Kudlow |\n| H.R. McMaster | National Security Advisor | 2017-02-20 | 2018-04-09 | John Bolton |\n| John Bolton | National Security Advisor | 2018-04-09 | 2019-09-10 | Robert O'Brien |\n| Linda McMahon | Administrator of the Small Business Administration | 2017-02-14 | 2019-04-12 | Jovita Carranza |\n| Alexander Acosta | Secretary of Labor | 2017-04-28 | 2019-07-19 | Eugene Scalia |\n| David Shulkin | Secretary of Veterans Affairs | 2017-02-14 | 2018-03-28 | Robert Wilkie |\n| Ben Carson | Secretary of Housing and Urban Development | 2017-03-02 | 2021-01-20 | - |\n| Sonny Perdue | Secretary of Agriculture | 2017-04-25 | 2021-01-20 | - |\n| Wilbur Ross | Secretary of Commerce | 2017-02-28 | 2021-01-20 | - |\n| Elaine Chao | Secretary of Transportation | 2017-01-31 | 2021-01-11 | - |\n| Betsy DeVos | Secretary of Education | 2017-02-07 | 2021-01-08 | - |\n| Robert Wilkie | Secretary of Veterans Affairs | 2018-07-30 | 2021-01-20 | - |\n| Alex Azar | Secretary of Health and Human Services | 2018-01-29 | 2021-01-20 | - |\n| Mike Pompeo | Secretary of State | 2018-04-26 | 2021-01-20 | - |\n| Mark Esper | Secretary of Defense | 2019-07-23 | 2020-11-09 | - |\n| William Barr | Attorney General | 2019-02-14 | 2020-12-23 | - |\n| David Bernhardt | Secretary of the Interior | 2019-04-11 | 2021-01-20 | - |\n| Andrew Wheeler | Administrator of the Environmental Protection Agency | 2019-02-28 | 2021-01-20 | - |\n| Dan Brouillette | Secretary of Energy | 2019-12-04 | 2021-01-20 | - |\n| John Ratcliffe | Director of National Intelligence | 2020-05-26 | 2021-01-20 | - |\n| Gina Haspel | Director of the Central Intelligence Agency | 2018-05-21 | 2021-01-20 | - |\n| Kelly Craft | United States Ambassador to the United Nations | 2019-09-12 | 2021-01-20 | - |\n| Russell Vought | Director of the Office of Management and Budget | 2020-07-22 | 2021-01-20 | - |\n| Jovita Carranza | Administrator of the Small Business Administration | 2020-01-14 | 2021-01-20 | - |\n| Larry Kudlow | Director of the National Economic Council | 2018-04-02 | 2021-01-20 | - |\n| Robert O'Brien | National Security Advisor | 2019-09-18 | 2021-01-20 | - |\n| Eugene Scalia | Secretary of Labor | 2019-09-30 | 2021-01-20 | - |\n| Mark Meadows | White House Chief of Staff | 2020-03-31 | 2021-01-20 | - |\n```",
+  "rank_score": 0.15,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a7d4e784"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c70fa9cc"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c2ebc726"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781016324.8525805,
+          1781016324.9125805
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6809
+}

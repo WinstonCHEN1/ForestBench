@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_zh_076_run9",
+  "task_id": "widesearch_ws_zh_076",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2836,
+  "final_answer": "```markdown\n| 企业名称 | 财年 | 营业收入（元） | 归属于上市公司股东的净利润（元） | 经营活动产生的现金流量净额（元） | 基本每股收益（元/股） | 加权平均净资产收益率（%） |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| 比亚迪 | 2011 | 48,803,000,000.00 | 1,385,000,000.00 | 5,782,000,000.00 | 0.60 | 8.74 |\n| 比亚迪 | 2012 | 46,854,000,000.00 | 81,000,000.00 | 5,459,000,000.00 | 0.03 | 0.52 |\n| 比亚迪 | 2013 | 52,863,000,000.00 | 553,000,000.00 | 3,684,000,000.00 | 0.23 | 3.43 |\n| 比亚迪 | 2014 | 58,159,000,000.00 | 434,000,000.00 | 3,815,000,000.00 | 0.18 | 2.59 |\n| 上汽集团 | 2011 | 434,804,000,000.00 | 20,222,000,000.00 | 35,591,000,000.00 | 1.83 | 26.62 |\n| 上汽集团 | 2012 | 480,980,000,000.00 | 20,752,000,000.00 | 30,854,000,000.00 | 1.88 | 22.81 |\n| 上汽集团 | 2013 | 565,807,000,000.00 | 24,804,000,000.00 | 34,155,000,000.00 | 2.25 | 22.27 |\n| 上汽集团 | 2014 | 630,001,000,000.00 | 27,973,000,000.00 | 40,380,000,000.00 | 2.54 | 20.68 |\n| 长城汽车 | 2011 | 30,089,000,000.00 | 3,427,000,000.00 | 3,046,000,000.00 | 1.13 | 26.54 |\n| 长城汽车 | 2012 | 43,160,000,000.00 | 5,684,000,000.00 | 4,428,000,000.00 | 1.87 | 33.20 |\n| 长城汽车 | 2013 | 56,784,000,000.00 | 8,224,000,000.00 | 6,359,000,000.00 | 2.70 | 35.14 |\n| 长城汽车 | 2014 | 62,599,000,000.00 | 8,041,000,000.00 | 5,762,000,000.00 | 2.64 | 26.87 |\n```",
+  "rank_score": 2.2373,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 3,
+      "token_count": 0
+    },
+    {
+      "agent_id": "ScEnsemble",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c2e55b2a"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "beb46986"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "beb46986"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_2",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "beb46986"
+    },
+    {
+      "src": "Programmer_0",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8c171517"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "ScEnsemble",
+      "edge_type": "message",
+      "weight": 3.0,
+      "content_hash": "5161bb40"
+    },
+    {
+      "src": "Programmer_1",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2046cada"
+    },
+    {
+      "src": "Programmer_2",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6838cb79"
+    },
+    {
+      "src": "ScEnsemble",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1aea6469"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781046243.6545448,
+          1781046243.7545447
+        ],
+        "agents": [
+          "Custom",
+          "Programmer_0",
+          "Programmer_1",
+          "Programmer_2",
+          "Reviewer",
+          "ScEnsemble",
+          "User"
+        ],
+        "events": 7
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.2857142857142858,
+    "fan_in": 1.2857142857142858,
+    "fan_out": 1.2857142857142858,
+    "redundancy": 0.3789726808509334,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7305
+}

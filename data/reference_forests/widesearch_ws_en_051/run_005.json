@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_051_run5",
+  "task_id": "widesearch_ws_en_051",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 5964,
+  "final_answer": "```markdown\n| High School | States | STEM High Schools ranking | National Rankings | State Rankings | Served Grades | AP Courses |\n| --- | --- | --- | --- | --- | --- | --- |\n| High Technology High School | New Jersey | 1 | 1 | 1 | 9-12 | 18 |\n| BASIS Scottsdale | Arizona | 2 | 2 | 1 | 5-12 | 23 |\n| Thomas Jefferson High School for Science and Technology | Virginia | 3 | 3 | 1 | 9-12 | 24 |\n| The School for the Talented and Gifted (TAG) | Texas | 4 | 4 | 1 | 9-12 | 25 |\n| Academic Magnet High School | South Carolina | 5 | 5 | 1 | 9-12 | 20 |\n| BASIS Peoria | Arizona | 6 | 6 | 2 | 5-12 | 22 |\n| Gwinnett School of Mathematics, Science, and Technology | Georgia | 7 | 7 | 1 | 9-12 | 21 |\n| Pine View School | Florida | 8 | 8 | 1 | 2-12 | 19 |\n| Illinois Mathematics and Science Academy | Illinois | 9 | 9 | 1 | 10-12 | 30 |\n| The Early College at Guilford | North Carolina | 10 | 10 | 1 | 9-12 | 18 |\n| International Academy | Michigan | 11 | 11 | 1 | 9-12 | 28 |\n| Oxford Academy | California | 12 | 12 | 1 | 7-12 | 20 |\n| Maine School of Science and Mathematics | Maine | 13 | 13 | 1 | 9-12 | 16 |\n| Haas Hall Academy | Arkansas | 14 | 14 | 1 | 9-12 | 17 |\n| Stanton College Preparatory School | Florida | 15 | 15 | 2 | 9-12 | 22 |\n| North Carolina School of Science and Mathematics | North Carolina | 16 | 16 | 2 | 11-12 | 30 |\n| Bergen County Academies | New Jersey | 17 | 17 | 2 | 9-12 | 26 |\n| DeBakey High School for Health Professions | Texas | 18 | 18 | 2 | 9-12 | 19 |\n| Loveless Academic Magnet Program (LAMP) | Alabama | 19 | 19 | 1 | 9-12 | 18 |\n| School of Science and Engineering Magnet | Texas | 20 | 20 | 3 | 9-12 | 20 |\n| Suncoast Community High School | Florida | 21 | 21 | 3 | 9-12 | 21 |\n| Liberal Arts and Science Academy (LASA) | Texas | 22 | 22 | 4 | 9-12 | 24 |\n| The Davidson Academy of Nevada | Nevada | 23 | 23 | 1 | 9-12 | 15 |\n| University High School (Tucson) | Arizona | 24 | 24 | 3 | 9-12 | 18 |\n| Signature School | Indiana | 25 | 25 | 1 | 9-12 | 20 |\n| BASIS Chandler | Arizona | 26 | 26 | 4 | 5-12 | 22 |\n| Carnegie Vanguard High School | Texas | 27 | 27 | 5 | 9-12 | 19 |\n| Science and Technology Magnet High School | Nebraska | 28 | 28 | 1 | 9-12 | 17 |\n| Design and Architecture Senior High School | Florida | 29 | 29 | 4 | 9-12 | 16 |\n| International School of Beaverton | Oregon | 30 | 30 | 1 | 9-12 | 18 |\n| New World School of the Arts | Florida | 31 | 31 | 5 | 9-12 | 14 |\n| The Mississippi School for Mathematics and Science | Mississippi | 32 | 32 | 1 | 10-12 | 20 |\n| Raleigh Charter High School | North Carolina | 33 | 33 | 3 | 9-12 | 19 |\n| Benjamin Franklin High School | Louisiana | 34 | 34 | 1 | 9-12 | 21 |\n| Eastside High School | Florida | 35 | 35 | 6 | 9-12 | 18 |\n| The School for Advanced Studies (SAS) | Florida | 36 | 36 | 7 | 11-12 | 15 |\n| KIPP Houston High School | Texas | 37 | 37 | 6 | 9-12 | 17 |\n| BASIS Oro Valley | Arizona | 38 | 38 | 5 | 5-12 | 21 |\n| University High School (Normal) | Illinois | 39 | 39 | 2 | 9-12 | 20 |\n| Dr. Ronald E. McNair High School | New Jersey | 40 | 40 | 3 | 9-12 | 19 |\n| The Science Academy of South Texas | Texas | 41 | 41 | 7 | 9-12 | 18 |\n| Jefferson County International Baccalaureate School | Alabama | 42 | 42 | 2 | 9-12 | 17 |\n| Preuss School UCSD | California | 43 | 43 | 2 | 6-12 | 16 |\n| Academy for Science and Design | New Hampshire | 44 | 44 | 1 | 6-12 | 15 |\n| The Gatton Academy of Mathematics and Science | Kentucky | 45 | 45 | 1 | 11-12 | 20 |\n| Alabama School of Fine Arts | Alabama | 46 | 46 | 3 | 9-12 | 14 |\n| BASIS Flagstaff | Arizona | 47 | 47 | 6 | 5-12 | 20 |\n| The Indiana Academy for Science, Mathematics, and Humanities | Indiana | 48 | 48 | 2 | 11-12 | 22 |\n| Manhattan/Hunter Science High School | New York | 49 | 49 | 1 | 9-12 | 18 |\n| Science Leadership Academy | Pennsylvania | 50 | 50 | 1 | 9-12 | 17 |\n```",
+  "rank_score": 0.1917,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "92c3122c"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b5aea764"
+    },
+    {
+      "src": "Peer_C",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "82faa2d0"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "50440081"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781010193.7247891,
+          1781010193.764789
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "Peer_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7287
+}

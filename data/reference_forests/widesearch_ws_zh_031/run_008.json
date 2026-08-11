@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_zh_031_run8",
+  "task_id": "widesearch_ws_zh_031",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2040,
+  "final_answer": "```markdown\n| 奥运会名称 | 国家 | 金牌数量 | 夺冠项目 |\n| :--- | :--- | :--- | :--- |\n| 2024年巴黎奥运会 | 巴西 | 3 | 柔道、田径、冲浪 |\n| 2024年巴黎奥运会 | 阿根廷 | 1 | 足球 |\n| 2024年巴黎奥运会 | 古巴 | 2 | 摔跤、拳击 |\n| 2024年巴黎奥运会 | 哥伦比亚 | 1 | 举重 |\n| 2024年巴黎奥运会 | 厄瓜多尔 | 1 | 田径 |\n| 2024年巴黎奥运会 | 多米尼加共和国 | 1 | 田径 |\n| 2020年东京奥运会 | 巴西 | 7 | 游泳、冲浪、滑板、田径、拳击、柔道、体操 |\n| 2020年东京奥运会 | 古巴 | 7 | 摔跤（2）、拳击（2）、柔道、田径、皮划艇 |\n| 2020年东京奥运会 | 牙买加 | 4 | 田径（4） |\n| 2020年东京奥运会 | 厄瓜多尔 | 2 | 举重、田径 |\n| 2020年东京奥运会 | 波多黎各 | 1 | 田径 |\n| 2020年东京奥运会 | 委内瑞拉 | 1 | 举重 |\n| 2016年里约奥运会 | 巴西 | 7 | 田径、柔道、拳击、游泳、排球、帆船、足球 |\n| 2016年里约奥运会 | 阿根廷 | 3 | 柔道、曲棍球、帆船 |\n| 2016年里约奥运会 | 古巴 | 5 | 拳击（3）、摔跤、柔道 |\n| 2016年里约奥运会 | 哥伦比亚 | 3 | 举重、柔道、田径 |\n| 2016年里约奥运会 | 牙买加 | 6 | 田径（6） |\n| 2016年里约奥运会 | 波多黎各 | 1 | 网球 |\n```",
+  "rank_score": 2.4635,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "dc3441c6"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6da1806b"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f36e69c1"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "562227cb"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5568b5f2"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b2636f83"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781033962.0993364,
+          1781033962.1593363
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.5,
+    "fan_in": 1.5,
+    "fan_out": 1.5,
+    "redundancy": 0.1428571428571429,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.851
+}

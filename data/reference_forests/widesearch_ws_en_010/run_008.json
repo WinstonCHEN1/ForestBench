@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_en_010_run8",
+  "task_id": "widesearch_ws_en_010",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 7687,
+  "final_answer": "```markdown\n| Designation Category | Area Name | Regions | Designation Time | Responsible Public Body | Counties | Website |\n|----------------------|-----------|---------|------------------|------------------------|----------|---------|\n| AONB | Arnside & Silverdale | England | 1972 | Natural England | Lancashire, Cumbria | https://www.arnsidesilverdaleaonb.org.uk |\n| AONB | Blackdown Hills | England | 1991 | Natural England | Devon, Somerset | https://www.blackdownhillsaonb.org.uk |\n| AONB | Cannock Chase | England | 1958 | Natural England | Staffordshire | https://www.cannockchaseaonb.org.uk |\n| AONB | Chichester Harbour | England | 1964 | Natural England | West Sussex, Hampshire | https://www.conservancy.co.uk |\n| AONB | Chilterns | England | 1965 | Natural England | Oxfordshire, Buckinghamshire, Hertfordshire, Bedfordshire, Central Bedfordshire | https://www.chilternsaonb.org |\n| AONB | Cornwall | England | 1959 | Natural England | Cornwall | https://www.cornwall-aonb.gov.uk |\n| AONB | Cotswolds | England | 1966 | Natural England | Gloucestershire, Oxfordshire, Warwickshire, Wiltshire, Worcestershire, Bath and North East Somerset, South Gloucestershire | https://www.cotswoldsaonb.org.uk |\n| AONB | Cranborne Chase & West Wiltshire Downs | England | 1983 | Natural England | Dorset, Wiltshire, Somerset, Hampshire | https://www.ccwwdaonb.org.uk |\n| AONB | Dedham Vale | England | 1970 | Natural England | Essex, Suffolk | https://www.dedhamvaleaonb.org |\n| AONB | Dorset | England | 1959 | Natural England | Dorset | https://www.dorsetaonb.org.uk |\n| AONB | East Devon | England | 1963 | Natural England | Devon | https://www.eastdevonaonb.org.uk |\n| AONB | Forest of Bowland | England | 1964 | Natural England | Lancashire, North Yorkshire | https://www.forestofbowland.com |\n| AONB | High Weald | England | 1983 | Natural England | East Sussex, West Sussex, Kent, Surrey | https://www.highweald.org |\n| AONB | Howardian Hills | England | 1987 | Natural England | North Yorkshire | https://www.howardianhills.org.uk |\n| AONB | Isle of Wight | England | 1963 | Natural England | Isle of Wight | https://www.isleofwightaonb.org |\n| AONB | Isles of Scilly | England | 1975 | Natural England | Isles of Scilly | https://www.ios-aonb.info |\n| AONB | Kent Downs | England | 1968 | Natural England | Kent, Medway | https://www.kentdowns.org.uk |\n| AONB | Lincolnshire Wolds | England | 1973 | Natural England | Lincolnshire | https://www.lincswolds.org.uk |\n| AONB | Malvern Hills | England | 1959 | Natural England | Worcestershire, Herefordshire, Gloucestershire | https://www.malvernhillsaonb.org.uk |\n| AONB | Mendip Hills | England | 1972 | Natural England | Somerset, North Somerset, Bath and North East Somerset | https://www.mendiphillsaonb.org.uk |\n| AONB | Nidderdale | England | 1994 | Natural England | North Yorkshire | https://www.nidderdaleaonb.org.uk |\n| AONB | Norfolk Coast | England | 1968 | Natural England | Norfolk | https://www.norfolkcoastaonb.org.uk |\n| AONB | North Devon Coast | England | 1959 | Natural England | Devon | https://www.northdevon-aonb.org.uk |\n| AONB | North Pennines | England | 1988 | Natural England | County Durham, Cumbria, Northumberland | https://www.northpennines.org.uk |\n| AONB | Northumberland Coast | England | 1958 | Natural England | Northumberland | https://www.northumberlandcoastaonb.org.uk |\n| AONB | North Wessex Downs | England | 1972 | Natural England | Berkshire, Hampshire, Oxfordshire, Wiltshire | https://www.northwessexdowns.org.uk |\n| AONB | Quantock Hills | England | 1956 | Natural England | Somerset | https://www.quantockhillsaonb.org.uk",
+  "rank_score": 0.4744,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d01a5c27"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "440eca97"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7174bee3"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b272ad47"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "9a96eeea"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "257a1df8"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781000523.7103846,
+          1781000523.7703846
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.5,
+    "fan_in": 1.5,
+    "fan_out": 1.5,
+    "redundancy": 0.1428571428571429,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8749
+}

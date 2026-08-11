@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_zh_028_run6",
+  "task_id": "widesearch_ws_zh_028",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2265,
+  "final_answer": "```markdown\n| 景区名称 | 所在省份 | 所在省份旅游接待人次（亿） | 所在的省份的旅游综合收入（亿） |\n| --- | --- | --- | --- |\n| 九寨沟 | 四川 | 6.9 | 744 |\n| 黄龙 | 四川 | 6.9 | 744 |\n| 峨眉山 | 四川 | 6.9 | 744 |\n| 青城山-都江堰 | 四川 | 6.9 | 744 |\n| 泸沽湖 | 四川 | 6.9 | 744 |\n| 桂林漓江 | 广西 | 8.5 | 921 |\n| 阳朔遇龙河 | 广西 | 8.5 | 921 |\n| 德天瀑布 | 广西 | 8.5 | 921 |\n| 北海银滩 | 广西 | 8.5 | 921 |\n| 张家界武陵源 | 湖南 | 6.6 | 758 |\n| 凤凰古城沱江 | 湖南 | 6.6 | 758 |\n| 东江湖 | 湖南 | 6.6 | 758 |\n| 洞庭湖 | 湖南 | 6.6 | 758 |\n| 杭州西湖 | 浙江 | 7.6 | 913 |\n| 千岛湖 | 浙江 | 7.6 | 913 |\n| 雁荡山 | 浙江 | 7.6 | 913 |\n| 普陀山 | 浙江 | 7.6 | 913 |\n| 黄山 | 安徽 | 8.5 | 851 |\n| 九华山 | 安徽 | 8.5 | 851 |\n| 太平湖 | 安徽 | 8.5 | 851 |\n| 新安江山水画廊 | 安徽 | 8.5 | 851 |\n| 庐山 | 江西 | 8.0 | 802 |\n| 三清山 | 江西 | 8.0 | 802 |\n| 鄱阳湖 | 江西 | 8.0 | 802 |\n| 龙虎山 | 江西 | 8.0 | 802 |\n| 黄果树瀑布 | 贵州 | 6.4 | 720 |\n| 荔波小七孔 | 贵州 | 6.4 | 720 |\n| 梵净山 | 贵州 | 6.4 | 720 |\n| 万峰湖 | 贵州 | 6.4 | 720 |\n| 玉龙雪山蓝月谷 | 云南 | 8.0 | 1001 |\n| 洱海 | 云南 | 8.0 | 1001 |\n| 泸沽湖 | 云南 | 8.0 | 1001 |\n| 西双版纳热带雨林 | 云南 | 8.0 | 1001 |\n| 长白山天池 | 吉林 | 2.5 | 350 |\n| 镜泊湖 | 黑龙江 | 2.0 | 280 |\n| 五大连池 | 黑龙江 | 2.0 | 280 |\n| 呼伦湖 | 内蒙古 | 2.3 | 320 |\n| 青海湖 | 青海 | 0.4 | 50 |\n| 茶卡盐湖 | 青海 | 0.4 | 50 |\n| 天山天池 | 新疆 | 2.6 | 350 |\n| 喀纳斯湖 | 新疆 | 2.6 | 350 |\n| 赛里木湖 | 新疆 | 2.6 | 350 |\n| 纳木错 | 西藏 | 0.4 | 60 |\n| 羊卓雍措 | 西藏 | 0.4 | 60 |\n| 鼓浪屿 | 福建 | 6.5 | 780 |\n| 武夷山九曲溪 | 福建 | 6.5 | 780 |\n| 白水洋 | 福建 | 6.5 | 780 |\n| 三峡人家 | 湖北 | 7.5 | 850 |\n| 神农架大九湖 | 湖北 | 7.5 | 850 |\n| 清江画廊 | 湖北 | 7.5 | 850 |\n```",
+  "rank_score": 2.3045,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_3",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "df69dd38"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f75b3e76"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "82ccd461"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ae217f69"
+    },
+    {
+      "src": "AssistantAgent_3",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fe121968"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f4e1e86d"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781033067.5018961,
+          1781033067.561896
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "AssistantAgent_3",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 7
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 7.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8571428571428571,
+    "fan_in": 0.8571428571428571,
+    "fan_out": 0.8571428571428571,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8163
+}

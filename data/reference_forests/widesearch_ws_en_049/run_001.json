@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_049_run1",
+  "task_id": "widesearch_ws_en_049",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 10252,
+  "final_answer": "```markdown\n| Model Name | Price (USD, launch MSRPs) | Dimensions L/W/H (mm) | Wheelbase (mm) | Max Torque (N·m) | Front Suspension | Rear Suspension | Advanced-Driver-Assist Systems (ADAS²) | Intelligent Parking Assist |\n|------------|---------------------------|------------------------|----------------|------------------|------------------|------------------|----------------------------------------|----------------------------|\n| Ford Fiesta (2011) | 13,200 | 4294/1722/1468 | 2489 | 152 | MacPherson strut | Torsion beam | - | - |\n| Ford Focus (2012) | 16,500 | 4358/1824/1473 | 2649 | 198 | MacPherson strut | Control Blade multi-link | Pre-collision assist with pedestrian detection, lane-keeping system, adaptive cruise control | Active Park Assist |\n| Ford C-Max (2013) | 24,995 | 4419/1829/1626 | 2649 | 173 | MacPherson strut | Control Blade multi-link | Blind spot information system, cross-traffic alert, lane-keeping aid | Active Park Assist |\n| Ford Fusion (2013) | 22,995 | 4869/1852/1476 | 2850 | 233 | MacPherson strut | Control Blade multi-link | Adaptive cruise control, lane-keeping system, pre-collision assist | Active Park Assist |\n| Ford Escape (2013) | 23,295 | 4524/1838/1702 | 2690 | 240 | MacPherson strut | Control Blade multi-link | Blind spot information system, lane-keeping aid, adaptive cruise control | Active Park Assist |\n| Ford Transit Connect (2014) | 25,060 | 4818/1829/1829 | 3061 | 240 | MacPherson strut | Torsion beam | - | - |\n| Ford F-150 (2015) | 26,615 | 5890/2029/1902 | 3683 | 541 | Double wishbone | Leaf spring | Pre-collision assist, lane-keeping system, adaptive cruise control | - |\n| Ford Edge (2015) | 28,100 | 4808/1925/1702 | 2850 | 350 | MacPherson strut | Control Blade multi-link | Blind spot information system, cross-traffic alert, lane-keeping aid | Active Park Assist |\n| Ford Mustang (2015) | 24,425 | 4784/1915/1381 | 2720 | 400 | MacPherson strut | Independent multi-link | Pre-collision assist, lane-keeping system | - |\n| Ford Explorer (2016) | 31,055 | 5037/2004/1778 | 2860 | 359 | MacPherson strut | Independent multi-link | Adaptive cruise control, lane-keeping system, pre-collision assist | Active Park Assist |\n| Ford Super Duty (2017) | 32,535 | 5995/2032/1961 | 3658 | 895 | Leaf spring | Leaf spring | - | - |\n| Ford GT (2017) | 450,000 | 4745/1971/1115 | 2710 | 746 | Pushrod with double wishbone | Pushrod with double wishbone | - | - |\n| Ford EcoSport (2018) | 19,995 | 4097/1765/1646 | 2519 | 150 | MacPherson strut | Torsion beam | - | - |\n| Ford Expedition (2018) | 51,670 | 5631/2002/1961 | 3327 | 510 | Double wishbone | Independent multi-link | Pre-collision assist, lane-keeping system, adaptive cruise control | Active Park Assist |\n| Ford Ranger (2019) | 25,395 | 5359/1867/1816 | 3270 | 420 | Double wishbone | Leaf spring | Pre-collision assist, lane-keeping system | - |\n| Ford Bronco (2021) | 29,995 | 4419/1928/1854 | 2550 | 420 | Independent double wishbone | Solid axle with coil springs | Pre-collision assist, lane-keeping system, adaptive cruise control | - |\n| Ford Bronco Sport (2021) | 28,155 | 4387/1928/1814 | 2670 | 248 | MacPherson strut | Control Blade multi-link | Pre-collision assist, lane-keeping system | - |\n| Ford Maverick (2022) | 19,995 | 5072/1844/1745 | 3076 | 210 | MacPherson strut | Torsion beam | Pre-collision assist, lane-keeping system | - |\n| Ford F-150 Lightning (2022) | 39,974 | 5911/2032/2004 | 3696 | 1050 | Double wishbone | Independent multi-link | Pre-collision assist, lane-keeping system, adaptive cruise control | Active Park Assist |\n```",
+  "rank_score": 0.2181,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ef567a53"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ec77dc91"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5b59382e"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781009313.0507693,
+          1781009313.1107693
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6905
+}

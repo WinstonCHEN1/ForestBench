@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_zh_065_run6",
+  "task_id": "widesearch_ws_zh_065",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1594,
+  "final_answer": "```markdown\n| 车型名称 | 排量[L] | 供油方式 | 发动机最大功率[kW] | 发动机最大扭矩[N·m] | 发动机最大马力[Ps] | 发动机进气方式 | 发动机气缸数 | 电池类型 | 电芯品牌 | 电动机总功率[kW] | 电动机总马力[Ps] | 电动机总扭矩[N·m] | 电池容量 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 汉 2025款 DM-i 智驾版 1.5T 121km 精英型 | 1.5 | 直喷 | 102 | 231 | 139 | 涡轮增压 | 4 | 磷酸铁锂电池 | 弗迪 | 145 | 197 | 316 | 18.3 |\n| 唐 2025款 DM-i 智驾版 1.5T 112km 尊贵型 | 1.5 | 直喷 | 102 | 231 | 139 | 涡轮增压 | 4 | 磷酸铁锂电池 | 弗迪 | 160 | 218 | 325 | 21.5 |\n| 秦PLUS 2025款 DM-i 智驾版 1.5L 55km 领先型 | 1.5 | 多点电喷 | 81 | 135 | 110 | 自然吸气 | 4 | 磷酸铁锂电池 | 弗迪 | 132 | 180 | 316 | 18.3 |\n| 宋Pro 2025款 DM-i 智驾版 1.5L 75km 领先型 | 1.5 | 多点电喷 | 81 | 135 | 110 | 自然吸气 | 4 | 磷酸铁锂电池 | 弗迪 | 132 | 180 | 316 | 12.9 |\n| 元PLUS 2025款 EV 智驾版 430km 领先型 | - | - | - | - | - | - | - | 磷酸铁锂电池 | 弗迪 | 150 | 204 | 310 | 49.9 |\n| 宋L 2025款 EV 智驾版 550km 超越型 | - | - | - | - | - | - | - | 磷酸铁锂电池 | 弗迪 | 230 | 313 | 360 | 71.8 |\n```",
+  "rank_score": 2.3797,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "55dec4db"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8d309040"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1f86a5c6"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "79977391"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b4a3af54"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781043296.8705685,
+          1781043296.9205685
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8652
+}

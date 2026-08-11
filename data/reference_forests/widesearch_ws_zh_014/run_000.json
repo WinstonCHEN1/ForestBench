@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_zh_014_run0",
+  "task_id": "widesearch_ws_zh_014",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 2249,
+  "final_answer": " 2024-03-30, same, 中国, 上海, 上海体育场\n- 2024-03-31\n- 2024-04-06, same, 中国, 重庆, 重庆奥林匹克体育中心\n- 2024-04-07\n- 2024-04-13, same, 中国, 佛山, 佛山世纪莲体育中心\n- 2024-04-14\n- 2024-04-20, same, 中国, 北京, 国家体育场（鸟巢）\n- 2024-04-21\n- 2024-05-04, same, 中国, 济南, 济南奥体中心\n- 2024-05-05\n- 2024-05-11, same, 中国, 合肥, 合肥体育中心\n- 2024-05-12\n- 2024-05-18, same, 中国, 沈阳, 沈阳奥林匹克体育中心\n- 2024-05-19\n- 2024-05-25, same, 中国, 青岛, 青岛国信体育场\n- 2024-05-26\n- 2024-06-01, same, 中国, 厦门, 厦门奥林匹克体育中心\n- 2024-06-02\n- 2024-06-08, same, 中国, 贵阳, 贵阳奥林匹克体育中心\n- 2024-06-09",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 5,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781028214.493041,
+          1781028214.533041
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

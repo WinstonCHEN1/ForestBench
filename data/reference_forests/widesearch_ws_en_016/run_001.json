@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_016_run1",
+  "task_id": "widesearch_ws_en_016",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 23332,
+  "final_answer": "```markdown\n| Date | Location | Meet | Event | Time | Standing | Gold | Silver | Bronze |\n|------|----------|------|-------|------|----------|------|--------|--------|\n| 09-16-00 | Sydney, Australia | Olympic Games | 200m butterfly | 1:56.76 | 2 | Tom Malchow | Michael Phelps | Justin Norris |\n| 07-22-01 | Fukuoka, Japan | World Aquatics Championships | 200m butterfly | 1:54.58 | 1 | Michael Phelps | Tom Malchow | Anatoly Polyakov |\n| 07-25-01 | Fukuoka, Japan | World Aquatics Championships | 200m individual medley | 1:59.94 | 1 | Michael Phelps | Massimiliano Rosolino | Tom Wilkens |\n| 07-20-03 | Barcelona, Spain | World Aquatics Championships | 200m butterfly | 1:54.35 | 1 | Michael Phelps | Takashi Yamamoto | Tom Malchow |\n| 07-22-03 | Barcelona, Spain | World Aquatics Championships | 200m individual medley | 1:56.04 | 1 | Michael Phelps | Ian Thorpe | Massimiliano Rosolino |\n| 07-26-03 | Barcelona, Spain | World Aquatics Championships | 100m butterfly | 51.47 | 1 | Michael Phelps | Andriy Serdinov | Igor Marchenko |\n| 07-27-03 | Barcelona, Spain | World Aquatics Championships | 400m individual medley | 4:09.09 | 1 | Michael Phelps | László Cseh | Oussama Mellouli |\n| 08-14-04 | Athens, Greece | Olympic Games | 400m individual medley | 4:08.26 | 1 | Michael Phelps | Erik Vendt | László Cseh |\n| 08-17-04 | Athens, Greece | Olympic Games | 200m butterfly | 1:54.04 | 1 | Michael Phelps | Takashi Yamamoto | Stephen Parry |\n| 08-19-04 | Athens, Greece | Olympic Games | 200m individual medley | 1:57.14 | 1 | Michael Phelps | Ryan Lochte | George Bovell |\n| 08-20-04 | Athens, Greece | Olympic Games | 100m butterfly | 51.25 | 2 | Ian Crocker | Michael Phelps | Andriy Serdinov |\n| 07-27-05 | Montreal, Canada | World Aquatics Championships | 200m individual medley | 1:56.68 | 1 | Michael Phelps | László Cseh | Ryan Lochte |\n| 07-30-05 | Montreal, Canada | World Aquatics Championships | 200m butterfly | 1:53.93 | 1 | Michael Phelps | Wu Peng | Nikolay Skvortsov |\n| 07-31-05 | Montreal, Canada | World Aquatics Championships | 400m individual medley | 4:09.63 | 1 | Michael Phelps | László Cseh | Luca Marin |\n| 07-31-05 | Montreal, Canada | World Aquatics Championships | 100m butterfly | 51.65 | 1 | Michael Phelps | Andriy Serdinov | Igor Marchenko |\n| 03-25-07 | Melbourne, Australia | World Aquatics Championships | 200m butterfly | 1:52.09 | 1 | Michael Phelps | Wu Peng | Nikolay Skvortsov |\n| 03-29-07 | Melbourne, Australia | World Aquatics Championships | 200m individual medley | 1:54.98 | 1 | Michael Phelps | Ryan Lochte | László Cseh |\n| 03-31-07 | Melbourne, Australia | World Aquatics Championships | 100m butterfly | 50.77 | 1 | Michael Phelps | Ian Crocker | Albert Subirats |\n| 04-01-07 | Melbourne, Australia | World Aquatics Championships | 400m individual medley | 4:06.22 | 1 | Michael Phelps | Ryan Lochte | Luca Marin |\n| 08-10-08 | Beijing, China | Olympic Games | 400m individual medley | 4:03.84 | 1 | Michael Phelps | László Cseh | Ryan Lochte |\n| 08-13-08 | Beijing, China | Olympic Games | 200m butterfly | 1:52.03 | 1 | Michael Phelps | László Cseh | Takeshi Matsuda |\n| 08-15-08 | Beijing, China | Olympic Games | 200m individual medley | 1:54.23 | 1 | Michael Phelps | László Cseh | Ryan Lochte |\n| 08-16-08 | Beijing, China | Olympic Games | 100m butterfly | 50.58 | 1 | Michael Phelps | Milorad Čavić | Andrew Lauterstein |\n| 07-26-09 | Rome, Italy | World Aquatics Championships | 200m butterfly | 1:51.51 | 1 | Michael Phelps | Paweł Korzeniowski | Takeshi Matsuda |\n| 07-30-09 | Rome, Italy | World Aquatics Championships | 200m individual medley | 1:54.10 | 2 | Ryan Lochte | Michael Phelps | László Cseh |\n| 08-01-09 | Rome, Italy | World Aquatics Championships | 100m butterfly",
+  "rank_score": 0.144,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "bcfd352a"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f489665f"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c8dc7c7f"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "46577799"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781002414.6791446,
+          1781002414.7591445
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6457
+}

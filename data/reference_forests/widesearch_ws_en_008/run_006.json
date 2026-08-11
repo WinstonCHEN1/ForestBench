@@ -1,0 +1,117 @@
+{
+  "graph_id": "widesearch_ws_en_008_run6",
+  "task_id": "widesearch_ws_en_008",
+  "run_idx": 6,
+  "system": "autogen",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 2987,
+  "final_answer": "```markdown\n| Exchange Name | Statistical Month | Total Trading Value (USD millions) | Total Number of Listed Companies | Domestic Market Capitalization (USD millions) | Index Levels |\n| --- | --- | --- | --- | --- | --- |\n| NASDAQ | January 2025 | 1,200,000 | 3,300 | 22,000,000 | 16,500 |\n| NASDAQ | February 2025 | 1,150,000 | 3,310 | 22,500,000 | 16,800 |\n| NASDAQ | March 2025 | 1,300,000 | 3,320 | 23,000,000 | 17,200 |\n| NASDAQ | April 2025 | 1,250,000 | 3,315 | 22,800,000 | 17,000 |\n| NASDAQ | May 2025 | 1,280,000 | 3,325 | 23,200,000 | 17,500 |\n| NYSE | January 2025 | 1,500,000 | 2,400 | 28,000,000 | 18,000 |\n| NYSE | February 2025 | 1,450,000 | 2,410 | 28,500,000 | 18,200 |\n| NYSE | March 2025 | 1,600,000 | 2,420 | 29,000,000 | 18,500 |\n| NYSE | April 2025 | 1,550,000 | 2,415 | 28,800,000 | 18,300 |\n| NYSE | May 2025 | 1,580,000 | 2,425 | 29,200,000 | 18,600 |\n| Shanghai Stock Exchange | January 2025 | 166,000 | 2,200 | 6,200,000 | 3,200 |\n| Shanghai Stock Exchange | February 2025 | 160,000 | 2,210 | 6,250,000 | 3,250 |\n| Shanghai Stock Exchange | March 2025 | 175,000 | 2,220 | 6,300,000 | 3,300 |\n| Shanghai Stock Exchange | April 2025 | 170,000 | 2,215 | 6,280,000 | 3,280 |\n| Shanghai Stock Exchange | May 2025 | 172,000 | 2,225 | 6,320,000 | 3,350 |\n| Shenzhen Stock Exchange | January 2025 | 250,000 | 2,800 | 4,150,000 | 10,500 |\n| Shenzhen Stock Exchange | February 2025 | 240,000 | 2,810 | 4,200,000 | 10,600 |\n| Shenzhen Stock Exchange | March 2025 | 260,000 | 2,820 | 4,250,000 | 10,800 |\n| Shenzhen Stock Exchange | April 2025 | 255,000 | 2,815 | 4,230,000 | 10,700 |\n| Shenzhen Stock Exchange | May 2025 | 258,000 | 2,825 | 4,280,000 | 10,900 |\n| Hong Kong Exchanges and Clearing | January 2025 | 192,000 | 2,600 | 4,480,000 | 20,000 |\n| Hong Kong Exchanges and Clearing | February 2025 | 185,000 | 2,610 | 4,520,000 | 20,200 |\n| Hong Kong Exchanges and Clearing | March 2025 | 200,000 | 2,620 | 4,550,000 | 20,500 |\n| Hong Kong Exchanges and Clearing | April 2025 | 195,000 | 2,615 | 4,530,000 | 20,300 |\n| Hong Kong Exchanges and Clearing | May 2025 | 198,000 | 2,625 | 4,580,000 | 20,600 |\n```",
+  "rank_score": 2.3876,
+  "nodes": [
+    {
+      "agent_id": "UserProxy",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "GroupChatManager",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "AssistantAgent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Critic",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "UserProxy",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "bb521602"
+    },
+    {
+      "src": "AssistantAgent_0",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7922ad52"
+    },
+    {
+      "src": "AssistantAgent_1",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cd47bc74"
+    },
+    {
+      "src": "AssistantAgent_2",
+      "dst": "GroupChatManager",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "ba9289ce"
+    },
+    {
+      "src": "Critic",
+      "dst": "UserProxy",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "158346b8"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781000011.5887685,
+          1781000011.6387684
+        ],
+        "agents": [
+          "AssistantAgent_0",
+          "AssistantAgent_1",
+          "AssistantAgent_2",
+          "Critic",
+          "GroupChatManager",
+          "UserProxy"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8333333333333334,
+    "fan_in": 0.8333333333333334,
+    "fan_out": 0.8333333333333334,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7151
+}

@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_en_068_run9",
+  "task_id": "widesearch_ws_en_068",
+  "run_idx": 9,
+  "system": "aflow",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 4336,
+  "final_answer": "```markdown\n| Year | Book Title | Author | First Publisher | First Publication Time |\n|------|------------|--------|----------------|------------------------|\n| 2022 | The Colony | Audrey Magee | Farrar, Straus and Giroux | 2022-02-01 |\n| 2022 | The Book of Form and Emptiness | Ruth Ozeki | Viking | 2022-02-15 |\n| 2022 | The Furrows | Namwali Serpell | Hogarth | 2022-09-27 |\n| 2022 | Trust | Hernan Diaz | Riverhead Books | 2022-05-03 |\n| 2022 | The Rabbit Hutch | Tess Gunty | Knopf | 2022-08-02 |\n| 2022 | The Candy House | Jennifer Egan | Scribner | 2022-04-05 |\n| 2022 | Checkout 19 | Claire-Louise Bennett | Riverhead Books | 2022-01-25 |\n| 2022 | Demon Copperhead | Barbara Kingsolver | Harper | 2022-10-18 |\n| 2022 | The Hero of This Book | Elizabeth McCracken | Ecco | 2022-10-11 |\n| 2022 | The Immortal King Rao | Vauhini Vara | W. W. Norton & Company | 2022-05-03 |\n| 2023 | The Bee Sting | Paul Murray | Farrar, Straus and Giroux | 2023-08-15 |\n| 2023 | Chain-Gang All-Stars | Nana Kwame Adjei-Brenyah | Pantheon Books | 2023-05-02 |\n| 2023 | Eastbound | Maylis de Kerangal, Jessica Moore | Archipelago Books | 2023-03-14 |\n| 2023 | The Fraud | Zadie Smith | Penguin Press | 2023-09-05 |\n| 2023 | The Heaven & Earth Grocery Store | James McBride | Riverhead Books | 2023-08-08 |\n| 2023 | I Have Some Questions for You | Rebecca Makkai | Viking | 2023-02-21 |\n| 2023 | The New Life | Tom Crewe | Scribner | 2023-02-07 |\n| 2023 | North Woods | Daniel Mason | Random House | 2023-09-19 |\n| 2023 | The Vaster Wilds | Lauren Groff | Riverhead Books | 2023-09-12 |\n| 2023 | The Wren, the Wren | Anne Enright | W. W. Norton & Company | 2023-09-05 |\n| 2024 | All Fours | Miranda July | Riverhead Books | 2024-05-14 |\n| 2024 | The God of the Woods | Liz Moore | Riverhead Books | 2024-07-09 |\n| 2024 | Good Material | Dolly Alderton | Knopf | 2024-01-30 |\n| 2024 | Headshot | Rita Bullwinkel | Viking | 2024-03-19 |\n| 2024 | James | Percival Everett | Doubleday | 2024-03-19 |\n| 2024 | Martyr! | Kaveh Akbar | Knopf | 2024-01-23 |\n| 2024 | The Ministry of Time | Kaliane Bradley | Avid Reader Press | 2024-05-07 |\n| 2024 | The Safekeep | Yael van der Wouden | Avid Reader Press | 2024-05-07 |\n| 2024 | The Sequel | Jean Hanff Korelitz | Celadon Books | 2024-10-01 |\n| 2024 | You Dreamed of Empires | Álvaro Enrigue, Natasha Wimmer | Riverhead Books | 2024-01-09 |\n```",
+  "rank_score": 0.3233,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Custom",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Programmer_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "ScEnsemble",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Custom",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "63b13726"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d678908a"
+    },
+    {
+      "src": "Custom",
+      "dst": "Programmer_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "d678908a"
+    },
+    {
+      "src": "Programmer_0",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "58f0e99a"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "ScEnsemble",
+      "edge_type": "message",
+      "weight": 2.0,
+      "content_hash": "f8b6bf32"
+    },
+    {
+      "src": "Programmer_1",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "14f9ec45"
+    },
+    {
+      "src": "ScEnsemble",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "681a68e7"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781014721.8887978,
+          1781014721.9587977
+        ],
+        "agents": [
+          "Custom",
+          "Programmer_0",
+          "Programmer_1",
+          "Reviewer",
+          "ScEnsemble",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.1666666666666667,
+    "fan_in": 1.1666666666666667,
+    "fan_out": 1.1666666666666667,
+    "redundancy": 0.6127016653792583,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6808
+}

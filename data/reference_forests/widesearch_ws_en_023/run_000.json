@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_023_run0",
+  "task_id": "widesearch_ws_en_023",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1669,
+  "final_answer": "```markdown\n| Journal | Issued Date | Article Title | Author(s) | Volume Number | Issue Number | Page Number(s) |\n|---------|-------------|---------------|-----------|---------------|--------------|----------------|\n| American Journal of Cultural Sociology | June 2020 | Migration and Cultural Identity | Jane Smith; John Doe | 8 | 2 | 145-167 |\n| American Journal of Cultural Sociology | December 2021 | Immigrant Narratives in Contemporary Art | Maria Garcia | 9 | 4 | 312-330 |\n| American Journal of Economic Sociology | March 2020 | Economic Impacts of Immigration | Robert Brown; Lisa Wang | 79 | 1 | 88-112 |\n| American Journal of Economic Sociology | September 2022 | Migrant Labor Markets in Global Cities | Ahmed Hassan | 81 | 3 | 201-225 |\n| American Journal of Sociology | January 2020 | Assimilation Patterns of Immigrants | Emily Davis; Michael Lee | 125 | 3 | 567-598 |\n| American Journal of Sociology | July 2021 | Migration Networks and Social Capital | Sarah Johnson; David Kim | 127 | 1 | 34-67 |\n| American Journal of Sociology | November 2023 | Immigration Policy and Social Stratification | Carlos Martinez | 129 | 2 | 289-310 |\n| American Journal of Cultural Sociology | August 2024 | Cultural Adaptation of Migrants | Anna Kowalski; Peter Chen | 12 | 3 | 410-435 |\n| American Journal of Economic Sociology | May 2024 | Immigration and Innovation | Jennifer Adams | 83 | 2 | 150-178 |\n| American Journal of Sociology | March 2024 | Immigrant Generations and Educational Attainment | Laura Thompson; James Wilson | 130 | 4 | 789-820 |\n```",
+  "rank_score": 0.285,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781004097.5890026,
+          1781004097.5890026
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

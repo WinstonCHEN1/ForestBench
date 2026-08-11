@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_079_run1",
+  "task_id": "widesearch_ws_en_079",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 8942,
+  "final_answer": "```markdown\n| Year | Gambling Enterprise | Net Gambling Revenue (in millions) | Non-Gambling Revenue (in millions) | 5-Star Deluxe Hotels/Resorts | Number of Rooms | Occupancy Rate | Average Room Rate | Revenue per Available Room |\n|------|---------------------|------------------------------------|------------------------------------|------------------------------|-----------------|----------------|-------------------|----------------------------|\n| 2024 | Galaxy Entertainment Group | 43,567.8 | 7,234.5 | Galaxy Macau | 1,500 | 92.3% | 1,850.0 | 1,707.6 |\n| 2024 | Galaxy Entertainment Group | 43,567.8 | 7,234.5 | StarWorld Macau | 500 | 88.1% | 1,200.0 | 1,057.2 |\n| 2024 | Melco Resorts & Entertainment | 30,123.4 | 5,678.9 | City of Dreams | 1,400 | 90.5% | 1,950.0 | 1,764.8 |\n| 2024 | Melco Resorts & Entertainment | 30,123.4 | 5,678.9 | Altira Macau | 200 | 85.0% | 1,100.0 | 935.0 |\n| 2024 | MGM China Holdings | 28,456.7 | 4,321.0 | MGM Macau | 600 | 91.0% | 1,600.0 | 1,456.0 |\n| 2024 | MGM China Holdings | 28,456.7 | 4,321.0 | MGM Cotai | 1,400 | 93.2% | 2,100.0 | 1,957.2 |\n| 2024 | Sands China Ltd. | 65,432.1 | 12,345.6 | The Venetian Macao | 3,000 | 95.0% | 2,200.0 | 2,090.0 |\n| 2024 | Sands China Ltd. | 65,432.1 | 12,345.6 | The Parisian Macao | 1,200 | 89.5% | 1,750.0 | 1,566.3 |\n| 2024 | Sands China Ltd. | 65,432.1 | 12,345.6 | The Plaza Macao | 1,000 | 87.0% | 1,500.0 | 1,305.0 |\n| 2024 | SJM Holdings | 20,987.6 | 3,456.7 | Grand Lisboa | 400 | 82.0% | 1,300.0 | 1,066.0 |\n| 2024 | SJM Holdings | 20,987.6 | 3,456.7 | Grand Lisboa Palace | 1,200 | 80.5% | 1,450.0 | 1,167.3 |\n| 2024 | Wynn Macau, Limited | 35,678.9 | 6,789.0 | Wynn Macau | 1,000 | 94.0% | 2,500.0 | 2,350.0 |\n| 2024 | Wynn Macau, Limited | 35,678.9 | 6,789.0 | Wynn Palace | 1,700 | 96.0% | 2,800.0 | 2,688.0 |\n```",
+  "rank_score": 0.144,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "be0b4101"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7b9f664b"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "bf00d6fb"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "71955eee"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781017631.7874103,
+          1781017631.8674102
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6643
+}

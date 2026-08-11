@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_zh_065_run1",
+  "task_id": "widesearch_ws_zh_065",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 4179,
+  "final_answer": "```markdown\n| 车型名称 | 排量[L] | 供油方式 | 发动机最大功率[kW] | 发动机最大扭矩[N·m] | 发动机最大马力[Ps] | 发动机进气方式 | 发动机气缸数 | 电池类型 | 电芯品牌 | 电动机总功率[kW] | 电动机总马力[Ps] | 电动机总扭矩[N·m] | 电池容量 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| 秦PLUS DM-i 智驾版 | 1.5 | 多点电喷 | 81 | 135 | 110 | 自然吸气 | 4 | 磷酸铁锂电池 | 弗迪电池 | 132 | 180 | 316 | 8.32 |\n| 秦L DM-i 智驾版 | 1.5 | 多点电喷 | 74 | 126 | 101 | 自然吸气 | 4 | 磷酸铁锂电池 | 弗迪电池 | 120 | 163 | 210 | 10.08 |\n| 汉DM-i 智驾版 | 1.5 | 直喷 | 102 | 231 | 139 | 涡轮增压 | 4 | 磷酸铁锂电池 | 弗迪电池 | 160 | 218 | 325 | 18.3 |\n| 汉EV 智驾版 | - | - | - | - | - | - | - | 磷酸铁锂电池 | 弗迪电池 | 150 | 204 | 310 | 60.48 |\n| 唐DM-i 智驾版 | 1.5 | 直喷 | 102 | 231 | 139 | 涡轮增压 | 4 | 磷酸铁锂电池 | 弗迪电池 | 160 | 218 | 325 | 21.5 |\n| 宋PLUS DM-i 智驾版 | 1.5 | 多点电喷 | 81 | 135 | 110 | 自然吸气 | 4 | 磷酸铁锂电池 | 弗迪电池 | 145 | 197 | 325 | 12.9 |\n| 宋Pro DM-i 智驾版 | 1.5 | 多点电喷 | 81 | 135 | 110 | 自然吸气 | 4 | 磷酸铁锂电池 | 弗迪电池 | 145 | 197 | 325 | 12.9 |\n| 宋L DM-i 智驾版 | 1.5 | 直喷 | 102 | 231 | 139 | 涡轮增压 | 4 | 磷酸铁锂电池 | 弗迪电池 | 160 | 218 | 260 | 18.3 |\n| 元PLUS 智驾版 | - | - | - | - | - | - | - | 磷酸铁锂电池 | 弗迪电池 | 150 | 204 | 310 | 49.92 |\n| 元UP 智驾版 | - | - | - | - | - | - | - | 磷酸铁锂电池 | 弗迪电池 | 70 | 95 | 180 | 32.0 |\n```",
+  "rank_score": 2.1501,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "11cce641"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "02df10da"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e685eca9"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781043201.4873989,
+          1781043201.5473988
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8411
+}

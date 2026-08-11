@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_zh_031_run0",
+  "task_id": "widesearch_ws_zh_031",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1683,
+  "final_answer": "```markdown\n| 奥运会名称 | 国家 | 金牌数量 | 夺冠项目 |\n| --- | --- | --- | --- |\n| 2024年巴黎奥运会 | 巴西 | 3 | 体操（2）、柔道、沙滩排球 |\n| 2024年巴黎奥运会 | 阿根廷 | 1 | 足球 |\n| 2024年巴黎奥运会 | 厄瓜多尔 | 1 | 田径 |\n| 2024年巴黎奥运会 | 危地马拉 | 1 | 射击 |\n| 2020年东京奥运会 | 巴西 | 7 | 体操、冲浪、沙滩排球、足球、帆船（2）、拳击 |\n| 2016年里约奥运会 | 巴西 | 7 | 柔道（2）、排球、足球、沙滩排球、帆船、拳击 |\n```",
+  "rank_score": 2.253,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 7,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781033792.3113976,
+          1781033792.3713975
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

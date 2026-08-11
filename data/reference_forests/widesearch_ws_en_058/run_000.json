@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_058_run0",
+  "task_id": "widesearch_ws_en_058",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1421,
+  "final_answer": "{\"unique_columns\": [\"year\"], \"required\": [\"year\", \"totalnaturalized\", \"borninafrica\", \"borninasia\", \"bornineurope\", \"bornincaribbean\", \"bornincentralamerica\", \"borninothernorthamerica\", \"borninoceania\", \"borninsouthamerica\"], \"eval_pipeline\": {\"totalnaturalized\": {\"preprocess\": [\"norm_str\"], \"metric\": [\"exact_match\"]}, \"borninafrica\": {\"preprocess\": [\"norm_str\"], \"metric\": [\"exact_match\"]}, \"borninasia\": {\"preprocess\": [\"norm_str\"], \"metric\": [\"exact_match\"]}, \"bornineurope\": {\"preprocess\": [\"norm_str\"], \"metric\": [\"exact_match\"]}, \"bornincaribbean\": {\"preprocess\": [\"norm_str\"], \"metric\": [\"exact_match\"]}, \"bornincentralamerica\": {\"preprocess\": [\"norm_str\"], \"metric\": [\"exact_match\"]}, \"borninothernorthamerica\": {\"preprocess\": [\"norm_str\"], \"metric\": [\"exact_match\"]}, \"borninoceania\": {\"preprocess\": [\"norm_str\"], \"metric\": [\"exact_match\"]}, \"borninsouthamerica\": {\"preprocess\": [\"norm_str\"], \"metric\": [\"exact_match\"]}, \"year\": {\"preprocess\": [\"norm_str\"], \"metric\": [\"exact_match\"]}}}",
+  "rank_score": 2.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781012546.688595,
+          1781012546.688595
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

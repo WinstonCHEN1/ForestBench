@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_076_run1",
+  "task_id": "widesearch_ws_en_076",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 8320,
+  "final_answer": "```markdown\n| Year | Country | Global Ranking | Military Expenditure (Billion) | GDP (Trillion) | President/Prime Minister | Minister of Defense |\n|------|---------|----------------|-------------------------------|----------------|--------------------------|---------------------|\n| 2019 | United States | 1 | 732 | 21.4 | Donald Trump | Mark Esper |\n| 2019 | Russia | 4 | 65.1 | 1.7 | Vladimir Putin | Sergei Shoigu |\n| 2019 | Germany | 9 | 49.3 | 3.9 | Angela Merkel | Annegret Kramp-Karrenbauer |\n| 2019 | India | 3 | 71.1 | 2.8 | Narendra Modi | Rajnath Singh |\n| 2019 | Japan | 8 | 47.6 | 5.1 | Shinzo Abe | Takeshi Iwaya |\n| 2020 | United States | 1 | 778 | 21.0 | Donald Trump | Mark Esper |\n| 2020 | Russia | 4 | 61.7 | 1.5 | Vladimir Putin | Sergei Shoigu |\n| 2020 | Germany | 9 | 52.8 | 3.9 | Angela Merkel | Annegret Kramp-Karrenbauer |\n| 2020 | India | 3 | 72.9 | 2.7 | Narendra Modi | Rajnath Singh |\n| 2020 | Japan | 8 | 49.1 | 5.0 | Yoshihide Suga | Nobuo Kishi |\n| 2021 | United States | 1 | 801 | 23.0 | Joe Biden | Lloyd Austin |\n| 2021 | Russia | 4 | 65.9 | 1.8 | Vladimir Putin | Sergei Shoigu |\n| 2021 | Germany | 9 | 56.1 | 4.3 | Angela Merkel | Annegret Kramp-Karrenbauer |\n| 2021 | India | 3 | 76.6 | 3.0 | Narendra Modi | Rajnath Singh |\n| 2021 | Japan | 8 | 54.1 | 5.0 | Yoshihide Suga | Nobuo Kishi |\n| 2022 | United States | 1 | 877 | 25.4 | Joe Biden | Lloyd Austin |\n| 2022 | Russia | 3 | 86.4 | 2.2 | Vladimir Putin | Sergei Shoigu |\n| 2022 | Germany | 7 | 58.6 | 4.1 | Olaf Scholz | Christine Lambrecht |\n| 2022 | India | 4 | 81.4 | 3.4 | Narendra Modi | Rajnath Singh |\n| 2022 | Japan | 10 | 46.0 | 4.2 | Fumio Kishida | Yasukazu Hamada |\n| 2023 | United States | 1 | 916 | 27.4 | Joe Biden | Lloyd Austin |\n| 2023 | Russia | 3 | 109 | 2.0 | Vladimir Putin | Sergei Shoigu |\n| 2023 | Germany | 7 | 66.8 | 4.5 | Olaf Scholz | Boris Pistorius |\n| 2023 | India | 4 | 83.6 | 3.6 | Narendra Modi | Rajnath Singh |\n| 2023 | Japan | 10 | 50.2 | 4.2 | Fumio Kishida | Minoru Kihara |\n| 2024 | United States | 1 | 967 | 28.8 | Joe Biden | Lloyd Austin |\n| 2024 | Russia | 3 | 120 | 2.0 | Vladimir Putin | Andrey Belousov |\n| 2024 | Germany | 7 | 73.1 | 4.7 | Olaf Scholz | Boris Pistorius |\n| 2024 | India | 4 | 86.4 | 3.9 | Narendra Modi | Rajnath Singh |\n| 2024 | Japan | 10 | 53.0 | 4.1 | Fumio Kishida | Minoru Kihara |\n```",
+  "rank_score": 0.1501,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2123fe79"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7872c482"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3d9631aa"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781017868.5898135,
+          1781017868.6498134
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6669
+}

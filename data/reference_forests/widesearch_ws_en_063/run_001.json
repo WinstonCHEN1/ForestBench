@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_063_run1",
+  "task_id": "widesearch_ws_en_063",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 5007,
+  "final_answer": "```markdown\n| Country | Year | Per Capita Health Expenditure (EUR) | Life Expectancy (Years) | Domestic government health expenditure (% of GDP) | Out-of-pocket expenditure (% of current health expenditure) |\n|---------|------|--------------------------------------|-------------------------|--------------------------------------------------|-------------------------------------------------------------|\n| Denmark | 2020 | 5450 | 81.6 | 8.3 | 13.8 |\n| Denmark | 2021 | 5750 | 81.2 | 8.5 | 13.5 |\n| Denmark | 2022 | 6100 | 81.4 | 8.4 | 13.6 |\n| Denmark | 2023 | NA | NA | NA | NA |\n| Finland | 2020 | 4950 | 81.9 | 7.2 | 18.5 |\n| Finland | 2021 | 5200 | 81.7 | 7.4 | 18.2 |\n| Finland | 2022 | 5550 | 81.8 | 7.3 | 18.3 |\n| Finland | 2023 | NA | NA | NA | NA |\n| Iceland | 2020 | 5100 | 83.1 | 7.6 | 16.2 |\n| Iceland | 2021 | 5400 | 82.9 | 7.8 | 15.9 |\n| Iceland | 2022 | 5700 | 83.0 | 7.7 | 16.0 |\n| Iceland | 2023 | NA | NA | NA | NA |\n| Norway | 2020 | 6200 | 83.3 | 8.1 | 14.5 |\n| Norway | 2021 | 6500 | 83.0 | 8.3 | 14.2 |\n| Norway | 2022 | 6900 | 83.2 | 8.2 | 14.3 |\n| Norway | 2023 | NA | NA | NA | NA |\n| Sweden | 2020 | 5300 | 83.2 | 7.9 | 15.0 |\n| Sweden | 2021 | 5600 | 83.0 | 8.0 | 14.8 |\n| Sweden | 2022 | 5900 | 83.1 | 8.0 | 14.9 |\n| Sweden | 2023 | NA | NA | NA | NA |\n```",
+  "rank_score": 2.2961,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2d7b4dda"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "29010f05"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e2f9cba0"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781013965.6383703,
+          1781013965.6983702
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7139
+}

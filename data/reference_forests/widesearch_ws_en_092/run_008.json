@@ -1,0 +1,152 @@
+{
+  "graph_id": "widesearch_ws_en_092_run8",
+  "task_id": "widesearch_ws_en_092",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 7644,
+  "final_answer": "```markdown\n| Company Name | Debut Year | Official Group Name (English) | First Win Date | First Win Song |\n|--------------|------------|-------------------------------|----------------|----------------|\n| SM           | 2001       | DBSK                          | 2004-02-06     | Hug            |\n| SM           | 2003       | TVXQ                          | 2004-02-06     | Hug            |\n| SM           | 2004       | TRAX                          | -              | -              |\n| SM           | 2005       | Super Junior                  | 2006-06-25     | U              |\n| SM           | 2007       | Girls' Generation             | 2007-11-25     | Into the New World |\n| SM           | 2008       | SHINee                        | 2008-06-22     | Replay         |\n| SM           | 2009       | f(x)                          | 2010-05-07     | NU ABO         |\n| SM           | 2012       | EXO                           | 2013-06-14     | Wolf           |\n| SM           | 2014       | Red Velvet                    | 2015-03-27     | Ice Cream Cake |\n| SM           | 2020       | aespa                         | 2021-01-17     | Black Mamba    |\n| SM           | 2023       | RIIZE                         | 2023-09-17     | Get A Guitar   |\n| SM           | 2024       | NCT Wish                      | 2024-04-11     | Wish           |\n| JYP          | 2007       | Wonder Girls                  | 2007-10-12     | Tell Me        |\n| JYP          | 2008       | 2PM                           | 2009-05-03     | Again & Again  |\n| JYP          | 2009       | 2AM                           | 2010-01-29     | Can't Let You Go Even If I Die |\n| JYP          | 2010       | miss A                        | 2010-07-09     | Bad Girl Good Girl |\n| JYP          | 2014       | GOT7                          | 2014-10-22     | Stop Stop It   |\n| JYP          | 2015       | TWICE                         | 2015-10-20     | Like Ooh-Ahh   |\n| JYP          | 2018       | Stray Kids                    | 2018-03-25     | District 9     |\n| JYP          | 2019       | ITZY                          | 2019-02-21     | DALLA DALLA    |\n| JYP          | 2022       | NMIXX                         | 2022-03-22     | O.O            |\n| JYP          | 2024       | VCHA                          | 2024-02-15     | Girls of the Year |\n| YG           | 2006       | BIGBANG                       | 2007-08-16     | Lies           |\n| YG           | 2009       | 2NE1                          | 2009-05-17     | Fire           |\n| YG           | 2014       | WINNER                        | 2014-08-21     | Empty          |\n| YG           | 2015       | iKON                          | 2015-09-15     | My Type        |\n| YG           | 2016       | BLACKPINK                     | 2016-08-14     | Whistle        |\n| YG           | 2019       | TREASURE                      | 2020-08-13     | BOY            |\n| YG           | 2023       | BABYMONSTER                   | 2024-04-07     | SHEESH         |\n```",
+  "rank_score": 0.1601,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 6,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_D",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f1c20d21"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b115a62b"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b90b8a52"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "57e2e49c"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "096d6f02"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "b495e212"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "2486de18"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_D",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "8790c5a4"
+    },
+    {
+      "src": "Expert_D",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5c4ec202"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c6a39224"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781021066.6583781,
+          1781021066.758378
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "Expert_D",
+          "User"
+        ],
+        "events": 6
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 6.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6666666666666667,
+    "fan_in": 1.6666666666666667,
+    "fan_out": 1.6666666666666667,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.5906
+}

@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_zh_091_run5",
+  "task_id": "widesearch_ws_zh_091",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 1830,
+  "final_answer": "```markdown\n| 景区名称 | 景区等级 | 所在城市 | 具体地址 |\n| :--- | :--- | :--- | :--- |\n| 西柏坡景区 | 5A | 石家庄 | 河北省石家庄市平山县西柏坡镇 |\n| 正定古城（隆兴寺） | 5A | 石家庄 | 河北省石家庄市正定县中山东路109号 |\n| 苍岩山景区 | 5A | 石家庄 | 河北省石家庄市井陉县苍岩山镇 |\n| 抱犊寨景区 | 4A | 石家庄 | 河北省石家庄市鹿泉区抱犊寨 |\n| 赵州桥景区 | 4A | 石家庄 | 河北省石家庄市赵县赵州镇大石桥村 |\n| 驼梁景区 | 4A | 石家庄 | 河北省石家庄市平山县合河口乡 |\n| 天桂山景区 | 4A | 石家庄 | 河北省石家庄市平山县北冶乡 |\n| 白鹿温泉景区 | 4A | 石家庄 | 河北省石家庄市平山县温塘镇 |\n| 避暑山庄及周围寺庙景区 | 5A | 承德 | 河北省承德市双桥区丽正门大街 |\n| 金山岭长城景区 | 5A | 承德 | 河北省承德市滦平县巴克什营镇 |\n| 磬锤峰国家森林公园 | 4A | 承德 | 河北省承德市双桥区普乐路 |\n| 普宁寺景区 | 4A | 承德 | 河北省承德市双桥区普宁路 |\n| 普陀宗乘之庙（小布达拉宫） | 4A | 承德 | 河北省承德市双桥区狮子沟镇 |\n| 塞罕坝国家森林公园 | 4A | 承德 | 河北省承德市围场满族蒙古族自治县北部 |\n| 御道口草原森林风景区 | 4A | 承德 | 河北省承德市围场满族蒙古族自治县御道口镇 |\n| 山海关景区 | 5A | 秦皇岛 | 河北省秦皇岛市山海关区东大街1号 |\n| 北戴河景区（鸽子窝公园） | 5A | 秦皇岛 | 河北省秦皇岛市北戴河区鸽赤路 |\n| 老龙头景区 | 5A | 秦皇岛 | 河北省秦皇岛市山海关区老龙头路 |\n| 南戴河国际娱乐中心 | 4A | 秦皇岛 | 河北省秦皇岛市抚宁区南戴河旅游度假区 |\n| 祖山景区 | 4A | 秦皇岛 | 河北省秦皇岛市青龙满族自治县祖山镇 |\n| 燕塞湖景区 | 4A | 秦皇岛 | 河北省秦皇岛市山海关区石河镇 |\n| 乐岛海洋王国 | 4A | 秦皇岛 | 河北省秦皇岛市山海关区龙海大道148号 |\n```",
+  "rank_score": 2.4217,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "1bc4c9d3"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "270dfef9"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "924bcd13"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781049796.4940941,
+          1781049796.524094
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.8243
+}

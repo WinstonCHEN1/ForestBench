@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_zh_056_run0",
+  "task_id": "widesearch_ws_zh_056",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 643,
+  "final_answer": "）；王小云，1966，NA。\n\n由于输出要求是markdown表格，且不能拆分，需要把所有行放在一个表格里。\n\n注意：出生年份只输出年份数字即可，不需要“年”字。\n\n现在生成最终答案。```markdown\n| 学校名称 | 院士姓名 | 出生年份 | 获得奖项 |\n| --- | --- | --- | --- |\n| 北京大学 | 田刚 | 1958 | 陈省身数学奖 |\n| 北京大学 | 张继平 | 1958 | 陈省身数学奖 |\n| 北京大学 | 鄂维南 | 1963 | NA |\n| 北京大学 | 王诗宬 | 1948 | NA |\n| 北京大学 | 文兰 | 1946 | NA |\n| 复旦大学 | 李大潜 | 1937 | 华罗庚数学奖 |\n| 复旦大学 | 陈恕行 | 1941 | NA |\n| 复旦大学 | 洪家兴 | 1942 | NA |\n| 复旦大学 | 李骏 | 1961 | NA |\n| 复旦大学 | 沈维孝 | 1975 | NA |\n| 山东大学 | 彭实戈 | 1947 | 华罗庚数学奖 |\n| 山东大学 | 王小云 | 1966 | NA |\n```",
+  "rank_score": 2.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781041401.0555313,
+          1781041401.0555313
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

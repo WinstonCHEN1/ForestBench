@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_en_003_run8",
+  "task_id": "widesearch_ws_en_003",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 5419,
+  "final_answer": "```markdown\n| Date | Event Name | Level | Discipline | Result | Top 3 Players |\n|------|------------|-------|------------|--------|---------------|\n| 2017-02 | FIS Freestyle Ski World Cup | World Cup | Women's Halfpipe | 1st | Eileen Gu, Cassie Sharpe, Brita Sigourney |\n| 2017-12 | FIS Freestyle Ski World Cup | World Cup | Women's Halfpipe | 2nd | Cassie Sharpe, Eileen Gu, Brita Sigourney |\n| 2018-12 | FIS Freestyle Ski World Cup | World Cup | Women's Halfpipe | 1st | Eileen Gu, Cassie Sharpe, Rachael Karker |\n| 2019-02 | FIS Freestyle Ski World Cup | World Cup | Women's Halfpipe | 1st | Eileen Gu, Cassie Sharpe, Rachael Karker |\n| 2019-03 | FIS Freestyle Ski World Cup | World Cup | Women's Halfpipe | 1st | Eileen Gu, Cassie Sharpe, Rachael Karker |\n| 2019-12 | FIS Freestyle Ski World Cup | World Cup | Women's Halfpipe | 1st | Eileen Gu, Cassie Sharpe, Brita Sigourney |\n| 2020-01 | Winter Youth Olympic Games | Youth Olympic | Women's Big Air | 1st | Eileen Gu, Anastasia Tatalina, Lana Prusakova |\n| 2020-01 | Winter Youth Olympic Games | Youth Olympic | Women's Halfpipe | 1st | Eileen Gu, Lana Prusakova, Kexin Li |\n| 2020-01 | X Games | Invitational | Women's Big Air | 1st | Eileen Gu, Mathilde Gremaud, Megan Oldham |\n| 2020-01 | X Games | Invitational | Women's Slopestyle | 1st | Eileen Gu, Kelly Sildaru, Isabel Atkin |\n| 2020-02 | FIS Freestyle Ski World Cup | World Cup | Women's Halfpipe | 1st | Eileen Gu, Rachael Karker, Cassie Sharpe |\n| 2020-02 | FIS Freestyle Ski World Cup | World Cup | Women's Slopestyle | 1st | Eileen Gu, Tess Ledeux, Isabel Atkin |\n| 2020-03 | FIS Freestyle Ski World Cup | World Cup | Women's Halfpipe | 1st | Eileen Gu, Rachael Karker, Brita Sigourney |\n| 2021-01 | X Games | Invitational | Women's Halfpipe | 1st | Eileen Gu, Rachael Karker, Brita Sigourney |\n| 2021-01 | X Games | Invitational | Women's Slopestyle | 2nd | Kelly Sildaru, Eileen Gu, Isabel Atkin |\n| 2021-03 | FIS Freestyle Ski World Championships | World Championship | Women's Halfpipe | 1st | Eileen Gu, Rachael Karker, Brita Sigourney |\n| 2021-03 | FIS Freestyle Ski World Championships | World Championship | Women's Slopestyle | 1st | Eileen Gu, Mathilde Gremaud, Tess Ledeux |\n| 2021-12 | FIS Freestyle Ski World Cup | World Cup | Women's Halfpipe | 1st | Eileen Gu, Rachael Karker, Kelly Sildaru |\n| 2022-01 | X Games | Invitational | Women's Halfpipe | 1st | Eileen Gu, Rachael Karker, Kelly Sildaru |\n| 2022-02 | Winter Olympic Games | Olympic | Women's Big Air | 1st | Eileen Gu, Tess Ledeux, Mathilde Gremaud |\n| 2022-02 | Winter Olympic Games | Olympic | Women's Halfpipe | 1st | Eileen Gu, Cassie Sharpe, Rachael Karker |\n| 2022-02 | Winter Olympic Games | Olympic | Women's Slopestyle | 2nd | Mathilde Gremaud, Eileen Gu, Kelly Sildaru |\n| 2022-12 | FIS Freestyle Ski World Cup | World Cup | Women's Halfpipe | 1st | Eileen Gu, Rachael Karker, Hanna Faulhaber |\n| 2023-01 | X Games | Invitational | Women's Halfpipe | 1st | Eileen Gu, Rachael Karker, Zoe Atkin |\n| 2023-01 | X Games | Invitational | Women's Slopestyle | 2nd | Megan Oldham, Eileen Gu, Johanne Killi |\n| 2023-03 | FIS Freestyle Ski World Championships | World Championship | Women's Halfpipe | 1st | Eileen Gu, Rachael Karker, Zoe Atkin |\n| 2023-03 | FIS Freestyle Ski World Championships | World Championship | Women's Slopestyle | 1st | Eileen Gu, Tess Ledeux, Mathilde Gremaud |\n| 2024-01 | X Games | Invitational | Women's Halfpipe | 1st | Eileen Gu, Rachael Karker, Zoe Atkin |\n| 2024-01 | X Games | Invitational | Women's Slopestyle | 1st | Eileen Gu, Megan Oldham, Olivia Asselin |\n| 2024-12 | FIS Freestyle Ski World Cup | World Cup | Women's Halfpipe | 1st | Eileen Gu, Rachael Karker, Zoe Atkin |\n| 2025-01 | X Games | Invitational | Women's Halfpipe | 1st | Eileen Gu, Rachael Karker, Zoe Atkin |\n```",
+  "rank_score": 0.4783,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "66a482b4"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e1692b80"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a0b66a6e"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "64bd51d5"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7b3db39a"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6b2e8ef0"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780998851.3798153,
+          1780998851.4398153
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.5,
+    "fan_in": 1.5,
+    "fan_out": 1.5,
+    "redundancy": 0.1428571428571429,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6641
+}

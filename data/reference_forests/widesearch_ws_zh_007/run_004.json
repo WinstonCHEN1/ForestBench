@@ -1,0 +1,96 @@
+{
+  "graph_id": "widesearch_ws_zh_007_run4",
+  "task_id": "widesearch_ws_zh_007",
+  "run_idx": 4,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 3054,
+  "final_answer": "TX 560 | GeForce GTX 560 | GF114 | 2011年05月 | PCIe x16 | 1 GB | GDDR5 | 256位 | 810 MHz | 4008 MHz |\n| GeForce GTX 560 Ti | GeForce GTX 560 Ti | GF114 | 2011年01月 | PCIe x16 | 1 GB | GDDR5 | 256位 | 822 MHz | 4008 MHz |\n| GeForce GTX 570 | GeForce GTX 570 | GF110 | 2010年12月 | PCIe x16 | 1.28 GB | GDDR5 | 320位 | 732 MHz | 3800 MHz |\n| GeForce GTX 580 | GeForce GTX 580 | GF110 | 2010年11月 | PCIe x16 | 1.5 GB | GDDR5 | 384位 | 772 MHz | 4008 MHz |\n| GeForce GTX 590 | GeForce GTX 590 | GF110 | 2011年03月 |",
+  "rank_score": 0.4074,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_0",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_1",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Agent_2",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Agent_0",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "64189d99"
+    },
+    {
+      "src": "Agent_0",
+      "dst": "Agent_1",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "cf51f9bd"
+    },
+    {
+      "src": "Agent_1",
+      "dst": "Agent_2",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a2afaabe"
+    },
+    {
+      "src": "Agent_2",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "161f3165"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781025313.346405,
+          1781025313.376405
+        ],
+        "agents": [
+          "Agent_0",
+          "Agent_1",
+          "Agent_2",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.9091
+}

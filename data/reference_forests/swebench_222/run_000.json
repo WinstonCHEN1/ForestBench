@@ -1,0 +1,45 @@
+{
+  "graph_id": "swebench_222_run0",
+  "task_id": "swebench_222",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1285,
+  "final_answer": "The minimal code change is to add async wrappers (`acreate`, `aget_or_create`, `aupdate_or_create`) in `django/db/models/fields/related_descriptors.py` for the reverse FK manager and forward M2M manager, and in `django/contrib/contenttypes/fields.py` for the generic related manager. Each async method should call its synchronous counterpart via `sync_to_async`. Also add the necessary import for `sync_to_async` in both files.",
+  "rank_score": 0.3,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 6,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780984681.2878072,
+          1780984681.3378072
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

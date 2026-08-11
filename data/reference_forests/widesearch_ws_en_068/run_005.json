@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_068_run5",
+  "task_id": "widesearch_ws_en_068",
+  "run_idx": 5,
+  "system": "mas_swarm",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 6963,
+  "final_answer": "```markdown\n| Year | Book Title | Author | First Publisher | First Publication Time |\n|------|------------|--------|----------------|------------------------|\n| 2022 | The Candy House | Jennifer Egan | Scribner | 2022-04-05 |\n| 2022 | Checkout 19 | Claire-Louise Bennett | Riverhead Books | 2022-03-01 |\n| 2022 | Demon Copperhead | Barbara Kingsolver | Harper | 2022-10-18 |\n| 2022 | The Furrows | Namwali Serpell | Hogarth | 2022-09-27 |\n| 2022 | Trust | Hernan Diaz | Riverhead Books | 2022-05-03 |\n| 2022 | An Immense World | Ed Yong | Random House | 2022-06-21 |\n| 2022 | Stay True | Hua Hsu | Doubleday | 2022-09-27 |\n| 2022 | The Invisible Kingdom | Meghan O'Rourke | Riverhead Books | 2022-03-01 |\n| 2022 | The Revolutionary: Samuel Adams | Stacy Schiff | Little, Brown and Company | 2022-10-25 |\n| 2022 | Under the Skin | Linda Villarosa | Doubleday | 2022-05-17 |\n| 2023 | The Bee Sting | Paul Murray | Farrar, Straus and Giroux | 2023-08-15 |\n| 2023 | Chain-Gang All-Stars | Nana Kwame Adjei-Brenyah | Pantheon | 2023-05-02 |\n| 2023 | Eastbound | Maylis de Kerangal | Archipelago Books | 2023-03-07 |\n| 2023 | The Fraud | Zadie Smith | Penguin Press | 2023-09-05 |\n| 2023 | The Heaven & Earth Grocery Store | James McBride | Riverhead Books | 2023-08-08 |\n| 2023 | North Woods | Daniel Mason | Random House | 2023-09-19 |\n| 2023 | The Best Minds | Jonathan Rosen | Penguin Press | 2023-04-18 |\n| 2023 | Fire Weather | John Vaillant | Knopf | 2023-06-06 |\n| 2023 | Some People Need Killing | Patricia Evangelista | Random House | 2023-03-14 |\n| 2023 | The Wager | David Grann | Doubleday | 2023-04-18 |\n| 2024 | All Fours | Miranda July | Riverhead Books | 2024-05-14 |\n| 2024 | The God of the Woods | Liz Moore | Riverhead Books | 2024-07-09 |\n| 2024 | Good Material | Dolly Alderton | Knopf | 2024-01-30 |\n| 2024 | James | Percival Everett | Doubleday | 2024-03-19 |\n| 2024 | Martyr! | Kaveh Akbar | Knopf | 2024-01-23 |\n| 2024 | The Demon of Unrest | Erik Larson | Crown | 2024-04-30 |\n| 2024 | I Heard Her Call My Name | Lucy Sante | Penguin Press | 2024-02-20 |\n| 2024 | The Message | Ta-Nehisi Coates | One World | 2024-10-01 |\n| 2024 | Reagan | Max Boot | Liveright | 2024-09-10 |\n| 2024 | The Wide Wide Sea | Hampton Sides | Doubleday | 2024-04-09 |\n```",
+  "rank_score": 0.3137,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Merger",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Peer_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Peer_A",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f067ef26"
+    },
+    {
+      "src": "Peer_B",
+      "dst": "Merger",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fa4ccf23"
+    },
+    {
+      "src": "Merger",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e546af54"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781014621.026598,
+          1781014621.056598
+        ],
+        "agents": [
+          "Merger",
+          "Peer_A",
+          "Peer_B",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 1.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.748
+}

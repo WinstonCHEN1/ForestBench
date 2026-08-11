@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_en_049_run7",
+  "task_id": "widesearch_ws_en_049",
+  "run_idx": 7,
+  "system": "metagpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 4873,
+  "final_answer": "```markdown\n| Model Name | Price (USD, launch MSRPs) | Dimensions L/W/H (mm) | Wheelbase (mm) | Max Torque (N·m) | Front Suspension | Rear Suspension | Advanced-Driver-Assist Systems (ADAS²) | Intelligent Parking Assist |\n|---|---|---|---|---|---|---|---|---|\n| Ford Fiesta (2011) | 13495 | 4293/1722/1468 | 2489 | 152 | MacPherson strut | Twist beam | - | - |\n| Ford Focus (2012) | 16270 | 4358/1824/1473 | 2649 | 198 | MacPherson strut | Multi-link | - | - |\n| Ford C-Max Hybrid (2013) | 24995 | 4419/1824/1615 | 2649 | 173 | MacPherson strut | Multi-link | - | - |\n| Ford Transit Connect (2014) | 25300 | 4419/1824/1862 | 2662 | 240 | MacPherson strut | Twist beam | - | - |\n| Ford F-150 (2015) | 26170 | 5316/2029/1915 | 3175 | 508 | Double wishbone | Leaf spring | - | - |\n| Ford Mustang (2015) | 24300 | 4784/1916/1381 | 2720 | 400 | MacPherson strut | Multi-link | - | - |\n| Ford Edge (2015) | 28900 | 4778/1928/1735 | 2850 | 253 | MacPherson strut | Multi-link | - | - |\n| Ford Explorer (2016) | 31060 | 5037/2004/1778 | 2860 | 346 | MacPherson strut | Multi-link | - | - |\n| Ford Super Duty (2017) | 32535 | 5842/2032/1961 | 3581 | 895 | Leaf spring | Leaf spring | - | - |\n| Ford EcoSport (2018) | 19995 | 4097/1765/1653 | 2519 | 150 | MacPherson strut | Twist beam | - | - |\n| Ford Expedition (2018) | 51695 | 5334/2002/1928 | 3112 | 420 | Double wishbone | Multi-link | - | - |\n| Ford Ranger (2019) | 24280 | 5359/1867/1816 | 3226 | 420 | Double wishbone | Leaf spring | - | - |\n| Ford Escape (2020) | 24430 | 4585/1882/1684 | 2710 | 203 | MacPherson strut | Multi-link | Pre-Collision Assist, Lane-Keeping System, Blind Spot Information System | - |\n| Ford Explorer (2020) | 32765 | 5049/2004/1778 | 3025 | 346 | MacPherson strut | Multi-link | Pre-Collision Assist, Lane-Keeping System, Blind Spot Information System | - |\n| Ford Mustang Mach-E (2021) | 42895 | 4713/1881/1624 | 2972 | 430 | MacPherson strut | Multi-link | Pre-Collision Assist, Lane-Keeping System, Blind Spot Information System, Adaptive Cruise Control | Active Park Assist 2.0 |\n| Ford Bronco Sport (2021) | 26660 | 4387/1884/1814 | 2670 | 248 | MacPherson strut | Multi-link | Pre-Collision Assist, Lane-Keeping System, Blind Spot Information System | - |\n| Ford F-150 (2021) | 28840 | 5334/2029/1915 | 3175 | 508 | Double wishbone | Leaf spring | Pre-Collision Assist, Lane-Keeping System, Blind Spot Information System | - |\n| Ford Maverick (2022) | 19995 | 5072/1844/1745 | 3076 | 210 | MacPherson strut | Twist beam | Pre-Collision Assist, Lane-Keeping System, Blind Spot Information System | - |\n| Ford Bronco (2021) | 28475 | 4410/1928/1826 | 2550 | 420 | Double wishbone | Multi-link | Pre-Collision Assist, Lane-Keeping System, Blind Spot Information System | - |\n| Ford E-Transit (2022) | 44795 | 5982/2057/2113 | 3500 | 430 | MacPherson strut | Leaf spring | Pre-Collision Assist, Lane-Keeping System, Blind Spot Information System | - |\n| Ford F-150 Lightning (2022) | 39974 | 5334/2029/1915 | 3175 | 1050 | Double wishbone | Leaf spring | Pre-Collision Assist, Lane-Keeping System, Blind Spot Information System, Adaptive Cruise Control | Active Park Assist 2.0 |\n```",
+  "rank_score": 0.3711,
+  "nodes": [
+    {
+      "agent_id": "Human",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Analyst",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Planner",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Reviewer",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Human",
+      "dst": "Analyst",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "5c4dc580"
+    },
+    {
+      "src": "Analyst",
+      "dst": "Planner",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "a4a50ebe"
+    },
+    {
+      "src": "Planner",
+      "dst": "Solver",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "7c50fb33"
+    },
+    {
+      "src": "Solver",
+      "dst": "Reviewer",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6d67c03f"
+    },
+    {
+      "src": "Reviewer",
+      "dst": "Human",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e38117f5"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781009455.9468799,
+          1781009456.0268798
+        ],
+        "agents": [
+          "Analyst",
+          "Human",
+          "Planner",
+          "Reviewer",
+          "Solver"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.7418
+}

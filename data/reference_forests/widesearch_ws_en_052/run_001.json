@@ -1,0 +1,89 @@
+{
+  "graph_id": "widesearch_ws_en_052_run1",
+  "task_id": "widesearch_ws_en_052",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 10755,
+  "final_answer": "```markdown\n| Wind Farm | Sea / Basin | Capacity (MW) | Turbines Number | Turbine Model | Commissioning Year | Owner / Operator |\n|-----------|-------------|---------------|----------------|---------------|-------------------|------------------|\n| London Array | North Sea | 630 | 175 | Siemens SWT-3.6-120 | 2013 | Ørsted, Caisse de dépôt et placement du Québec, Noor Al-Masakin |\n| Greater Gabbard | North Sea | 504 | 140 | Siemens SWT-3.6-107 | 2013 | RWE, SSE |\n| Anholt | Kattegat (Baltic Sea) | 400 | 111 | Siemens SWT-3.6-120 | 2013 | Ørsted, PensionDanmark, PKA |\n| West of Duddon Sands | Irish Sea | 389 | 108 | Siemens SWT-3.6-120 | 2014 | Ørsted, ScottishPower Renewables |\n| Gwynt y Môr | Irish Sea | 576 | 160 | Siemens SWT-3.6-107 | 2015 | RWE, Stadtwerke München, Siemens |\n| Global Tech I | North Sea | 400 | 80 | Areva Multibrid M5000-116 | 2015 | Windreich, EnBW, E.ON |\n| Gemini | North Sea | 600 | 150 | Siemens SWT-4.0-130 | 2017 | HVC, Northland Power, Siemens, Van Oord |\n| Gode Wind 1 & 2 | North Sea | 582 | 97 | Siemens SWT-6.0-154 | 2017 | Ørsted |\n| Dudgeon | North Sea | 402 | 67 | Siemens SWT-6.0-154 | 2017 | Equinor, Masdar, Statkraft |\n| Nordsee One | North Sea | 332 | 54 | Senvion 6.2M152 | 2017 | Northland Power, RWE |\n| Veja Mate | North Sea | 402 | 67 | Siemens SWT-6.0-154 | 2017 | Copenhagen Infrastructure Partners, Siemens, HVC |\n| Wikinger | Baltic Sea | 350 | 70 | Adwen AD 5-135 | 2017 | Iberdrola |\n| Race Bank | North Sea | 573 | 91 | Siemens SWT-6.0-154 | 2018 | Ørsted |\n| Walney Extension | Irish Sea | 659 | 87 | MHI Vestas V164-8.25 | 2018 | Ørsted, PKA, KIRKBI |\n| Rampion | English Channel | 400 | 116 | Vestas V112-3.45 | 2018 | RWE, Enbridge, UK Green Investment Bank |\n| Rentel | North Sea | 309 | 42 | Siemens Gamesa 7.0-154 | 2018 | Otary, Elicio, DEME |\n| Beatrice | North Sea | 588 | 84 | Siemens SWT-7.0-154 | 2019 | SSE, Red Rock, CIP |\n| Norther | North Sea | 370 | 44 | MHI Vestas V164-8.4 | 2019 | Elicio, Otary, DEME |\n| Arkona Becken Südost | Baltic Sea | 385 | 60 | Siemens Gamesa 6MW | 2019 | E.ON, Equinor |\n| Hornsea One | North Sea | 1,218 | 174 | Siemens SWT-7.0-154 | 2020 | Ørsted |\n| East Anglia ONE | North Sea | 714 | 102 | Siemens SWT-7.0-154 | 2020 | ScottishPower Renewables |\n| Borssele I & II | North Sea | 752 | 94 | Siemens SWT-8.0-167 | 2020 | Ørsted |\n| Borssele III & IV | North Sea | 731.5 | 77 | MHI Vestas V164-9.5 | 2021 | Blauwwind (Shell, Eneco, DGE, Van Oord) |\n| Kriegers Flak | Baltic Sea | 605 | 72 | Siemens Gamesa SG 8.0-167 DD | 2021 | Vattenfall |\n| Triton Knoll | North Sea | 857 | 90 | MHI Vestas V164-9.5 | 2021 | RWE, J-Power, Kansai |\n| Seamade (Mermaid & Seastar) | North Sea | 487 | 58 | Siemens Gamesa 8.4MW | 2021 | Otary, Engie, Eneco |\n| Hornsea Two | North Sea | 1,386 | 165 | Siemens Gamesa SG 8.0-167 DD | 2022 | Ørsted |\n| Moray East | North Sea | 950 | 100 | MHI Vestas V164-9.5 | 2022 | EDPR, ENGIE, CIP |\n| Saint-Nazaire | Bay of Biscay (Atlantic) | 480 | 80 | GE Haliade 150-6MW | 2022 | EDF Renouvelables, Enbridge |\n| Seagreen | North Sea | 1,075 | 114 | MHI Vestas V164-10.0 | 2023 | SSE, TotalEnergies |\n| Hollandse Kust Zuid | North Sea | 1,519 | 139 | Siemens Gamesa SG 11.0-200 DD | 2023 | Vattenfall, BASF |\n| Fécamp | English Channel (Atlantic) | 497 | 71 | Siemens Gamesa 7MW | 2023 | EDF Renouvelables, Enbridge |\n| Neart na Gaoithe | North Sea | 450 | 54 | Siemens Gamesa SG 8.0-167 DD | 2024 | EDF Renewables, ESB |\n| Saint-Brieuc | English Channel (Atlantic) | 496 | 62 | Siemens Gamesa SG 8.0-167 DD | 2024 | Iberdrola |\n| Dogger Bank A | North Sea | 1,200 | 95 | GE Haliade-X 13 MW | 2024 | SSE, Equinor, Vårgrønn |\n| Dogger Bank B | North Sea | 1,200 | 95 | GE Haliade-X 13 MW | 2024 | SSE, Equinor, Vårgrønn |\n| Moray West | North Sea | 882 | 60 | Siemens Gamesa SG 14-222 DD | 2024 | Ocean Winds, CIP |\n| Courseulles-sur-Mer | English Channel (Atlantic) | 448 | 64 | Siemens Gamesa 7MW | 2024 | EDF Renouvelables, Enbridge |\n| Sheringham Shoal | North Sea | 317 | 88 | Siemens SWT-3.6-107 | 2012 | Equinor, Statkraft |\n```",
+  "rank_score": 0.15,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c52c4513"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "6cb586d2"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "3d2978fb"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781010316.9577653,
+          1781010317.0177653
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.75,
+    "fan_in": 0.75,
+    "fan_out": 0.75,
+    "redundancy": 0.7142857142857143,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6842
+}

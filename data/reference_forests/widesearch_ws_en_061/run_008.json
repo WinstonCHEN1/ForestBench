@@ -1,0 +1,131 @@
+{
+  "graph_id": "widesearch_ws_en_061_run8",
+  "task_id": "widesearch_ws_en_061",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": true,
+  "token_cost": 6291,
+  "final_answer": "```markdown\n| Name | State/Territory | Office / Position | Party | Start Date | End Date | Accession Mode | Leaving Reason |\n|------|----------------|-------------------|-------|------------|----------|----------------|----------------|\n| Mike Baird | New South Wales | Premier | Liberal | 2015-01-01 | 2017-01-23 | General election (2015) | Resignation |\n| Gladys Berejiklian | New South Wales | Premier | Liberal | 2017-01-23 | 2021-10-05 | Party leadership change | Resignation |\n| Dominic Perrottet | New South Wales | Premier | Liberal | 2021-10-05 | 2023-03-28 | Party leadership change | Election defeat |\n| Chris Minns | New South Wales | Premier | Labor | 2023-03-28 | incumbent | General election (2023) | - |\n| Daniel Andrews | Victoria | Premier | Labor | 2015-01-01 | 2023-09-27 | General election (2014) | Resignation |\n| Jacinta Allan | Victoria | Premier | Labor | 2023-09-27 | incumbent | Party leadership change | - |\n| Annastacia Palaszczuk | Queensland | Premier | Labor | 2015-02-14 | 2023-12-15 | General election (2015) | Resignation |\n| Steven Miles | Queensland | Premier | Labor | 2023-12-15 | incumbent | Party leadership change | - |\n| Colin Barnett | Western Australia | Premier | Liberal | 2015-01-01 | 2017-03-17 | General election (2013) | Election defeat |\n| Mark McGowan | Western Australia | Premier | Labor | 2017-03-17 | 2023-06-08 | General election (2017) | Resignation |\n| Roger Cook | Western Australia | Premier | Labor | 2023-06-08 | incumbent | Party leadership change | - |\n| Jay Weatherill | South Australia | Premier | Labor | 2015-01-01 | 2018-03-19 | General election (2014) | Election defeat |\n| Steven Marshall | South Australia | Premier | Liberal | 2018-03-19 | 2022-03-21 | General election (2018) | Election defeat |\n| Peter Malinauskas | South Australia | Premier | Labor | 2022-03-21 | incumbent | General election (2022) | - |\n| Will Hodgman | Tasmania | Premier | Liberal | 2015-01-01 | 2020-01-20 | General election (2014) | Resignation |\n| Peter Gutwein | Tasmania | Premier | Liberal | 2020-01-20 | 2022-04-08 | Party leadership change | Resignation |\n| Jeremy Rockliff | Tasmania | Premier | Liberal | 2022-04-08 | incumbent | Party leadership change | - |\n| Andrew Barr | Australian Capital Territory | Chief Minister | Labor | 2015-01-01 | incumbent | General election (2012) | - |\n| Adam Giles | Northern Territory | Chief Minister | Country Liberal | 2015-01-01 | 2016-08-31 | General election (2012) | Election defeat |\n| Michael Gunner | Northern Territory | Chief Minister | Labor | 2016-08-31 | 2022-05-13 | General election (2016) | Resignation |\n| Natasha Fyles | Northern Territory | Chief Minister | Labor | 2022-05-13 | 2023-12-21 | Party leadership change | Resignation |\n| Eva Lawler | Northern Territory | Chief Minister | Labor | 2023-12-21 | 2024-09-05 | Party leadership change | Election defeat |\n| Lia Finocchiaro | Northern Territory | Chief Minister | Country Liberal | 2024-09-05 | incumbent | General election (2024) | - |\n```",
+  "rank_score": 2.419,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 5,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_C",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e8af032e"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "dcd24af5"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "70652105"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "73adb3b8"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "70652105"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_C",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "268c3e23"
+    },
+    {
+      "src": "Expert_C",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "70652105"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f7e28603"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781012972.6009662,
+          1781012972.6809661
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "Expert_C",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.6,
+    "fan_in": 1.6,
+    "fan_out": 1.6,
+    "redundancy": 0.006192010000093506,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.5254
+}

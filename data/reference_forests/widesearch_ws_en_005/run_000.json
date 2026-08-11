@@ -1,0 +1,45 @@
+{
+  "graph_id": "widesearch_ws_en_005_run0",
+  "task_id": "widesearch_ws_en_005",
+  "run_idx": 0,
+  "system": "cot_sc",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 1772,
+  "final_answer": "```markdown\n| Country | University | Alliance | Minimum GPA Requirement |\n|---------|------------|----------|------------------------|\n| US | Harvard University | Ivy League | no minimum GPA specified |\n| US | Yale University | Ivy League | no minimum GPA specified |\n| US | Princeton University | Ivy League | no minimum GPA specified |\n| US | Columbia University | Ivy League | no minimum GPA specified |\n| US | Brown University | Ivy League | no minimum GPA specified |\n| US | University of Pennsylvania | Ivy League | no minimum GPA specified |\n| US | Dartmouth College | Ivy League | no minimum GPA specified |\n| US | Cornell University | Ivy League | no minimum GPA specified |\n| Australia | University of Melbourne | Group of Eight | minimum GPA of 5.5 (on a 7.0 scale) |\n| Australia | Australian National University | Group of Eight | minimum GPA of 5.0 (on a 7.0 scale) |\n| Australia | University of Sydney | Group of Eight | minimum GPA of 5.0 (on a 7.0 scale) |\n| Australia | University of Queensland | Group of Eight | minimum GPA of 5.0 (on a 7.0 scale) |\n| Australia | University of Western Australia | Group of Eight | minimum GPA of 5.0 (on a 7.0 scale) |\n| Australia | University of Adelaide | Group of Eight | minimum GPA of 5.0 (on a 7.0 scale) |\n| Australia | Monash University | Group of Eight | minimum GPA of 5.0 (on a 7.0 scale) |\n| Australia | UNSW Sydney | Group of Eight | minimum GPA of 5.0 (on a 7.0 scale) |\n```",
+  "rank_score": 0.2769,
+  "nodes": [
+    {
+      "agent_id": "Solver",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780998904.421272,
+          1780998904.421272
+        ],
+        "agents": [
+          "Solver"
+        ],
+        "events": 1
+      }
+    ],
+    "critical_path_length": 1,
+    "parallelism_factor": 1.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.0,
+    "fan_in": 0.0,
+    "fan_out": 0.0,
+    "redundancy": 0.0,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  }
+}

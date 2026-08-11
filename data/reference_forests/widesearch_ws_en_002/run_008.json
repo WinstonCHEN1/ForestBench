@@ -1,0 +1,110 @@
+{
+  "graph_id": "widesearch_ws_en_002_run8",
+  "task_id": "widesearch_ws_en_002",
+  "run_idx": 8,
+  "system": "masgpt",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 3210,
+  "final_answer": "```markdown\n| Brand | Product | Category | Sub-category | Pack Size (Bottle) | ABV % |\n|-------|---------|----------|--------------|---------------------|-------|\n| Johnnie Walker | Red Label | Scotch Whisky | Blended Scotch Whisky | 700 ml | 40% |\n| Johnnie Walker | Black Label | Scotch Whisky | Blended Scotch Whisky | 700 ml | 40% |\n| Johnnie Walker | Double Black | Scotch Whisky | Blended Scotch Whisky | 700 ml | 40% |\n| Johnnie Walker | Green Label | Scotch Whisky | Blended Malt Scotch Whisky | 700 ml | 43% |\n| Johnnie Walker | Gold Label Reserve | Scotch Whisky | Blended Scotch Whisky | 700 ml | 40% |\n| Johnnie Walker | Blue Label | Scotch Whisky | Blended Scotch Whisky | 700 ml | 40% |\n| Chivas Regal | 12 Year Old | Scotch Whisky | Blended Scotch Whisky | 700 ml | 40% |\n| Chivas Regal | Extra 13 Year Old | Scotch Whisky | Blended Scotch Whisky | 700 ml | 40% |\n| Chivas Regal | 18 Year Old | Scotch Whisky | Blended Scotch Whisky | 700 ml | 40% |\n| Chivas Regal | 25 Year Old | Scotch Whisky | Blended Scotch Whisky | 700 ml | 40% |\n| Smirnoff | No. 21 | Vodka | Vodka | 700 ml | 40% |\n| Grey Goose | Original | Vodka | Vodka | 700 ml | 40% |\n| Absolut Vodka | Original | Vodka | Vodka | 700 ml | 40% |\n| Bacardi | Carta Blanca (White) | Rum | White Rum | 700 ml | 37.5% |\n| Bacardi | Carta Oro (Gold) | Rum | Gold Rum | 700 ml | 37.5% |\n| Bacardi | Carta Negra (Black) | Rum | Dark Rum | 700 ml | 37.5% |\n| Bacardi | Añejo Cuatro | Rum | Aged Rum | 700 ml | 40% |\n| Bacardi | Gran Reserva Diez | Rum | Aged Rum | 700 ml | 40% |\n| Bacardi | Gran Reserva Limitada | Rum | Aged Rum | 700 ml | 40% |\n```",
+  "rank_score": 0.4465,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Coordinator",
+      "role": "unknown",
+      "msg_count": 4,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_A",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Expert_B",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "User",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "07a62041"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_A",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e7daafd7"
+    },
+    {
+      "src": "Expert_A",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c408b161"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "Expert_B",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "22582812"
+    },
+    {
+      "src": "Expert_B",
+      "dst": "Coordinator",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "e57ea269"
+    },
+    {
+      "src": "Coordinator",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "720c053c"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1780998177.3802764,
+          1780998177.4402764
+        ],
+        "agents": [
+          "Coordinator",
+          "Expert_A",
+          "Expert_B",
+          "User"
+        ],
+        "events": 4
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 4.0
+  },
+  "topology_metrics": {
+    "branching_factor": 1.5,
+    "fan_in": 1.5,
+    "fan_out": 1.5,
+    "redundancy": 0.1428571428571429,
+    "efficiency": 1.0,
+    "coordinator_count": 1,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6559
+}

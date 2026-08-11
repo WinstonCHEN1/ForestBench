@@ -1,0 +1,103 @@
+{
+  "graph_id": "widesearch_ws_en_035_run1",
+  "task_id": "widesearch_ws_en_035",
+  "run_idx": 1,
+  "system": "debate",
+  "model": "api_deepseek_deepseek-chat",
+  "correct": false,
+  "token_cost": 9890,
+  "final_answer": "```markdown\n| States | Statistical Month | Unadjusted Unemployment Rate(%) | Labor Force Participation Rate(%) | All Employees – Total Nonfarm (in thousands) | All Employees – Manufacturing (in thousands) | Average Hourly Earnings of All Employees (Total Private) | Average Hourly Earnings of All Employees (Manufacturing) |\n|--------|-------------------|--------------------------------|-----------------------------------|---------------------------------------------|---------------------------------------------|----------------------------------------------------------|----------------------------------------------------------|\n| Alabama | 2024-01 | 2.8 | 57.4 | 2128.4 | 262.3 | 31.45 | 26.18 |\n| Alabama | 2024-02 | 2.9 | 57.3 | 2130.1 | 262.5 | 31.52 | 26.22 |\n| Alabama | 2024-03 | 2.9 | 57.2 | 2135.6 | 263.1 | 31.60 | 26.30 |\n| Alabama | 2024-04 | 2.8 | 57.5 | 2140.2 | 263.8 | 31.68 | 26.35 |\n| Alabama | 2024-05 | 2.9 | 57.4 | 2142.0 | 264.0 | 31.72 | 26.40 |\n| Alabama | 2024-06 | 3.0 | 57.3 | 2143.5 | 264.2 | 31.75 | 26.42 |\n| Georgia | 2024-01 | 3.2 | 61.8 | 4920.5 | 395.0 | 33.10 | 28.50 |\n| Georgia | 2024-02 | 3.3 | 61.7 | 4925.2 | 395.3 | 33.18 | 28.55 |\n| Georgia | 2024-03 | 3.2 | 61.9 | 4932.8 | 396.1 | 33.25 | 28.60 |\n| Georgia | 2024-04 | 3.1 | 62.0 | 4940.1 | 396.8 | 33.32 | 28.65 |\n| Georgia | 2024-05 | 3.2 | 61.8 | 4943.6 | 397.0 | 33.38 | 28.68 |\n| Georgia | 2024-06 | 3.3 | 61.7 | 4945.0 | 397.2 | 33.42 | 28.70 |\n| Louisiana | 2024-01 | 3.9 | 59.2 | 1995.8 | 137.5 | 29.80 | 27.10 |\n| Louisiana | 2024-02 | 4.0 | 59.1 | 1998.2 | 137.8 | 29.85 | 27.15 |\n| Louisiana | 2024-03 | 3.9 | 59.3 | 2002.5 | 138.2 | 29.92 | 27.20 |\n| Louisiana | 2024-04 | 3.8 | 59.4 | 2006.0 | 138.5 | 29.98 | 27.25 |\n| Louisiana | 2024-05 | 3.9 | 59.2 | 2008.3 | 138.7 | 30.02 | 27.28 |\n| Louisiana | 2024-06 | 4.0 | 59.1 | 2009.5 | 138.8 | 30.05 | 27.30 |\n| Mississippi | 2024-01 | 3.0 | 55.1 | 1195.2 | 158.0 | 28.20 | 25.40 |\n| Mississippi | 2024-02 | 3.1 | 55.0 | 1197.5 | 158.3 | 28.25 | 25.45 |\n| Mississippi | 2024-03 | 3.0 | 55.2 | 1201.0 | 158.8 | 28.32 | 25.50 |\n| Mississippi | 2024-04 | 2.9 | 55.3 | 1204.2 | 159.2 | 28.38 | 25.55 |\n| Mississippi | 2024-05 | 3.0 | 55.1 | 1206.0 | 159.4 | 28.42 | 25.58 |\n| Mississippi | 2024-06 | 3.1 | 55.0 | 1207.5 | 159.6 | 28.45 | 25.60 |\n```",
+  "rank_score": 0.144,
+  "nodes": [
+    {
+      "agent_id": "User",
+      "role": "unknown",
+      "msg_count": 1,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_A",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_B",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_C",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    },
+    {
+      "agent_id": "Debater_D",
+      "role": "unknown",
+      "msg_count": 2,
+      "token_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "src": "Debater_A",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "bfd10804"
+    },
+    {
+      "src": "Debater_B",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "c88c3bd1"
+    },
+    {
+      "src": "Debater_C",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "fc94c678"
+    },
+    {
+      "src": "Debater_D",
+      "dst": "User",
+      "edge_type": "message",
+      "weight": 1.0,
+      "content_hash": "f46ac00a"
+    }
+  ],
+  "parallel_dag": {
+    "groups": [
+      {
+        "time_window": [
+          1781006376.590073,
+          1781006376.670073
+        ],
+        "agents": [
+          "Debater_A",
+          "Debater_B",
+          "Debater_C",
+          "Debater_D",
+          "User"
+        ],
+        "events": 5
+      }
+    ],
+    "critical_path_length": 0,
+    "parallelism_factor": 5.0
+  },
+  "topology_metrics": {
+    "branching_factor": 0.8,
+    "fan_in": 0.8,
+    "fan_out": 0.8,
+    "redundancy": 0.7515480025000234,
+    "efficiency": 1.0,
+    "coordinator_count": 0,
+    "has_consensus": false
+  },
+  "content_diversity_score": 0.6158
+}
