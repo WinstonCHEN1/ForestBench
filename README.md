@@ -189,6 +189,16 @@ result = evaluator.evaluate_trace({
 
 print(result)
 ```
+## Citation
+
+```text
+@article{chen2026forestbench,
+  title={ForestBench: A Unified Graph Framework for Evaluating Multi-Agent Collaboration},
+  author={Chen, Guo and Li, Ziwen and Li, Reed and Lu, Yu and Shi, Haibo and Xu, Bingbing and Huang, Junjie},
+  journal={arXiv preprint arXiv:2608.08605},
+  year={2026}
+}
+```
 
 ## License
 
